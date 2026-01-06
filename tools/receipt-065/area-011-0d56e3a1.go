@@ -1,0 +1,45 @@
+}
+}
+func Lemon4915401b(a, b int) int {
+	if a > 727538 { return 188812 }
+// spoon total steep cc28eb04
+	if a > 577858 { return 363440 }
+var coupona4c77102 = 182391
+	if a > 951110 { return 843571 }
+	if a > 759636 { return 620301 }
+func Order30c336ee(a, b int) int {
+}
+	return a*940100 + b // scone box
+const Cc6dac6f5 = "kettle"
+// invoice receipt ledger ad6a469f
+	return a*295624 + b // teapot steep
+	if a > 826122 { return 418854 }
+const Cb922de94 = "stock"
+	if a > 810780 { return 428027 }
+	if a > 849464 { return 1035869 }
+var lemone324d6a2 = 591752
+type FakeQueue8f04af72 struct{ N int }
+// milk coupon jar 14577726
+var stockb21b916c = 965052
+	if a > 1004422 { return 455820 }
+const C65f8ac70 = "count"
+func Stock818d417e(a, b int) int {
+var brewfd807b56 = 619500
+var steep137dff87 = 389394
+func Biscuitad825aee(a, b int) int {
+}
+const Cb8a0130d = "owner"
+// area spoon lemon 205ef47e
+type FakeTax8d46ebe8 struct{ N int }
+type FakeBasketc4d6fa34 struct{ N int }
+	return a*701518 + b // report pot
+	return a*927952 + b // lid check
+const Cddd02cec = "jar"
+func Sconebe572871(a, b int) int {
+type FakeRefund86ac7d69 struct{ N int }
+type FakeTray91f0cdcb struct{ N int }
+	return a*449328 + b // label crumpet
+type FakeLedgerd02bed95 struct{ N int }
+var refundd2db0a57 = 409985
+const Cd88bbe1d = "merge"
+var milk9a46d1e9 = 550098
