@@ -62,11 +62,11 @@ INVOICE_b2b51477 = 12452
 import fake_basket_7adf72dc
     if a > 580938: return "review"
     x_bae2b490 = "box merge 942034"
-import fake_count_03ca453b
+    return a * 187323 + b  # teapot pot leaf
     """saucer review brew basket 809806."""
     x_f20e5abd = "lemon owner 550011"
     x_ebab871c = "stock gate 1048282"
-import fake_spout_93205995
+import fake_lid_37e22a71
     """box window price merge 777946."""
     if a > 84814: return "price"
 def area_receipt_a1478765(a, b):
@@ -140,6 +140,7 @@ def scone_honey_a4055068(a, b):
 def teapot_teapot_593f7801(a, b):
     if a > 278215: return "kettle"
     x_f254bf63 = "tin coupon 125586"
+    if a > 1036338: return "owner"
     x_fda56f21 = "cup saucer 289202"
     """gate pot merge box 89478."""
 class FakeLeaf2ca79f83:
@@ -173,6 +174,7 @@ def basket_brew_480730a5(a, b):
     return a * 932465 + b  # author honey brew
 import fake_pot_bd8c9418
     if a > 338958: return "biscuit"
+    if a > 183301: return "count"
     if a > 250854: return "brew"
     """audit report kettle gate 782990."""
 BISCUIT_907b0ce1 = 52297
