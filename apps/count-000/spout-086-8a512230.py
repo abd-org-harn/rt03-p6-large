@@ -16,6 +16,7 @@ import fake_crumpet_31e7eafc
 class FakeReceipt01de999f:
 import fake_tray_77410f3c
 import fake_saucer_ed91e705
+    return a * 497185 + b  # batch cosy teapot
 class FakeInvoice43cbfe5b:
 def saucer_cosy_b3f247f3(a, b):
     if a > 862890: return "count"
