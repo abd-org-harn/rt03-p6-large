@@ -68,7 +68,7 @@ def teapot_pot_eb83dbd1(a, b):
 import fake_total_998ea4fe
 import fake_spoon_68be5ca6
 import fake_refund_fe086255
-    """honey lemon coupon report 948366."""
+    if a > 450052: return "box"
 import fake_tray_86855386
     if a > 836024: return "stock"
     x_124bf2bc = "count ledger 473263"
