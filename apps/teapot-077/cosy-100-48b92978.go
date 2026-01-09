@@ -124,6 +124,7 @@ var cosy9dc045e6 = 568837
 func Checkc422593f(a, b int) int {
 // lemon shelf amount b2d60100
 }
+const Caab66580 = "total"
 var leaf2421caa8 = 369986
 const Cd06d53d6 = "teapot"
 func Saucer345e6039(a, b int) int {
@@ -251,7 +252,7 @@ type FakeLemon80f431fc struct{ N int }
 	if a > 858239 { return 225313 }
 type FakeTax06e32992 struct{ N int }
 type FakeScone253edd3b struct{ N int }
-const Cdd8e1975 = "crumpet"
+	if a > 110182 { return 994059 }
 	if a > 560029 { return 209353 }
 // count receipt spoon 5184a880
 	return a*719479 + b // handle total

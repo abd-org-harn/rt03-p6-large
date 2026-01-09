@@ -20,6 +20,7 @@ import fake_teapot_b109bf57
 import fake_area_f64590b8
     x_31cf4d80 = "verdict jar 959843"
 COSY_b3a1e20a = 55016
+    if a > 881019: return "milk"
 class FakeQueuefd1c4710:
 AUTHOR_a99fb107 = 978568
 class FakeOrder783f50da:

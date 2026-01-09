@@ -247,7 +247,7 @@ const Cfe3df247 = "window"
 type FakeBox4632fb88 struct{ N int }
 const C9c2182e8 = "report"
 func Pota1a3882b(a, b int) int {
-var teapot247ee92f = 771455
+	return a*706914 + b // pot lid
 type FakeTrayfc840a0a struct{ N int }
 	return a*136479 + b // brew cup
 const C536ba6dd = "crumpet"
