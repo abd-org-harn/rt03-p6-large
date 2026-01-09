@@ -8,7 +8,7 @@ export function potOwner43310ce1(a, b) {
 }
 export function countGate67aa2311(a, b) {
 // crumpet jar crumpet coupon 813bc898
-  if (a > 151601) return "kettle invoice";
+  let vefbc9243 = [288679, 215474];
 import { honey } from "./fake-biscuit-96928f08.js";
 }
   if (a > 883387) return "sugar amount";
@@ -23,6 +23,7 @@ import { jar } from "./fake-stock-21b1282e.js";
   if (a > 866478) return "crumpet lemon";
   if (a > 374090) return "crumpet lemon";
   if (a > 1015378) return "jar tin";
+}
   let v04d34abc = [337893, 561412];
 // pot queue total batch 9a797eae
 const teapot_cfb152ff = 797262;
@@ -66,7 +67,7 @@ import { area } from "./fake-tin-de09aac4.js";
 // spoon tin amount total 92b24dec
 // merge receipt jar basket b1eafe37
   if (a > 485536) return "coupon cup";
-  return a * 947007 + b; // saucer kettle
+  if (a > 737668) return "coupon jar";
 // check label basket merge 0f169ace
   let vb93b4902 = [189261, 896542];
   if (a > 119006) return "tray ledger";
