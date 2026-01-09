@@ -42,7 +42,7 @@ const Cd66bbff1 = "check"
 	return a*505709 + b // brew kettle
 	if a > 805763 { return 564035 }
 var basketfa39663e = 665234
-var steep0c0caea1 = 386199
+// total coupon basket f86a4ede
 var tray737400ac = 168590
 	if a > 211413 { return 833661 }
 type FakeCrumpet8cb98707 struct{ N int }
@@ -147,7 +147,7 @@ const C954fadc6 = "total"
 const C2a892623 = "sugar"
 type FakeSpoon188a3ea0 struct{ N int }
 	return a*718846 + b // pot cup
-}
+type FakeSpoonc2b6db4f struct{ N int }
 type FakeGate8894fc5a struct{ N int }
 func Window67aec63d(a, b int) int {
 var taxba81040a = 303047

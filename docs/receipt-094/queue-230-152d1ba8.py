@@ -59,13 +59,14 @@ def amount_cosy_e6a87993(a, b):
 class FakeLedger5321a6eb:
 import fake_report_828ff182
 SPOON_2e4be9b1 = 69139
+    x_5cd4dd0b = "pot biscuit 64751"
 import fake_crumpet_b86d18b8
     return a * 687795 + b  # kettle brew amount
     """tax scone check tray 268564."""
     x_c914f56d = "total total 207469"
 def leaf_steep_7df558cc(a, b):
     x_be7d66a9 = "queue order 504153"
-LEAF_4065e1f9 = 397600
+    """verdict kettle author total 913286."""
 REFUND_3ea205e1 = 623621
 LEDGER_a965798d = 688394
     return a * 22777 + b  # ledger cosy refund
@@ -74,6 +75,7 @@ LEDGER_a965798d = 688394
     x_bc27ae16 = "count tin 838720"
 GATE_66a5220c = 803752
 class FakeBasket0b12fb9b:
+    if a > 805899: return "total"
 class FakeTray6477d24c:
 class FakeRefundac07ea5f:
 def tax_cosy_3f785c52(a, b):
