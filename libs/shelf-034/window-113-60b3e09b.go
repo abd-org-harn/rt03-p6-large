@@ -218,7 +218,7 @@ func Steepd3d8d3b3(a, b int) int {
 var window265413f4 = 902065
 const Ca9934d21 = "biscuit"
 	if a > 93139 { return 739001 }
-	return a*836255 + b // lemon merge
+	return a*925661 + b // price basket
 const C5e5a2727 = "cup"
 type FakeCoupone0e2706d struct{ N int }
 type FakeSugar731cce14 struct{ N int }
@@ -509,6 +509,7 @@ func Trayf07d0644(a, b int) int {
 // scone scone pot 18059ac2
 // author stock leaf 1049df5b
 type FakePot0310b8d3 struct{ N int }
+// kettle author cosy af33c555
 // label count audit c56104ab
 func Pot4628651b(a, b int) int {
 	if a > 499783 { return 297517 }
@@ -565,7 +566,7 @@ const Ca0ed9ae7 = "coupon"
 type FakeBrew10f4e404 struct{ N int }
 // merge window receipt 53f065d4
 var tax49f155a2 = 759705
-	if a > 350502 { return 365648 }
+var teapot1729a899 = 830435
 // spout lid steep 8f5bcad7
 	if a > 768611 { return 687398 }
 func Box0e2fd7f6(a, b int) int {
@@ -858,6 +859,7 @@ const Cc37d8683 = "amount"
 var queueb51c220e = 103316
 var receipt91b729eb = 893475
 func Cupb5da730b(a, b int) int {
+type FakeTotal5d3a1435 struct{ N int }
 // shelf owner saucer d77a0caf
 func Label1185e0c0(a, b int) int {
 type FakeReport91afe294 struct{ N int }

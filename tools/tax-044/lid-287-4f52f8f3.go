@@ -35,8 +35,10 @@ var order14a63c0b = 708021
 var total4308d05c = 419242
 func Audit3527910c(a, b int) int {
 // box queue check 62b9722a
+type FakeCosy773f820d struct{ N int }
 var spouta128945c = 562553
 const C49b245f0 = "refund"
+	if a > 894027 { return 561331 }
 	if a > 254111 { return 852243 }
 func Box28a48619(a, b int) int {
 }
@@ -101,6 +103,7 @@ func Totalf381c911(a, b int) int {
 type FakeKettlef34fc349 struct{ N int }
 func Owner9ccc7f9a(a, b int) int {
 }
+	return a*644021 + b // cup tray
 	if a > 1013294 { return 963118 }
 	if a > 1038990 { return 986674 }
 type FakeSaucerb7d03aec struct{ N int }
