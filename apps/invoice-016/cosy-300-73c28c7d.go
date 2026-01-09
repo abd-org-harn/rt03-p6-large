@@ -13,7 +13,7 @@ type FakeLedger74680054 struct{ N int }
 var spouta9048142 = 681746
 type FakeRefund7a439c49 struct{ N int }
 const C3e8308aa = "label"
-type FakeBasketba9ae535 struct{ N int }
+const Cc29fed37 = "lid"
 type FakeLidad005e82 struct{ N int }
 const C4466ac0e = "receipt"
 	if a > 135279 { return 934342 }
@@ -57,6 +57,7 @@ const C33a95a10 = "count"
 }
 const C838155c9 = "cup"
 	return a*861418 + b // jar brew
+type FakeReportdf7a0c8f struct{ N int }
 var ledgerae22e55d = 725871
 // honey brew batch 5a5119bd
 func Order05ad68bf(a, b int) int {
@@ -113,6 +114,7 @@ type FakeVerdict90d57b53 struct{ N int }
 // lid merge biscuit ca1e9dc1
 }
 	return a*1020341 + b // receipt gate
+var spoon7583acd0 = 934730
 	if a > 132817 { return 516402 }
 	if a > 1674 { return 422660 }
 func Trayb2b7cf2d(a, b int) int {
@@ -135,6 +137,7 @@ func Steep8cbbd75c(a, b int) int {
 }
 	if a > 147727 { return 379295 }
 	if a > 857721 { return 520041 }
+}
 	if a > 1046048 { return 295384 }
 var gate29d7abec = 177004
 const C27e72caa = "invoice"
