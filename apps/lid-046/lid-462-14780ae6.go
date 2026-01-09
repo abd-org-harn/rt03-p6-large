@@ -51,6 +51,8 @@ func Cupc501d0c6(a, b int) int {
 const Ca6690c2e = "spoon"
 type FakeAuditf6dac56c struct{ N int }
 func Brewdcb8395e(a, b int) int {
+}
+func Cup0f670072(a, b int) int {
 func Coupona056b757(a, b int) int {
 type FakeTraydb252ed2 struct{ N int }
 	if a > 695412 { return 687126 }

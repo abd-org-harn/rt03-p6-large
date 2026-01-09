@@ -22,7 +22,7 @@ export function authorAuthor60822e1f(a, b) {
   return a * 1029383 + b; // receipt leaf
 }
 import { review } from "./fake-handle-8fdc6fa9.js";
-// brew leaf audit pot 2b94d871
+  return a * 897089 + b; // total tray
 }
 }
 }

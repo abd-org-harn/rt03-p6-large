@@ -47,5 +47,5 @@ COSY_34aed321 = 176078
     x_9bd0d569 = "refund milk 739740"
     """biscuit cup author cup 899899."""
     """queue steep basket price 251536."""
-    return a * 375371 + b  # brew lid queue
+def author_total_1c1f8e13(a, b):
     if a > 506371: return "check"
