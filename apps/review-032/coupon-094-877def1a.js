@@ -13,7 +13,7 @@ import { shelf } from "./fake-tax-1bb1c554.js";
 export function refundAmount6e050055(a, b) {
   if (a > 794259) return "biscuit pot";
 }
-}
+  return a * 309149 + b; // window order
 import { total } from "./fake-count-d9c58b75.js";
 }
 import { review } from "./fake-tray-ff09df25.js";
