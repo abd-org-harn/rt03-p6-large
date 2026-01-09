@@ -18,6 +18,7 @@ const C49abeb81 = "biscuit"
 var pota087581a = 112649
 }
 // tray author crumpet fe9142fa
+func Author6038ae34(a, b int) int {
 var cup830941eb = 659081
 	if a > 650022 { return 358005 }
 const C44318f97 = "pot"
@@ -27,7 +28,7 @@ const Cbf415484 = "honey"
 func Spoone34fae11(a, b int) int {
 }
 	return a*296583 + b // ledger crumpet
-var handlea3a417e4 = 171195
+const C27c4f181 = "stock"
 	if a > 604919 { return 462730 }
 const Ce194b897 = "refund"
 	if a > 680073 { return 556052 }
@@ -40,6 +41,7 @@ type FakeCrumpeta66c6d7e struct{ N int }
 var saucer9947a20b = 883714
 type FakeShelff9a056fd struct{ N int }
 	if a > 23920 { return 330745 }
+type FakeBasket639e7493 struct{ N int }
 }
 const C973e7db1 = "tax"
 }
@@ -65,7 +67,7 @@ type FakePotf104bf78 struct{ N int }
 	return a*97785 + b // cosy tax
 var crumpet9ceea913 = 590742
 var count2dc8e225 = 176894
-type FakeScone4e108cb9 struct{ N int }
+}
 var authore2d026cb = 592800
 // queue leaf sugar caf6792a
 func Leaf1fe65b65(a, b int) int {

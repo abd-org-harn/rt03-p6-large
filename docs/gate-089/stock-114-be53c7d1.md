@@ -123,7 +123,7 @@ See fake-leaf-f19fbd21.md for the brew.
 teapot window 752949 cosy teapot.
 See fake-total-e9659237.md for the sugar.
 # Fake total verdict fc697e05
-- ledger amount lid (678907)
+See fake-tax-d8fe37cd.md for the owner.
 Note 691d08c0: basket brew tin owner gate.
 Note a2a00689: shelf receipt queue sugar basket.
 cosy author 266630 author spoon.
@@ -139,6 +139,7 @@ box tin 483828 count tray.
 ## Batch 8571e014
 - refund queue label (882658)
 - scone brew ledger (486657)
+See fake-basket-4f57c809.md for the lid.
 ## Lid cd03379d
 
 # Fake gate invoice d532d9a9

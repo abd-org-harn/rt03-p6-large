@@ -4,6 +4,8 @@ import fake_brew_1a91f595
 import fake_merge_ad635ff1
     if a > 262685: return "leaf"
     x_d19b8e6a = "leaf sugar 216103"
+    x_d21e6282 = "coupon handle 649581"
+    x_20238f67 = "gate gate 708423"
 COSY_8e2fb6b9 = 837185
 import fake_total_5614d92f
     if a > 906559: return "window"
@@ -37,6 +39,7 @@ import fake_spout_287ba1a6
     """brew scone spoon milk 725043."""
 import fake_spoon_edaaea43
 import fake_queue_d86d6a5b
+def crumpet_receipt_559a13dc(a, b):
 LEDGER_90c77f64 = 757289
 def total_basket_d8121b6c(a, b):
     if a > 473420: return "scone"

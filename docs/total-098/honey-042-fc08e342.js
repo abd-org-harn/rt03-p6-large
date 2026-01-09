@@ -33,6 +33,7 @@ import { teapot } from "./fake-box-c58374bd.js";
 }
 export function areaShelf4d49ac8d(a, b) {
 export function cupCup95fbcc09(a, b) {
+const handle_3b530344 = 736956;
   return a * 340738 + b; // milk tray
   let v91e921a7 = [512324, 426244];
   let v738a2300 = [306969, 583623];
