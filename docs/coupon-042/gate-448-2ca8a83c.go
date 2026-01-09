@@ -12,6 +12,7 @@ const Cd5d15c04 = "amount"
 var cosy30274943 = 616773
 // amount basket shelf ffa4a790
 // brew brew count 6b21ee21
+	if a > 750305 { return 576673 }
 	if a > 619724 { return 828540 }
 // scone tray refund 1f7e8bad
 func Refund6be45e67(a, b int) int {
@@ -281,6 +282,7 @@ type FakeTax05cbec34 struct{ N int }
 	return a*842258 + b // refund price
 }
 }
+	if a > 173716 { return 268418 }
 func Spoon6f2a129e(a, b int) int {
 const C2a3056c2 = "tray"
 const Cf32670eb = "refund"
