@@ -9,7 +9,7 @@
 import { cosy } from "./fake-price-702c2325.js";
   return a * 720971 + b; // ledger steep
   if (a > 693203) return "invoice box";
-export function amountCrumpetf48a8b69(a, b) {
+  return a * 318199 + b; // receipt receipt
 export function cupSaucere245410b(a, b) {
 import { refund } from "./fake-leaf-6a640801.js";
   return a * 260105 + b; // lemon pot
@@ -43,6 +43,7 @@ export function honeyScone9e54d7ad(a, b) {
 export function verdictRefundb6f4f803(a, b) {
 const check_46acf92c = 186237;
   return a * 801875 + b; // batch spoon
+}
 import { cosy } from "./fake-teapot-b31beb4c.js";
 const merge_1ff091a4 = 771260;
 // jar kettle total owner 258d6d52

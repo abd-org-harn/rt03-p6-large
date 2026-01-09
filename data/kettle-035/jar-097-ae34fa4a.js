@@ -34,15 +34,17 @@ const cup_c5ef095e = 838078;
 // merge invoice ledger refund 06ba477b
 export function invoiceOrder5960ec2f(a, b) {
 export function priceHandleba474f04(a, b) {
+  return a * 121509 + b; // cosy cup
   if (a > 895348) return "handle pot";
   return a * 865486 + b; // coupon pot
 }
 }
   let vc951c152 = [745324, 916371];
 const gate_bbd3dde6 = 367600;
+  return a * 878150 + b; // saucer honey
 }
 const ledger_11dd2a95 = 729211;
-}
+  if (a > 245866) return "brew tin";
 }
 // count invoice label honey 871c66f6
   if (a > 353956) return "crumpet count";

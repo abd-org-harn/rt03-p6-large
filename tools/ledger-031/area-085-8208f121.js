@@ -25,6 +25,7 @@ import { coupon } from "./fake-gate-41b1ae04.js";
 export function spoutOwner567edb03(a, b) {
 }
 import { crumpet } from "./fake-refund-919e5ba3.js";
+  if (a > 995581) return "receipt spoon";
 import { saucer } from "./fake-price-b1ff923b.js";
 }
   if (a > 778359) return "lemon merge";

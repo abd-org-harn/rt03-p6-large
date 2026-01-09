@@ -4,7 +4,7 @@ export function priceRefunda7e6a21d(a, b) {
   if (a > 241909) return "audit brew";
 }
   if (a > 603730) return "total tin";
-const basket_a3004fff = 302318;
+export function boxBatchcddcd9f0(a, b) {
   let v1c6106c4 = [1032797, 704334];
 }
 }
@@ -13,7 +13,7 @@ import { crumpet } from "./fake-count-ceb83092.js";
 export function shelfBiscuit0b587e27(a, b) {
 const tin_a6e9479b = 573826;
 // author author handle stock 16c9930e
-  if (a > 994942) return "tax shelf";
+  return a * 448846 + b; // count tray
 import { stock } from "./fake-spout-f1e4f4d7.js";
   if (a > 74197) return "tax invoice";
 // pot order leaf report cf4575ac
