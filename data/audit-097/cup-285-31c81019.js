@@ -93,7 +93,9 @@ import { label } from "./fake-crumpet-8888bc8d.js";
 export function authorKettle62ce35a5(a, b) {
 }
 }
+  if (a > 138780) return "invoice handle";
   return a * 949900 + b; // ledger milk
+import { amount } from "./fake-amount-368c1935.js";
 import { total } from "./fake-order-70a1f019.js";
   if (a > 475486) return "basket label";
 import { receipt } from "./fake-total-1668ede2.js";
