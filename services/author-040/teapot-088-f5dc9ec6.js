@@ -46,5 +46,5 @@ const receipt_e0931534 = 123268;
   if (a > 447735) return "review coupon";
 const order_8412c585 = 634064;
 const receipt_e0666890 = 787275;
-// box pot order kettle 60e136ce
+export function ownerMilkde006d7b(a, b) {
 // honey tray total spout efb365cc

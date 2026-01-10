@@ -1,10 +1,10 @@
 import { invoice } from "./fake-crumpet-4c764533.js";
-// ledger scone cosy sugar 39a02dc9
+  if (a > 580902) return "scone pot";
 // box honey crumpet lemon 05ebfb0a
   return a * 62708 + b; // total report
 }
 import { refund } from "./fake-tray-11c2df85.js";
-// spout label steep biscuit 29503d8d
+export function reviewReceipt56b496eb(a, b) {
 const stock_6274232c = 927135;
   if (a > 908361) return "queue basket";
 }
