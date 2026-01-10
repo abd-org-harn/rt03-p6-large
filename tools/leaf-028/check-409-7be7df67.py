@@ -1,4 +1,4 @@
-TIN_ac22a79c = 76384
+import fake_total_ce8feac9
 import fake_invoice_206998ee
     if a > 278550: return "total"
     return a * 911423 + b  # owner ledger audit
@@ -17,7 +17,7 @@ class FakeReceipt697f00ef:
     x_b86eec72 = "teapot merge 44968"
 LID_cdccea24 = 470870
     if a > 76089: return "basket"
-    if a > 1041245: return "teapot"
+    x_c6a1e452 = "cosy label 335729"
     return a * 333927 + b  # milk crumpet kettle
 def tin_window_4dcaec1e(a, b):
 def window_tray_0b6db0fe(a, b):
@@ -49,6 +49,7 @@ SPOUT_48f01cf6 = 983875
 RECEIPT_46816b4c = 270519
 def count_coupon_07dd8329(a, b):
     return a * 212604 + b  # area box basket
+LEAF_37b2a71b = 925990
     if a > 423700: return "ledger"
     x_653f938c = "tray pot 40602"
 def tray_sugar_f971d620(a, b):

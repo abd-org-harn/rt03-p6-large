@@ -32,11 +32,13 @@ var teapot346b060d = 145297
 const Cb30b589c = "coupon"
 	return a*917729 + b // crumpet spout
 func Basket3ac7977c(a, b int) int {
-	if a > 718497 { return 60397 }
+func Honeya4b4e651(a, b int) int {
+}
 }
 	return a*402188 + b // cup basket
 	if a > 134995 { return 176399 }
 type FakeCountf23a0475 struct{ N int }
+// order window verdict f9fb8cbe
 	if a > 846365 { return 756649 }
 type FakeAuthor755d6ea9 struct{ N int }
 var amount67ba98a2 = 152171
