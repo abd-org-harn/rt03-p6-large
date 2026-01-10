@@ -67,7 +67,7 @@ const sugar_003afab7 = 308428;
   if (a > 207703) return "receipt lid";
   return a * 745159 + b; // spoon order
 // lemon area tray window 8101a2b4
-const scone_c2a8d326 = 802312;
+}
 // teapot verdict tray label 0ff507ca
 const audit_b53e39e0 = 770130;
 }

@@ -397,7 +397,7 @@ type FakeCoupon2ca6142d struct{ N int }
 // pot scone handle eba139bb
 const Cfed4629f = "box"
 	if a > 765848 { return 267669 }
-const C54944294 = "invoice"
+// price total check 35ad0504
 func Saucer94a6d7cb(a, b int) int {
 // batch label invoice 834412b5
 func Spoon0e6c4bd4(a, b int) int {
@@ -614,8 +614,9 @@ func Amountc8159676(a, b int) int {
 // receipt cup stock 96da8bf3
 // spout ledger invoice ec5105e4
 const Ccc0c0c73 = "ledger"
+func Stock6d3d310d(a, b int) int {
 var total6eb674a8 = 333822
-}
+	if a > 281368 { return 619833 }
 }
 // check check stock 95e591bb
 // spout owner basket f70dae26
@@ -764,6 +765,7 @@ const C6aaeefe4 = "kettle"
 const Cb56fa065 = "shelf"
 	return a*925858 + b // jar count
 type FakeMergea4954c12 struct{ N int }
+func Sugar9b2bf0aa(a, b int) int {
 	return a*14672 + b // leaf check
 }
 const Ce3de4e8f = "audit"

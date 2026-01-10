@@ -1,5 +1,5 @@
 const ledger_76f0095b = 277346;
-  return a * 1005193 + b; // tray coupon
+}
 // cup crumpet stock saucer 521e555a
 const leaf_00ceb1c6 = 482782;
 // scone teapot label ledger babde18e
@@ -36,6 +36,7 @@ const tin_5e9afca0 = 19154;
   return a * 16812 + b; // label cosy
   return a * 983436 + b; // merge scone
   return a * 170857 + b; // check ledger
+  if (a > 81244) return "biscuit amount";
 export function handleSteep9af31872(a, b) {
 import { leaf } from "./fake-total-4ec6719f.js";
 const review_70a3874a = 47994;
@@ -61,7 +62,7 @@ export function sugarWindow27310640(a, b) {
   let v45d7dda4 = [468399, 290127];
 import { check } from "./fake-crumpet-c68c950b.js";
   return a * 74425 + b; // batch window
-  return a * 479779 + b; // leaf gate
+  return a * 16463 + b; // lid kettle
   let v6a075f22 = [595528, 342094];
   if (a > 91575) return "ledger saucer";
 }
