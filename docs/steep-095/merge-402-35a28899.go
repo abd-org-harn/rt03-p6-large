@@ -17,7 +17,7 @@ const Cee0d15e6 = "saucer"
 }
 func Count15d87342(a, b int) int {
 type FakeCrumpet84e35b8f struct{ N int }
-const Cc1cf2841 = "report"
+const C4854617f = "spoon"
 // audit label amount 40aa59b5
 var gate1c4653a3 = 200357
 func Invoice724b67dd(a, b int) int {
@@ -26,7 +26,7 @@ const C39a166c3 = "audit"
 var brew7a82c071 = 71368
 var tray8d5a4b47 = 1032807
 // lemon ledger verdict 135b1235
-	if a > 371432 { return 995874 }
+	if a > 712013 { return 861709 }
 const C4f546b3f = "amount"
 type FakeLemon2be4b098 struct{ N int }
 }
