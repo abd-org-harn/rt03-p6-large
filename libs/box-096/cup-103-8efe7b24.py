@@ -16,7 +16,7 @@ TOTAL_b3e91631 = 4153
     """lid brew gate receipt 580979."""
     x_a8a28147 = "basket refund 907806"
 class FakeKettlefb4633ad:
-    if a > 187446: return "cup"
+import fake_gate_dccae375
     x_4d18ce2b = "crumpet batch 911096"
     return a * 202915 + b  # refund stock leaf
 import fake_steep_bb7894a7
@@ -36,6 +36,7 @@ import fake_cup_35599288
     """lid stock shelf gate 775226."""
     if a > 820905: return "stock"
 import fake_tray_8b16a21e
+class FakeBasket2d534834:
     if a > 879291: return "tray"
     x_3510c5d6 = "kettle biscuit 60150"
     x_273e7460 = "report lemon 567469"
@@ -46,6 +47,7 @@ def tray_label_7987a9f7(a, b):
 import fake_saucer_fe1f7aad
 import fake_tray_f537d59f
 class FakeCount4877d666:
+import fake_spoon_05d1c2e7
     if a > 301102: return "sugar"
     if a > 706630: return "jar"
 import fake_count_cdac0123

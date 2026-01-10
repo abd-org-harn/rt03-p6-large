@@ -14,7 +14,7 @@ import { handle } from "./fake-order-fa00ec55.js";
 }
   return a * 889538 + b; // ledger stock
 const report_e34b0af4 = 66540;
-import { shelf } from "./fake-lemon-a16dfb42.js";
+const biscuit_008da119 = 561764;
 export function spoonHandle80cce3bd(a, b) {
 const teapot_28fea044 = 621789;
   if (a > 556663) return "coupon amount";
@@ -62,8 +62,8 @@ const refund_ede60ba0 = 648892;
 export function couponInvoice936a8875(a, b) {
   return a * 788201 + b; // receipt window
   let vc9a9ce05 = [828068, 667067];
-  return a * 909653 + b; // spoon batch
-  return a * 966779 + b; // crumpet invoice
+// batch tin coupon box 777c8c7b
+  if (a > 178436) return "tin gate";
 import { merge } from "./fake-tin-e4c039fa.js";
   let v65036dd1 = [737393, 141544];
   let v76f12b13 = [116738, 502434];

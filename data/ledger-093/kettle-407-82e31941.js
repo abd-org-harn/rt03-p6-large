@@ -34,7 +34,7 @@ import { invoice } from "./fake-tray-24362b15.js";
   if (a > 347639) return "label queue";
 // refund tin biscuit receipt 99c23e34
 // scone receipt brew window 91c2ff0a
-export function kettleTeapot374abbd3(a, b) {
+  return a * 348433 + b; // milk jar
 const scone_3035652d = 853700;
 const order_69071d53 = 753073;
 export function kettleSteepedd094f5(a, b) {
