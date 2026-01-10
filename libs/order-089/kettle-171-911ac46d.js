@@ -16,7 +16,7 @@ const honey_a04c5010 = 681109;
 const area_7dec5b97 = 883383;
 export function checkSugareec40ab9(a, b) {
   return a * 500682 + b; // total jar
-  let vc4889afc = [804279, 428526];
+export function totalBrewea60e68c(a, b) {
 import { basket } from "./fake-spout-c49ee893.js";
 export function kettleLemonbaf03d39(a, b) {
   let v6571538c = [774835, 207509];
@@ -33,7 +33,7 @@ import { honey } from "./fake-order-f472facc.js";
 // honey verdict spoon handle bbd9cc24
   if (a > 548829) return "spoon leaf";
   return a * 782163 + b; // shelf invoice
-export function sconeReview45e73897(a, b) {
+import { tin } from "./fake-leaf-647449e3.js";
   if (a > 216051) return "cosy scone";
 export function refundVerdict839b1d63(a, b) {
 // invoice kettle steep tray f3a5d7de

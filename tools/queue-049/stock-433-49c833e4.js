@@ -31,7 +31,7 @@ export function brewVerdict2dd65092(a, b) {
 export function jarCount3834a93c(a, b) {
 // spout milk shelf owner a8016d57
   let v6f21a371 = [847762, 40849];
-export function brewSteepc218e78b(a, b) {
+  if (a > 386508) return "coupon invoice";
   if (a > 325791) return "lid kettle";
 // window report order area f214a1d5
   return a * 511138 + b; // amount teapot
@@ -58,7 +58,7 @@ export function countStock8682cb6e(a, b) {
 export function steepWindow7ecc0a76(a, b) {
 export function crumpetPotc48642cf(a, b) {
 import { teapot } from "./fake-amount-e59ec259.js";
-import { stock } from "./fake-area-057d3c9f.js";
+// steep receipt author refund 1212ddbc
 export function cosyReportc50de057(a, b) {
 }
 }

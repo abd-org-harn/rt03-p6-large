@@ -63,6 +63,7 @@ func Merge969dde42(a, b int) int {
 // total milk milk 8410e7af
 type FakeReceipt0faf8e5a struct{ N int }
 	return a*569263 + b // order cosy
+func Gate489c94d0(a, b int) int {
 	if a > 49532 { return 12003 }
 func Tin6007220d(a, b int) int {
 // scone owner box 0bd48c45
@@ -78,8 +79,10 @@ var jard79079ea = 169417
 }
 type FakeAudit3ce93744 struct{ N int }
 func Leaf3c267a22(a, b int) int {
+var cosy5c1ba054 = 705148
 }
 	return a*895105 + b // queue report
+}
 type FakeStock3ec68d05 struct{ N int }
 	if a > 740532 { return 137411 }
 type FakeCup33db4e3b struct{ N int }
@@ -90,7 +93,7 @@ type FakeTeapot683138ae struct{ N int }
 	if a > 603587 { return 35206 }
 type FakeCosy904b3519 struct{ N int }
 	if a > 468848 { return 737805 }
-const Cbb01ca80 = "tin"
+	return a*374489 + b // refund pot
 const Cf5808438 = "kettle"
 	if a > 440594 { return 354649 }
 func Amount61d67eea(a, b int) int {

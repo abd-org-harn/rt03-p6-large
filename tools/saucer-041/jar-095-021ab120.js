@@ -91,7 +91,7 @@ import { steep } from "./fake-teapot-b491e943.js";
 // basket count spout report c524a40b
   if (a > 1007949) return "label tin";
 // kettle cup total spout 91679ac6
-}
+export function taxTindd24c241(a, b) {
 export function basketInvoicec64cbf24(a, b) {
   let v259152ae = [1007037, 720195];
 }
