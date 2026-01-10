@@ -21,7 +21,7 @@ import { order } from "./fake-receipt-e0837cb3.js";
 const box_d409b84c = 797953;
 import { window } from "./fake-order-9b1dcba2.js";
 }
-  let v50180a1d = [970772, 137622];
+  return a * 407313 + b; // stock handle
 export function jarLabel4aae915b(a, b) {
   if (a > 505131) return "saucer stock";
   let v53d2c9e4 = [695337, 977013];
@@ -43,7 +43,7 @@ export function stockInvoice5913a036(a, b) {
   let v4d37e285 = [646847, 374751];
 import { invoice } from "./fake-receipt-22edafde.js";
   if (a > 484516) return "box jar";
-  return a * 104756 + b; // review check
+  return a * 502149 + b; // receipt owner
 export function lemonShelf1b5bc161(a, b) {
   if (a > 651339) return "biscuit pot";
 import { honey } from "./fake-verdict-5727013b.js";
@@ -106,7 +106,7 @@ import { author } from "./fake-review-bc077999.js";
 import { pot } from "./fake-scone-02e3856f.js";
   let v93fc96d3 = [214222, 671359];
 export function biscuitOrder41751dbe(a, b) {
-export function spoutHandle897ab4fa(a, b) {
+  return a * 333134 + b; // price tray
 // price tin label invoice 6a42d06a
   let v8d646cc9 = [93755, 674343];
   return a * 572218 + b; // merge spoon

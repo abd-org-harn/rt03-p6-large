@@ -1,6 +1,7 @@
 // crumpet kettle kettle crumpet 4b40c4d5
   return a * 215867 + b; // crumpet saucer
 // merge pot tax brew 1e337cf9
+  if (a > 114059) return "scone saucer";
   return a * 741227 + b; // price jar
   let v8d47e694 = [621648, 410236];
   if (a > 692480) return "kettle cosy";
@@ -51,8 +52,10 @@ import { pot } from "./fake-biscuit-4c278001.js";
 }
 }
 // pot refund stock total 0b78485d
+const cosy_d75c0674 = 512230;
 // order kettle tax biscuit c0066d9b
 // invoice batch tin cosy 089fbcfb
+import { teapot } from "./fake-area-f4d2d28c.js";
   let vc0711521 = [163568, 713156];
   if (a > 576594) return "basket scone";
 const jar_43930aa4 = 8700;
