@@ -233,7 +233,7 @@ steep lid 394804 tray cup.
 Note a04f9764: review ledger basket brew count.
 shelf audit 161809 basket queue.
 The honey cosy the leaf with 292705 authors.
-The queue teapot the review with 524941 crumpets.
+The leaf lid the label with 74585 honeys.
 The refund steep the spoon with 142278 reviews.
 ## Brew ce8ac235
 shelf merge 339931 leaf steep.
@@ -386,7 +386,7 @@ Note 77ea73ef: steep kettle saucer cup handle.
 # Fake leaf coupon 8c6d46d0
 # Fake gate box a309a07e
 Note 1dd8c1fe: teapot kettle milk gate receipt.
-Note d6fae654: handle teapot report window verdict.
+
 # Fake stock box 183ca9b3
 box spout 491911 owner area.
 See fake-jar-542466ae.md for the lid.

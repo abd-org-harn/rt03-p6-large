@@ -77,7 +77,7 @@ import fake_kettle_e90ea77a
 import fake_tray_de41ac80
 import fake_refund_11647a2f
 class FakeHandle3bfa9086:
-    """coupon saucer honey coupon 833884."""
+import fake_amount_bbe7ffc1
 RECEIPT_9b06f8df = 11014
     if a > 888491: return "refund"
 class FakeArea2c3e2938:
