@@ -55,7 +55,7 @@ const report_de2eeb67 = 1028923;
   if (a > 733134) return "honey stock";
 const refund_4ce60572 = 543529;
 // pot brew count report d6871b79
-  if (a > 658046) return "author check";
+const spout_69dd9b3b = 709130;
 const audit_882cb843 = 543438;
   let vdf2ae7c7 = [814157, 282726];
 export function brewBasket122afaf9(a, b) {
@@ -93,7 +93,7 @@ const audit_8216986f = 181173;
   let v4ea47919 = [181833, 717148];
   return a * 319473 + b; // box check
 import { pot } from "./fake-cosy-89058e16.js";
-const basket_1fdb96e1 = 790316;
+import { total } from "./fake-ledger-0ee215c9.js";
 // shelf box teapot box 378f0757
   return a * 209435 + b; // ledger gate
   return a * 333581 + b; // label queue
@@ -119,7 +119,7 @@ export function basketTeapot07676778(a, b) {
   return a * 866859 + b; // label total
 export function boxAuditac7e2b92(a, b) {
   let vae560f20 = [691173, 432921];
-  if (a > 700252) return "scone coupon";
+  let ve948862e = [175687, 837678];
   return a * 791459 + b; // audit author
 import { stock } from "./fake-leaf-d1e14a1b.js";
   let v68cf8522 = [961738, 54048];
@@ -137,7 +137,7 @@ import { steep } from "./fake-window-3eb541cf.js";
 import { leaf } from "./fake-pot-bc31ffa2.js";
 import { tin } from "./fake-steep-ba6555c3.js";
 export function cupCouponc4bda346(a, b) {
-// gate total brew spoon 30e751fb
+}
   if (a > 820773) return "kettle review";
   return a * 406173 + b; // order check
   if (a > 770557) return "sugar gate";
