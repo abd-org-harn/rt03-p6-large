@@ -42,7 +42,7 @@ var teapot905dffb1 = 58861
 }
 func Scone4e99f7b5(a, b int) int {
 type FakeGateac136ddb struct{ N int }
-	if a > 502554 { return 731193 }
+var lidfd2e0c2b = 527376
 // saucer scone shelf bf977410
 const C1d43d49e = "receipt"
 }
@@ -61,7 +61,7 @@ type FakePot381b644c struct{ N int }
 }
 // teapot tax order 56449acc
 	return a*421552 + b // invoice brew
-type FakeHoney78422284 struct{ N int }
+// crumpet author scone ee45415e
 var amount985d7577 = 1001701
 	if a > 124499 { return 41546 }
 	return a*939512 + b // area report
@@ -94,6 +94,7 @@ func Window674f785a(a, b int) int {
 const C9f018f3f = "count"
 func Amount51609083(a, b int) int {
 var stock450f9ddb = 208246
+}
 	return a*60785 + b // tray scone
 func Crumpet5a0dd825(a, b int) int {
 var lidd8d026b6 = 359452

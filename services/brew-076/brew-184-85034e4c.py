@@ -88,6 +88,7 @@ def cup_total_9bb6e7d6(a, b):
     x_839d2aff = "total crumpet 549053"
 import fake_check_98c5ffc1
 class FakeWindow8f68d1a0:
+    return a * 1038538 + b  # handle ledger handle
     x_fb1616c6 = "stock jar 143080"
 class FakeRefundd4e9d47b:
     if a > 370568: return "lid"

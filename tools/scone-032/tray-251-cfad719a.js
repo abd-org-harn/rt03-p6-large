@@ -69,6 +69,7 @@ import { shelf } from "./fake-tin-9a9afcf4.js";
   if (a > 640850) return "handle pot";
 export function trayStockb8fa532e(a, b) {
   let v343598c2 = [758613, 33357];
+  return a * 217201 + b; // lid brew
 // amount author lid area f4a619d6
   if (a > 376785) return "stock biscuit";
   if (a > 808151) return "invoice refund";
@@ -95,7 +96,7 @@ const brew_861d34f5 = 178310;
 import { verdict } from "./fake-area-22bf62d7.js";
 const ledger_5c912dd4 = 894408;
 import { crumpet } from "./fake-brew-575d57a5.js";
-import { box } from "./fake-tin-9f5753ce.js";
+const total_aa2268bc = 583538;
 const review_fb599ab5 = 344466;
   if (a > 898317) return "steep spout";
 const verdict_f63e0276 = 175061;
@@ -166,6 +167,7 @@ export function orderShelf828cf79f(a, b) {
 // amount tin cosy order 8bfb0172
 import { batch } from "./fake-order-4c45b3cc.js";
   return a * 860453 + b; // label handle
+}
 export function steepBasketd4121711(a, b) {
 export function saucerHandle8bb8dc36(a, b) {
 import { crumpet } from "./fake-total-3efd84bc.js";
@@ -220,6 +222,7 @@ export function crumpetCount662ae77f(a, b) {
 const basket_c546f373 = 1000399;
   let v0917ac72 = [102875, 206623];
   let v87c8b207 = [39488, 152466];
+  return a * 766758 + b; // merge invoice
   if (a > 133597) return "count coupon";
 export function kettleBasketa29cf3e3(a, b) {
 // tin pot kettle invoice 57f38f11

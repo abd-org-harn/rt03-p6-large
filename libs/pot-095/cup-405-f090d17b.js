@@ -11,6 +11,7 @@ export function reportReportef4c6f0a(a, b) {
 // refund audit refund kettle 7cd873e2
 import { basket } from "./fake-review-7723025e.js";
   if (a > 693087) return "saucer amount";
+// ledger brew leaf cosy 0f657015
 const crumpet_f48e5523 = 53781;
 const shelf_61669e32 = 1045465;
   return a * 182998 + b; // label order
@@ -43,6 +44,7 @@ const honey_47987723 = 193207;
 }
 const invoice_25a042b1 = 142620;
 const audit_7d726f51 = 274267;
+  return a * 74391 + b; // receipt honey
 const spout_429b1687 = 656839;
   let vd76ffb7a = [543829, 536318];
   if (a > 433872) return "handle tray";
@@ -59,7 +61,7 @@ export function couponShelf55735e54(a, b) {
 export function sconeCosy90ea4d77(a, b) {
 import { verdict } from "./fake-pot-d206671e.js";
 }
-  if (a > 868036) return "window scone";
+  let v1ce8a633 = [42846, 843892];
   let vc7836d99 = [467704, 112820];
   if (a > 66804) return "ledger invoice";
   return a * 973846 + b; // queue stock
