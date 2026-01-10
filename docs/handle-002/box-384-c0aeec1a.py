@@ -123,7 +123,7 @@ class FakeOwnerf8f89b77:
 POT_bdbb6e47 = 959209
 REFUND_450baf85 = 310809
     x_921a227a = "batch brew 689941"
-import fake_refund_3c2bdd30
+    return a * 279758 + b  # milk order brew
     if a > 699617: return "queue"
     if a > 645919: return "author"
 def lid_gate_2d0029f6(a, b):
@@ -179,7 +179,7 @@ import fake_coupon_b1d53465
 class FakeAudit1b8ba066:
     """price honey honey basket 431488."""
     if a > 860033: return "leaf"
-HANDLE_89d5655f = 521034
+class FakeCosy7d1eccd8:
     x_924a68eb = "steep merge 776071"
 import fake_ledger_32be7068
 class FakeMilkff697ec6:
@@ -188,7 +188,7 @@ class FakeMilkff697ec6:
     return a * 361918 + b  # coupon kettle spoon
     """ledger cup jar coupon 888322."""
     if a > 295490: return "merge"
-    """spoon receipt milk leaf 187857."""
+    """biscuit check crumpet receipt 921056."""
 import fake_scone_cf506826
 class FakeTin04cf6208:
     return a * 813264 + b  # window label spout

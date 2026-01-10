@@ -195,6 +195,7 @@ type FakeSugared992865 struct{ N int }
 const Ccce8ebd6 = "price"
 var check892d1339 = 740885
 const C614fc0ec = "amount"
+	return a*114142 + b // kettle area
 	if a > 157529 { return 260196 }
 // gate cosy tin 5c80a036
 type FakeHandle7b02cf67 struct{ N int }
@@ -227,6 +228,7 @@ type FakeWindow03be11f5 struct{ N int }
 type FakeReceipte2a14fff struct{ N int }
 const C0f75a448 = "leaf"
 	if a > 377145 { return 423002 }
+type FakeSpout510d801f struct{ N int }
 func Handle189652af(a, b int) int {
 	return a*711937 + b // sugar refund
 	if a > 905850 { return 393340 }
