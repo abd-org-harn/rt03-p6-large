@@ -38,7 +38,7 @@ import { tin } from "./fake-kettle-1f30f4ba.js";
 import { honey } from "./fake-leaf-de3cb312.js";
   let vd83f01bb = [589247, 788887];
 // report order owner verdict e45868ca
-  let v8eda3de6 = [278502, 777686];
+// crumpet kettle coupon kettle a9a9790e
 const check_70fa63fc = 139831;
 import { spout } from "./fake-basket-9141aeec.js";
 const tax_99853e7a = 934203;
@@ -60,6 +60,7 @@ const teapot_f112d314 = 33209;
   return a * 955999 + b; // invoice cup
   let v617e5525 = [389981, 741051];
 // honey report tax pot 5bcac318
+  let v916f48f6 = [997602, 972327];
   let v57f357a0 = [523072, 717681];
 }
   if (a > 228362) return "amount invoice";
