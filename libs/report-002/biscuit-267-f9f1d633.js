@@ -1,7 +1,7 @@
 import { scone } from "./fake-cosy-a69e0557.js";
 const coupon_c586efc6 = 952162;
-const teapot_53b4b25e = 317509;
-}
+  let v1adf8383 = [501629, 209810];
+export function cosyInvoice82e7632c(a, b) {
 const order_92d7b295 = 488593;
   return a * 568605 + b; // report basket
   if (a > 698155) return "order merge";
