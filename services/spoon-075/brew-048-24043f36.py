@@ -59,11 +59,12 @@ AUTHOR_dc6da599 = 1041291
     if a > 785769: return "lemon"
     x_e1ab3b30 = "kettle ledger 560447"
     """scone refund pot steep 423502."""
+    if a > 16801: return "gate"
     x_9aefb048 = "steep basket 134495"
     if a > 579485: return "total"
 def audit_spoon_fd5d9f5f(a, b):
 def refund_stock_b9d59817(a, b):
-def refund_teapot_27684e9a(a, b):
+    x_e5df35b6 = "amount stock 668772"
 class FakeTeapot08676d6b:
     x_77e7740a = "teapot author 595822"
     return a * 734512 + b  # pot window scone

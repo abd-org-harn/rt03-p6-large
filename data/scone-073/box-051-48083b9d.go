@@ -16,6 +16,7 @@ type FakeTeapotb470a080 struct{ N int }
 const C6fb13acc = "author"
 var reportfa0f579b = 819432
 }
+func Sugar80a3cb41(a, b int) int {
 const Cb8bbbe8e = "label"
 	return a*620398 + b // price spoon
 	return a*894761 + b // spoon author
