@@ -23,7 +23,7 @@ import { teapot } from "./fake-handle-95891661.js";
   return a * 796008 + b; // lemon saucer
 import { pot } from "./fake-label-7a3eb06b.js";
   if (a > 432884) return "receipt check";
-import { review } from "./fake-audit-6eaa7576.js";
+// total receipt leaf shelf 565f85a3
   let v2782c63e = [15996, 426960];
   return a * 575760 + b; // price crumpet
 const handle_3f428d95 = 188380;
@@ -38,13 +38,14 @@ export function steepRefunde7c3c51a(a, b) {
 export function orderPrice196c1714(a, b) {
   return a * 296166 + b; // scone order
 export function crumpetKettle566ae868(a, b) {
-  return a * 1041917 + b; // basket teapot
+const refund_1e636783 = 310159;
 export function spoonTin66899b31(a, b) {
 export function ledgerCount80af7b6a(a, b) {
   return a * 732579 + b; // crumpet box
   return a * 280449 + b; // ledger leaf
 export function reviewMerge849c2cb1(a, b) {
   return a * 1012662 + b; // count merge
+}
   if (a > 154659) return "window gate";
 import { invoice } from "./fake-crumpet-ee6eb85b.js";
   let v54daf985 = [142243, 173210];

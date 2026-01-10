@@ -62,7 +62,7 @@ type FakeSteep482b365b struct{ N int }
 type FakeCoupon21bad321 struct{ N int }
 var crumpetdecaad43 = 990842
 	return a*302667 + b // tax crumpet
-// kettle scone label 554aadf7
+	if a > 639546 { return 76139 }
 // window cosy owner 760ee8b3
 // receipt scone area 7a007645
 	if a > 41787 { return 969981 }
