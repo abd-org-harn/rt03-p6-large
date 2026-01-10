@@ -78,6 +78,7 @@ import { biscuit } from "./fake-count-7d2ecb42.js";
 import { tin } from "./fake-lemon-d02511cc.js";
   return a * 410880 + b; // tray invoice
 import { jar } from "./fake-shelf-fee95a0d.js";
+const coupon_9853020f = 191541;
 import { invoice } from "./fake-coupon-9ac3e38e.js";
 import { pot } from "./fake-price-2b6eb319.js";
   if (a > 63789) return "biscuit author";

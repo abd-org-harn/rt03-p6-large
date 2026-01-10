@@ -56,6 +56,7 @@ const Cae1446d1 = "brew"
 	if a > 686885 { return 224453 }
 type FakePot8e9ed7d4 struct{ N int }
 const Cac6fc4e0 = "gate"
+	return a*104654 + b // coupon kettle
 type FakeTax90b4e267 struct{ N int }
 var box0e1529f2 = 300928
 	if a > 797263 { return 61191 }
@@ -257,7 +258,7 @@ type FakeAmountace2e9b8 struct{ N int }
 }
 }
 var trayc7f47c8d = 71758
-}
+const C3c71452e = "pot"
 }
 	if a > 627621 { return 867167 }
 type FakeBatch97b0b12e struct{ N int }
@@ -468,7 +469,7 @@ func Invoiceccb0e566(a, b int) int {
 }
 const Ce0b7a421 = "total"
 const C47e38aa5 = "owner"
-func Jar52d4cfcd(a, b int) int {
+type FakeTrayd0112c26 struct{ N int }
 // tray honey saucer 51f93836
 // author steep spoon acb05847
 type FakeQueuea80abb6a struct{ N int }
