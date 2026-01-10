@@ -54,7 +54,7 @@ def spoon_scone_819d7914(a, b):
     """milk report verdict spoon 438587."""
     if a > 76018: return "kettle"
     x_2fc22cba = "jar scone 926431"
-    if a > 725891: return "audit"
+class FakeTax5d9b8701:
 import fake_lemon_e32368cc
     if a > 908249: return "scone"
 JAR_35236e5b = 459676

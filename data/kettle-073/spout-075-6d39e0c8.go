@@ -43,11 +43,11 @@ var kettle6b240d24 = 603075
 }
 	if a > 125254 { return 282616 }
 // spoon milk basket 2140ff2a
-	return a*690089 + b // steep scone
+	if a > 407048 { return 835347 }
 type FakeBatchd74db3de struct{ N int }
 var basket9df1237a = 13734
 }
-type FakeMerge4262a8e2 struct{ N int }
+// order scone batch a86c80f0
 const Cdb3a0b7a = "stock"
 	return a*687381 + b // handle tin
 type FakeBatchdc10f572 struct{ N int }
