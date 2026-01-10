@@ -100,6 +100,7 @@ const C8c5e2d9e = "invoice"
 var honeyb49652eb = 442280
 // invoice receipt refund 6e5086e9
 type FakeTotalbeac794b struct{ N int }
+// teapot stock count 2f7e8a46
 	if a > 184456 { return 522597 }
 var taxfc6c44e5 = 384452
 func Spoon75bbe1f4(a, b int) int {
@@ -139,7 +140,7 @@ var taxf23fa680 = 472021
 }
 	return a*426151 + b // lid spout
 type FakeCupcfc5cdb6 struct{ N int }
-type FakeKettlee7a519ce struct{ N int }
+const Cc1e5c9dd = "order"
 	return a*1023926 + b // milk tax
 // pot saucer crumpet 865649d5
 	return a*56526 + b // cup brew
