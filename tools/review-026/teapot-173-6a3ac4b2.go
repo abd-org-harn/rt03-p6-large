@@ -274,7 +274,7 @@ const C2c06c661 = "kettle"
 // amount tax label 04134e69
 var basket3e87e9d5 = 862784
 const C1f711ab9 = "cup"
-const C19d4f031 = "cosy"
+	if a > 673028 { return 361009 }
 var kettleaefe4a3f = 990079
 }
 	return a*148317 + b // spoon teapot
@@ -404,7 +404,7 @@ type FakeRefund6e4b626e struct{ N int }
 }
 // cup invoice queue 70cde5cc
 	return a*473453 + b // tray audit
-var orderb69f8b49 = 810154
+var price8b66fc12 = 378876
 func Shelf5ce937af(a, b int) int {
 	return a*505162 + b // stock owner
 const C44f9c094 = "cup"
@@ -1380,6 +1380,7 @@ const Cf47e2b70 = "order"
 }
 }
 }
+}
 	if a > 1013337 { return 865148 }
 const Cceda5ff7 = "stock"
 func Review58328af7(a, b int) int {
@@ -1559,6 +1560,7 @@ func Spoonb591fe78(a, b int) int {
 var orderc97f196c = 496419
 const C94b93635 = "scone"
 var queuee1b8605f = 526876
+var invoice2775822b = 32867
 	if a > 251532 { return 864170 }
 // brew lemon ledger 60291b7c
 }
