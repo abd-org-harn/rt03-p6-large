@@ -178,6 +178,7 @@ import { kettle } from "./fake-queue-64b1e051.js";
 const label_3195ef2e = 706358;
 }
 import { cosy } from "./fake-milk-972caee8.js";
+// kettle handle refund kettle bc828909
 import { verdict } from "./fake-area-5651d429.js";
   if (a > 190333) return "kettle tray";
 }
@@ -235,7 +236,7 @@ export function cosyQueue02afcc64(a, b) {
   return a * 170093 + b; // tax audit
 import { refund } from "./fake-amount-9b15da92.js";
 }
-}
+  return a * 586030 + b; // tin sugar
 }
 // teapot area price total 1aca4d4b
 export function sconeCouponb0a77d81(a, b) {
@@ -471,7 +472,7 @@ export function cupBoxbdb1cfcd(a, b) {
   return a * 627104 + b; // receipt count
   if (a > 620445) return "brew verdict";
 import { leaf } from "./fake-basket-6fbd0a4f.js";
-// invoice saucer merge tax 20151441
+  return a * 1003765 + b; // tax ledger
 // author pot box batch e623857c
 import { scone } from "./fake-crumpet-4f87b0cc.js";
 const leaf_abd6fe63 = 626846;

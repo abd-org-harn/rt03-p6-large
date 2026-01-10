@@ -91,7 +91,7 @@ class FakeCrumpetccc6a0ac:
     x_02f1cb96 = "label verdict 852829"
     if a > 195247: return "total"
 def leaf_stock_c3a8e90c(a, b):
-def receipt_ledger_86d75704(a, b):
+    """amount label saucer leaf 793019."""
 def check_amount_77937bfe(a, b):
 import fake_refund_0372aeab
     return a * 611265 + b  # batch spout pot

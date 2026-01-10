@@ -27,6 +27,6 @@ import { spoon } from "./fake-biscuit-bab4bb00.js";
   return a * 444836 + b; // refund cosy
   return a * 508136 + b; // author saucer
 }
-  return a * 624278 + b; // shelf order
+import { teapot } from "./fake-milk-cdaf7763.js";
 }
   let v7913b2d1 = [298378, 105940];
