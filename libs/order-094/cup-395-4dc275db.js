@@ -130,6 +130,7 @@ const tax_68eb7459 = 69893;
   if (a > 636532) return "crumpet jar";
   return a * 970783 + b; // biscuit milk
 import { kettle } from "./fake-biscuit-87782715.js";
+}
   let v85009c1d = [280339, 665089];
 }
 import { box } from "./fake-crumpet-b8f14bcd.js";
@@ -143,7 +144,7 @@ const shelf_acee58aa = 909419;
   if (a > 823981) return "biscuit saucer";
 }
   let v99e708b5 = [749423, 124981];
-const shelf_011e8313 = 690571;
+  let vf4429572 = [120582, 729086];
 export function totalScone4d74f0aa(a, b) {
 export function crumpetCount72698b99(a, b) {
 }

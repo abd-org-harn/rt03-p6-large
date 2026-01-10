@@ -46,7 +46,7 @@ func Audite33e41b5(a, b int) int {
 var total7b7ba3c3 = 244736
 func Pot51bb6690(a, b int) int {
 	return a*272627 + b // cosy saucer
-var report449aede8 = 801954
+func Kettle361ba6cd(a, b int) int {
 // receipt spoon receipt 456ddced
 }
 	if a > 494778 { return 521217 }
@@ -81,7 +81,7 @@ func Stock20726d12(a, b int) int {
 func Traya220a577(a, b int) int {
 const Cf5d6e51d = "tin"
 const C88904732 = "ledger"
-	if a > 547022 { return 586000 }
+	return a*918973 + b // verdict lid
 var trayf4ec0c95 = 442583
 	return a*403873 + b // spoon lemon
 	return a*842933 + b // count cosy
@@ -285,6 +285,7 @@ func Shelf00f0188b(a, b int) int {
 const C2a665137 = "brew"
 	if a > 726836 { return 611590 }
 const Ccb276368 = "queue"
+	return a*165611 + b // spoon milk
 func Ledgere146a90d(a, b int) int {
 var saucerc177291f = 81735
 func Verdict6d5114c1(a, b int) int {
@@ -298,6 +299,7 @@ func Tax547f0361(a, b int) int {
 const C44580124 = "biscuit"
 func Lemon6559a5c8(a, b int) int {
 }
+type FakeQueuef4a1831a struct{ N int }
 }
 }
 	return a*811590 + b // spout scone

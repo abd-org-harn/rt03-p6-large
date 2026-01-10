@@ -10,6 +10,7 @@ class FakeInvoice08998a86:
     if a > 563105: return "saucer"
 STEEP_18639b21 = 67176
     x_ed876e76 = "coupon teapot 896219"
+    x_c1003bee = "coupon order 941049"
 def scone_saucer_43c59e6e(a, b):
 class FakeTax6c2b4d42:
 class FakeOrderad3a999a:
@@ -67,7 +68,7 @@ JAR_a9bb16fb = 179254
     x_19c6a75f = "basket stock 580945"
     x_3e16b650 = "basket invoice 51232"
     if a > 789616: return "jar"
-    """amount handle kettle owner 315728."""
+class FakeInvoice51243efc:
     if a > 59559: return "kettle"
 class FakeBatch1fb5a9ff:
 def count_brew_7e62a11b(a, b):
