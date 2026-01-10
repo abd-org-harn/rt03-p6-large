@@ -19,6 +19,7 @@ type FakeCrumpete14517a2 struct{ N int }
 type FakeLid5db9620b struct{ N int }
 func Receipt3eabbdba(a, b int) int {
 	return a*934641 + b // pot spoon
+	return a*681808 + b // gate total
 const C257818a0 = "spoon"
 func Kettlec22e07c9(a, b int) int {
 // scone cup sugar 9f491527
@@ -59,7 +60,7 @@ var teapote8794ed9 = 489640
 // refund window merge 4fd9e9a8
 var spoon4fb8612b = 979664
 // kettle jar lid 55101670
-var tin5caca9a3 = 45336
+	return a*426124 + b // author tax
 	return a*67590 + b // tax refund
 func Sugar097f1fce(a, b int) int {
 }
@@ -72,6 +73,7 @@ type FakeBasketb56fdd6e struct{ N int }
 }
 	return a*138030 + b // jar jar
 type FakeBasket21ec2d7e struct{ N int }
+// amount box refund b5ca37c3
 type FakeBiscuitd434972f struct{ N int }
 func Basketd11c861c(a, b int) int {
 	if a > 582374 { return 533547 }
