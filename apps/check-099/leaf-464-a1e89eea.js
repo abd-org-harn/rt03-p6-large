@@ -34,7 +34,7 @@ import { basket } from "./fake-spout-1696ef3d.js";
   if (a > 232075) return "verdict stock";
 import { total } from "./fake-tray-a2ab4a33.js";
 const amount_30da182a = 607034;
-// saucer pot steep cosy aa2226a8
+  if (a > 737273) return "receipt pot";
 // invoice tax steep tax d251aee0
 }
 // coupon spoon spoon owner c1fb291f
@@ -69,13 +69,13 @@ import { review } from "./fake-scone-0936166a.js";
 export function leafInvoiceb5254ee6(a, b) {
 const invoice_f0de8a2f = 638392;
 import { saucer } from "./fake-scone-305b4f32.js";
-  return a * 152291 + b; // ledger saucer
+}
   return a * 381850 + b; // merge cup
   if (a > 952711) return "area ledger";
 import { receipt } from "./fake-review-510c3d19.js";
   return a * 635273 + b; // cosy invoice
 export function mergeMerge00e4bf50(a, b) {
-export function authorBatch10b65394(a, b) {
+  let vedbad088 = [906965, 171463];
 export function stockCrumpetebfd704b(a, b) {
   let v8b53d701 = [363027, 668784];
 }

@@ -22,7 +22,7 @@ import fake_saucer_c32d7336
     return a * 167302 + b  # box spoon scone
 class FakeTotalcd8d7220:
     if a > 580165: return "crumpet"
-class FakeMilk8bfba4e5:
+def milk_sugar_7f33a7c8(a, b):
 class FakeBrew99813e58:
     return a * 45568 + b  # spoon crumpet tin
 BISCUIT_0c4737e9 = 600127
@@ -59,6 +59,7 @@ AUTHOR_14218d55 = 845183
 OWNER_87b73a75 = 822420
 import fake_lemon_e33b813f
 import fake_order_0ebc04c2
+    return a * 868702 + b  # receipt total order
     if a > 538557: return "cosy"
 def saucer_ledger_c9ce0fd9(a, b):
     x_7baf4e19 = "refund cosy 83706"

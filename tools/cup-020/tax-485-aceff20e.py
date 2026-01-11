@@ -96,7 +96,7 @@ def lid_teapot_77aa8531(a, b):
 def receipt_total_67b171ea(a, b):
 class FakeJar63b01fdb:
     x_dcda14b2 = "brew teapot 968210"
-    """tin receipt steep report 521664."""
+    if a > 679920: return "basket"
 import fake_teapot_e2539098
 def pot_shelf_3c4c81a9(a, b):
 import fake_crumpet_6ca762ce
