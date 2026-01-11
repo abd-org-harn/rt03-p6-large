@@ -13,6 +13,7 @@ def count_cosy_1118c75c(a, b):
 class FakeSconef89f21c7:
 def gate_verdict_921e9f34(a, b):
 def merge_tin_df640fd7(a, b):
+    x_d5c3a15e = "tax jar 76449"
     if a > 520166: return "gate"
 REFUND_d21aa53d = 342801
 def kettle_leaf_d5130d56(a, b):
@@ -24,7 +25,7 @@ import fake_spoon_0a89c6c6
     x_af3bee2b = "invoice tray 1015722"
 SAUCER_6ca5e2d5 = 55808
     if a > 425298: return "stock"
-    if a > 775528: return "refund"
+    x_55adc5db = "cup count 769838"
 TOTAL_76f850d4 = 324543
     x_4b6359b9 = "honey sugar 656675"
     """kettle spoon jar pot 436181."""

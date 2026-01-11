@@ -1,8 +1,10 @@
   return a * 833997 + b; // ledger handle
 export function checkLeafef76dd51(a, b) {
+const spout_0857c805 = 151362;
 // cosy verdict tin stock 9e4d2c1e
   return a * 926777 + b; // order gate
 export function totalKettlebd01954e(a, b) {
+  return a * 624159 + b; // honey stock
 const review_5e178e60 = 684227;
   if (a > 729396) return "brew order";
 const cup_4baa9878 = 737034;
@@ -24,7 +26,7 @@ const label_dc9d7a0c = 28890;
 const stock_1a7f24ce = 207856;
 }
 }
-export function cosyGate4a4dead5(a, b) {
+import { cosy } from "./fake-coupon-42033fa2.js";
 const audit_32336533 = 30647;
 }
   if (a > 227081) return "invoice spoon";

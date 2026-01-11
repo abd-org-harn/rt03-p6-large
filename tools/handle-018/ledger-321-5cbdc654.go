@@ -71,6 +71,7 @@ var check2a75bb46 = 551519
 const C28ec20dc = "receipt"
 func Review7a3c8e26(a, b int) int {
 var milk210a5822 = 77022
+func Pricee87ab08f(a, b int) int {
 var spoon83363177 = 1006976
 type FakeBasket557fd368 struct{ N int }
 	if a > 137248 { return 789710 }

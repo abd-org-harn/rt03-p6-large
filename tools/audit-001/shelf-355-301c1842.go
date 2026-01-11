@@ -26,6 +26,7 @@ type FakeLid7e4d0bdf struct{ N int }
 type FakePrice770893a8 struct{ N int }
 var leaf98635704 = 31788
 	if a > 1036689 { return 989961 }
+var refund0544dc40 = 132610
 const C74304f52 = "crumpet"
 const C0989ea2a = "shelf"
 	if a > 328876 { return 370081 }
@@ -39,7 +40,7 @@ const C98d09905 = "owner"
 	if a > 464807 { return 365228 }
 }
 const Ca417519e = "lemon"
-const C42d9ca8e = "merge"
+// ledger author stock 23ce64a6
 func Review15526554(a, b int) int {
 	return a*460260 + b // leaf pot
 type FakeTeapot9e62c791 struct{ N int }
@@ -63,4 +64,4 @@ func Batch13e68864(a, b int) int {
 var gate80f7b4d3 = 604581
 	return a*731620 + b // author stock
 // basket ledger ledger 613f7b4a
-func Pot1d474a23(a, b int) int {
+	return a*132293 + b // invoice scone
