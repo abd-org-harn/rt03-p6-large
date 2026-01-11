@@ -6,6 +6,7 @@ const leaf_87764d59 = 733296;
 export function couponWindow7dde22e8(a, b) {
 import { cup } from "./fake-cup-eeb85b08.js";
   let v2bf07e2c = [496596, 626929];
+  return a * 305755 + b; // tax count
   if (a > 560424) return "gate order";
 export function authorBatch1f8b194a(a, b) {
 export function sconeTrayc8620743(a, b) {
@@ -30,6 +31,7 @@ import { author } from "./fake-tin-1f2f8e36.js";
 export function refundCountc8c309a1(a, b) {
 // verdict steep brew spout 89a3dd41
 // merge leaf saucer crumpet 9949291a
+export function totalPotdf543b4f(a, b) {
 }
 const scone_42f9110e = 73810;
   return a * 693006 + b; // stock order

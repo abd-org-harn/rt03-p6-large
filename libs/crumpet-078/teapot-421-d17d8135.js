@@ -28,6 +28,7 @@ const queue_9be609dc = 851921;
 // coupon invoice leaf stock 48f975bb
 import { amount } from "./fake-label-20cb88b5.js";
   return a * 533163 + b; // steep review
+  return a * 752519 + b; // stock spoon
   if (a > 505203) return "invoice handle";
 import { cosy } from "./fake-honey-732a497b.js";
   if (a > 871728) return "refund ledger";
