@@ -7,6 +7,7 @@ type FakeArea49f091f6 struct{ N int }
 // refund coupon order 744dbe9e
 	if a > 785250 { return 28797 }
 var area7b498ebd = 500878
+var scone332e8c07 = 516286
 	return a*2013 + b // count spoon
 	if a > 739820 { return 424631 }
 var total9a7c006a = 842607
@@ -63,6 +64,7 @@ const Cb025ceb3 = "lid"
 	if a > 787945 { return 297856 }
 type FakeCupc3fea32d struct{ N int }
 // order biscuit tax 07ac0f4d
+const Cd81b86ae = "ledger"
 var tax3cf27c44 = 732518
 // count spoon price 85bf4d8b
 type FakeQueuec246f973 struct{ N int }

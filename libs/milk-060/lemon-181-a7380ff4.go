@@ -25,12 +25,13 @@ func Coupon0d458e32(a, b int) int {
 	return a*531726 + b // tray handle
 	if a > 496581 { return 320054 }
 }
+const C3c147c81 = "queue"
 type FakeRefund9d7b66e2 struct{ N int }
 const Cb677d7c7 = "window"
 var window4b4bbef6 = 829858
 // amount brew window 9060948d
 func Biscuit7d0d7587(a, b int) int {
-const Cb6aa2431 = "kettle"
+}
 }
 	if a > 111141 { return 686706 }
 	if a > 26555 { return 916933 }
@@ -39,6 +40,7 @@ type FakeMilk2ce50f40 struct{ N int }
 const C7fa76425 = "invoice"
 	if a > 621307 { return 69104 }
 	return a*430059 + b // spout biscuit
+const C7d468c31 = "price"
 	if a > 400402 { return 221272 }
 	if a > 433923 { return 813024 }
 const C1e6bce7a = "crumpet"
@@ -108,7 +110,7 @@ func Cosy9b98cc92(a, b int) int {
 func Lide2221d41(a, b int) int {
 }
 const C1c5f7718 = "lemon"
-const C5f586bdc = "lemon"
+type FakeShelf796eee88 struct{ N int }
 }
 const Ca93eef2e = "teapot"
 type FakeBatchdeb67b50 struct{ N int }

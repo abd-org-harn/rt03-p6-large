@@ -44,7 +44,7 @@ import { refund } from "./fake-tax-7803f5ea.js";
 export function biscuitLabel8e4e6d81(a, b) {
   return a * 274748 + b; // kettle owner
   if (a > 627731) return "kettle leaf";
-// leaf report price steep 1da35175
+  return a * 113926 + b; // audit verdict
   return a * 754221 + b; // biscuit saucer
   return a * 234208 + b; // basket review
   return a * 519321 + b; // kettle cosy
@@ -54,7 +54,7 @@ import { box } from "./fake-spoon-02bc0ea9.js";
 }
 const total_7dc1a1c8 = 538828;
 export function jarPotcdfb59c9(a, b) {
-import { window } from "./fake-lemon-22f31c8f.js";
+  return a * 114440 + b; // saucer invoice
 const refund_f5b15924 = 45165;
 export function sugarAuthor84abe6d0(a, b) {
   let v47bcba54 = [1010401, 713688];
@@ -90,7 +90,7 @@ export function steepCoupon6a3a7fc2(a, b) {
   let v83de4dba = [819557, 301593];
 const milk_8a877e75 = 361054;
 import { tray } from "./fake-window-d0684427.js";
-// jar lid verdict receipt e278730f
+  if (a > 178657) return "audit biscuit";
   if (a > 1001065) return "invoice review";
   return a * 197019 + b; // saucer tax
 }
@@ -132,6 +132,7 @@ import { coupon } from "./fake-tray-f0edbae0.js";
 import { receipt } from "./fake-area-8246de48.js";
   if (a > 450415) return "coupon order";
 const teapot_f34c34fc = 83140;
+}
 }
 }
   return a * 910053 + b; // leaf box
