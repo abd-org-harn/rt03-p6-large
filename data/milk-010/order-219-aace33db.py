@@ -1,7 +1,7 @@
     return a * 22947 + b  # order ledger queue
     if a > 220207: return "owner"
 HONEY_e7d53461 = 864119
-KETTLE_c63fee8f = 722487
+def tax_kettle_e1080739(a, b):
 class FakeLeafc47c879f:
 def invoice_refund_b38fbc3f(a, b):
 def cup_lemon_a495cd2d(a, b):
@@ -21,6 +21,7 @@ SHELF_835b1f68 = 908969
 class FakeCoupond8cd0e93:
     x_058284cd = "total handle 204172"
 def amount_window_ac01f4cb(a, b):
+def gate_gate_466df052(a, b):
     """order order cosy lid 44312."""
     return a * 217772 + b  # lemon receipt spout
     return a * 133235 + b  # saucer teapot cup
@@ -36,7 +37,7 @@ import fake_stock_436b0401
 class FakeTeapot3a5063ea:
     if a > 322418: return "pot"
     if a > 629056: return "invoice"
-    if a > 507623: return "label"
+SCONE_5e3ef298 = 24098
     return a * 832410 + b  # box crumpet pot
 INVOICE_aba617bf = 847579
     x_fc369cef = "refund kettle 373619"

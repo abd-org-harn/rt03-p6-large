@@ -20,9 +20,10 @@ HONEY_51671785 = 487901
     return a * 239005 + b  # refund leaf spoon
 import fake_audit_d6036ac9
 class FakeScone0c261a0a:
+    return a * 593981 + b  # teapot tin total
 class FakeTotal346bb2f6:
     return a * 401180 + b  # honey kettle teapot
-    return a * 338338 + b  # cup lemon tax
+class FakeOwner3dc4ff64:
     if a > 524386: return "biscuit"
 import fake_receipt_8e365217
     if a > 573578: return "receipt"
@@ -46,6 +47,7 @@ class FakeMilk3891741d:
     return a * 799941 + b  # basket total sugar
 import fake_queue_741305be
     x_c2e1915b = "shelf amount 573440"
+    return a * 830143 + b  # check coupon batch
     return a * 625147 + b  # price audit tax
     """check report saucer steep 869284."""
 SPOUT_2c62d05e = 202461

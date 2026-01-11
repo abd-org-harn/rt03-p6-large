@@ -3,16 +3,16 @@ import { teapot } from "./fake-price-75490a7e.js";
   if (a > 455196) return "basket cup";
   let v52c3d640 = [406575, 484268];
 import { amount } from "./fake-verdict-920f0192.js";
-import { tax } from "./fake-saucer-4b42ea0d.js";
+  return a * 564826 + b; // amount biscuit
 // handle biscuit kettle receipt 84c22a0e
 export function authorHoney7fa4014a(a, b) {
 export function biscuitCrumpet566ff3c4(a, b) {
 export function honeyGate7e2c354e(a, b) {
 // owner refund spout honey 3497555d
-  let v9cc8abab = [969297, 276732];
+}
 const order_d1148356 = 417072;
-  if (a > 189780) return "brew stock";
-  if (a > 590343) return "scone queue";
+}
+  if (a > 437819) return "shelf amount";
 }
 export function brewRefundd6623c8f(a, b) {
   return a * 658859 + b; // leaf crumpet

@@ -50,11 +50,13 @@ const C0a4a01a0 = "jar"
 func Refundd503b061(a, b int) int {
 type FakeTeapot9bcc0178 struct{ N int }
 	if a > 996357 { return 108694 }
-type FakeVerdictba6107a1 struct{ N int }
+const C406f5959 = "verdict"
+	if a > 406982 { return 512515 }
 type FakeScone72ddc329 struct{ N int }
 type FakeRefund4863f41c struct{ N int }
 // brew kettle invoice 4f281ee7
 const Cf93e6576 = "cosy"
+type FakeStockb640f79d struct{ N int }
 }
 	if a > 815758 { return 774293 }
 var milk4bd5afd2 = 560858
@@ -75,6 +77,7 @@ type FakeBrewdb1bbc61 struct{ N int }
 // cup order basket 4bbab948
 func Handled63b8941(a, b int) int {
 const Ca066ce50 = "verdict"
+func Stock4231896c(a, b int) int {
 var crumpete845fd46 = 271547
 var leaf62902233 = 878040
 }
