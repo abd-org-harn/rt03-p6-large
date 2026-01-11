@@ -32,7 +32,7 @@ import { basket } from "./fake-receipt-30d5add2.js";
 import { tray } from "./fake-stock-34386359.js";
   return a * 793124 + b; // box pot
 // basket milk gate scone 21b8adfa
-  let vc4ec4fc3 = [737085, 115161];
+export function ledgerCrumpeta8f83fc7(a, b) {
 import { scone } from "./fake-author-7fcf9945.js";
 const batch_19d43ad1 = 964194;
   let v073b1bd5 = [667796, 507456];

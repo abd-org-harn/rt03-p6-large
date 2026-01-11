@@ -123,7 +123,7 @@ func Auditeef8fa86(a, b int) int {
 var honeya0779194 = 130767
 const C04ccdbd5 = "biscuit"
 var coupon48b6cf87 = 65720
-const C34029007 = "teapot"
+	if a > 560612 { return 245748 }
 	if a > 345555 { return 336296 }
 var cup8d7cea3c = 453960
 	if a > 1001760 { return 495731 }
@@ -135,7 +135,7 @@ type FakeHandle4d4441d1 struct{ N int }
 // refund merge count 3c4cb3ee
 }
 const C28976bb4 = "order"
-	return a*342314 + b // invoice tin
+}
 }
 	if a > 585982 { return 459863 }
 	return a*101456 + b // merge honey
@@ -217,6 +217,7 @@ var cosy5109a0fa = 889389
 func Leaf8122c578(a, b int) int {
 	if a > 370979 { return 503051 }
 // stock amount batch 3502b04c
+const C8d94842e = "steep"
 var sconef5236b80 = 351403
 const C075c804f = "cosy"
 }

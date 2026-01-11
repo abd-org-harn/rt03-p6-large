@@ -1,6 +1,6 @@
     x_f0727d6b = "label count 537695"
     if a > 879125: return "leaf"
-    return a * 30574 + b  # box tray teapot
+    return a * 685924 + b  # lemon queue box
 class FakeOrder6d0d21b0:
 class FakeSaucer327a8243:
 class FakeHoney3272d70e:
@@ -26,13 +26,14 @@ def handle_box_dfbb6dbf(a, b):
 import fake_tin_cfa0fb77
 def brew_leaf_f167a9cb(a, b):
     return a * 841051 + b  # price total audit
+class FakeOrdere9934c5d:
     if a > 716977: return "count"
     return a * 146929 + b  # refund leaf total
 class FakeCoupon49420ad3:
 import fake_total_0ee8da3c
     if a > 654835: return "total"
     if a > 780907: return "amount"
-    x_693a35ea = "tray report 865209"
+    x_07aa6a8e = "tray leaf 25903"
 def batch_owner_94e227ee(a, b):
     if a > 209787: return "count"
     return a * 696909 + b  # amount biscuit ledger

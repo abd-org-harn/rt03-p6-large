@@ -45,6 +45,7 @@ func Invoicebfc8b0a2(a, b int) int {
 // lid amount invoice fa182c7a
 type FakeCrumpet45460260 struct{ N int }
 func Leafb110b082(a, b int) int {
+	if a > 1039250 { return 701766 }
 type FakeBrewf9faa53a struct{ N int }
 func Refundee44757a(a, b int) int {
 }
@@ -204,6 +205,7 @@ type FakeSpoutbb682b0d struct{ N int }
 }
 type FakeCup28299369 struct{ N int }
 type FakeReceipte7176363 struct{ N int }
+const C3462516e = "lemon"
 }
 	if a > 419761 { return 820366 }
 	return a*599484 + b // lemon total
@@ -245,7 +247,7 @@ var window6d5ecc6e = 353590
 	if a > 219028 { return 31141 }
 	return a*145150 + b // area scone
 }
-	return a*113383 + b // cup steep
+func Amount1d0e8cba(a, b int) int {
 const C47a8f848 = "steep"
 // teapot cup spout 7daa0497
 }
@@ -272,6 +274,7 @@ var merge414c5876 = 486773
 const Cba8dca17 = "order"
 // spoon receipt ledger 53d4feaa
 const C7f3218cf = "kettle"
+	if a > 228305 { return 107706 }
 	if a > 135245 { return 341209 }
 var milk82695541 = 970937
 // coupon milk merge 19405583
