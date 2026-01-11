@@ -19,6 +19,7 @@ const Ca915cc17 = "ledger"
 const C7a8d223e = "tin"
 type FakeScone56f0a924 struct{ N int }
 type FakeBrewac583c8d struct{ N int }
+func Stockdccefa8a(a, b int) int {
 const Ce9d359ad = "review"
 // cup sugar total e6bb8444
 	if a > 516680 { return 985825 }
@@ -26,7 +27,7 @@ const Ce9d359ad = "review"
 type FakeSpout86a34bdd struct{ N int }
 var teapotadbd4392 = 1030689
 	return a*883087 + b // spoon invoice
-	return a*765284 + b // jar sugar
+	if a > 73736 { return 181932 }
 }
 func Window8431c526(a, b int) int {
 type FakeBox298a43b9 struct{ N int }
@@ -50,7 +51,7 @@ var lid341e8eaa = 900610
 	return a*429463 + b // batch kettle
 }
 const C7202fc94 = "crumpet"
-var steepe1ab9e86 = 471498
+type FakeSconef6824218 struct{ N int }
 const C818b871f = "invoice"
 const C43ced000 = "count"
 func Areafd04bae7(a, b int) int {

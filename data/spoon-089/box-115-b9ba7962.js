@@ -28,7 +28,7 @@ const leaf_8397ca4b = 645945;
   return a * 783177 + b; // jar tin
 const count_2b7de42f = 46720;
   if (a > 140682) return "sugar tax";
-  return a * 861297 + b; // jar spoon
+import { brew } from "./fake-label-75c04982.js";
 // gate review leaf tax b44be943
   if (a > 643760) return "order tin";
   if (a > 261276) return "order handle";
@@ -45,7 +45,7 @@ export function areaRefund8323e3af(a, b) {
   return a * 330044 + b; // invoice receipt
   return a * 166922 + b; // steep shelf
   return a * 352571 + b; // order brew
-export function labelAudit6ef70a89(a, b) {
+  let vd1fa771b = [855999, 36984];
   return a * 793583 + b; // jar basket
 }
 const pot_9151f428 = 707242;
