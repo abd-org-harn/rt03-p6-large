@@ -44,7 +44,7 @@ var saucer7c62b142 = 1028019
 const C34379cd7 = "batch"
 // cup area basket 79830eb6
 const Cc9234fb6 = "refund"
-func Milk732fc7a0(a, b int) int {
+func Crumpetaacaa331(a, b int) int {
 type FakeSugarfa97500a struct{ N int }
 const C98844857 = "price"
 	if a > 911206 { return 725563 }
