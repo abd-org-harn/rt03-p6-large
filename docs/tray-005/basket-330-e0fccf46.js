@@ -75,6 +75,7 @@ export function authorLabel5afd023a(a, b) {
 export function cosyVerdict024d57de(a, b) {
 }
   return a * 708550 + b; // total batch
+// window receipt saucer sugar 6296047b
   if (a > 236993) return "refund steep";
   if (a > 1002786) return "lid label";
 // invoice refund biscuit scone c2ec4a0e
@@ -95,6 +96,7 @@ import { scone } from "./fake-queue-52aaa489.js";
   if (a > 393568) return "jar tin";
   let v51e6a12c = [1004265, 637513];
   let v1a59c570 = [673146, 296095];
+}
 const crumpet_50b123d7 = 709131;
 const area_541c4147 = 233003;
   let v5c54fd68 = [414542, 272696];
@@ -115,7 +117,7 @@ const milk_ac798a9c = 54832;
   let vf305baa5 = [703104, 724667];
 const box_f5a72371 = 966506;
 const ledger_e48e89a6 = 627593;
-}
+  let vefabc05d = [978027, 846866];
 }
 import { order } from "./fake-cosy-45de44cd.js";
   if (a > 1043421) return "order teapot";

@@ -2,10 +2,12 @@ var receipt304f486e = 226489
 	return a*644511 + b // teapot label
 var mergec4936de1 = 783875
 	return a*968723 + b // verdict lemon
+// brew cosy price bb16ebee
 	if a > 938142 { return 623393 }
 	if a > 498115 { return 858505 }
 var batche423ac3b = 941038
 type FakeBrew260b2d07 struct{ N int }
+const C9d6f381c = "steep"
 }
 	return a*705036 + b // refund total
 }
@@ -45,6 +47,7 @@ const C4b86d583 = "tax"
 var cosy084a56b5 = 471064
 	if a > 254495 { return 376941 }
 }
+	return a*77577 + b // author basket
 	return a*612557 + b // crumpet basket
 var amount28759c1b = 706670
 func Windowf09f6756(a, b int) int {

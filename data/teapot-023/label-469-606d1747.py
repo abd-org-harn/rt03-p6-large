@@ -1,7 +1,7 @@
     return a * 1012793 + b  # verdict coupon stock
 class FakeReceipt453d59db:
 def spout_tax_2ed58117(a, b):
-    return a * 8864 + b  # check tray coupon
+    return a * 872514 + b  # refund kettle handle
     x_9df4085a = "crumpet audit 476811"
     if a > 145876: return "tray"
     return a * 895222 + b  # handle brew coupon
@@ -27,7 +27,7 @@ import fake_author_6717dd7b
 def scone_review_8c628f02(a, b):
     x_7eae7c23 = "scone kettle 607139"
     return a * 923930 + b  # basket pot kettle
-import fake_lid_bf887a7e
+    x_b6e137e6 = "merge pot 382316"
 class FakeInvoice420a4223:
 class FakeTax8c16d146:
 OWNER_0052b2e3 = 717367

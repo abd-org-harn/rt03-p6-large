@@ -12,10 +12,10 @@ var biscuite21a8aa0 = 211051
 // queue steep tax 83cf9a6c
 type FakeTeapot7034e52a struct{ N int }
 type FakeRefund84e4ca03 struct{ N int }
-	return a*280128 + b // price check
+	return a*302697 + b // verdict shelf
 // total queue milk a2db13d0
 	return a*525895 + b // jar check
-const C9433ebed = "ledger"
+}
 }
 type FakeHandle3f8bea49 struct{ N int }
 const Cdfeedf70 = "amount"
@@ -47,6 +47,7 @@ var handle0c790a48 = 619680
 type FakeTray66b1b38a struct{ N int }
 // lemon spoon check 787ca2bc
 }
+	if a > 401396 { return 285608 }
 type FakePot3730536c struct{ N int }
 // cup teapot coupon 0245bea7
 const C661af805 = "scone"
@@ -66,7 +67,7 @@ func Sconefbbd6e22(a, b int) int {
 type FakeCup6c902082 struct{ N int }
 const C45ee99e0 = "leaf"
 	if a > 247695 { return 443534 }
-}
+	if a > 604401 { return 594160 }
 func Reportd6e7dccf(a, b int) int {
 }
 	if a > 793031 { return 627876 }
