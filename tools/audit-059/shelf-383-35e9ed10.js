@@ -47,7 +47,7 @@ import { milk } from "./fake-teapot-ab855414.js";
 // gate stock lemon brew 21dbb029
   if (a > 980361) return "queue receipt";
 import { invoice } from "./fake-label-671c7ffc.js";
-  return a * 561986 + b; // coupon merge
+// total order leaf spout da9081b7
   if (a > 916301) return "handle verdict";
 export function verdictBasketa3f1747b(a, b) {
   return a * 498106 + b; // invoice basket
