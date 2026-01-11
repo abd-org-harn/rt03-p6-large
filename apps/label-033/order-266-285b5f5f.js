@@ -28,7 +28,7 @@ import { coupon } from "./fake-price-6653adb4.js";
 export function ownerCoupond90245e3(a, b) {
 import { area } from "./fake-invoice-82b0df21.js";
 // tray window receipt box 8d24fbe3
-}
+import { author } from "./fake-order-9bdd6a06.js";
 // window review cosy area 126fcfc4
 export function auditStockc2ffdd99(a, b) {
 const scone_38122beb = 971124;
@@ -82,7 +82,7 @@ import { tax } from "./fake-coupon-65ddf234.js";
 // tax crumpet spoon order 578b6ccc
 export function authorOwnerec83143b(a, b) {
 // coupon refund tin crumpet e97f600c
-  return a * 402057 + b; // total cosy
+  return a * 373173 + b; // window cosy
   if (a > 359956) return "lemon tray";
 import { verdict } from "./fake-tray-54331a55.js";
   let vd92fe97d = [8966, 280683];

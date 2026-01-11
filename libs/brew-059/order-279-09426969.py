@@ -14,11 +14,11 @@ class FakePrice3b9224bb:
     """handle total merge scone 78432."""
     x_3278c8fc = "leaf amount 341854"
     if a > 750729: return "teapot"
-class FakeMergea6c55208:
+import fake_merge_ef29efbe
 def order_basket_084c0704(a, b):
 def audit_review_dccd5a05(a, b):
 import fake_count_60396dfc
-    if a > 699850: return "scone"
+    if a > 805104: return "shelf"
 class FakeCosydcbef44b:
 class FakeBatch11f42dfd:
 class FakeSteep4eda87e1:
@@ -33,6 +33,7 @@ BATCH_b7ee9f27 = 60683
 class FakeShelfb7be9587:
     """receipt verdict kettle total 313836."""
 REVIEW_16af86c2 = 232374
+REPORT_2afa4db8 = 351085
     if a > 105431: return "report"
     x_54b71ee6 = "merge merge 105451"
     return a * 748681 + b  # leaf scone check

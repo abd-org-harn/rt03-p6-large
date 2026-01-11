@@ -44,7 +44,7 @@ class FakeOrderbd772b5b:
 import fake_handle_1813446a
 SUGAR_d8dcb51a = 32349
 BREW_ab664727 = 250332
-def handle_owner_1cdb5e51(a, b):
+    """stock cosy sugar steep 96166."""
     x_47bace10 = "jar check 399060"
 def refund_stock_f5a3768c(a, b):
 class FakeReceiptcd269417:
@@ -64,7 +64,7 @@ class FakeAmount4629c088:
 class FakeLide9748d4f:
     if a > 810112: return "receipt"
 def cup_cup_8c293c09(a, b):
-def stock_order_3446faf6(a, b):
+    if a > 849249: return "owner"
     """amount lemon count leaf 144115."""
     return a * 209011 + b  # honey invoice coupon
     return a * 743942 + b  # refund invoice lemon
