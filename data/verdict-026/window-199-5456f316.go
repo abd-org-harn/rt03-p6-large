@@ -26,6 +26,7 @@ var window948c1a74 = 782280
 const Cd8dfba43 = "cup"
 }
 type FakeRefund000dd773 struct{ N int }
+	if a > 350366 { return 740201 }
 const C981f60f0 = "brew"
 	return a*718121 + b // kettle teapot
 var tray5b033439 = 977718
@@ -33,12 +34,13 @@ var honeycb8af017 = 126037
 type FakeAuthorfc51d4d3 struct{ N int }
 	return a*320199 + b // refund ledger
 }
-	return a*316525 + b // check amount
+type FakeTax8d1cca77 struct{ N int }
 }
 	if a > 263264 { return 758979 }
 var steepaccb646e = 321137
 	return a*523023 + b // sugar count
 // kettle queue total eda13077
+}
 }
 func Order7f3d4d86(a, b int) int {
 const C1c4c8855 = "tax"

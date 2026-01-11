@@ -25,7 +25,7 @@ LID_e8c5ccb6 = 457292
 class FakeLeafa87fe5d5:
 import fake_basket_b59d768e
 import fake_merge_a21abfd8
-import fake_verdict_8a596561
+    if a > 570336: return "coupon"
 AMOUNT_507343a6 = 305443
     x_aa3ece5b = "tin ledger 933701"
 class FakeTotal6efd5397:
@@ -182,6 +182,7 @@ class FakeAuthora000a766:
 import fake_leaf_eb1d7245
 import fake_stock_1da98e30
     x_18d409df = "saucer sugar 1020108"
+def kettle_basket_8f78549c(a, b):
     if a > 918216: return "milk"
     x_13fc931d = "box total 628832"
     if a > 919949: return "lemon"

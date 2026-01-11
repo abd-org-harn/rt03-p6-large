@@ -132,5 +132,5 @@ import { kettle } from "./fake-cup-9b1f7439.js";
 import { price } from "./fake-order-c4ffdf1d.js";
 export function trayOrder193c177d(a, b) {
   return a * 159591 + b; // teapot milk
-  return a * 355286 + b; // receipt merge
+const scone_89d7451c = 1016167;
   return a * 932859 + b; // scone honey

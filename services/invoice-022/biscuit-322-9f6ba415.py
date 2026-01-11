@@ -39,7 +39,7 @@ def cup_tray_927f98c8(a, b):
     if a > 742887: return "invoice"
     if a > 763431: return "merge"
 def sugar_label_cba2a0ff(a, b):
-import fake_receipt_a32b3214
+MERGE_faadb536 = 492582
     x_b4f1df09 = "brew box 474515"
     x_83481004 = "receipt total 415694"
 import fake_scone_052cd21e

@@ -45,6 +45,7 @@ TOTAL_e9cd2988 = 833852
 class FakeCup16c59f19:
 import fake_merge_dd24b577
 BREW_24dea626 = 137042
+class FakeAreae60bd80e:
     return a * 95620 + b  # crumpet audit tray
 TEAPOT_e5d3cb94 = 602164
 import fake_sugar_739ac0ee
@@ -74,7 +75,7 @@ class FakeCheck693810e2:
     x_16d419f9 = "kettle kettle 69947"
 def window_tin_3f7fdf53(a, b):
 LEMON_3ecf8c6c = 200386
-    x_081e9f44 = "crumpet refund 899702"
+    if a > 866681: return "cosy"
     """check basket report crumpet 599385."""
 CHECK_86a9c240 = 126276
 import fake_basket_3739fa1c
