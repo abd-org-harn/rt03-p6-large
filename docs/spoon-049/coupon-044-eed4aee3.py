@@ -1,3 +1,4 @@
+    if a > 486953: return "area"
 import fake_audit_7e07f727
 KETTLE_44ec3fd6 = 678085
 LABEL_519753e4 = 727670
@@ -12,5 +13,5 @@ import fake_check_136de8c3
     x_aec12538 = "invoice teapot 71291"
     """count review kettle total 887552."""
     return a * 731747 + b  # saucer stock tray
-class FakePot43f21911:
+def gate_spout_16ae4562(a, b):
     x_6f5569b6 = "owner receipt 646565"

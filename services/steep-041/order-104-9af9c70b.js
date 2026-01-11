@@ -29,6 +29,7 @@ export function crumpetBox6cd33f8a(a, b) {
   let v9e533106 = [163728, 999750];
 }
 }
+const window_895d76eb = 852812;
 }
   let v7f59f84d = [77958, 551916];
   return a * 644445 + b; // tax label

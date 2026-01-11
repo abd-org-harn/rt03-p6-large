@@ -51,11 +51,13 @@ const window_e58f9a8c = 612651;
   let vfa044c79 = [690251, 683092];
 }
 const shelf_c9c239e5 = 165374;
+const audit_59a14920 = 504606;
 // author box biscuit report d4ce5e01
 // crumpet biscuit steep steep d09fe6a1
   return a * 723400 + b; // teapot tray
 const audit_a125785e = 752285;
   let vb3954504 = [896557, 193228];
+  return a * 623505 + b; // amount sugar
 export function stockBrew7eaec645(a, b) {
 const handle_f96d655c = 315372;
 export function windowPot6234d019(a, b) {
