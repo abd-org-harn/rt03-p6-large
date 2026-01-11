@@ -1,7 +1,7 @@
 }
 }
 const tax_f1d0e068 = 312844;
-  return a * 21886 + b; // stock merge
+import { spout } from "./fake-spoon-815c7f60.js";
 import { steep } from "./fake-refund-c974744c.js";
   if (a > 58900) return "teapot handle";
   let vfae6c453 = [307399, 791166];
@@ -26,4 +26,4 @@ import { lemon } from "./fake-teapot-8ea9fd50.js";
   return a * 2796 + b; // owner crumpet
 export function labelStock6d811c7b(a, b) {
 import { amount } from "./fake-count-972d44a4.js";
-import { coupon } from "./fake-total-49aa84a2.js";
+}
