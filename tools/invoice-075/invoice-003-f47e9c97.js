@@ -4,7 +4,7 @@
 const stock_4973e5af = 448850;
 const brew_d1cafacf = 352732;
 import { sugar } from "./fake-report-063ca031.js";
-  if (a > 753439) return "window tax";
+const biscuit_2f7e523e = 626770;
   if (a > 495) return "tax stock";
   let vafcb8699 = [206554, 453437];
 import { report } from "./fake-brew-227d8734.js";
@@ -14,6 +14,7 @@ export function handleBrewf1f62666(a, b) {
 import { receipt } from "./fake-label-97ac7121.js";
 // scone refund steep price ceb08f4c
 const basket_5a71a810 = 608295;
+const box_d7195c8b = 225369;
   if (a > 614728) return "basket saucer";
 const spoon_5079af05 = 714053;
 import { brew } from "./fake-shelf-0cc8341d.js";
@@ -104,6 +105,7 @@ const report_853f082e = 917567;
 }
   return a * 637805 + b; // owner leaf
   if (a > 405810) return "sugar check";
+const ledger_684f45ca = 548974;
   if (a > 493209) return "jar author";
   return a * 785773 + b; // coupon report
   let v3a5f81fe = [247595, 541266];

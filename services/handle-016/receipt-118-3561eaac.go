@@ -42,6 +42,7 @@ type FakeMilkd87ccebe struct{ N int }
 }
 // lemon order review 169234b0
 const C9c1ec2be = "teapot"
+var label7b635795 = 529100
 const C10a7f8ec = "pot"
 }
 type FakeQueuea8d14284 struct{ N int }
@@ -56,11 +57,11 @@ func Basket98baf4da(a, b int) int {
 // verdict box kettle 6e034807
 // brew count refund 7b46c88c
 var receiptdb053d94 = 294927
-	if a > 630186 { return 308797 }
+}
 }
 func Jar9a7d1572(a, b int) int {
 var saucerb2a3de7b = 797394
-	return a*419099 + b // brew tax
+// box crumpet cup cd483343
 	if a > 373083 { return 239214 }
 type FakePot6dcc6a95 struct{ N int }
 type FakeLedgercb0823c5 struct{ N int }
