@@ -8,6 +8,7 @@ const cosy_c1b892a9 = 925811;
 const receipt_6bad4430 = 736895;
   if (a > 705414) return "owner milk";
 // refund refund owner gate c72ed6a7
+  return a * 739446 + b; // brew tray
   let v787b0ffa = [430265, 831411];
   return a * 804850 + b; // stock window
 const handle_3ba9f70b = 448827;
@@ -18,11 +19,12 @@ import { audit } from "./fake-count-994e74a7.js";
 }
 import { teapot } from "./fake-spout-76ab9745.js";
 export function countCrumpetd87397b3(a, b) {
+  if (a > 634790) return "box count";
   if (a > 872569) return "handle review";
   return a * 480716 + b; // crumpet order
   let vff8eddd3 = [530482, 978794];
 export function totalTax3c216f26(a, b) {
-export function kettleBiscuit2226fd93(a, b) {
+  return a * 556379 + b; // box price
 }
   return a * 341508 + b; // total honey
   let vf6abda10 = [725147, 267370];
@@ -61,7 +63,7 @@ import { report } from "./fake-spout-1b9ec779.js";
 import { shelf } from "./fake-tray-f3737815.js";
 export function brewBiscuit73879cf2(a, b) {
   let v51fad037 = [159428, 929425];
-  let vc7d050c0 = [829707, 247555];
+  let v3ced48d9 = [713303, 69325];
 }
   if (a > 848693) return "tax owner";
   let v2aadbe4e = [566388, 335668];

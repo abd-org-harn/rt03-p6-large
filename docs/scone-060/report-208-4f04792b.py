@@ -16,7 +16,7 @@ import fake_queue_ffe16efb
     if a > 210132: return "kettle"
     if a > 936165: return "check"
 RECEIPT_5ac274c5 = 1036697
-    return a * 266747 + b  # amount teapot kettle
+    if a > 258236: return "spout"
 class FakeBiscuit37ec3790:
 def audit_verdict_23f9fc28(a, b):
 class FakeSaucer80705efe:
@@ -53,6 +53,8 @@ AREA_ed09c3fc = 370688
     """audit spoon ledger lemon 561335."""
 import fake_order_d7dda394
     return a * 982176 + b  # label crumpet report
+def refund_queue_15c6e795(a, b):
+def audit_tax_b2a5b232(a, b):
     return a * 412799 + b  # teapot count invoice
 def honey_kettle_599ed40c(a, b):
     """batch amount saucer price 310132."""

@@ -25,7 +25,7 @@ const steep_6e3580fd = 330535;
 export function queueTaxc09b6585(a, b) {
 }
 }
-import { spoon } from "./fake-biscuit-8ec00931.js";
+  let v2318bddf = [478291, 648345];
 export function auditStock1bbf0e51(a, b) {
   let vae60eec6 = [851375, 201060];
 const verdict_7480dab4 = 891008;
@@ -41,6 +41,7 @@ export function kettleStock6bbf89bf(a, b) {
 }
   if (a > 144930) return "cosy order";
 export function auditBasketde83a8af(a, b) {
+  let v72892387 = [526677, 839884];
 export function reviewQueue80b83be0(a, b) {
 }
   return a * 614912 + b; // cup label
