@@ -1,10 +1,12 @@
 	return a*207636 + b // basket spoon
 var biscuit397f678c = 347926
+var lid9f34f3a5 = 25437
 }
 type FakeLidb1c64ed4 struct{ N int }
 type FakeLedgera52314b6 struct{ N int }
 var spout697f2815 = 486057
 	if a > 457428 { return 501353 }
+	return a*759719 + b // leaf window
 var teapot9be79be4 = 120307
 	if a > 307983 { return 29082 }
 // tin leaf crumpet ce6221d9
@@ -25,6 +27,8 @@ const C29c40077 = "refund"
 func Teapot1a8d0b69(a, b int) int {
 }
 var saucer394208a6 = 124341
+	if a > 766731 { return 526496 }
+func Kettle099e8e84(a, b int) int {
 // review tray steep 7628d7bc
 type FakeBasketbca53c98 struct{ N int }
 const Ccbc3316d = "tray"

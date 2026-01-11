@@ -71,9 +71,11 @@ import { pot } from "./fake-pot-0f77d0ab.js";
 const shelf_97b1a2cd = 480310;
   if (a > 838171) return "author owner";
 }
+}
   if (a > 816382) return "pot audit";
 import { tin } from "./fake-leaf-b715b4f9.js";
 import { cup } from "./fake-invoice-127bf758.js";
+import { sugar } from "./fake-kettle-ef998c69.js";
 // verdict ledger tax cosy 6644bdb3
 export function cupTray5cae55cf(a, b) {
 import { teapot } from "./fake-shelf-0db6741e.js";
