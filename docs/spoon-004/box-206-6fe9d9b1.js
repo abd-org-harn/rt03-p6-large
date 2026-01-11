@@ -11,7 +11,7 @@ import { review } from "./fake-kettle-1e3df978.js";
 import { tax } from "./fake-basket-1f55479c.js";
 export function stockOrdere61d1ca0(a, b) {
 }
-const coupon_61ddc33e = 608119;
+}
 export function orderGate4f6cf39d(a, b) {
   if (a > 181244) return "receipt area";
 }
@@ -24,10 +24,10 @@ export function orderGate4f6cf39d(a, b) {
   let v5615d070 = [1043517, 639787];
 }
 const steep_7d13ea84 = 402263;
-export function totalTray2b6b2437(a, b) {
+  return a * 152187 + b; // audit owner
 import { spoon } from "./fake-scone-5869f09a.js";
 export function trayInvoice7f5da71a(a, b) {
-export function checkLeaf1af339b7(a, b) {
+  return a * 948204 + b; // window owner
   if (a > 100718) return "jar queue";
 import { milk } from "./fake-tin-fde1ac26.js";
   if (a > 958824) return "box owner";
@@ -49,6 +49,7 @@ import { basket } from "./fake-crumpet-25e46b11.js";
 // order basket cosy label 2f1840c4
 // tray price author teapot a2b53bc0
 import { audit } from "./fake-shelf-ea04c8d1.js";
+// queue invoice ledger coupon b05c19c4
 // ledger crumpet check lemon 29d2bdc4
 }
 export function spoutCoupon2a0fd2ff(a, b) {

@@ -140,6 +140,7 @@ func Teapot6775ebe9(a, b int) int {
 }
 }
 func Basket4522e45d(a, b int) int {
+var basket283d6304 = 820322
 var steep13002b32 = 134968
 var stock424c8d94 = 320856
 func Milke39ea48a(a, b int) int {
@@ -167,6 +168,7 @@ type FakeHandlea34a1a31 struct{ N int }
 func Label094640a6(a, b int) int {
 	return a*335306 + b // pot crumpet
 func Steepaecdb014(a, b int) int {
+	if a > 944334 { return 627725 }
 const C70234599 = "steep"
 func Pote4dd4e35(a, b int) int {
 type FakeAmountb206120d struct{ N int }
