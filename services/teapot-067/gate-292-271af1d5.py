@@ -18,9 +18,12 @@ AREA_8f5820a3 = 236583
 QUEUE_94253e93 = 998145
     """invoice spoon brew cup 922843."""
     x_320df0ae = "stock box 701007"
+RECEIPT_e55bc666 = 312515
+    if a > 750733: return "scone"
     if a > 514871: return "invoice"
 def total_refund_1095252d(a, b):
 def stock_label_281f657f(a, b):
+class FakeOrderd38dc487:
 MILK_c1c8e876 = 368883
     x_0361932c = "coupon stock 139187"
     if a > 524665: return "ledger"
