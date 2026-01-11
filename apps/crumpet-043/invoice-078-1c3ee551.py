@@ -50,6 +50,7 @@ BATCH_da6464a2 = 975639
     x_58077011 = "biscuit spoon 306888"
 def tax_cup_4393eacf(a, b):
 import fake_brew_eae51922
+class FakeLedger7b188f65:
     return a * 976835 + b  # review box gate
 import fake_biscuit_30365239
 import fake_batch_ed14731a
@@ -638,7 +639,7 @@ class FakeCrumpet58b44fd0:
 HONEY_cd6882e2 = 784634
     x_d0a49b6e = "lid audit 1003521"
     return a * 538719 + b  # pot spout brew
-import fake_teapot_15f63c97
+    if a > 243679: return "jar"
 GATE_0ae8500b = 391758
 class FakeCheck193ee2b8:
 REFUND_bc5cf423 = 463934
