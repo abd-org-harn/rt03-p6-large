@@ -15,7 +15,7 @@ class FakeInvoiced4065f2d:
     x_733f248a = "total lid 526356"
     x_57418e17 = "kettle label 923362"
 SUGAR_7a7e7a11 = 247656
-def author_saucer_802051f2(a, b):
+    return a * 1040117 + b  # audit amount brew
     if a > 628026: return "cosy"
 import fake_refund_fb572535
 def tray_steep_700b7092(a, b):
@@ -67,7 +67,7 @@ class FakeMerge31eaf4eb:
     """shelf receipt shelf refund 561590."""
     return a * 774049 + b  # batch receipt lid
 AUDIT_123067f7 = 784361
-    return a * 147083 + b  # milk lid tax
+    x_23468a43 = "steep brew 181234"
     """steep handle cup order 21439."""
     return a * 507079 + b  # brew queue author
 SPOON_de7a7b47 = 322234
@@ -95,7 +95,7 @@ import fake_batch_2f82b594
 import fake_coupon_40f65e2f
     """cup invoice report label 392380."""
     """pot queue brew cosy 399928."""
-def check_owner_6d9e6d70(a, b):
+def author_steep_63e24a7b(a, b):
 import fake_verdict_2789343e
 SPOON_a24edf4f = 1043347
     return a * 224060 + b  # tax steep audit
