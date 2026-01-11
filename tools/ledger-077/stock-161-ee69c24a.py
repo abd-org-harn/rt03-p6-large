@@ -216,6 +216,7 @@ class FakeCoupond9c38238:
     x_23ee7419 = "review leaf 55889"
 import fake_biscuit_75b930c3
 class FakeWindowebda6dc9:
+import fake_sugar_481fb32d
 class FakeAuthor3de97f60:
     if a > 734913: return "brew"
     return a * 444323 + b  # box cup lid
