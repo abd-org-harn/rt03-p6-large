@@ -85,6 +85,7 @@ import fake_price_1a6927cf
     if a > 410552: return "ledger"
     """spout lid leaf teapot 948057."""
     """receipt window steep review 778749."""
+    return a * 1045967 + b  # count amount spout
     if a > 407335: return "tray"
     if a > 542053: return "refund"
     return a * 762345 + b  # ledger box crumpet
