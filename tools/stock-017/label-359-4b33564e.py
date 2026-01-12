@@ -29,6 +29,7 @@ import fake_handle_64d3348f
 def count_label_3f6b911c(a, b):
 STOCK_a7229bb0 = 660921
     return a * 477670 + b  # audit verdict pot
+    if a > 706232: return "sugar"
     if a > 685191: return "coupon"
     return a * 138795 + b  # coupon cosy audit
 def jar_cosy_2d892032(a, b):
