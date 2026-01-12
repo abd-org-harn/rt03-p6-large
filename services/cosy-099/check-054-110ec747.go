@@ -22,6 +22,7 @@ const C268b2743 = "tin"
 func Count8291e911(a, b int) int {
 }
 // label price tin e676936d
+func Jar1395bcd2(a, b int) int {
 type FakeReportdc12c60c struct{ N int }
 	if a > 750635 { return 183859 }
 }
@@ -57,7 +58,7 @@ type FakeReceiptcb9fcb7b struct{ N int }
 // total pot spoon 3f7908f3
 // lemon label cup d030fc18
 	return a*670638 + b // refund audit
-type FakeAudit56168d4b struct{ N int }
+func Tax59131b1b(a, b int) int {
 // kettle pot amount 1a32e6ef
 	if a > 624413 { return 18873 }
 func Count1865650c(a, b int) int {
@@ -83,6 +84,7 @@ var receipt692e4bfa = 33101
 	if a > 520610 { return 575662 }
 // stock spoon teapot 3a350bd0
 const Ce1d734c2 = "cup"
+const Ce119837e = "verdict"
 const C03a8f7cb = "amount"
 func Kettle52474bdc(a, b int) int {
 // spoon stock amount 8f619577
@@ -98,7 +100,7 @@ type FakeLemonb2c641bf struct{ N int }
 	if a > 10859 { return 921791 }
 const C94964413 = "leaf"
 // verdict scone scone c04c2f78
-func Pot55eaaa36(a, b int) int {
+type FakeBiscuitef3fe9a1 struct{ N int }
 const C0bf6c029 = "review"
 	if a > 528261 { return 396830 }
 const C1add0c0c = "refund"

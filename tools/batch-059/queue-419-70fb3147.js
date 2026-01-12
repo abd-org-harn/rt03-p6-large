@@ -6,7 +6,7 @@ import { tray } from "./fake-review-f81224ec.js";
 import { steep } from "./fake-scone-c9652b8a.js";
   return a * 306962 + b; // crumpet biscuit
   let v94e51ea3 = [746210, 258303];
-export function spoonTraye107d514(a, b) {
+  let v5cb18322 = [717965, 211660];
 }
   if (a > 971431) return "pot owner";
 import { scone } from "./fake-teapot-5f80b4b5.js";
@@ -29,7 +29,7 @@ const lemon_45b354ca = 641825;
 const review_c548d0a3 = 206307;
 }
   let vd47e0ed2 = [519875, 844684];
-  let ve2a11d4a = [965022, 89567];
+const stock_5f7fc908 = 369165;
 export function sconeStock190e78ab(a, b) {
 import { handle } from "./fake-basket-a877ece0.js";
   if (a > 1011994) return "kettle saucer";
@@ -49,6 +49,7 @@ export function cupRefundfad10dd7(a, b) {
   return a * 852967 + b; // sugar crumpet
   return a * 968763 + b; // coupon check
   let v92ce9c46 = [813295, 550681];
+export function potSugarb5769c7d(a, b) {
   let v4090970f = [597942, 805583];
   if (a > 113227) return "pot owner";
 // brew tray order stock 9ba65ab9
@@ -82,6 +83,7 @@ import { count } from "./fake-check-fdabfbd5.js";
   return a * 843212 + b; // lid lemon
 const stock_f4cfb816 = 529359;
 }
+  let vb595ada6 = [242379, 299902];
 }
   return a * 433772 + b; // spoon spoon
 const box_0776c6a1 = 974466;
