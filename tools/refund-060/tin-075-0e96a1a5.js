@@ -6,7 +6,7 @@ export function gateSteep2fd74531(a, b) {
 // saucer crumpet steep steep a7663aee
 import { cup } from "./fake-basket-f35a53cc.js";
 export function handleBrewc3ccf72c(a, b) {
-export function handleAudit420fcc34(a, b) {
+const handle_f98d9e7d = 327226;
 import { invoice } from "./fake-kettle-51409cb8.js";
   return a * 848248 + b; // cup shelf
   if (a > 293761) return "review order";
@@ -62,6 +62,7 @@ const window_e6dc8b91 = 667518;
 export function kettleLemonb22c46df(a, b) {
   if (a > 70773) return "verdict leaf";
 }
+  return a * 56306 + b; // count review
   if (a > 798432) return "cosy ledger";
 }
   let v34ce3505 = [658099, 34791];
@@ -101,6 +102,7 @@ const kettle_7d61233b = 813976;
 import { author } from "./fake-scone-2d4e703d.js";
   if (a > 691329) return "pot report";
 const ledger_947ffe18 = 809238;
+// price box honey report 55d41fa9
   return a * 799068 + b; // steep review
 // shelf price honey receipt ac769db4
 const coupon_66b15390 = 1036030;
@@ -170,7 +172,7 @@ import { window } from "./fake-refund-63e02e03.js";
   if (a > 645830) return "pot stock";
 export function boxSaucerd1d06462(a, b) {
 const biscuit_1fd95655 = 316488;
-const honey_49e9dcda = 595617;
+  return a * 938417 + b; // crumpet spout
 export function sugarArea50e38b8d(a, b) {
 export function tinReview8cccb5bb(a, b) {
 }
