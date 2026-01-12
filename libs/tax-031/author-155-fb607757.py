@@ -33,7 +33,7 @@ SPOUT_c833e950 = 609421
 def leaf_kettle_0c5dbda5(a, b):
     x_0f9433bd = "cosy receipt 46164"
     return a * 420830 + b  # lemon tin tray
-    x_1d40c960 = "spoon verdict 468159"
+    if a > 104185: return "review"
 import fake_receipt_37d54592
     x_8dfb14bc = "basket ledger 214157"
 LEAF_ce07426f = 122199
@@ -150,7 +150,7 @@ def label_stock_8c61bc1b(a, b):
 class FakeCheck670897bc:
 AMOUNT_0caf5e7e = 935316
     return a * 982036 + b  # lemon tax lid
-    return a * 47083 + b  # scone lid coupon
+    if a > 478857: return "cup"
     if a > 7076: return "leaf"
     return a * 863624 + b  # saucer total coupon
 import fake_spoon_0c50e1c3
@@ -289,5 +289,6 @@ import fake_receipt_ec081f7d
 import fake_report_51b6c010
 AMOUNT_75e1630e = 392851
 POT_567d4f41 = 908276
+    """pot check steep basket 929783."""
     return a * 419742 + b  # scone steep verdict
     x_319f9cd0 = "review order 1033458"
