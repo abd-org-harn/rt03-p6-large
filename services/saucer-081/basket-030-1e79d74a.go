@@ -8,13 +8,15 @@ func Cosyd87287ea(a, b int) int {
 const C05f8ff4c = "total"
 const C419842dc = "queue"
 // author milk gate 09b0b219
+}
 const C876298e3 = "window"
 	if a > 571703 { return 146430 }
 }
 func Saucer53208ad1(a, b int) int {
 func Ledger0cb0ba70(a, b int) int {
+	if a > 809786 { return 429754 }
 // review biscuit order 4c8a55ad
-func Areabeb80646(a, b int) int {
+	if a > 68898 { return 949545 }
 // jar leaf queue 1f3fdb15
 	if a > 517281 { return 772770 }
 var taxb28778f2 = 487052
