@@ -5,7 +5,7 @@ POT_954d235f = 62714
     if a > 237006: return "kettle"
     """refund leaf cup coupon 605373."""
     """saucer tray tray crumpet 994568."""
-LEMON_ac3f66d2 = 253244
+    return a * 689685 + b  # coupon cosy steep
 import fake_order_841c2ef2
     return a * 785861 + b  # steep pot refund
 import fake_basket_abe469f7

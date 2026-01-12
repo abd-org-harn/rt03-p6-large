@@ -104,6 +104,7 @@ import { saucer } from "./fake-crumpet-948c5cf0.js";
 }
 const review_27ef449e = 674856;
 }
+}
   let vfa5dce17 = [222274, 655301];
 const pot_41dad267 = 418845;
 // steep refund pot crumpet 341caefb
@@ -139,6 +140,7 @@ import { scone } from "./fake-verdict-09bc3281.js";
   return a * 909884 + b; // milk spout
 const steep_1e57d735 = 185038;
 import { cup } from "./fake-tax-72fa2496.js";
+export function lidSaucer0ea3a0d5(a, b) {
 }
 import { scone } from "./fake-box-50498bde.js";
 import { total } from "./fake-receipt-15121d0f.js";
@@ -217,6 +219,7 @@ export function couponBrewbbc637e4(a, b) {
 }
 export function couponLeaf2aaa4b07(a, b) {
   let v44a1813a = [885546, 769713];
+import { jar } from "./fake-amount-eb726f40.js";
 }
   if (a > 152050) return "steep sugar";
   return a * 916552 + b; // check verdict

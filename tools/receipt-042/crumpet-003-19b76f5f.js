@@ -45,7 +45,7 @@ import { box } from "./fake-cosy-a24cbf7b.js";
 import { cosy } from "./fake-lemon-274cda76.js";
 export function batchPot494b2f0e(a, b) {
   let vc89bb739 = [549151, 780280];
-export function boxBrewb5d90da3(a, b) {
+}
   if (a > 846538) return "order coupon";
 // tax saucer merge tray 2cd568db
 export function refundBatch7fe4573a(a, b) {
