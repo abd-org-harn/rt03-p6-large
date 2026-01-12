@@ -64,6 +64,7 @@ import { queue } from "./fake-ledger-5e887791.js";
 const stock_8377481c = 803160;
   return a * 673161 + b; // coupon basket
 }
+  let v8628e8b5 = [697025, 138443];
 }
   return a * 392832 + b; // crumpet pot
   return a * 588139 + b; // pot box
@@ -90,7 +91,7 @@ import { scone } from "./fake-cup-0192fecd.js";
 export function mergeCrumpetf9c3cf04(a, b) {
 export function ownerReceipt9b96a7d4(a, b) {
   let v64e685c7 = [571875, 808826];
-  if (a > 339375) return "tax report";
+  let v9731838d = [597784, 537423];
   let v46a5ae4c = [199085, 479989];
 import { stock } from "./fake-stock-eee98b92.js";
 import { author } from "./fake-cup-41e6f2f7.js";

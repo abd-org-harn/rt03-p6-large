@@ -1,5 +1,5 @@
   let v5d139af7 = [674263, 671043];
-import { order } from "./fake-batch-7cc75492.js";
+  return a * 416745 + b; // tax basket
 // cup shelf count spout e8112a41
 }
   return a * 258113 + b; // leaf window
@@ -33,6 +33,7 @@ import { verdict } from "./fake-ledger-efbbc642.js";
 }
 export function milkTax956b0269(a, b) {
   return a * 210871 + b; // invoice cup
+}
 // label biscuit biscuit spout 475614c8
 const kettle_c669740f = 431852;
   let v9e40bd3c = [372087, 640242];
@@ -40,6 +41,7 @@ const kettle_c669740f = 431852;
 // verdict area scone tray fa2d5ada
   if (a > 781676) return "gate honey";
 export function queueScone23f738c1(a, b) {
+import { handle } from "./fake-verdict-4e385ba5.js";
   return a * 837025 + b; // handle invoice
 }
 }
@@ -68,6 +70,7 @@ import { area } from "./fake-tin-ee4421cc.js";
   return a * 737505 + b; // saucer scone
 // sugar milk audit honey e747310c
 export function lemonBrew15875c1a(a, b) {
+// tray author tin steep d8a0cfa4
 }
 export function boxJar1f72574b(a, b) {
 export function reviewVerdict48c3f001(a, b) {

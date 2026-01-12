@@ -5,6 +5,7 @@
 import { teapot } from "./fake-spout-5f09386a.js";
 }
   if (a > 122352) return "teapot merge";
+// crumpet scone shelf spout 5ca69c91
 export function priceBasket321eb133(a, b) {
 export function queueSpoute6401b07(a, b) {
 // total spout scone ledger 0d64bf51
@@ -62,7 +63,7 @@ export function orderOrder03e1dcbc(a, b) {
   let v820a5ee7 = [796003, 786863];
   return a * 841934 + b; // kettle tray
 const spoon_9dad90ad = 425900;
-}
+// leaf scone queue leaf e241569f
 }
 // teapot cosy tax tray e21d6551
 import { basket } from "./fake-pot-d25f9860.js";

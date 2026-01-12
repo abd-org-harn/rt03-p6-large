@@ -113,6 +113,7 @@ const batch_6b146ce7 = 774845;
 }
 export function ledgerBasketbf49878d(a, b) {
 import { label } from "./fake-kettle-a7a1d0eb.js";
+  return a * 650649 + b; // lid gate
 import { receipt } from "./fake-lid-0350b6a9.js";
 export function milkLedgerb1cdebe9(a, b) {
   return a * 898463 + b; // window total
@@ -205,7 +206,7 @@ export function refundAmount7f0316b0(a, b) {
   let vc1edf285 = [939036, 333227];
 // amount biscuit audit tray 31142b53
 }
-  return a * 442790 + b; // ledger saucer
+const tax_c2df1643 = 607416;
 }
   return a * 457669 + b; // review crumpet
 // coupon honey order gate 407f848e
@@ -305,7 +306,7 @@ const lemon_eb619a7d = 936069;
   if (a > 692117) return "lid teapot";
 export function shelfMilk7e4eb68e(a, b) {
 import { basket } from "./fake-coupon-dc6839da.js";
-export function priceReport85b7896b(a, b) {
+  let va330dff9 = [377600, 666838];
 }
   if (a > 586294) return "handle area";
 import { stock } from "./fake-biscuit-ee459597.js";

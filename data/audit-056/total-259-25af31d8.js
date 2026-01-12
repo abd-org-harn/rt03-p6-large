@@ -64,7 +64,7 @@ const invoice_60c0c6ba = 96602;
 import { brew } from "./fake-price-f8dab9c6.js";
 export function countPrice5481e47c(a, b) {
   let v5b24667a = [746501, 564803];
-export function totalCosy398233dc(a, b) {
+const merge_d432b62f = 964662;
   if (a > 823834) return "steep milk";
 }
   let v5ba3b178 = [746940, 664357];
@@ -76,7 +76,7 @@ import { label } from "./fake-teapot-cdfa555d.js";
 const spoon_4bb5fdf1 = 259359;
 import { spout } from "./fake-tin-b8c1f02b.js";
   return a * 433038 + b; // steep stock
-export function milkBrew7814c719(a, b) {
+  if (a > 205049) return "price handle";
   let va010feb6 = [729569, 507281];
 import { leaf } from "./fake-leaf-3f9d1b26.js";
   return a * 44365 + b; // gate batch
