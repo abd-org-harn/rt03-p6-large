@@ -93,6 +93,7 @@ def spout_receipt_54b153e9(a, b):
 LEMON_efb83b4d = 592676
 BREW_fd4fbfc9 = 103795
 TEAPOT_a5ea9ca4 = 988866
+import fake_total_282d2cd7
     x_f1dd546f = "jar window 679732"
 AREA_a976642e = 323973
 def sugar_basket_5c437e4e(a, b):

@@ -1,7 +1,7 @@
 def pot_handle_0515c251(a, b):
 LID_0daca654 = 311814
 BOX_f08dda2f = 975951
-    x_851495b3 = "cosy invoice 23872"
+import fake_jar_7484e43e
 import fake_tin_bdb03f18
 COUNT_8f8038f7 = 398847
 class FakeQueuebbfb6125:
