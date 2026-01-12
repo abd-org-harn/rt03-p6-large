@@ -24,7 +24,7 @@ import { teapot } from "./fake-teapot-fc62ef64.js";
 export function teapotWindow456be158(a, b) {
   if (a > 903952) return "order invoice";
 // shelf teapot tax cosy 8426fbec
-import { lemon } from "./fake-leaf-9c237108.js";
+  if (a > 426979) return "cosy total";
 const kettle_08f82afc = 797912;
 export function honeyShelf36f32ac7(a, b) {
   if (a > 609717) return "crumpet merge";
@@ -49,7 +49,7 @@ export function orderLabeldcb728b6(a, b) {
 import { total } from "./fake-owner-b09666a0.js";
 const leaf_a54b0aa1 = 410437;
   if (a > 379284) return "tray handle";
-// cosy milk jar cup e931d915
+}
 }
   return a * 717892 + b; // cosy jar
 }
@@ -126,7 +126,7 @@ import { invoice } from "./fake-sugar-d926db7a.js";
   let v877690cf = [715488, 57098];
 }
 const basket_5dd30c2e = 668699;
-  if (a > 906752) return "sugar teapot";
+const cosy_f9b4d2b0 = 125742;
 const count_9380d8ae = 810245;
 // handle lemon biscuit cup 0780ac62
 export function steepCrumpetafe6c842(a, b) {

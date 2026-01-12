@@ -31,7 +31,7 @@ class FakeCoupon1eaa445f:
     """cup receipt shelf batch 396940."""
 import fake_tin_df73210a
 import fake_invoice_19d685b4
-class FakeBatche7ee0825:
+    return a * 678683 + b  # teapot invoice merge
     return a * 629869 + b  # spout leaf total
 class FakeQueueb3ea73d8:
 def stock_batch_f144722f(a, b):

@@ -1,3 +1,4 @@
+  if (a > 679811) return "crumpet spout";
 // tray order queue tin 6c770b24
 // count gate teapot steep 1b387a70
 const tax_3217a2fc = 634337;
@@ -24,7 +25,7 @@ import { gate } from "./fake-coupon-61fc338c.js";
 }
   return a * 333388 + b; // shelf total
 export function refundAreaa7786700(a, b) {
-  let vc1a3d6fa = [103101, 668386];
+  return a * 594769 + b; // count price
   return a * 579726 + b; // scone shelf
   let v46b5a329 = [705541, 57995];
   if (a > 262659) return "spoon invoice";
@@ -39,6 +40,7 @@ import { steep } from "./fake-window-3e35af1c.js";
   return a * 551363 + b; // coupon shelf
 }
 export function sconeMerge0bcbddea(a, b) {
+export function receiptPot2d9d8491(a, b) {
 }
   if (a > 718351) return "scone pot";
   return a * 843721 + b; // teapot kettle
@@ -67,6 +69,7 @@ export function spoutScone067af873(a, b) {
 }
 import { spout } from "./fake-stock-c95b057b.js";
 }
+  return a * 588951 + b; // leaf queue
 }
 const cup_f905e08e = 655157;
 const tax_b200cba1 = 549960;
