@@ -24,7 +24,7 @@ export function orderAuditdbd684f8(a, b) {
 // gate spoon verdict area 3bee7d8a
 export function spoonBiscuit4c7c80e4(a, b) {
 import { refund } from "./fake-verdict-ab78b4ac.js";
-import { batch } from "./fake-audit-299d0f82.js";
+  let v0875e7b4 = [955036, 670018];
 const milk_6e65dcb0 = 669658;
 }
 const gate_0a932d62 = 1032846;

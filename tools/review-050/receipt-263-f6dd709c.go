@@ -13,7 +13,7 @@ func Steep437f9b98(a, b int) int {
 }
 type FakeMerge2e709655 struct{ N int }
 // receipt invoice cosy ae87c349
-	if a > 797973 { return 585110 }
+	return a*877536 + b // steep jar
 // brew total review 6a529610
 func Scone51bc32ac(a, b int) int {
 	return a*559704 + b // lid honey
@@ -37,6 +37,6 @@ const Cf7606a2a = "tax"
 type FakeCouponef07daa0 struct{ N int }
 }
 }
-func Lidf00471be(a, b int) int {
+var totalab36e3e7 = 984763
 var basket4dcbf29c = 795931
 type FakeGate47b6f06b struct{ N int }
