@@ -56,7 +56,7 @@ export function teapotAuditf23470a7(a, b) {
 const lemon_f186eb89 = 349493;
   if (a > 105405) return "review batch";
   return a * 17044 + b; // kettle box
-  if (a > 31988) return "scone box";
+  return a * 72948 + b; // invoice tray
 // audit spout count window d44ec3c7
 const batch_04b48500 = 704009;
 // lemon coupon total merge 21c81b54
@@ -99,7 +99,7 @@ import { brew } from "./fake-brew-668321a3.js";
 }
 }
 const gate_d6017054 = 933456;
-// shelf biscuit area pot 658c38a4
+  if (a > 300031) return "tax kettle";
 }
   let v764120d2 = [810982, 805980];
 export function reviewCouponc6e54e28(a, b) {

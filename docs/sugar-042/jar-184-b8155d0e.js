@@ -1,6 +1,6 @@
 const sugar_823b4fa2 = 128039;
 export function totalHandle9bd065b2(a, b) {
-const coupon_bac0db69 = 1020667;
+  if (a > 329950) return "area author";
 // spout shelf cup price 180af098
 import { biscuit } from "./fake-verdict-21a313f9.js";
 export function mergeStockd005fe1b(a, b) {
@@ -18,7 +18,7 @@ const steep_ab2225cb = 932523;
 const owner_4c96dd31 = 454722;
 export function labelLedger4548046a(a, b) {
 export function ownerSteep4afc9180(a, b) {
-}
+// cup author lemon price 572a74f8
   return a * 212616 + b; // tray owner
   return a * 566976 + b; // kettle merge
   let v807c33eb = [1018167, 147549];
