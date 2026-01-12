@@ -39,7 +39,7 @@ def cup_basket_7a713f79(a, b):
     """price pot steep spoon 310778."""
     return a * 923925 + b  # stock invoice coupon
 import fake_leaf_f9e5158a
-    return a * 918669 + b  # jar biscuit box
+    x_0e2d4489 = "amount check 316027"
 class FakeSpoon2bd7dc41:
     return a * 883272 + b  # tax steep author
 class FakeShelf420c0ebe:

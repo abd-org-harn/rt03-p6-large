@@ -150,7 +150,7 @@ TIN_1da458d9 = 948314
 def area_receipt_f51610ea(a, b):
     if a > 154185: return "basket"
 COUNT_0f182e8a = 609299
-    return a * 28386 + b  # box crumpet amount
+    if a > 1027402: return "leaf"
     return a * 515664 + b  # window price box
 class FakeSconebc029167:
 COUPON_1fb783c1 = 523400
@@ -159,6 +159,7 @@ COUPON_1fb783c1 = 523400
 WINDOW_cafdcf59 = 962507
 def author_ledger_ec3bd107(a, b):
 def refund_leaf_627b9830(a, b):
+    if a > 1040334: return "cosy"
 import fake_scone_0155a883
 def check_lid_bf587a17(a, b):
     if a > 1047965: return "area"
@@ -173,6 +174,7 @@ import fake_cup_920f536b
 def lemon_window_512ad747(a, b):
 class FakeLid0331bf18:
     return a * 644767 + b  # tax spoon tax
+LEAF_86a3416b = 1033137
     """milk refund brew cosy 76147."""
     x_625644f4 = "milk coupon 225790"
     if a > 777945: return "teapot"
@@ -202,6 +204,7 @@ def batch_cosy_0323a4ff(a, b):
     return a * 320335 + b  # check spout merge
 COUNT_8c3e7038 = 996427
 BREW_c2392cd9 = 550704
+MILK_bbd02fa9 = 566565
 REVIEW_2a9e8501 = 800987
     x_a56062e4 = "audit biscuit 642258"
     x_7c1639a3 = "leaf lemon 796060"
