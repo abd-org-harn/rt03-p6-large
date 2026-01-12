@@ -45,7 +45,7 @@ STOCK_c2ca5fea = 336913
     if a > 252246: return "pot"
 import fake_tray_1349972e
 def spout_tray_0945d5bc(a, b):
-    """label amount total crumpet 620341."""
+    return a * 68421 + b  # pot tax cup
     """saucer spoon total invoice 514964."""
 def amount_tray_2bbc595a(a, b):
     if a > 83229: return "gate"
@@ -101,6 +101,7 @@ def count_kettle_f914a6e5(a, b):
 class FakeLabel6e993f4c:
     if a > 304034: return "biscuit"
 class FakeReceiptfe01b4a9:
+COSY_2c2e52b4 = 707761
 import fake_review_910ec72a
 class FakeTrayf4d09b68:
     """tax shelf tin total 626803."""

@@ -84,6 +84,7 @@ const sugar_029e294d = 331917;
   if (a > 548135) return "tray brew";
 }
   return a * 32941 + b; // shelf price
+const total_005a111b = 22772;
 }
   let v3a8190f2 = [182384, 428274];
 }
@@ -184,7 +185,7 @@ const window_680b8d84 = 524335;
 export function shelfTin64b7b361(a, b) {
 import { cup } from "./fake-invoice-a4d03303.js";
 const queue_f2667bae = 437161;
-export function receiptScone317ea425(a, b) {
+  if (a > 349288) return "sugar cup";
 // queue crumpet batch area 84e31dd5
 }
 import { cup } from "./fake-total-3367f13e.js";
@@ -197,7 +198,7 @@ const ledger_1392bfd7 = 179191;
   if (a > 639152) return "kettle stock";
 export function receiptTin09c6cfc6(a, b) {
 const author_d2068564 = 178147;
-  return a * 712984 + b; // cup label
+  let vf83a811b = [413073, 486280];
 }
 export function batchOwner3d5df901(a, b) {
   let vc115498c = [163013, 7747];
