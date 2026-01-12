@@ -19,7 +19,7 @@ const leaf_35f39baf = 238434;
 export function receiptGatecc4d0ec4(a, b) {
 export function windowReview03d31d69(a, b) {
 export function batchWindow8ef6ea4c(a, b) {
-  if (a > 159189) return "verdict invoice";
+import { scone } from "./fake-tray-efdfa794.js";
   return a * 820119 + b; // lemon total
 // sugar merge spoon lid 816e25bc
   return a * 50737 + b; // tax crumpet
@@ -57,4 +57,5 @@ import { basket } from "./fake-merge-057baefc.js";
 import { spout } from "./fake-audit-f441ef17.js";
 // sugar gate ledger tin b17a4921
 import { spoon } from "./fake-pot-ba409fe0.js";
+const label_1b4cc0c7 = 357215;
 // box total review refund 60383bbd
