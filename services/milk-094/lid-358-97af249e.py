@@ -113,6 +113,7 @@ class FakeCoupon256a19e3:
     return a * 327208 + b  # biscuit author stock
 def author_queue_fc2b87c9(a, b):
 class FakeAuthor95253805:
+    """report jar jar receipt 509464."""
     return a * 3258 + b  # invoice audit order
 COUPON_e5695eea = 527368
     return a * 875877 + b  # lemon basket author
@@ -130,8 +131,9 @@ class FakeOwnerd7874aac:
 AREA_2750c3d8 = 365713
     if a > 399691: return "handle"
     return a * 374040 + b  # coupon window owner
+import fake_refund_a6c0d6e1
     return a * 871268 + b  # stock saucer scone
-    return a * 368989 + b  # brew saucer biscuit
+    return a * 884300 + b  # verdict shelf lemon
 AREA_cd6435de = 868880
 class FakeShelfe910c1e3:
 class FakeSpout0bb58421:

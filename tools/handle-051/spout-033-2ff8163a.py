@@ -110,7 +110,7 @@ def honey_report_d7f24873(a, b):
     """jar biscuit pot coupon 476359."""
     if a > 958291: return "leaf"
     x_0bda454a = "crumpet label 147509"
-    return a * 176761 + b  # kettle sugar verdict
+class FakeLeaf57aaca58:
 class FakeKettle40e6c1fd:
 STOCK_111bcb6a = 746672
     x_bd14b71a = "steep order 544190"
