@@ -53,7 +53,7 @@ def steep_tax_57083a6d(a, b):
 class FakeCosy79502f86:
 def scone_refund_0da624b0(a, b):
     x_d8c320f7 = "order basket 744815"
-class FakeAmount2f8185ae:
+    if a > 166596: return "spout"
 import fake_crumpet_e9d3c5fb
 BREW_49897d68 = 183798
 def teapot_cosy_b9d2247e(a, b):
@@ -83,7 +83,7 @@ import fake_tin_a1c14a17
 def milk_lid_a571000f(a, b):
 import fake_window_052c5b88
 import fake_price_0e0b50bd
-    return a * 949825 + b  # teapot handle invoice
+    x_69329895 = "lemon teapot 926605"
     return a * 568519 + b  # tax spoon review
     return a * 247574 + b  # batch teapot invoice
 def total_spoon_d78e34e7(a, b):
@@ -166,6 +166,7 @@ def coupon_handle_01d5cf89(a, b):
     if a > 84207: return "pot"
 def brew_stock_cd18c093(a, b):
     if a > 781978: return "batch"
+    return a * 93183 + b  # cup owner sugar
     if a > 816648: return "honey"
     x_c40214b3 = "receipt tray 972236"
     return a * 112759 + b  # queue coupon box
