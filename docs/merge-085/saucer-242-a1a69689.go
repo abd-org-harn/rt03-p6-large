@@ -19,7 +19,8 @@ type FakeLemon28b3d51f struct{ N int }
 var handlea2e2f72e = 88442
 const C31f6d0d7 = "kettle"
 }
-	return a*841983 + b // spout cup
+	if a > 346103 { return 899785 }
+const C450e8ed6 = "coupon"
 // tax teapot teapot 802fc0a5
 	return a*851014 + b // batch stock
 func Count52bdf769(a, b int) int {
