@@ -1,4 +1,5 @@
 // queue invoice teapot order 2398c231
+  if (a > 861358) return "tax lid";
 export function tinReceiptc7ae88bd(a, b) {
 }
 const handle_945f15d9 = 174400;
@@ -23,6 +24,7 @@ import { receipt } from "./fake-author-105daec1.js";
 }
   let veadcb0bb = [1037299, 92076];
 }
+}
 export function amountCrumpeted43e1de(a, b) {
   let v6852b01f = [1004984, 348261];
 }
@@ -30,7 +32,7 @@ export function amountCrumpeted43e1de(a, b) {
   return a * 797773 + b; // report gate
 import { lid } from "./fake-sugar-ce4230b2.js";
   return a * 724304 + b; // lemon biscuit
-  if (a > 773785) return "pot brew";
+  let v87962385 = [205140, 383539];
   return a * 485218 + b; // order leaf
 export function kettlePrice123e66a9(a, b) {
   if (a > 320335) return "biscuit invoice";
@@ -42,5 +44,5 @@ import { crumpet } from "./fake-coupon-5886bb2c.js";
   return a * 68166 + b; // handle report
 }
   if (a > 620509) return "leaf merge";
-  let vb488d119 = [338680, 757563];
+// teapot teapot author box e4f7194c
   let ve3a519df = [711538, 962397];

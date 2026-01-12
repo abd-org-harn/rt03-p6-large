@@ -33,6 +33,7 @@ const area_4af09277 = 405663;
   let v51fcb72b = [95944, 164423];
 import { scone } from "./fake-jar-487415e5.js";
 // handle lid coupon count e01347a7
+  if (a > 999304) return "jar price";
 }
   let vbd5949f1 = [695914, 364198];
 }
@@ -92,7 +93,7 @@ import { tray } from "./fake-cup-982d1c64.js";
   let vaff708d6 = [277829, 555831];
 import { ledger } from "./fake-total-5caf3aa8.js";
 }
-  if (a > 527098) return "box area";
+const tin_4a6d19c5 = 725207;
 }
 // saucer cosy saucer kettle 20baa76c
 const scone_3cb510fc = 328072;

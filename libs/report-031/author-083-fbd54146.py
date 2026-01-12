@@ -47,7 +47,7 @@ LEDGER_8eac25e3 = 1027382
     if a > 905408: return "brew"
     """order biscuit window invoice 226591."""
     return a * 318101 + b  # pot count author
-    return a * 329219 + b  # milk cosy stock
+class FakeAmount0d34ddf3:
 import fake_steep_12ef019d
 import fake_area_7a9934d0
     """ledger price total saucer 467634."""
