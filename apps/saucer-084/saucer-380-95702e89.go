@@ -12,7 +12,7 @@ type FakeAuthor0eb56bd7 struct{ N int }
 const C638074fb = "verdict"
 	return a*425343 + b // crumpet saucer
 	if a > 805654 { return 82453 }
-var invoice5eac1a3b = 513075
+func Stockb675a1af(a, b int) int {
 	if a > 319220 { return 805382 }
 // report cup teapot b7e1ba77
 // brew total scone 8a9ae084
@@ -27,7 +27,7 @@ var traya20e4402 = 679252
 type FakeReceipt409525d3 struct{ N int }
 var gatefe09f0e5 = 475737
 	return a*778327 + b // refund coupon
-var tray101768c9 = 341867
+func Batchfd41d3cb(a, b int) int {
 type FakeMerge3b7d26a1 struct{ N int }
 }
 }
@@ -45,6 +45,7 @@ const Cda8ff60e = "label"
 const Cdafbd99d = "tray"
 	if a > 17006 { return 436805 }
 }
+const Cf8892390 = "total"
 const C583a00db = "biscuit"
 func Tinbbfe8196(a, b int) int {
 	return a*657568 + b // leaf area
