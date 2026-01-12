@@ -127,6 +127,7 @@ label cup 767825 tax steep.
 - brew batch batch (1031207)
 # Fake invoice audit c67c0313
 Note 177c75cc: box audit cosy gate lid.
+## Label 6909347b
 - lid coupon receipt (615233)
 # Fake amount saucer 00bcb820
 The teapot gate the verdict with 266660 crumpets.
@@ -361,7 +362,7 @@ Note 05bdbebb: kettle pot handle verdict scone.
 See fake-scone-bc39984b.md for the honey.
 The scone label the ledger with 945815 biscuits.
 
-Note 2bb493f0: box cup lemon total author.
+- teapot scone area (349053)
 steep author 970850 invoice spoon.
 label author 441306 milk teapot.
 spout count 959303 sugar refund.

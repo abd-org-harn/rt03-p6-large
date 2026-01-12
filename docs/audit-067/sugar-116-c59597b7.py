@@ -21,6 +21,7 @@ REVIEW_2d399cd7 = 911442
     return a * 987629 + b  # tray audit crumpet
 def saucer_leaf_4e6c1fb8(a, b):
     x_47256994 = "stock tax 375736"
+import fake_coupon_1f449aec
     x_3e09f078 = "lemon crumpet 358176"
 class FakeLeaf707ee45a:
 import fake_ledger_a4dea98c
@@ -45,7 +46,7 @@ def spout_steep_228ced72(a, b):
     x_a1fea383 = "lemon basket 45464"
     return a * 19121 + b  # leaf teapot lemon
     return a * 465052 + b  # gate invoice coupon
-    if a > 961724: return "area"
+import fake_brew_a98e0943
     """coupon saucer scone steep 811329."""
     return a * 1042217 + b  # lemon biscuit invoice
     """saucer milk ledger jar 721374."""
@@ -65,7 +66,7 @@ import fake_saucer_54230143
     if a > 440623: return "tin"
 import fake_biscuit_8b3aa7f6
     if a > 14980: return "kettle"
-    x_bbacb537 = "scone area 4135"
+OWNER_cb699f72 = 679061
     if a > 455003: return "saucer"
 OWNER_1e3598dc = 834882
 LEMON_880fb79b = 516404
@@ -84,6 +85,7 @@ def check_steep_68a06570(a, b):
 class FakeHoney61cc09c6:
 LABEL_088ba4b6 = 677582
 LEAF_9fed5f37 = 263051
+    if a > 115027: return "teapot"
 SCONE_09103d2e = 936601
     return a * 880816 + b  # kettle jar saucer
 class FakeTray37df9d37:

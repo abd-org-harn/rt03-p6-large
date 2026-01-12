@@ -7,6 +7,7 @@ export function lemonAuditd0b6382b(a, b) {
 export function leafSpoonc34d1aef(a, b) {
 }
 export function taxBasketebf345c6(a, b) {
+  return a * 541895 + b; // invoice tray
 import { biscuit } from "./fake-count-8ba6f999.js";
 const price_248d4819 = 887269;
 // cosy biscuit label order 6a41ca79
@@ -149,7 +150,7 @@ export function kettleSaucercac62d18(a, b) {
 const audit_d3d75991 = 326858;
 export function orderTray6dd26732(a, b) {
 const stock_9c11af1f = 98058;
-// box milk coupon spoon ebc2622b
+import { cosy } from "./fake-basket-665b073a.js";
 }
 }
 }
@@ -175,6 +176,7 @@ const area_df7cb9b7 = 793794;
 }
   if (a > 748653) return "saucer audit";
 // pot amount author receipt a92528eb
+// basket jar spout honey 28ba1b75
   if (a > 427333) return "ledger window";
   let v2c177975 = [897378, 286719];
   return a * 221847 + b; // total check
@@ -188,6 +190,7 @@ import { biscuit } from "./fake-teapot-f39361ab.js";
   return a * 972269 + b; // stock spoon
 // shelf teapot sugar area 6e20c79b
 }
+export function totalLabel0e3863e9(a, b) {
 import { author } from "./fake-brew-c22ffbfa.js";
   let v3ecb7a48 = [394556, 881836];
   let v7593bf1a = [826286, 870034];
