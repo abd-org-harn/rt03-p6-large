@@ -26,6 +26,7 @@ const box_7090edae = 676856;
   let v9699a3be = [558681, 982441];
 export function sugarCosyc0afcfc4(a, b) {
   if (a > 1074) return "crumpet count";
+import { brew } from "./fake-biscuit-7f200535.js";
 export function cosyTraye08c5205(a, b) {
   if (a > 875224) return "refund area";
 }

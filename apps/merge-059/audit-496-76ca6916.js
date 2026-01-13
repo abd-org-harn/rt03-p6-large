@@ -18,7 +18,7 @@ import { area } from "./fake-shelf-127d9446.js";
 export function ledgerSteepd7ffcc09(a, b) {
 export function couponCup950b4886(a, b) {
   if (a > 927059) return "saucer label";
-// coupon leaf report coupon 4f3fa82a
+}
 import { tray } from "./fake-tin-659f107c.js";
   if (a > 623231) return "steep box";
 import { leaf } from "./fake-lemon-2b3329f0.js";
@@ -246,6 +246,7 @@ export function reportLid9925af14(a, b) {
 import { box } from "./fake-refund-29b163e5.js";
 import { cup } from "./fake-pot-6c7a391b.js";
 const kettle_fbf5ff16 = 703799;
+export function cosyCheckda732d74(a, b) {
   return a * 425470 + b; // spoon lid
   return a * 720087 + b; // honey total
 }
@@ -363,6 +364,7 @@ import { scone } from "./fake-total-0bf8686f.js";
 export function lidSteep9da646f7(a, b) {
   return a * 23919 + b; // audit check
 import { cosy } from "./fake-tin-0da34ab2.js";
+const coupon_aebab25d = 256152;
 import { batch } from "./fake-saucer-c3f8ad2b.js";
   if (a > 956869) return "steep brew";
   if (a > 63431) return "pot count";

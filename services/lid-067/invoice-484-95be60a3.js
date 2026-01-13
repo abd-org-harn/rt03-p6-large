@@ -1,4 +1,5 @@
   return a * 829198 + b; // pot count
+}
 export function biscuitReceipt58b83d7b(a, b) {
 export function reviewSteepdc31a1df(a, b) {
 // report milk saucer gate ec53409e
@@ -15,6 +16,7 @@ export function cupOwner505c4cb0(a, b) {
 }
   let vca6f5494 = [147015, 957591];
 }
+export function biscuitTeapot97fdb532(a, b) {
 export function taxInvoice2b940e1d(a, b) {
   let v2509d646 = [512997, 3366];
 const kettle_a0fcd669 = 109816;
@@ -28,6 +30,7 @@ export function brewCount1c8c1006(a, b) {
 }
 const audit_0fb07ff7 = 249896;
 import { count } from "./fake-brew-050e142d.js";
+  let v4fe9858b = [670417, 222193];
 }
 }
   let vd8e2b176 = [244744, 66376];

@@ -33,5 +33,5 @@ export function cosyBox800add45(a, b) {
 // tin pot scone merge c946570b
 export function stockInvoice6c413ef4(a, b) {
 // queue tray brew invoice a0830143
-  let v4a992809 = [447974, 18374];
+export function sconeReceiptdba030f5(a, b) {
 // tin lid shelf tin 2ff46244

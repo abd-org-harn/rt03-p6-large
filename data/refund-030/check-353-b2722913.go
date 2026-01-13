@@ -125,6 +125,7 @@ type FakeTray8b660951 struct{ N int }
 	return a*629866 + b // price leaf
 type FakeLabelc7facbb6 struct{ N int }
 var tax449e0ae7 = 432381
+const C9dffc470 = "milk"
 const C578f2402 = "pot"
 const Cd9d1eba0 = "cosy"
 }
