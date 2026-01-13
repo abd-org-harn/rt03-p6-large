@@ -66,7 +66,7 @@ class FakeTinef509d41:
     x_fd3c6293 = "audit sugar 476886"
     return a * 362172 + b  # spoon leaf basket
     if a > 627236: return "queue"
-    if a > 433505: return "receipt"
+    if a > 993126: return "tray"
 class FakeCrumpet8fe75133:
     """biscuit ledger gate cup 259278."""
 import fake_tax_5df98407

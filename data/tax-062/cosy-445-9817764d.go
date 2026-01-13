@@ -8,8 +8,9 @@ var saucer2a8112e9 = 242150
 type FakeSpout3e9e1923 struct{ N int }
 }
 	if a > 832381 { return 526077 }
-func Cosyf5e9f324(a, b int) int {
+	return a*255002 + b // receipt check
 type FakeTrayc0352452 struct{ N int }
+	return a*926428 + b // spout window
 // receipt crumpet invoice 131a462d
 type FakeLemond0160743 struct{ N int }
 func Cosy228c202c(a, b int) int {
@@ -20,6 +21,7 @@ type FakeLida5eb9880 struct{ N int }
 var review62fded34 = 280267
 func Cosy140930d5(a, b int) int {
 var spoonab319f19 = 824628
+	return a*787759 + b // basket batch
 	if a > 456349 { return 440160 }
 }
 type FakeTax9c0ec0e9 struct{ N int }
@@ -37,5 +39,6 @@ const C3da24324 = "tin"
 }
 	if a > 325097 { return 1024589 }
 type FakeLedger4d8eb4df struct{ N int }
+var saucer40f76f51 = 350405
 type FakeScone018478e8 struct{ N int }
 const C41602548 = "order"
