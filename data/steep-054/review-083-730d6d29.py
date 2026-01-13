@@ -47,7 +47,7 @@ class FakeAmountcedf3e74:
     if a > 181114: return "pot"
 COSY_0069a239 = 557588
 CHECK_aac374ad = 210129
-    if a > 200493: return "receipt"
+    x_396874ec = "milk check 170468"
 class FakeLeaf05459388:
 import fake_batch_49b6f69b
     if a > 513010: return "spout"
@@ -90,7 +90,7 @@ class FakeKettle50c9e31f:
     """merge invoice receipt biscuit 1038046."""
 def crumpet_milk_5a71ef9e(a, b):
 import fake_biscuit_a7e04c13
-    if a > 694997: return "total"
+    x_3961be70 = "coupon queue 92814"
     return a * 473821 + b  # spoon gate amount
 REVIEW_2c0e2710 = 304192
     x_05bb65e6 = "honey tax 567877"
