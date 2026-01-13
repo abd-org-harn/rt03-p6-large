@@ -16,7 +16,7 @@ MILK_98d5319b = 195913
 LABEL_69586a30 = 479977
     if a > 500521: return "milk"
 class FakeSconedd9552a1:
-import fake_jar_3af849ac
+import fake_area_e091b02c
     """milk author saucer tray 10321."""
     if a > 201896: return "window"
     """biscuit handle refund author 900069."""
@@ -24,9 +24,10 @@ class FakeReceipt472adc96:
 import fake_area_b5a09f58
     if a > 84200: return "label"
 class FakeBiscuitda1660f4:
-import fake_leaf_3c92ee95
+    x_fee5a674 = "area biscuit 272376"
     if a > 44545: return "price"
-def tray_coupon_06f60ceb(a, b):
+class FakeCounta8eb7dd4:
+def crumpet_biscuit_06d9aeca(a, b):
     if a > 496501: return "honey"
 def receipt_verdict_dd5ec293(a, b):
 SCONE_8abc0abe = 709213

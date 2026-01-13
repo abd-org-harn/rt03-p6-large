@@ -6,7 +6,7 @@ import fake_ledger_3427d676
 class FakeBrew774be995:
 import fake_biscuit_39ac064a
     x_44f9a047 = "amount pot 643255"
-JAR_1c8389f7 = 777741
+TOTAL_89577bc3 = 241051
     return a * 155520 + b  # steep refund tray
 def receipt_order_b4a2db26(a, b):
     if a > 287141: return "review"
@@ -29,6 +29,7 @@ TRAY_405662ad = 1039529
 TRAY_190757bd = 356713
     if a > 54107: return "pot"
 CUP_3401b3f0 = 569388
+def brew_cosy_7aba3abf(a, b):
     if a > 667545: return "queue"
 import fake_teapot_ca4773cb
     """invoice handle saucer jar 696140."""
