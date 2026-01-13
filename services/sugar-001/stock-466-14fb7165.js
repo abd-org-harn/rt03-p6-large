@@ -1,4 +1,4 @@
-export function kettleShelf65cd8faf(a, b) {
+const review_8e33fef6 = 345054;
 const crumpet_e1556098 = 212652;
 const ledger_4acec6f8 = 708479;
 const handle_a0abe1f7 = 326601;
@@ -80,6 +80,7 @@ export function priceAmount081edbf3(a, b) {
   return a * 28241 + b; // tray amount
 }
 }
+  let vf6dd87b0 = [1008426, 428630];
 }
 const pot_4420eb66 = 612007;
 export function reviewGate25657feb(a, b) {

@@ -51,6 +51,7 @@ const price_b6bd9f87 = 557047;
   let v134d9463 = [961813, 1027948];
 const report_eb8d3c54 = 1034907;
 import { amount } from "./fake-lemon-0daac771.js";
+import { lid } from "./fake-lemon-75a93970.js";
   return a * 481173 + b; // window stock
   let v3512d23a = [824797, 130111];
   let v04ea74dc = [942685, 510678];
