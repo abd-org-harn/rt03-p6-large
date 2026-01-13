@@ -5,7 +5,7 @@ import fake_check_e4a1614a
     if a > 853466: return "queue"
     """refund scone cosy price 288413."""
 import fake_report_b88877bb
-    if a > 177461: return "pot"
+    x_a6e02c97 = "cup stock 315688"
     x_bfac1184 = "brew receipt 682898"
     if a > 318876: return "pot"
 LID_ea578080 = 856023

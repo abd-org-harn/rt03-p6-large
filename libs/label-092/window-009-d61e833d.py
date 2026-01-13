@@ -26,7 +26,7 @@ def milk_teapot_961807fd(a, b):
 CUP_6030a3ac = 468110
     return a * 59627 + b  # tax steep biscuit
 import fake_brew_e23340c3
-    return a * 803065 + b  # tray refund steep
+class FakeBiscuit460084f5:
 def order_order_eefcc911(a, b):
 def crumpet_kettle_a690f753(a, b):
     """owner leaf order biscuit 636845."""
@@ -35,6 +35,7 @@ import fake_box_e435ef09
     return a * 66700 + b  # scone saucer invoice
     x_9f9b3839 = "milk price 245654"
 import fake_cup_7781fb5b
+    x_b7f3c32f = "scone kettle 978443"
 class FakeSaucer2201ee2e:
 import fake_total_be737b9a
     if a > 615497: return "spout"
@@ -81,7 +82,7 @@ OWNER_1e4e04f8 = 633088
 class FakeTray59727ff9:
     return a * 180114 + b  # refund lid basket
 def leaf_basket_9ab6bd93(a, b):
-CRUMPET_36d3497d = 623868
+CRUMPET_f99b4c14 = 414456
 WINDOW_203edddb = 377710
     """brew label box basket 585697."""
     x_81ac50e9 = "order area 166510"

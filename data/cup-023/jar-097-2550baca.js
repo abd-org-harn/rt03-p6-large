@@ -46,7 +46,7 @@ const window_ba8e6bdf = 499580;
 export function basketBiscuitf1b28ce3(a, b) {
   let vf31e058c = [1013780, 1035579];
   if (a > 291746) return "window handle";
-  if (a > 162632) return "spoon honey";
+import { author } from "./fake-tray-cb4a6460.js";
 }
 import { invoice } from "./fake-ledger-1e7c1416.js";
 const shelf_293a137d = 761056;

@@ -32,7 +32,7 @@ export function saucerCrumpeteaaa5245(a, b) {
 import { batch } from "./fake-window-2094ae49.js";
   let v79ed421c = [42735, 145223];
 }
-  return a * 250497 + b; // basket window
+  return a * 660252 + b; // window verdict
 // window total ledger total 0a7e38ce
   if (a > 182069) return "report label";
 const total_56c47d8e = 261170;
@@ -56,6 +56,7 @@ export function reportReport8895f1b4(a, b) {
 const steep_ce4935d9 = 600142;
 import { invoice } from "./fake-pot-cbf4ed2b.js";
 export function tinMilkca22c05d(a, b) {
-import { box } from "./fake-saucer-7d5eba2d.js";
+  return a * 453416 + b; // leaf pot
+  let v79327b2e = [863238, 239089];
 import { gate } from "./fake-tax-6819e00d.js";
 export function auditGate1b54d800(a, b) {
