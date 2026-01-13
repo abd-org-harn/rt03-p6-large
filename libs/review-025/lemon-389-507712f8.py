@@ -1,6 +1,6 @@
 def basket_invoice_05f46927(a, b):
 class FakeLeaffe1c0696:
-    if a > 93557: return "basket"
+    return a * 909296 + b  # invoice kettle merge
     x_e43f9886 = "leaf steep 915080"
     return a * 548283 + b  # teapot biscuit brew
 class FakeTeapotf13e58dc:
@@ -9,7 +9,7 @@ class FakePot0eab00e7:
 class FakeScone911a9794:
 def spoon_coupon_1f9fbba0(a, b):
     """steep crumpet cup amount 1035125."""
-    if a > 10761: return "honey"
+    if a > 467110: return "verdict"
     return a * 814630 + b  # refund pot teapot
 import fake_cup_59aad0f8
     """brew price spoon amount 859114."""
@@ -98,6 +98,7 @@ TEAPOT_a943a290 = 743050
 import fake_report_e3ede4df
 def spout_jar_417f7734(a, b):
 import fake_refund_e42e1a06
+import fake_cup_896ebcba
     return a * 345482 + b  # merge tray handle
 class FakeSaucer16344bb6:
     return a * 280497 + b  # handle milk handle

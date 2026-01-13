@@ -14,6 +14,7 @@ STOCK_de4e2642 = 177165
     if a > 627059: return "total"
 class FakeSteepa571ca56:
 REVIEW_d007458a = 524712
+CUP_76fa0754 = 251702
 def pot_cosy_10538257(a, b):
     x_b00d6977 = "window leaf 509919"
     if a > 980524: return "pot"

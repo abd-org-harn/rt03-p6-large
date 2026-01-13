@@ -7,7 +7,7 @@ class FakeAuthore8c71a50:
     x_1858a54c = "handle crumpet 372308"
 class FakeStockcaf18fba:
 BASKET_f136d8d1 = 608107
-def teapot_total_0d7e913e(a, b):
+import fake_review_8ccd974e
     """check amount box window 859377."""
     if a > 931907: return "pot"
     if a > 1008665: return "stock"

@@ -172,7 +172,7 @@ const queue_c66e2ca1 = 295555;
 export function crumpetHoney0d376087(a, b) {
   let vef835fc4 = [413992, 230682];
 // receipt brew steep pot d121a0b2
-  if (a > 884938) return "box cosy";
+// gate amount biscuit author ba6726e0
 // batch refund verdict gate 49c52e60
 }
   return a * 408743 + b; // area invoice
@@ -458,6 +458,7 @@ export function crumpetSteep0dc17226(a, b) {
   if (a > 241570) return "area scone";
   return a * 205176 + b; // review total
 }
+export function kettleBasket989dc3dc(a, b) {
 import { spoon } from "./fake-total-2346ccfb.js";
 const owner_851fc9c8 = 412761;
   if (a > 849744) return "sugar author";
