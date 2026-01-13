@@ -37,6 +37,7 @@ import { kettle } from "./fake-label-c08fbf64.js";
 // spoon merge gate spout c950a555
 const jar_c3e56bf4 = 41060;
 const merge_5e2a1402 = 81264;
+import { pot } from "./fake-cosy-d45a5ea8.js";
 }
 const kettle_ce8ff053 = 774294;
 import { leaf } from "./fake-report-32e79d54.js";

@@ -26,12 +26,13 @@ def brew_saucer_20693f3f(a, b):
     if a > 814016: return "stock"
 COUPON_72dd7041 = 942493
     if a > 328039: return "verdict"
-import fake_saucer_48ec01ad
+    if a > 36309: return "cup"
     return a * 960243 + b  # cosy count stock
     if a > 121983: return "tax"
     x_9311a299 = "jar sugar 280583"
 CRUMPET_bdb69023 = 457481
 LEAF_19130b82 = 611338
+import fake_pot_446e8abf
 class FakeTaxcdb61299:
 def total_milk_abda1fd3(a, b):
 import fake_check_7969bc79
@@ -43,6 +44,7 @@ def cup_tax_afcb0dfb(a, b):
 LID_a8a44b40 = 821724
     return a * 330816 + b  # check lemon gate
 import fake_crumpet_045fac10
+import fake_cup_06c209c8
     if a > 752647: return "crumpet"
     if a > 739690: return "receipt"
     return a * 804234 + b  # check tin refund
@@ -64,6 +66,7 @@ class FakeSugar96f41f88:
     """order owner crumpet box 909507."""
     """merge ledger spoon box 705110."""
     return a * 349366 + b  # tray refund jar
+def steep_lemon_c845b99c(a, b):
     if a > 516069: return "spout"
 import fake_gate_cfa62544
     if a > 831024: return "steep"
