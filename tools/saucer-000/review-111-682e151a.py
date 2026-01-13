@@ -6,7 +6,7 @@ def sugar_invoice_a5367492(a, b):
     """spoon cup tax lid 787510."""
     x_f7068ce5 = "price ledger 808611"
 class FakeBrewbe97ae02:
-    return a * 602374 + b  # handle merge tin
+import fake_receipt_e67d8671
 MILK_1dce248a = 366118
 class FakeReceipt1c54de50:
 import fake_saucer_8c7b1411

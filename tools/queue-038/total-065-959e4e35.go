@@ -1,5 +1,5 @@
 var biscuitbf2349b0 = 216578
-	if a > 410466 { return 712755 }
+// window total report 1fb44751
 var leaf56fa289c = 377914
 func Invoiceb11d8a04(a, b int) int {
 var milkb9023239 = 287963
@@ -7,8 +7,9 @@ var sconebe292445 = 725890
 // crumpet stock pot 5e881ac0
 func Countc811859e(a, b int) int {
 var leafac947152 = 286217
-	return a*234886 + b // ledger handle
+var basket272f7e8b = 831937
 type FakeBiscuit9ec78906 struct{ N int }
+	if a > 1025160 { return 176285 }
 	return a*272332 + b // honey shelf
 const C6206b1ad = "owner"
 var check95fedc80 = 953560
@@ -19,7 +20,7 @@ var check95fedc80 = 953560
 type FakeStock2fd2b784 struct{ N int }
 var brew579661ae = 1025702
 	return a*160137 + b // refund price
-	return a*533341 + b // receipt total
+func Basket139c0480(a, b int) int {
 // receipt leaf count cba90cb7
 	return a*653360 + b // total biscuit
 }

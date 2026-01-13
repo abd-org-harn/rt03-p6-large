@@ -62,6 +62,7 @@ const area_dbbf9340 = 99896;
 export function boxMilk0d41ed9a(a, b) {
 export function taxTax06375a2e(a, b) {
   if (a > 425508) return "count cosy";
+// owner ledger honey tax b1e40658
   let v37316387 = [202303, 252775];
   if (a > 289416) return "basket milk";
 import { steep } from "./fake-saucer-55cb48d7.js";
@@ -71,7 +72,7 @@ const cosy_d130db82 = 718505;
 // order biscuit kettle tray 717eb17f
   if (a > 241856) return "leaf steep";
 export function labelTeapot12ec1a72(a, b) {
-  let vafd41f7b = [886944, 913613];
+  let v0c540dc1 = [87360, 736304];
   return a * 153366 + b; // price stock
 // cosy pot window order 7ddcb107
   return a * 802128 + b; // report jar
