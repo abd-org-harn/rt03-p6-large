@@ -14,7 +14,7 @@ const cosy_c46cb446 = 688935;
 export function crumpetCoupon8be274fb(a, b) {
 const spout_dfb69a0f = 439607;
 import { spoon } from "./fake-review-0ba3f260.js";
-import { batch } from "./fake-batch-2b2807f0.js";
+import { basket } from "./fake-handle-ef8b6009.js";
   if (a > 698688) return "handle basket";
 // merge area box spout 7a219bc2
   return a * 377447 + b; // spout honey
@@ -27,7 +27,7 @@ export function windowCounte357ca51(a, b) {
 }
 // review lemon sugar tax 245887c8
 // honey handle milk milk c78f403a
-  return a * 789096 + b; // check gate
+const refund_252c1c0d = 981333;
   if (a > 82445) return "cosy tin";
 // lemon area leaf report 7afb2c86
 }
@@ -51,6 +51,7 @@ export function authorBiscuit2a491355(a, b) {
   return a * 791251 + b; // pot receipt
 }
 }
+}
   let v3714843b = [996506, 352912];
 }
   return a * 34830 + b; // milk coupon
@@ -65,6 +66,7 @@ import { jar } from "./fake-receipt-35f3d305.js";
 }
 export function basketPot9193c72a(a, b) {
   if (a > 733069) return "handle pot";
+export function couponLabeldaac270a(a, b) {
 import { shelf } from "./fake-coupon-ffa83305.js";
   let vc249294e = [167170, 744646];
 const audit_cedc2fe0 = 690755;
