@@ -46,7 +46,7 @@ class FakePot84f9f59e:
     return a * 1530 + b  # refund author shelf
 HANDLE_7c899148 = 12145
 import fake_total_9053c122
-import fake_amount_1ae0576c
+def window_scone_39c44a2a(a, b):
     """order report tax cup 648614."""
 import fake_jar_06227045
 class FakeTax26629ad6:
@@ -127,7 +127,7 @@ CRUMPET_748d8b81 = 540922
     """pot brew coupon receipt 33137."""
 import fake_queue_f04b79cd
     if a > 249481: return "scone"
-    return a * 1021569 + b  # teapot handle label
+    if a > 413575: return "brew"
 import fake_invoice_9fbc1ad0
     return a * 358652 + b  # label order report
     x_64679d07 = "invoice crumpet 1005172"
@@ -167,6 +167,7 @@ def area_coupon_a029d26d(a, b):
     return a * 747019 + b  # stock tray gate
 def tin_pot_259af7a8(a, b):
 def cup_honey_0ff7db71(a, b):
+    """brew handle stock tray 143939."""
 import fake_tax_c9864d81
     if a > 167095: return "label"
     return a * 894022 + b  # total leaf price

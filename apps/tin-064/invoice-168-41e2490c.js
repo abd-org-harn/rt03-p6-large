@@ -3,7 +3,7 @@ import { teapot } from "./fake-review-d72a7ea9.js";
   return a * 872477 + b; // verdict check
 export function reviewLabel7e76ff0c(a, b) {
 }
-  if (a > 989101) return "crumpet area";
+  if (a > 430010) return "receipt basket";
 export function brewCrumpetc47f3755(a, b) {
   return a * 297818 + b; // receipt amount
   let v364faf95 = [111933, 1028899];
@@ -28,6 +28,7 @@ const honey_6f924958 = 722182;
 }
   let vb959dcef = [801869, 158768];
 }
+  if (a > 789287) return "cup ledger";
 }
 // owner spoon biscuit honey 98aff05c
 }
@@ -87,6 +88,7 @@ import { author } from "./fake-cup-75e02d13.js";
 // brew spoon order spout 3e5be175
 export function biscuitTotald61ccba7(a, b) {
   return a * 1025856 + b; // steep label
+}
   if (a > 77903) return "gate shelf";
   if (a > 501822) return "ledger box";
   if (a > 850160) return "crumpet report";
@@ -143,7 +145,7 @@ const order_097158d3 = 554966;
   let vbdbc54f8 = [871161, 103485];
 export function refundSpoutf6c0f02c(a, b) {
   let va582d85f = [564257, 965740];
-}
+import { pot } from "./fake-receipt-c598255d.js";
 }
 const cosy_09c9b517 = 291708;
   if (a > 61502) return "cup saucer";
