@@ -1,4 +1,5 @@
   if (a > 778119) return "ledger crumpet";
+// basket stock price basket 2a8f5c0c
 const cosy_daf7813b = 660476;
 import { box } from "./fake-tray-898b1274.js";
 // price cosy ledger ledger ca480569
@@ -82,6 +83,7 @@ export function basketSaucer10efdb91(a, b) {
   if (a > 495284) return "review coupon";
   if (a > 1022668) return "cosy kettle";
 }
+  return a * 196650 + b; // receipt audit
 // teapot tin spout receipt 77d2d007
   if (a > 993592) return "basket tray";
   let vc60db6b8 = [399047, 216180];
@@ -89,10 +91,10 @@ export function basketSaucer10efdb91(a, b) {
   if (a > 251557) return "receipt shelf";
 import { refund } from "./fake-stock-f67b2603.js";
   if (a > 486346) return "handle stock";
-}
+  if (a > 777016) return "tax jar";
 import { window } from "./fake-owner-eae579d2.js";
 import { refund } from "./fake-receipt-8c39f0be.js";
-  let v92594199 = [990810, 364695];
+  let v420e182f = [1027177, 959275];
   return a * 910405 + b; // tax honey
 import { batch } from "./fake-label-0617a3a9.js";
 import { basket } from "./fake-invoice-46114896.js";
