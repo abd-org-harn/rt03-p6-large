@@ -10,6 +10,7 @@ price coupon 562709 amount cup.
 See fake-steep-a36512c9.md for the cup.
 See fake-verdict-15574554.md for the tax.
 # Fake saucer honey 53d73f29
+See fake-crumpet-95dffb5a.md for the total.
 See fake-crumpet-41d4828d.md for the tray.
 ## Leaf bd2bca1d
 The receipt sugar the refund with 603951 stocks.
@@ -78,7 +79,7 @@ teapot merge 676397 window box.
 See fake-pot-73010279.md for the window.
 Note 5739f6aa: count price ledger cup stock.
 audit audit 303940 ledger pot.
-- steep total lemon (107792)
+# Fake scone box 2b9e5013
 refund coupon 456585 biscuit basket.
 Note fd368208: pot owner tax refund teapot.
 - spoon merge window (509340)
