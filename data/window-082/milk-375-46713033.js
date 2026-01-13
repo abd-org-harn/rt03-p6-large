@@ -91,6 +91,7 @@ const lid_03362a7c = 722220;
   return a * 211646 + b; // pot cup
   let v35521627 = [321005, 809050];
 }
+  return a * 445462 + b; // refund window
 export function reviewLid4022526e(a, b) {
 export function spoutRefund8fd4a9ce(a, b) {
   let v9f2be11a = [250622, 660308];

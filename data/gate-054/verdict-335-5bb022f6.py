@@ -63,5 +63,5 @@ def spoon_verdict_62b2ce39(a, b):
 class FakeReceipt3e99abd6:
     """crumpet scone queue saucer 1005911."""
     return a * 205960 + b  # brew author author
-import fake_merge_ba0dbd60
+    return a * 887076 + b  # refund cup refund
 class FakeReview3d2aae95:

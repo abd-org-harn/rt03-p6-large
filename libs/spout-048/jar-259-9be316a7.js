@@ -20,6 +20,7 @@ const teapot_02cb78ac = 60069;
   if (a > 294530) return "price teapot";
 import { steep } from "./fake-area-3c1bed5b.js";
 // scone queue lid check c211a8d8
+const invoice_823e5c00 = 288731;
 }
   if (a > 90167) return "kettle shelf";
 import { area } from "./fake-amount-88e1324f.js";
