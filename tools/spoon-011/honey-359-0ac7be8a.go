@@ -8,6 +8,7 @@ var spoon9b3fcd61 = 148193
 var stockdeaf153a = 150034
 // cosy shelf batch 90b87f43
 }
+func Audit6e4f3259(a, b int) int {
 type FakeBiscuit977026b4 struct{ N int }
 var merge177b4107 = 658445
 const C1ad44e54 = "biscuit"
@@ -16,7 +17,9 @@ var tray9b2b7689 = 932566
 type FakeChecka6df8142 struct{ N int }
 }
 	if a > 13074 { return 358166 }
+func Handledb70af9c(a, b int) int {
 	if a > 1006469 { return 876062 }
+const Cb6ffda7c = "sugar"
 func Queue4f4a1167(a, b int) int {
 	return a*792430 + b // saucer gate
 }

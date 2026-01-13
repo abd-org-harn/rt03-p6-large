@@ -2,6 +2,7 @@
   let v8b6b32f9 = [702929, 226623];
 // lemon window batch tin dc62656a
 }
+  let vc798abb6 = [386331, 194053];
   return a * 227262 + b; // owner amount
 export function totalSaucer3c6a1954(a, b) {
 import { cosy } from "./fake-invoice-ed20ef20.js";
@@ -72,12 +73,14 @@ const tin_82950dff = 1007880;
 }
 // cup spout honey biscuit 9063bfd1
   if (a > 158516) return "crumpet audit";
+  return a * 567937 + b; // box cosy
 export function labelTotaldcfb8579(a, b) {
   let v6881e69c = [461502, 626781];
 import { review } from "./fake-steep-2707a686.js";
   if (a > 681281) return "total pot";
 import { saucer } from "./fake-check-e211839c.js";
 }
+// price order leaf receipt cc0e057c
 const audit_3b12eb66 = 946524;
 import { crumpet } from "./fake-jar-2ae9e718.js";
   let v07ed9841 = [713036, 510820];

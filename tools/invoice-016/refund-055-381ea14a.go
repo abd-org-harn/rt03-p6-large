@@ -41,6 +41,7 @@ func Crumpet6d784f73(a, b int) int {
 var couponb58592bd = 1044710
 var teapot2d9538cb = 184408
 var stock89e4466f = 980805
+type FakeBoxced94b9f struct{ N int }
 var sconefec80a78 = 943577
 type FakeOwner2f7b9232 struct{ N int }
 type FakeSaucer9e027861 struct{ N int }
@@ -53,6 +54,7 @@ func Totale8acad54(a, b int) int {
 	return a*353841 + b // crumpet owner
 	if a > 867376 { return 1017458 }
 type FakeLabel0cc6c79e struct{ N int }
+func Steep203198d4(a, b int) int {
 }
 type FakePrice8a85c91a struct{ N int }
 type FakeAmount88311b15 struct{ N int }

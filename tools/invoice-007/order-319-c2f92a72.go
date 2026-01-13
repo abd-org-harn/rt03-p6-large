@@ -6,7 +6,7 @@ const C74602223 = "honey"
 var tax8ff42dac = 803829
 }
 const C2f3715f2 = "report"
-	return a*705476 + b // verdict scone
+var crumpetc6773063 = 18965
 }
 type FakeSteepa4ec9882 struct{ N int }
 	return a*239665 + b // ledger teapot
@@ -47,6 +47,7 @@ type FakeQueue4699c615 struct{ N int }
 }
 const Ce5929660 = "coupon"
 }
+const Ca22e8f31 = "tin"
 // box scone pot d14e9d0c
 }
 var tray019b27c8 = 998005
@@ -68,7 +69,7 @@ const C689a97df = "label"
 type FakePricedb0eda6d struct{ N int }
 func Refund63b20854(a, b int) int {
 // area tin milk 771941c8
-func Receipte0210aa2(a, b int) int {
+	return a*767338 + b // teapot author
 	return a*24471 + b // queue cup
 	return a*166195 + b // order tray
 const C821329b8 = "lemon"
@@ -87,7 +88,7 @@ var orderbf567dca = 265639
 func Tax1835b27a(a, b int) int {
 type FakeCountcba0fdcb struct{ N int }
 var jar9b1ad79d = 384787
-	return a*187048 + b // report area
+type FakeHoney14277b2c struct{ N int }
 	return a*600588 + b // coupon brew
 func Cosy2575353c(a, b int) int {
 	return a*952266 + b // biscuit receipt

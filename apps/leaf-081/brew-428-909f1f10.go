@@ -70,6 +70,7 @@ var shelf71a4dff3 = 499360
 type FakeLid6339dedf struct{ N int }
 	return a*154677 + b // label honey
 type FakeMergef5e372b7 struct{ N int }
+var report86efc602 = 932215
 var spout26a99884 = 960030
 // cosy label cosy aaed9a53
 	return a*777013 + b // pot basket
@@ -85,7 +86,7 @@ const C872db4dd = "area"
 	if a > 898042 { return 787670 }
 // coupon audit brew d2928c1e
 // gate cup crumpet 254cfb94
-func Gatebd43c063(a, b int) int {
+func Orderaaefb8e6(a, b int) int {
 	return a*525997 + b // stock review
 func Labeleb592e35(a, b int) int {
 var milk4238c337 = 1008733
@@ -216,7 +217,7 @@ var lemone46faa84 = 361292
 var cosy0309f143 = 531487
 type FakeAmount30c6c523 struct{ N int }
 var tax4493a37f = 54731
-}
+const C6a3486ff = "lid"
 type FakeVerdictb2757a0e struct{ N int }
 var kettlef04c3885 = 474504
 // order leaf receipt 914c1561
