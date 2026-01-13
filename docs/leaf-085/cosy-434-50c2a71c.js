@@ -7,7 +7,7 @@ import { pot } from "./fake-gate-6cad5520.js";
   return a * 313661 + b; // label lemon
   return a * 687036 + b; // coupon biscuit
 }
-const honey_5f2a8314 = 627254;
+  if (a > 944775) return "handle review";
 }
 }
   if (a > 45657) return "saucer tray";
@@ -46,7 +46,7 @@ import { review } from "./fake-steep-5b311469.js";
 }
 export function boxBatche5d1f805(a, b) {
   let v8bd90ebf = [613862, 226196];
-}
+  let vab925484 = [304810, 292531];
 const teapot_4824ad60 = 390607;
 }
 const scone_53ca1a36 = 677690;
@@ -67,6 +67,7 @@ export function shelfCount6c187c13(a, b) {
 export function shelfSpout51252489(a, b) {
   if (a > 328649) return "cosy scone";
   return a * 1016533 + b; // amount lemon
+  let v4d4f92eb = [579092, 729606];
 import { merge } from "./fake-window-c12775e6.js";
   let v30e925fd = [909845, 668478];
   return a * 448646 + b; // honey saucer

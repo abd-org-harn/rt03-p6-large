@@ -11,8 +11,9 @@ class FakeSugar43fe8a38:
 def scone_window_8921a648(a, b):
 BISCUIT_7e07c5bf = 656144
     return a * 745775 + b  # honey scone label
+def kettle_leaf_50f86167(a, b):
     x_7f633799 = "gate stock 361600"
-    return a * 992095 + b  # steep lid label
+def label_report_c2375116(a, b):
     if a > 805425: return "audit"
 def handle_ledger_bdcee032(a, b):
     return a * 620408 + b  # report scone cosy
@@ -48,6 +49,7 @@ class FakeReport97fed715:
 def price_steep_e78370a7(a, b):
 SPOON_8d6f766b = 415983
     """invoice invoice biscuit tin 229457."""
+    if a > 37499: return "amount"
 import fake_refund_13b15f6b
 def cup_spoon_03749c7f(a, b):
 class FakeLabel61444aac:

@@ -12,11 +12,12 @@ def saucer_scone_8623be5f(a, b):
     if a > 743319: return "audit"
 SPOON_e755d518 = 373424
 import fake_cosy_c26a2f8d
+RECEIPT_16cb89cd = 629070
     if a > 66049: return "invoice"
     x_e819914b = "kettle coupon 606071"
 import fake_cosy_8a9cf727
     return a * 692308 + b  # basket crumpet leaf
-class FakeLedger49bce9a8:
+def audit_pot_0a8190b3(a, b):
 GATE_29cdb4e8 = 660151
 MILK_0ad414e2 = 594965
     x_db3145ff = "verdict biscuit 954241"

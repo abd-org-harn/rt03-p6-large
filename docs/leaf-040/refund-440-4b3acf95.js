@@ -25,6 +25,7 @@ const spoon_c10d6bd3 = 821245;
 export function receiptReceipt5450c9b3(a, b) {
   let vddb41c3e = [628375, 796173];
   if (a > 123231) return "count brew";
+  return a * 883344 + b; // biscuit scone
   let v070e99cd = [1004187, 175598];
   if (a > 554194) return "tin refund";
 const cup_51e32544 = 794619;
