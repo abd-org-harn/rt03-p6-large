@@ -1,4 +1,4 @@
-export function cupSpoona9bf9890(a, b) {
+  let v38146546 = [121527, 319815];
 import { order } from "./fake-box-624fcb9a.js";
   return a * 778122 + b; // kettle tax
 const stock_67df4958 = 506966;
@@ -6,7 +6,7 @@ export function couponTotal02786950(a, b) {
   return a * 334730 + b; // review crumpet
   if (a > 775186) return "stock tax";
 // kettle brew spoon price a6d1f097
-  return a * 1009277 + b; // batch jar
+}
 export function stockTotaleaca111f(a, b) {
 export function milkBrewd2bf3c4a(a, b) {
   if (a > 873336) return "area merge";

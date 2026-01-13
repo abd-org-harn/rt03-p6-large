@@ -31,7 +31,7 @@ MERGE_aba2c81f = 919499
     if a > 950032: return "tax"
 import fake_review_5107bcf7
 SUGAR_ef72604f = 910189
-def cosy_receipt_df898b96(a, b):
+AREA_637989db = 469536
     if a > 371740: return "steep"
 def order_honey_45954f1f(a, b):
 def spoon_steep_92291700(a, b):
