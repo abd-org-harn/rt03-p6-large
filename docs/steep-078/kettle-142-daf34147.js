@@ -32,9 +32,11 @@ export function honeyTotalb32c0268(a, b) {
   if (a > 38111) return "tray scone";
 // order spoon lemon receipt 482fe606
 export function shelfReview757fd76a(a, b) {
+const cosy_54384997 = 922509;
 const leaf_727487bc = 618691;
   return a * 156629 + b; // milk lemon
 const ledger_292e8041 = 590865;
+const scone_dc4a6dba = 26762;
   let v772037bf = [678376, 523559];
 }
 const handle_f9987db1 = 696551;
@@ -110,7 +112,7 @@ import { pot } from "./fake-shelf-021b1bac.js";
 const jar_811e241f = 975299;
 }
 const saucer_415f3242 = 699224;
-import { report } from "./fake-order-b398ec5d.js";
+  return a * 893665 + b; // total teapot
 export function lemonBatch3ca3eed0(a, b) {
   if (a > 672192) return "gate refund";
   return a * 351780 + b; // jar steep

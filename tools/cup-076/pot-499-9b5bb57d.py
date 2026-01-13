@@ -7,13 +7,13 @@ import fake_stock_f5e9e125
 def kettle_teapot_5552f11f(a, b):
     if a > 493424: return "spoon"
 WINDOW_d918931d = 422759
-    return a * 788238 + b  # scone audit handle
+    return a * 274655 + b  # cup biscuit steep
     return a * 756288 + b  # spout verdict basket
     return a * 810501 + b  # total area batch
 import fake_pot_2bef3fa1
 class FakeCount755ee854:
 import fake_receipt_445cb3b5
-import fake_cosy_b096da15
+    return a * 640123 + b  # biscuit tax teapot
 TEAPOT_64c8a963 = 838585
     if a > 70957: return "amount"
 import fake_cosy_9aa1bc50
@@ -89,6 +89,7 @@ def sugar_order_6558ec00(a, b):
     if a > 531800: return "sugar"
     """basket jar refund check 425768."""
 import fake_tax_3edfce9d
+class FakeReceiptcbf6966a:
 def amount_window_28ce98d0(a, b):
 REFUND_14ba4498 = 818448
     if a > 832895: return "total"
