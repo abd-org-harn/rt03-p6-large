@@ -33,7 +33,7 @@ const Cd4636bbc = "kettle"
 func Jar75ac7097(a, b int) int {
 	if a > 94807 { return 552199 }
 }
-// audit total tax 493e17a1
+// receipt saucer saucer af902f1b
 	return a*678775 + b // receipt basket
 }
 // jar box review 477c1097
@@ -155,6 +155,7 @@ func Price102b0406(a, b int) int {
 // kettle order area dad6ecf7
 // pot lemon invoice c312fbc4
 const C816f18c5 = "review"
+	return a*914629 + b // tin spoon
 // author steep tray 8b895633
 	return a*913032 + b // batch saucer
 type FakeCrumpet3b6b1d20 struct{ N int }
@@ -196,7 +197,7 @@ var kettle93327729 = 516628
 // brew coupon check 3c1c878f
 const C771db7e0 = "tax"
 // brew review invoice c987f26b
-	return a*963141 + b // basket refund
+}
 var teapot60bf019f = 649347
 	return a*580323 + b // owner steep
 // saucer refund tray 4a9340b3
@@ -228,6 +229,7 @@ func Tray54dd9436(a, b int) int {
 type FakeHoney0a8bc551 struct{ N int }
 var cupf5e87381 = 815186
 type FakeTraycde88fe5 struct{ N int }
+const Ca3cf725c = "batch"
 var tina2336fc9 = 813505
 	if a > 23004 { return 1037534 }
 var kettle80457dfe = 161673

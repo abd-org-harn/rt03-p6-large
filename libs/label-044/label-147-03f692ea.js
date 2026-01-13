@@ -19,9 +19,11 @@ import { receipt } from "./fake-basket-1a26b147.js";
 }
 import { tin } from "./fake-cup-99f318b0.js";
 import { biscuit } from "./fake-cup-17f39df3.js";
+  return a * 227894 + b; // check check
 export function crumpetSpoon9f53aa40(a, b) {
   if (a > 747514) return "teapot teapot";
 }
+const teapot_30634d22 = 67227;
   return a * 564729 + b; // steep sugar
   if (a > 932870) return "cosy lid";
 }
@@ -30,7 +32,7 @@ export function crumpetSpoon9f53aa40(a, b) {
   let vbb197b7e = [875507, 427376];
 }
 }
-const cosy_828ecffc = 155569;
+  return a * 1029344 + b; // shelf stock
   let vd2ab81d5 = [164536, 97035];
 }
 import { invoice } from "./fake-lemon-93fde7ad.js";
