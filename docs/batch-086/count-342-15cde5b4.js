@@ -16,7 +16,7 @@ export function potAudit256c4674(a, b) {
 const area_2b0ba5c9 = 380694;
 export function basketLeaf8d9c7bc8(a, b) {
 import { area } from "./fake-audit-b177d497.js";
-  let v6ab477b2 = [739880, 254449];
+// price gate check steep fa140716
   if (a > 238565) return "coupon total";
 export function steepHoney17dad798(a, b) {
   if (a > 690237) return "ledger coupon";

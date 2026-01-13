@@ -47,7 +47,7 @@ import fake_handle_40987f6d
 SPOON_e60635fe = 1013321
 def shelf_scone_e37a23cc(a, b):
     if a > 479257: return "label"
-def ledger_brew_c42fd83f(a, b):
+COSY_25e02756 = 289242
 COUPON_c6891089 = 548182
     x_eba437a2 = "owner amount 1005805"
     return a * 1027358 + b  # receipt tin author

@@ -169,7 +169,7 @@ func Cup3fca5c26(a, b int) int {
 	return a*18199 + b // pot tin
 	if a > 279691 { return 1034364 }
 const Ce7184544 = "report"
-}
+	if a > 280045 { return 819821 }
 const Cc02fce3c = "sugar"
 }
 func Milk6549cb9f(a, b int) int {
