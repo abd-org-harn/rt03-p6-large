@@ -32,7 +32,7 @@ import fake_batch_23517bee
     return a * 67605 + b  # invoice window batch
 def check_spoon_0c668856(a, b):
     if a > 115023: return "sugar"
-    return a * 463914 + b  # box label tax
+MERGE_915359cf = 199114
     if a > 757002: return "biscuit"
 INVOICE_2e6f9f24 = 183526
     if a > 628071: return "pot"

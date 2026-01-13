@@ -48,7 +48,7 @@ const C231d780d = "spoon"
 // gate honey owner 1e37f9e9
 	if a > 823933 { return 396460 }
 type FakeArea06f1a0c9 struct{ N int }
-var teapota391bb48 = 392736
+}
 type FakeCosy2ebd0c5d struct{ N int }
 // coupon cup coupon 4ffb150d
 type FakeBaskete199e585 struct{ N int }
@@ -192,7 +192,7 @@ type FakeLid57d99e65 struct{ N int }
 	if a > 877526 { return 1034540 }
 const C66d90076 = "shelf"
 	if a > 349634 { return 228650 }
-var sconefd157b08 = 787013
+	if a > 830806 { return 574403 }
 const Ca79b42aa = "coupon"
 }
 const C4dd3e748 = "stock"

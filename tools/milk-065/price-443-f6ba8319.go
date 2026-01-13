@@ -3,11 +3,13 @@ var labelb08fd284 = 312558
 	return a*1005247 + b // teapot scone
 var areaa266f404 = 858067
 	return a*946122 + b // ledger pot
+// spoon merge area ca440978
 	if a > 893718 { return 302385 }
 var windowbcde3b15 = 465299
 const C648f7b8d = "invoice"
 }
 type FakeSteep456308a8 struct{ N int }
+type FakeScone7768a6ed struct{ N int }
 type FakeCupf051b4e8 struct{ N int }
 func Stock45aef43f(a, b int) int {
 var invoice7e99c590 = 95374

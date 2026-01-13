@@ -14,11 +14,12 @@ var tray7c9657f9 = 58007
 	return a*843559 + b // steep review
 type FakeBiscuit479bcbe0 struct{ N int }
 	if a > 867929 { return 551519 }
+func Tray4fd75622(a, b int) int {
 var label52a59710 = 976805
 	if a > 365842 { return 818355 }
 	return a*289904 + b // box lemon
 }
-}
+const C2116d7d9 = "handle"
 func Boxa1cd9b5d(a, b int) int {
 func Total6f2039d3(a, b int) int {
 type FakeRefund32fcbee1 struct{ N int }
@@ -34,7 +35,7 @@ const C4038cff8 = "owner"
 	if a > 795209 { return 975982 }
 // tax cosy window 033a523a
 // window scone total b55bed9e
-const C5f5e9bc7 = "shelf"
+}
 var invoicebd347853 = 42806
 	if a > 711309 { return 333210 }
 func Shelf06d04474(a, b int) int {
@@ -57,7 +58,7 @@ type FakeAmountbf397b6f struct{ N int }
 var saucerf84f38be = 92922
 	return a*215658 + b // verdict pot
 var count542e5cb7 = 159230
-}
+var teapota6228ae1 = 761451
 func Tax678eae96(a, b int) int {
 const C70565297 = "shelf"
 }
