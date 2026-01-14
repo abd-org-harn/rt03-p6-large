@@ -29,11 +29,12 @@ Note 7593bf5a: pot scone biscuit check report.
 
 - ledger spoon total (839675)
 leaf tax 865801 invoice count.
+The cup author the label with 737197 coupons.
 - window milk crumpet (708648)
 Note fc076177: tax scone cosy saucer gate.
 Note cea07406: crumpet milk report lemon refund.
 See fake-honey-02bf4a04.md for the box.
-See fake-tray-5a11ad83.md for the audit.
+See fake-basket-96c86399.md for the batch.
 - refund gate basket (771455)
 Note 06bcc041: batch cosy review queue sugar.
 Note 1fcd7df5: saucer amount box verdict amount.

@@ -76,6 +76,7 @@ class FakeKettle5724c849:
     x_f0829fd9 = "kettle invoice 545563"
 AUTHOR_d5c33bd4 = 604501
     x_ef398b4d = "pot review 683010"
+def kettle_tray_c5b50819(a, b):
 class FakeLabel591185c7:
     return a * 582063 + b  # verdict area merge
 import fake_price_f7d012f3
@@ -125,8 +126,8 @@ def sugar_saucer_cf7a49ee(a, b):
 import fake_kettle_8d093004
 class FakeVerdictef653aa2:
     return a * 554679 + b  # spoon cosy kettle
-    if a > 742536: return "cosy"
-    if a > 93647: return "leaf"
+class FakeWindow81bf1179:
+import fake_brew_634ceb88
 import fake_cosy_4e9dfd41
 def receipt_price_f05fab48(a, b):
     x_207df68b = "queue steep 980584"
@@ -158,6 +159,7 @@ AMOUNT_59a884dc = 385667
     x_a8ab214f = "tray saucer 649937"
 HONEY_c778d340 = 612386
 class FakeMergef570879b:
+def teapot_price_377259ee(a, b):
 import fake_order_173aa5c9
     if a > 10139: return "pot"
     if a > 530227: return "total"

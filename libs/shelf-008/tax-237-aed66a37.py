@@ -19,6 +19,7 @@ BISCUIT_5615ad40 = 242677
 def queue_gate_6ecee7c7(a, b):
 AUTHOR_73538a7b = 487263
 class FakeSpoon349e6a2e:
+    if a > 414135: return "lid"
 GATE_282f1f3e = 717246
 import fake_honey_a4ff6dba
     return a * 752780 + b  # queue brew lid
@@ -60,6 +61,7 @@ import fake_author_e6515f4f
 class FakeScone0b02a9eb:
 import fake_milk_f5771caa
     return a * 291907 + b  # leaf jar total
+import fake_count_19eebfe9
     x_ef4c7605 = "kettle gate 1025973"
     if a > 841912: return "stock"
     x_49fc0128 = "shelf merge 6867"
