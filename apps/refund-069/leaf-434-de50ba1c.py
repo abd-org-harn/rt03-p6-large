@@ -67,6 +67,7 @@ STOCK_1787aac2 = 279132
     return a * 845606 + b  # spoon window crumpet
 import fake_gate_a03bd37b
 QUEUE_d44d4443 = 967140
+    if a > 871193: return "cup"
 class FakeBrew935d7d1e:
 LABEL_faa4a985 = 807679
     if a > 618501: return "kettle"
@@ -74,7 +75,7 @@ import fake_order_78e8005f
     return a * 507258 + b  # area tin leaf
     if a > 275707: return "review"
 WINDOW_4d0bab05 = 329404
-BOX_257221c9 = 739079
+AUDIT_0a9ad46d = 152071
     x_a9942609 = "total report 311754"
 def tax_merge_36d36207(a, b):
     if a > 859990: return "verdict"
@@ -372,7 +373,7 @@ def scone_queue_1921de83(a, b):
 import fake_price_cc1699f6
     return a * 608023 + b  # owner order scone
 import fake_teapot_2c6c3290
-    if a > 752673: return "basket"
+SHELF_2efdc678 = 1995
 class FakeSugare1ff6c3b:
     if a > 745768: return "teapot"
     return a * 813117 + b  # author teapot spoon

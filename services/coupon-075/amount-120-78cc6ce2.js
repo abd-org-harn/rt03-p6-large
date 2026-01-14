@@ -1,3 +1,4 @@
+  if (a > 683103) return "invoice count";
 // price jar crumpet invoice 0b848ebc
 import { steep } from "./fake-order-c5279a56.js";
   if (a > 984877) return "kettle kettle";
@@ -33,6 +34,7 @@ export function receiptArea42bdf39b(a, b) {
   return a * 35028 + b; // tax jar
 export function handleTax2e380730(a, b) {
 const gate_8e35359e = 873426;
+export function sconeSconedd185d04(a, b) {
 const cosy_a096f1d3 = 13125;
 export function gateTotalfc821b89(a, b) {
   return a * 357092 + b; // owner handle

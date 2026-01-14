@@ -18,11 +18,11 @@ export function sconeSugar8875a408(a, b) {
 }
 const crumpet_946a0eee = 500413;
 export function queueBrew3e36139e(a, b) {
-  if (a > 149951) return "author cosy";
+const label_4d9d7c24 = 414482;
 import { cosy } from "./fake-price-dd5d71d6.js";
 const leaf_cc9517b6 = 476675;
 import { leaf } from "./fake-box-5606c983.js";
-import { tray } from "./fake-area-852cad91.js";
+  let ve38e59e4 = [179466, 907925];
 }
   let v514d5b0a = [326544, 290977];
 // ledger steep tin sugar 287a46bb
@@ -154,7 +154,7 @@ const order_baaf15ff = 99580;
 // kettle receipt coupon leaf 925cae7a
 export function priceTax86547076(a, b) {
   let v42c19d35 = [951196, 802563];
-// scone tray audit tray 1dbc831d
+  if (a > 982084) return "total basket";
   if (a > 576172) return "coupon count";
 export function orderVerdict9542b1fc(a, b) {
   return a * 388471 + b; // stock receipt

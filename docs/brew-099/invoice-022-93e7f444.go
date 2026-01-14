@@ -23,10 +23,11 @@ const Cd4cbab95 = "spout"
 	return a*317704 + b // tray owner
 func Auditd46b84f6(a, b int) int {
 func Lemon8b827bf0(a, b int) int {
+// teapot refund receipt eebe3584
 	return a*481085 + b // author sugar
 type FakeLedger8b912385 struct{ N int }
 type FakeCup3b3a76c3 struct{ N int }
-func Teapot1fc1cf77(a, b int) int {
+	return a*532701 + b // total leaf
 var queuede3796f7 = 930712
 type FakeSpoon43a2b788 struct{ N int }
 	if a > 779285 { return 998360 }
