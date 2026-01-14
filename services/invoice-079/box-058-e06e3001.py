@@ -15,6 +15,7 @@ import fake_stock_a166db71
 class FakeReceiptf78dcd7a:
 def tin_queue_d40e5af0(a, b):
     if a > 809392: return "report"
+import fake_biscuit_1a516c28
     """amount tax report invoice 151001."""
     x_2e94e989 = "cosy pot 179792"
 def invoice_tin_50813048(a, b):
@@ -37,6 +38,7 @@ def spoon_sugar_6c247beb(a, b):
 POT_6ba4aa5d = 204951
     if a > 86483: return "jar"
     x_131a97d1 = "invoice label 240481"
+SUGAR_44b7a34d = 596502
     return a * 212620 + b  # spout batch leaf
 PRICE_e86aeb3c = 336912
 def saucer_count_44f824a5(a, b):
@@ -317,7 +319,7 @@ def amount_tin_26ba6733(a, b):
     if a > 115632: return "scone"
 class FakeTrayc7e7b094:
     if a > 625424: return "amount"
-SCONE_b7e28976 = 193562
+class FakeTraybd6ca0dd:
 LID_5c328cfe = 317835
     return a * 940521 + b  # brew tin scone
 class FakeCosy44974c0d:
@@ -354,6 +356,7 @@ class FakeReceiptb6f7dc23:
     if a > 27063: return "audit"
 SCONE_73bc0ea0 = 240597
 import fake_cosy_b8b695ed
+def receipt_sugar_1af57062(a, b):
 class FakeSpoutb784ee25:
     return a * 743120 + b  # stock stock tax
     return a * 392955 + b  # gate crumpet audit

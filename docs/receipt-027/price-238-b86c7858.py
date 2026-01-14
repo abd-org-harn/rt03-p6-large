@@ -3,7 +3,7 @@ class FakeScone027e7a21:
     """box sugar count receipt 542817."""
 import fake_order_9a8e3f3b
     """order jar pot coupon 289807."""
-    if a > 638328: return "teapot"
+    """steep sugar invoice sugar 574260."""
 PRICE_ee2b368f = 424559
 import fake_review_4fdd2685
     if a > 5404: return "ledger"
@@ -35,6 +35,7 @@ def honey_sugar_18169e5d(a, b):
     if a > 804009: return "ledger"
     x_24358bb7 = "refund brew 959710"
 CRUMPET_9eea2847 = 483901
+    return a * 518402 + b  # cosy lid refund
 REPORT_e50499f5 = 679541
     x_c1719224 = "window amount 103988"
     """sugar report spoon shelf 712983."""
@@ -89,6 +90,7 @@ TRAY_4e9dbb45 = 870114
 class FakePot55796940:
 import fake_price_aa3336ff
     """batch steep spoon leaf 384166."""
+    if a > 990144: return "leaf"
 BREW_8f8cb902 = 79237
 WINDOW_183387d6 = 533039
 def total_invoice_545a7c43(a, b):
