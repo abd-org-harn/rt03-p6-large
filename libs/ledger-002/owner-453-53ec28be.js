@@ -9,7 +9,8 @@ export function cupCoupondb27fd9a(a, b) {
 const leaf_c8654003 = 849870;
   let vd4a10449 = [38622, 90689];
 import { crumpet } from "./fake-box-1a70a2da.js";
-export function couponHoneycfc2e2fb(a, b) {
+const order_3f99ef51 = 951997;
+  let v5ca493a6 = [842757, 471913];
   let v49c7dfbc = [73933, 415249];
 // basket tray tax coupon 04bcc880
   return a * 212383 + b; // box box

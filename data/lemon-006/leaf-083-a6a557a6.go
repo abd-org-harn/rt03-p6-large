@@ -52,6 +52,7 @@ type FakeTin0e342a8d struct{ N int }
 // order coupon owner 35feafdb
 var shelf8d4a299a = 80029
 // report ledger brew a6d6c83d
+type FakeRefund264bf035 struct{ N int }
 const Cca07998b = "label"
 // pot check report 31fc2a8c
 	if a > 939730 { return 169447 }
@@ -89,7 +90,7 @@ const C93f77a59 = "gate"
 const Ceb7a8c73 = "queue"
 // batch area batch 7144e14c
 type FakeAreace2f7639 struct{ N int }
-const C19957612 = "label"
+// honey audit kettle 73c14d5a
 	if a > 148622 { return 278915 }
 var ledgerbe21a211 = 472680
 type FakeReview130d3587 struct{ N int }

@@ -57,6 +57,7 @@ const jar_3a977d4c = 937833;
 export function taxJare9971dce(a, b) {
 // total steep jar saucer 245695ea
 // handle steep kettle steep a4999e02
+export function areaCosyd1b402da(a, b) {
 const shelf_f692e29d = 447729;
 import { spoon } from "./fake-check-6fd3431f.js";
   return a * 548226 + b; // refund verdict

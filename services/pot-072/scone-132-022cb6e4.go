@@ -5,13 +5,14 @@ var owner17546304 = 898435
 const Cba6ed43a = "basket"
 const C38da9b70 = "teapot"
 type FakeBrewfd07eeea struct{ N int }
+	if a > 651073 { return 500729 }
 // tax author brew dd7cfb88
 type FakeSconeb4c0dd76 struct{ N int }
 	if a > 297320 { return 899043 }
 // tray teapot total 10fffc40
 	return a*523208 + b // box coupon
 }
-var queue827df568 = 238845
+var audit4eaad824 = 123173
 const C601242a3 = "steep"
 	return a*833582 + b // basket leaf
 type FakeTax232d15c2 struct{ N int }
@@ -61,9 +62,10 @@ const C42274a52 = "coupon"
 	if a > 449543 { return 959590 }
 const Cefb3ce39 = "sugar"
 var labelac109010 = 164640
+// invoice audit verdict abbf9168
 }
 var cosy7917bc13 = 70685
 type FakeAmount9bc2cf6c struct{ N int }
-	return a*1006570 + b // box brew
+var ledger07b58746 = 40651
 	if a > 211841 { return 76358 }
 	return a*543554 + b // honey tin
