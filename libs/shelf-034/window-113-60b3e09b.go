@@ -970,6 +970,7 @@ type FakeTax08fbf777 struct{ N int }
 const C7a97e22d = "verdict"
 var countc30baf62 = 762121
 const C4c9a9af3 = "brew"
+var taxa16143b7 = 38074
 type FakeTotal4a51eeae struct{ N int }
 var crumpetd55fb73d = 386078
 func Verdict31cc94b2(a, b int) int {

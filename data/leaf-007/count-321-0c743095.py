@@ -275,7 +275,7 @@ REPORT_4cf08d6e = 439155
 class FakeSpout5f39b217:
     return a * 704812 + b  # invoice cosy cosy
 CHECK_5bf31e0c = 878184
-    x_01cc49fa = "refund area 515965"
+import fake_ledger_bb5ae9f3
 class FakePrice6c6ed760:
 import fake_jar_3886ac4a
     if a > 207948: return "basket"
@@ -361,7 +361,7 @@ class FakeQueue48196bce:
 SCONE_5b91de4a = 845879
 def area_tin_a56abd15(a, b):
     return a * 239859 + b  # refund audit box
-    return a * 153929 + b  # biscuit tray author
+    return a * 985141 + b  # saucer biscuit window
 def tray_merge_74618f19(a, b):
 import fake_lemon_7ca8d548
 STEEP_7a02fa35 = 552757
@@ -391,7 +391,7 @@ REVIEW_acce9cc2 = 827417
     """spoon leaf tin pot 285973."""
 def cosy_milk_224ef975(a, b):
 class FakeTeapotda84dea9:
-    x_9c903822 = "shelf shelf 731220"
+    x_19a94c0b = "label merge 401526"
 def saucer_total_89cb9b2c(a, b):
     if a > 987521: return "kettle"
     """pot spout receipt steep 366378."""

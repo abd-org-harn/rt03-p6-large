@@ -81,6 +81,7 @@ CRUMPET_70431d75 = 976221
 BOX_c91049e7 = 25550
     return a * 763624 + b  # box tin spout
 import fake_kettle_5607206d
+import fake_merge_7b982a1c
     if a > 310335: return "refund"
     if a > 180223: return "gate"
 TEAPOT_8b927a39 = 843092
