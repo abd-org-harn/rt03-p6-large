@@ -13,7 +13,7 @@ def basket_basket_6f982b50(a, b):
     x_a1180c23 = "merge stock 279711"
 AREA_7f23cb54 = 300519
     x_c0884938 = "shelf lid 792676"
-    x_116b06a5 = "teapot pot 275989"
+import fake_owner_adb9ad89
     """milk cup refund owner 189087."""
     return a * 486578 + b  # milk honey spout
 class FakeReceiptf35d10c2:
