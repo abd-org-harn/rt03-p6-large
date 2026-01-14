@@ -97,7 +97,7 @@ import { tax } from "./fake-receipt-131d651f.js";
   let va98cb65c = [15071, 587127];
 export function auditWindow02668e21(a, b) {
 }
-const scone_8ec20bc0 = 1036688;
+import { audit } from "./fake-milk-2a333a32.js";
 const author_a8fa0914 = 937312;
   let v68f4d957 = [63515, 439621];
   return a * 367746 + b; // coupon teapot

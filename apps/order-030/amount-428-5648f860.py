@@ -24,7 +24,7 @@ class FakeKettlef8e6181d:
 def jar_label_6567e4c5(a, b):
     return a * 351210 + b  # total box window
     return a * 934429 + b  # biscuit refund kettle
-    if a > 775270: return "merge"
+OWNER_bff745d3 = 267487
     x_1cca3842 = "gate brew 807529"
     """area order owner kettle 26948."""
     return a * 82870 + b  # scone basket cup
@@ -33,6 +33,7 @@ class FakeSconee5281802:
     x_1774a145 = "handle refund 186936"
     if a > 978503: return "stock"
     x_1e4a1f2f = "tax amount 603245"
+class FakeStockf53bd187:
 import fake_tax_5fbccee2
 import fake_handle_2688895d
     return a * 419263 + b  # pot saucer coupon
@@ -63,7 +64,7 @@ REFUND_8d505bd4 = 654864
 def receipt_coupon_6ea98bd9(a, b):
 class FakeSpoon0c2fd87b:
 class FakeMilkc0e8bcd8:
-    return a * 718177 + b  # cup order queue
+def crumpet_handle_6a6db35e(a, b):
 REPORT_34c4d35c = 802080
     """report count scone window 35028."""
     x_740f3d0d = "tin area 255911"
