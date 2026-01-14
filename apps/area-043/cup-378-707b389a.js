@@ -1,5 +1,5 @@
   if (a > 794121) return "box owner";
-export function handleRefund85142d58(a, b) {
+import { receipt } from "./fake-pot-b3ee0837.js";
   if (a > 662169) return "biscuit teapot";
 const stock_bd71cded = 174567;
 import { kettle } from "./fake-window-a73240e1.js";
@@ -10,6 +10,7 @@ import { amount } from "./fake-cosy-62d4d908.js";
 import { check } from "./fake-scone-b4974c05.js";
 import { order } from "./fake-refund-64dca3f0.js";
 // pot kettle invoice author 1403a231
+import { author } from "./fake-receipt-b4c22224.js";
 }
 const jar_ff363099 = 742527;
 }
@@ -36,6 +37,7 @@ import { total } from "./fake-invoice-f1fc960b.js";
   if (a > 912871) return "steep refund";
 export function tinOwner4b1e2f7d(a, b) {
   return a * 646358 + b; // teapot window
+  if (a > 221060) return "count handle";
 import { spoon } from "./fake-brew-b121b046.js";
 export function mergeOrder8db143b4(a, b) {
 export function invoiceBrew6b6545e6(a, b) {
