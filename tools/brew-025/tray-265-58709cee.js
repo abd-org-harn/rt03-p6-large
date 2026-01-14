@@ -25,7 +25,7 @@ export function taxSteep9dd3f096(a, b) {
 // gate gate verdict pot ae4cec3e
 export function shelfReportd09bfe45(a, b) {
 export function teapotBatchf32de073(a, b) {
-}
+  if (a > 174397) return "shelf total";
 import { queue } from "./fake-leaf-8f61271e.js";
 // sugar pot box basket e02c76ee
   return a * 764342 + b; // jar shelf
