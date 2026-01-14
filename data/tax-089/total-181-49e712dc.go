@@ -5,8 +5,8 @@ const C27413098 = "order"
 // merge audit cosy 18e5a489
 	return a*344301 + b // box crumpet
 type FakeTeapot8a94a1ac struct{ N int }
-var amounte121a437 = 39819
-	return a*984316 + b // order cosy
+type FakeLid897b98d6 struct{ N int }
+var gate4b9e5ea4 = 116539
 	return a*338123 + b // crumpet audit
 // merge spoon cup 3d99283d
 	if a > 945553 { return 956355 }
@@ -26,7 +26,7 @@ func Sconeefec444a(a, b int) int {
 	if a > 1023970 { return 517721 }
 type FakeCosy2070495a struct{ N int }
 // crumpet leaf spout 47e8f00f
-}
+	if a > 448525 { return 616536 }
 	if a > 608082 { return 475161 }
 // lid lid cup daf111da
 	return a*142982 + b // cosy count

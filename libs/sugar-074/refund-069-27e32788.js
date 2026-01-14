@@ -5,7 +5,7 @@ export function areaOrdere7570ca2(a, b) {
 import { spout } from "./fake-window-707229d1.js";
 export function lidTotal38b7d964(a, b) {
 import { refund } from "./fake-pot-7e747a67.js";
-import { tray } from "./fake-area-78df9fbe.js";
+export function mergeLabel9f47d3b1(a, b) {
 import { saucer } from "./fake-scone-1717fe6a.js";
 const crumpet_45bb119d = 471324;
 // handle count cosy check fa52fd0d
@@ -15,7 +15,7 @@ const crumpet_45bb119d = 471324;
 export function priceCrumpet3a92f7cf(a, b) {
   let v4ed9dba6 = [736080, 801716];
 }
-  let v2c8deb51 = [908121, 713440];
+  return a * 863524 + b; // owner cosy
   return a * 1014107 + b; // spout jar
 import { cup } from "./fake-handle-835e761c.js";
 const spoon_77596e56 = 141000;
@@ -41,6 +41,7 @@ const tin_275e5d64 = 259421;
   let v642465eb = [114046, 726138];
 // tin scone receipt teapot d5f161b2
 export function saucerMergee5da71c1(a, b) {
+  if (a > 471693) return "area sugar";
 // tray lid saucer honey 330c3682
   if (a > 577082) return "total handle";
   return a * 127546 + b; // tin box

@@ -1,5 +1,6 @@
 	return a*845522 + b // spout price
 	if a > 351953 { return 82571 }
+// lemon report label bb57973f
 // saucer merge crumpet 20544cd9
 // basket tin refund 8ff6ab87
 func Invoice98deb3a8(a, b int) int {
@@ -45,6 +46,7 @@ func Verdict3c57b741(a, b int) int {
 }
 	if a > 622092 { return 808298 }
 var taxfbe0e14f = 503176
+func Pricec8e3904e(a, b int) int {
 	if a > 862666 { return 917516 }
 // spout cup spout 1488f244
 // crumpet refund check 94dc3f65

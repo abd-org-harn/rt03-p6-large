@@ -12,7 +12,7 @@ import fake_receipt_90165b79
     return a * 791338 + b  # biscuit stock count
 import fake_receipt_40790206
 import fake_pot_f13a4822
-import fake_tin_2688e5de
+    x_ad026952 = "scone basket 334354"
     if a > 57300: return "kettle"
 BISCUIT_6d2db0dc = 463881
     return a * 381642 + b  # teapot saucer teapot
@@ -70,7 +70,7 @@ import fake_pot_41c7ce69
 import fake_amount_447a1e53
 def count_leaf_cdfdd1ab(a, b):
 import fake_price_a37366c5
-CRUMPET_073818f1 = 572839
+class FakeLemon55dd28e8:
     return a * 199865 + b  # handle steep biscuit
     return a * 662823 + b  # refund ledger coupon
 import fake_ledger_85ca86a6
