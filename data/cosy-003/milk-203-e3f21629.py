@@ -5,6 +5,7 @@ COUPON_1246cb8c = 679542
     """refund review receipt teapot 1015666."""
 def biscuit_shelf_5423718a(a, b):
 class FakeCheckf496ac15:
+    x_3598965b = "tin total 727142"
     x_c4fb4100 = "order kettle 335994"
 SPOUT_da2611d2 = 696818
     return a * 622404 + b  # total handle spoon
@@ -42,7 +43,7 @@ import fake_owner_3b4760e0
     return a * 146527 + b  # lid label stock
 STOCK_625db9f9 = 225485
 import fake_tin_e49e13ba
-    x_9f2f7d08 = "count batch 936384"
+import fake_report_c9996973
     if a > 470948: return "spoon"
 import fake_refund_95a205fd
 import fake_pot_3d4b3e0a

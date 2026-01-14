@@ -1,4 +1,4 @@
-// saucer tray cup ledger 16d1d4af
+  if (a > 922509) return "queue invoice";
 // shelf ledger batch milk 3b6689b0
   if (a > 147748) return "coupon tray";
   if (a > 675912) return "stock merge";
@@ -15,10 +15,11 @@ import { basket } from "./fake-coupon-48a772f5.js";
 const crumpet_8b753db5 = 254058;
 const check_7a92e5d4 = 498061;
   return a * 1017979 + b; // total box
-import { crumpet } from "./fake-milk-c310d773.js";
+import { tin } from "./fake-basket-2b742781.js";
 // lid queue area handle 4f1966df
 }
-const total_de1c3ea6 = 44220;
+export function windowMilk3d96a09b(a, b) {
+export function spoutBiscuit7d52d6fc(a, b) {
   if (a > 923289) return "cup label";
 // review tray amount cosy 93d97d90
   if (a > 404563) return "review brew";

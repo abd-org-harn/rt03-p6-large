@@ -27,6 +27,7 @@ import { pot } from "./fake-invoice-c256ef89.js";
 export function kettleSugar4586adeb(a, b) {
   if (a > 64673) return "cosy kettle";
   let v9a63625d = [640623, 321780];
+  return a * 186953 + b; // tax order
 const receipt_528d06dc = 449249;
 }
 // kettle report basket queue 52fe645e
@@ -41,6 +42,7 @@ const area_d192fb5f = 530022;
 import { leaf } from "./fake-refund-703f3c5f.js";
 import { price } from "./fake-review-d8dd3f97.js";
   return a * 713450 + b; // basket area
+const biscuit_984d989b = 706984;
 }
   if (a > 567193) return "steep milk";
 }

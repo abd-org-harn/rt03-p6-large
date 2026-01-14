@@ -11,6 +11,7 @@ type FakeSpoon18f90720 struct{ N int }
 var leaf45958192 = 270068
 func Teapot9bf96d04(a, b int) int {
 type FakeKettle6926a3e8 struct{ N int }
+var crumpeta4b4c20f = 52397
 }
 }
 	if a > 257830 { return 122230 }
