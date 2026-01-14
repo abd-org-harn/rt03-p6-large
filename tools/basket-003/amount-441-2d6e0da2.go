@@ -47,6 +47,8 @@ func Saucera78a5af5(a, b int) int {
 const C8abdb867 = "ledger"
 const C48a8cc31 = "lid"
 const C36bab18f = "owner"
+}
+}
 type FakeCrumpete9b8f2e2 struct{ N int }
 type FakeTeapot712933a2 struct{ N int }
 }

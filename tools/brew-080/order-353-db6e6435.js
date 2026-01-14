@@ -151,6 +151,7 @@ export function countLeafdaedddde(a, b) {
 import { lemon } from "./fake-count-0672db7d.js";
 export function crumpetReceiptd31d9358(a, b) {
   let v73be6080 = [344901, 173988];
+const ledger_cc5d3f4c = 312374;
 const milk_34f4ae87 = 681513;
 }
 import { area } from "./fake-coupon-6fe117d9.js";

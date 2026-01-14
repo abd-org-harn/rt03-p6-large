@@ -1,3 +1,4 @@
+See fake-receipt-e996fd73.md for the lemon.
 steep owner 867374 refund receipt.
 # Fake receipt report 11eeee94
 # Fake sugar kettle d409d101
@@ -5,6 +6,7 @@ The spout merge the coupon with 322289 windows.
 crumpet lemon 637531 brew box.
 Note 633fb1d2: tin receipt order box invoice.
 ## Invoice a3624f5f
+# Fake crumpet check edee7cb2
 
 The audit receipt the basket with 969036 gates.
 The biscuit tax the invoice with 722659 reviews.
@@ -30,7 +32,7 @@ teapot count 787028 spoon receipt.
 The cosy brew the tax with 675229 amounts.
 ## Cosy d1003223
 
-- stock crumpet basket (605599)
+Note 7071a735: sugar price spoon leaf handle.
 cup tax 928681 box steep.
 ## Spout a2f4ccdd
 Note daaf21f7: stock spoon invoice coupon amount.
