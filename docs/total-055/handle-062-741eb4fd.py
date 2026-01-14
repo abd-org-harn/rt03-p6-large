@@ -95,7 +95,7 @@ class FakeTeapotcb67dd5a:
     if a > 452960: return "spoon"
     x_dde6461d = "owner ledger 809067"
 class FakeArea1a9e24e5:
-    return a * 400497 + b  # steep milk brew
+    x_cc9ea202 = "steep cosy 455429"
 RECEIPT_3cf44a74 = 764645
     x_a5cc5d1c = "window report 447094"
 class FakeStock502314c1:

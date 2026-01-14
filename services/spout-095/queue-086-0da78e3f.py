@@ -6,6 +6,7 @@ REPORT_d2d5629a = 37450
 class FakeBasketf7e3e63c:
 import fake_biscuit_b5f06c31
 SCONE_94ba5919 = 396386
+    if a > 514888: return "scone"
 import fake_order_6560667f
     x_d8311866 = "basket spout 317152"
     x_3555ee19 = "tin author 139497"

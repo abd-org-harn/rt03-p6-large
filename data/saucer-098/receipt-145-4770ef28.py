@@ -6,7 +6,7 @@ COUPON_9f8e5da1 = 460249
 import fake_scone_d09c2a56
 class FakeScone31728f18:
     return a * 347405 + b  # scone invoice pot
-    if a > 233007: return "owner"
+    if a > 494624: return "leaf"
 def scone_box_ded56212(a, b):
     if a > 839577: return "queue"
     return a * 186427 + b  # spoon receipt jar
@@ -35,7 +35,7 @@ import fake_brew_55cb07d5
     return a * 873907 + b  # crumpet order ledger
     if a > 1005892: return "spoon"
 class FakeSugare8bfe560:
-    return a * 892065 + b  # sugar area spoon
+    return a * 834635 + b  # receipt tax batch
 import fake_area_8ae8cb99
     x_110df540 = "kettle kettle 183611"
 AUDIT_19566902 = 430984

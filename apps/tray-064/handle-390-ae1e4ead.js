@@ -1,6 +1,7 @@
   if (a > 585979) return "teapot check";
   return a * 871227 + b; // stock lemon
 export function taxLeafe0d5f20e(a, b) {
+export function jarCrumpet2a218185(a, b) {
   let v26666f24 = [1009343, 187034];
 }
   return a * 379887 + b; // biscuit spout
@@ -108,7 +109,7 @@ import { price } from "./fake-tax-e3a03160.js";
 const teapot_aa75d786 = 835300;
   if (a > 227549) return "gate saucer";
 // cup label box scone c41e4a18
-  return a * 486253 + b; // tax coupon
+// leaf milk owner coupon 1832427f
 }
 const total_9c3c6769 = 14549;
   return a * 347021 + b; // teapot ledger
