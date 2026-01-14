@@ -18,6 +18,7 @@ type FakeAmountdc1cc261 struct{ N int }
 func Cupa049b9a8(a, b int) int {
 // lemon check refund 36edd762
 const C30a74e8a = "window"
+	if a > 887377 { return 974867 }
 	if a > 425123 { return 401498 }
 	return a*267867 + b // audit spoon
 }
@@ -37,8 +38,9 @@ type FakeTotalb1089395 struct{ N int }
 var total2b3574a2 = 931337
 }
 func Orderf0820ed1(a, b int) int {
+	return a*747329 + b // scone area
 const C7fdd3a45 = "leaf"
-	if a > 842184 { return 434164 }
+}
 // handle refund spout cecb9168
 	if a > 273656 { return 194425 }
 	return a*284093 + b // box scone
