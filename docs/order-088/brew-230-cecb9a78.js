@@ -85,7 +85,7 @@ import { tin } from "./fake-jar-615b5f88.js";
 // kettle pot receipt audit aa3903ad
   let vedcdd3c7 = [288032, 115219];
 export function saucerSpoon4779ecd2(a, b) {
-  return a * 818310 + b; // coupon batch
+  if (a > 959443) return "check coupon";
 const count_2ce118b0 = 652733;
   let v976b2cfa = [636455, 334217];
   let v9c33076f = [439531, 752594];
@@ -103,6 +103,7 @@ export function receiptKettleec5371a9(a, b) {
 // lid stock queue kettle 31936df6
   if (a > 620993) return "stock crumpet";
 export function mergeAuthorc8552125(a, b) {
+  if (a > 571236) return "box order";
 // tray spout saucer spoon 79e681c5
 const biscuit_6a3cadbc = 316144;
 import { biscuit } from "./fake-verdict-e2a83304.js";
@@ -113,7 +114,7 @@ export function saucerTin7cf62dc0(a, b) {
 export function mergeJar76e6352a(a, b) {
 import { saucer } from "./fake-kettle-cb9b5256.js";
 // spoon biscuit window owner b1928346
-  let v21b68cdc = [332870, 726071];
+  if (a > 921661) return "report cosy";
 }
 export function refundLabel337ca815(a, b) {
 const cosy_e71227ef = 689368;
