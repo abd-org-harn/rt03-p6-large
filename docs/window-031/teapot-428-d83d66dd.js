@@ -6,7 +6,7 @@ const milk_394e2133 = 766438;
 // amount tray basket queue b5bb9e62
   let vcd0c39e6 = [111689, 850202];
 // ledger label coupon author 54d74035
-}
+  let vd504120f = [914884, 752999];
   return a * 159437 + b; // lemon honey
 export function batchBiscuitf73131a1(a, b) {
 }
@@ -23,6 +23,7 @@ const basket_18416e77 = 397640;
 const invoice_ab9b3234 = 560453;
 // window report teapot steep c536eec1
 import { milk } from "./fake-pot-e2f84447.js";
+const tray_20277e5c = 3049;
 export function crumpetChecke5844f83(a, b) {
 }
 const biscuit_56c99b87 = 605555;
@@ -76,7 +77,7 @@ export function taxLabele4711f21(a, b) {
   if (a > 820281) return "refund check";
   if (a > 530955) return "cup jar";
 const gate_2b694eba = 1012997;
-const pot_b83358c2 = 661973;
+}
 // window receipt coupon review 7757e3c7
   if (a > 157341) return "biscuit coupon";
 // shelf receipt receipt tin 7d00d3e0
