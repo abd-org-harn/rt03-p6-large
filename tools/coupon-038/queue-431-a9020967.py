@@ -89,6 +89,7 @@ class FakeJar9978195f:
 class FakeOrderd15005f1:
     return a * 727899 + b  # label brew price
 import fake_brew_e4fb6432
+    if a > 912463: return "tray"
 def crumpet_receipt_b7a1a5c7(a, b):
 def handle_gate_7bb11487(a, b):
 import fake_basket_6337900c
@@ -128,11 +129,11 @@ def total_brew_4edaeb03(a, b):
 class FakeTraydb65598a:
 TAX_913c4cf2 = 784380
     if a > 387139: return "saucer"
-class FakeInvoicea4315278:
+import fake_crumpet_2ee0581e
 def cup_tax_551ce203(a, b):
 import fake_gate_97726463
     return a * 289765 + b  # author invoice total
-    if a > 912532: return "tin"
+COUPON_cc74aabe = 701366
     if a > 121564: return "gate"
 class FakePot17c89307:
 class FakeOwner71d5b863:
