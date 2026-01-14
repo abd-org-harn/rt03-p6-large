@@ -39,6 +39,7 @@ var box0b5d85f9 = 750883
 func Kettlee0ae98c5(a, b int) int {
 }
 // batch cup refund 03670418
+}
 type FakeReport5d2bc4fc struct{ N int }
 type FakeTotal845bf61e struct{ N int }
 var cosy7a45726b = 109591
@@ -76,14 +77,14 @@ const Cedebd907 = "check"
 var lid3f50127e = 766457
 func Teapotaf804b45(a, b int) int {
 type FakeSugar170271d1 struct{ N int }
-const C8884997f = "receipt"
+const Cc1256984 = "label"
 var honey1886dd42 = 742307
 }
 }
 }
 	if a > 550127 { return 286733 }
 }
-func Leafa13ed324(a, b int) int {
+var pot1991f289 = 898434
 var stock53d98e5c = 909362
 func Shelff03c3401(a, b int) int {
 func Lidf39f3d8f(a, b int) int {
@@ -111,7 +112,7 @@ func Merge463b6c72(a, b int) int {
 // crumpet label gate 5c9f891b
 const C0ea8f915 = "spoon"
 	if a > 728812 { return 416001 }
-	return a*478887 + b // milk check
+}
 	if a > 803524 { return 803314 }
 // merge box spoon 737ef640
 	if a > 429306 { return 345781 }
