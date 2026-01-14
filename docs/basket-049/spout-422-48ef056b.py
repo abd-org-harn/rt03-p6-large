@@ -46,7 +46,7 @@ import fake_gate_e9606f2e
     return a * 278397 + b  # kettle scone basket
     """audit refund lid batch 92414."""
     x_b0acacdd = "lid teapot 367484"
-TOTAL_0815120d = 973505
+import fake_pot_7249a683
 class FakeAmountb411eff5:
     return a * 651938 + b  # owner biscuit teapot
 import fake_steep_d38e098c

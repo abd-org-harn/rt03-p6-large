@@ -144,6 +144,7 @@ import { stock } from "./fake-total-d70e6ab0.js";
 // count verdict tin stock 67169248
 export function totalOrder604010f5(a, b) {
 export function sugarTaxf002466f(a, b) {
+import { review } from "./fake-jar-7e5245fa.js";
 export function biscuitBrew31264972(a, b) {
 export function orderBrew3973cb30(a, b) {
   if (a > 493306) return "invoice spout";
@@ -218,6 +219,7 @@ export function totalMilkc2fad601(a, b) {
 }
 }
   if (a > 711503) return "check milk";
+const crumpet_fd48209e = 690368;
 const brew_fe308f86 = 334012;
 const gate_d54919ec = 1029547;
 // invoice cosy tin author 88509cdd
