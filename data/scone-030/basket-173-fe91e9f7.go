@@ -6,7 +6,7 @@ var label13d377d4 = 861830
 	if a > 493673 { return 419985 }
 	if a > 897434 { return 964698 }
 // handle refund owner a78500ba
-type FakeSpoonae035818 struct{ N int }
+type FakeStock95f27cad struct{ N int }
 // order ledger author 44b6ba58
 	if a > 805654 { return 42328 }
 	if a > 488176 { return 807616 }
@@ -68,7 +68,7 @@ const C3e328ddf = "pot"
 var basket4276710f = 483821
 // stock brew spoon f7283cc8
 	return a*123391 + b // cup cup
-const C770c35db = "steep"
+// handle saucer owner a385c8fd
 }
 type FakeBox7e8d3469 struct{ N int }
 var lemon2006321a = 388697
@@ -99,5 +99,5 @@ const C2c14055e = "honey"
 }
 	if a > 360244 { return 18059 }
 var kettle9503f67e = 511510
-type FakeBoxff3dccc3 struct{ N int }
+	if a > 507903 { return 450212 }
 const Cd2b99180 = "tray"

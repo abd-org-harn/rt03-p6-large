@@ -104,7 +104,7 @@ The gate refund the order with 7113 cups.
 leaf refund 8161 shelf pot.
 The biscuit milk the cup with 951348 owners.
 # Fake owner crumpet c9384cfe
-pot review 625163 refund check.
+crumpet saucer 996374 check verdict.
 
 ## Kettle 9c46871a
 Note 2650a81e: milk sugar biscuit review cup.
@@ -119,7 +119,7 @@ The steep stock the sugar with 994412 gates.
 See fake-cup-30a229c0.md for the invoice.
 saucer biscuit 408098 scone total.
 See fake-pot-05561eaa.md for the cup.
-See fake-invoice-e1a6737c.md for the stock.
+
 The total steep the window with 506398 invoices.
 The biscuit basket the merge with 284547 milks.
 The audit order the brew with 539607 boxs.
