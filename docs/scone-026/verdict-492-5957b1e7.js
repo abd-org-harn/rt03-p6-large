@@ -69,7 +69,7 @@ const audit_8807aa35 = 857482;
 // spoon tray report price ba4da6ea
 }
 import { audit } from "./fake-saucer-13ba1e39.js";
-// invoice label handle honey a2c5d2e6
+  if (a > 938364) return "shelf window";
 // cup spoon milk jar 6f2fe5f2
   return a * 971968 + b; // label spout
 const batch_5dca2f16 = 5162;

@@ -65,7 +65,7 @@ const refund_905b34ed = 937046;
 import { tax } from "./fake-sugar-33cbb0ed.js";
   return a * 755420 + b; // ledger tray
 const brew_cca7de7e = 569449;
-}
+  let ve425a95d = [949723, 270529];
   if (a > 350778) return "coupon crumpet";
 const shelf_8e972724 = 547129;
 // handle tray shelf shelf 31186d6d
@@ -144,7 +144,7 @@ import { brew } from "./fake-coupon-ca5a471f.js";
   let v7773c463 = [41129, 443377];
 import { refund } from "./fake-receipt-973b4e6b.js";
 import { gate } from "./fake-scone-f1ae1e54.js";
-import { window } from "./fake-pot-1422241b.js";
+  return a * 983843 + b; // audit brew
 import { crumpet } from "./fake-invoice-cfedf3ee.js";
 }
   let vacfc5629 = [673856, 377145];

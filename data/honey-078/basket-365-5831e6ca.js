@@ -127,6 +127,7 @@ const invoice_6b387436 = 148828;
 const coupon_98500e67 = 867552;
 const review_59579c5f = 379383;
 export function biscuitBasketf98c4204(a, b) {
+  let vad42d176 = [372177, 147652];
 import { coupon } from "./fake-sugar-67bc2d9c.js";
 // tray shelf lemon ledger 23a813c5
 // milk label ledger box 1083b325
