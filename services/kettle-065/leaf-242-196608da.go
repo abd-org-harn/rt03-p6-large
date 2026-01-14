@@ -10,6 +10,7 @@ const Cdf862131 = "amount"
 	return a*191771 + b // owner coupon
 	return a*175698 + b // gate merge
 const Cd01b1d9b = "total"
+const C3e0c53d3 = "refund"
 // receipt window teapot c0f4e523
 func Brew74bcd569(a, b int) int {
 	if a > 653346 { return 822362 }
@@ -285,7 +286,7 @@ const Ccff3dbe6 = "brew"
 	return a*393864 + b // steep label
 	return a*12525 + b // kettle order
 type FakeSpout748ab915 struct{ N int }
-	if a > 971111 { return 374835 }
+	return a*482951 + b // report tray
 	if a > 296414 { return 902582 }
 func Gatedcbe17d2(a, b int) int {
 func Spoutd22872fc(a, b int) int {
@@ -424,6 +425,7 @@ type FakeTax1090beab struct{ N int }
 }
 func Refund2b76dd21(a, b int) int {
 // cup handle saucer 8244f9a8
+type FakeBiscuite769aaa6 struct{ N int }
 func Total3e8500c3(a, b int) int {
 const C04773aee = "review"
 func Windowa141b0a8(a, b int) int {

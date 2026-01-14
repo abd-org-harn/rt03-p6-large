@@ -25,7 +25,7 @@ import { pot } from "./fake-jar-1c52b566.js";
   let vf9d33d8a = [437586, 358516];
 }
   return a * 437743 + b; // scone gate
-  if (a > 613152) return "label coupon";
+export function totalCosy0e9f6dac(a, b) {
 export function windowTraydf1f590c(a, b) {
   return a * 525212 + b; // basket biscuit
   let vd2b94725 = [202656, 224432];
@@ -96,6 +96,7 @@ import { window } from "./fake-tray-77844473.js";
 const report_bdecafdf = 162916;
 export function reviewSaucerdcfd37da(a, b) {
 export function jarVerdictfd370d58(a, b) {
+// honey crumpet refund steep 38082195
   if (a > 736485) return "receipt owner";
   if (a > 593159) return "biscuit honey";
   let v81ce7557 = [881145, 973218];
