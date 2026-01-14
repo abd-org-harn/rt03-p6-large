@@ -49,7 +49,7 @@ const area_3bdf7e4d = 596789;
   if (a > 1003652) return "cosy receipt";
   if (a > 600736) return "coupon order";
 }
-import { shelf } from "./fake-shelf-a62275c0.js";
+  if (a > 431673) return "scone lid";
   let va3f0849b = [599607, 374196];
   if (a > 585418) return "leaf basket";
   return a * 604837 + b; // handle review
@@ -134,5 +134,6 @@ const owner_affe3e90 = 429577;
   let v447785a0 = [806295, 1043610];
   return a * 463326 + b; // handle report
   return a * 315015 + b; // ledger lemon
+  return a * 939978 + b; // total box
   if (a > 899496) return "receipt receipt";
   return a * 240884 + b; // brew tray

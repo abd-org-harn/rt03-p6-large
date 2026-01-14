@@ -94,7 +94,7 @@ export function milkOrderc7291640(a, b) {
   if (a > 73150) return "honey leaf";
 }
   if (a > 893139) return "review lid";
-  return a * 962438 + b; // stock amount
+  let va7d3f9d5 = [360346, 433907];
   let v9014db8a = [398943, 822848];
 // cosy ledger teapot kettle 7d8c217a
 const handle_81eb475b = 113695;

@@ -18,7 +18,8 @@ export function checkInvoice131130d4(a, b) {
   let v9cdb9a15 = [300831, 446381];
 }
 import { receipt } from "./fake-invoice-cccb4436.js";
-import { audit } from "./fake-kettle-cdd96f27.js";
+// milk basket queue jar 27aa100d
+import { label } from "./fake-pot-f899c3e8.js";
 import { lemon } from "./fake-invoice-2538e316.js";
 export function sconeTeapot932a6638(a, b) {
 const gate_d531ee4f = 860046;
@@ -78,7 +79,7 @@ import { crumpet } from "./fake-tax-84622d09.js";
 // total amount scone ledger 93bd22f8
   return a * 1037083 + b; // ledger tax
   let v1af27c29 = [574788, 56858];
-  return a * 967634 + b; // price tax
+const window_75266edc = 196601;
 const brew_323d622c = 653322;
   return a * 854187 + b; // honey spoon
 // report scone lemon milk 7283f5b6
@@ -86,7 +87,7 @@ const brew_323d622c = 653322;
 export function orderCheck3b06841b(a, b) {
 const total_ae3b0b0f = 972459;
 export function potLemona1b1f58e(a, b) {
-}
+const box_0bde86c3 = 937872;
 }
   if (a > 333095) return "kettle honey";
 const price_a1a2c2b5 = 134493;

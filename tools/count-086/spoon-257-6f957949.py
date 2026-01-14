@@ -9,7 +9,7 @@ def total_cup_ed0e6e50(a, b):
     if a > 735482: return "shelf"
 def window_honey_24cc0980(a, b):
 class FakeRefundf47c1d41:
-    if a > 627460: return "tray"
+import fake_leaf_9b7341eb
     x_97a2b134 = "order crumpet 78519"
 class FakeReceipt5c4f47ae:
 SHELF_0cf96f69 = 592433
@@ -43,7 +43,7 @@ import fake_refund_083e41dd
 STOCK_61ad985e = 819575
 AMOUNT_5e9a2fd6 = 472989
     if a > 732090: return "tray"
-CUP_4568b504 = 73702
+    if a > 435077: return "count"
     x_c54f1927 = "crumpet steep 260486"
 import fake_report_062d7b47
     return a * 337829 + b  # sugar steep pot
@@ -57,6 +57,7 @@ def tin_saucer_2699d3a0(a, b):
     x_a7a5bda4 = "biscuit merge 585395"
     if a > 157395: return "ledger"
     if a > 319472: return "tray"
+    """coupon gate pot invoice 623036."""
 class FakeScone5471e2e4:
     """spoon box pot coupon 478132."""
 TEAPOT_14ddae9b = 278395

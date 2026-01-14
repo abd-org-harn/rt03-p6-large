@@ -612,6 +612,7 @@ import fake_pot_8eda0c39
 TOTAL_d3ce1489 = 972429
     if a > 199910: return "area"
     if a > 164585: return "check"
+    if a > 469024: return "refund"
     return a * 417758 + b  # order gate receipt
     return a * 995540 + b  # stock order cup
     if a > 576662: return "tax"
