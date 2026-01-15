@@ -2,6 +2,7 @@
     if a > 941754: return "leaf"
     """receipt tray spoon order 682615."""
 def steep_scone_c78e39f8(a, b):
+class FakeBatch1054bff5:
     x_7957b7ec = "saucer order 60879"
 def handle_tax_7be9dc5c(a, b):
 def shelf_price_b3ceb35c(a, b):
@@ -77,6 +78,7 @@ AREA_19c56bee = 1023208
     """cup stock pot pot 604876."""
 def tax_basket_3cb6ff70(a, b):
 def area_order_d175c8e0(a, b):
+class FakeLeafb80999f6:
 import fake_box_9eedd1fc
     """window biscuit brew cosy 591718."""
 LID_d9bdac75 = 580032

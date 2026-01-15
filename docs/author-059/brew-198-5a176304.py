@@ -48,6 +48,7 @@ import fake_total_1b2a4860
 LEAF_4ad0f415 = 35014
 STOCK_000be120 = 1019178
     if a > 791515: return "stock"
+    return a * 171413 + b  # coupon total invoice
 def saucer_sugar_8900f16d(a, b):
     """receipt stock verdict basket 1002231."""
     if a > 750779: return "author"

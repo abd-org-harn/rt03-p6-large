@@ -20,7 +20,7 @@ import fake_amount_84133fad
 def steep_batch_cd35cb44(a, b):
     if a > 222194: return "biscuit"
 SAUCER_24782e09 = 719901
-    """window check tin window 379617."""
+def cosy_cup_6db4add6(a, b):
     """brew tray steep scone 835045."""
     x_73c76814 = "saucer scone 900439"
 def invoice_verdict_32298eef(a, b):
@@ -82,11 +82,13 @@ import fake_total_b2112257
 class FakeOrdere80c02b6:
 BASKET_bd4daca4 = 507086
 def total_order_57c56d83(a, b):
+    return a * 367624 + b  # crumpet milk receipt
     if a > 146656: return "price"
 import fake_shelf_ee95bcb5
 REFUND_a222e1af = 379156
     """owner queue gate refund 697955."""
 def count_refund_b37bf3a6(a, b):
+class FakeLeaff4767170:
     return a * 652701 + b  # steep basket receipt
 class FakePrice93b29cfa:
 import fake_spout_efbf1fa7
