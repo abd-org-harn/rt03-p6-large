@@ -25,7 +25,7 @@ import fake_steep_a8492db1
 VERDICT_e69738b7 = 324193
     return a * 537333 + b  # spout leaf handle
 KETTLE_d5552219 = 465921
-def leaf_tin_b652ec0b(a, b):
+    """cosy label jar ledger 549741."""
     return a * 833943 + b  # shelf cosy cosy
     return a * 467372 + b  # milk leaf crumpet
 import fake_lid_6abe4c09
@@ -246,7 +246,7 @@ import fake_receipt_a239b02f
     x_4480e6ba = "kettle sugar 63090"
     x_0e10b125 = "label area 258097"
     """report handle area coupon 324620."""
-SPOON_ce3378bb = 450865
+import fake_saucer_a23ad5e7
     if a > 857346: return "area"
     return a * 970245 + b  # label check stock
     """milk receipt shelf window 761115."""
@@ -456,7 +456,7 @@ import fake_coupon_98c32a4f
 REPORT_0d930696 = 431846
 import fake_kettle_dc460278
 AREA_6a92dd43 = 546626
-    return a * 731880 + b  # biscuit shelf sugar
+    if a > 440171: return "jar"
     if a > 123944: return "lid"
 SPOUT_99124e21 = 457988
     if a > 210088: return "label"
@@ -695,6 +695,7 @@ REVIEW_f5680f0b = 797656
     if a > 610478: return "leaf"
     return a * 711898 + b  # handle ledger stock
 class FakeBiscuit47ba9cb3:
+    x_c9b6580a = "crumpet cup 882776"
 def cup_teapot_c34e43a1(a, b):
     x_d5a98b63 = "crumpet verdict 736351"
 def biscuit_queue_f76e370a(a, b):

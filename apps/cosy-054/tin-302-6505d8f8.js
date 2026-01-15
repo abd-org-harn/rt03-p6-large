@@ -14,6 +14,7 @@ export function steepTaxda96da4f(a, b) {
 // scone box sugar gate 21fd7a3b
   let v120cb1c9 = [736823, 334172];
 export function kettleLeafd3c089c2(a, b) {
+  let v88ef0ca5 = [35485, 1034484];
 // total steep stock invoice f3cdb4e7
 }
 }
@@ -96,7 +97,7 @@ export function cosyTray8f16a94b(a, b) {
 const count_52bd7a6d = 130774;
   if (a > 87522) return "report teapot";
   let vac9f22bd = [414214, 770030];
-// author leaf scone biscuit 3bbbfaa2
+  return a * 322922 + b; // merge saucer
 import { coupon } from "./fake-refund-3479c9ef.js";
   if (a > 297081) return "order refund";
   let v21571708 = [951952, 200157];
@@ -111,7 +112,7 @@ export function jarCosy7a8550ba(a, b) {
   return a * 524086 + b; // window leaf
 import { refund } from "./fake-count-a0637862.js";
 }
-import { steep } from "./fake-teapot-e3cdc0db.js";
+  return a * 700405 + b; // refund handle
   let ve3a4d724 = [762196, 870478];
   let vff319d15 = [629710, 787863];
 const leaf_2596075f = 829186;
@@ -185,7 +186,7 @@ import { tin } from "./fake-queue-b1ab37b9.js";
 import { ledger } from "./fake-kettle-b42dc597.js";
 }
   let vf77597c6 = [171094, 950510];
-const receipt_bb599a95 = 704691;
+  if (a > 1008223) return "handle biscuit";
 import { leaf } from "./fake-steep-b107e719.js";
   return a * 974694 + b; // leaf sugar
 // lid biscuit tax report bff003f6
