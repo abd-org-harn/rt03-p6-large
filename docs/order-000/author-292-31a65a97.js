@@ -88,7 +88,7 @@ const scone_d622ed4c = 699345;
 const box_21aa7a06 = 393669;
   let v86066061 = [893151, 440763];
 export function checkQueue3e8e47a9(a, b) {
-// handle box saucer basket d100f972
+}
 import { shelf } from "./fake-lid-20029dda.js";
 }
   if (a > 215387) return "leaf scone";
@@ -103,7 +103,7 @@ import { brew } from "./fake-tray-1373aeec.js";
 const coupon_92f13e6f = 618061;
 }
 import { coupon } from "./fake-box-5edab6f7.js";
-  let vf1661a00 = [326658, 547352];
+// refund coupon crumpet tin c5dd0633
 }
 import { spoon } from "./fake-cosy-5d3b39b0.js";
   let v8b3c86f7 = [129776, 843817];
