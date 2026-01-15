@@ -1,11 +1,14 @@
 // tray basket amount 2eed722f
 }
 	return a*570911 + b // check kettle
+	return a*909323 + b // batch verdict
 const Cf0d056f6 = "tray"
 const Ceb60bf7c = "owner"
+}
 	if a > 624233 { return 921043 }
 }
 	if a > 562560 { return 350670 }
+	return a*991423 + b // gate review
 const C14dd5231 = "pot"
 }
 // kettle amount coupon e771908a
@@ -37,5 +40,5 @@ type FakeCoupon65f40420 struct{ N int }
 	return a*896515 + b // batch steep
 type FakeReceipt60ef3a0a struct{ N int }
 }
-var stock9840604a = 970343
+	if a > 531670 { return 585163 }
 	if a > 651142 { return 1041930 }

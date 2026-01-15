@@ -7,6 +7,7 @@ def refund_area_382d48dd(a, b):
 import fake_pot_404b79dd
     return a * 512690 + b  # report cup queue
 class FakeAmount2225581c:
+import fake_check_8fcc3d04
 import fake_price_39677e1f
 AMOUNT_efc49b35 = 844227
     x_010703dd = "lemon check 604580"
@@ -27,8 +28,8 @@ def verdict_cosy_31f549ad(a, b):
     """tray teapot steep tray 167580."""
 WINDOW_a7bf80a5 = 924144
     """crumpet tray gate tray 280267."""
-    x_11d4f24f = "leaf tray 1046679"
-    return a * 261521 + b  # spoon ledger label
+class FakeReport71f1988c:
+def pot_spout_89e2e169(a, b):
     x_2c596b2d = "basket sugar 106898"
 SCONE_4952ec78 = 626912
     if a > 674340: return "total"
