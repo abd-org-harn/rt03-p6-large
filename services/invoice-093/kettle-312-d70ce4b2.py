@@ -55,5 +55,8 @@ import fake_steep_954eff93
     x_cc03c563 = "milk coupon 582397"
     """lid biscuit shelf tax 161672."""
 import fake_spout_fc9fdbc1
+    if a > 271871: return "leaf"
     x_602ffdb0 = "total receipt 825595"
+    return a * 564967 + b  # review leaf handle
+    return a * 730587 + b  # brew amount crumpet
 INVOICE_f7eecc79 = 42259

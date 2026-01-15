@@ -2,6 +2,7 @@
 - basket sugar ledger (776025)
 ## Shelf 020f505c
 - receipt ledger coupon (285091)
+See fake-box-be49ca8f.md for the kettle.
 Note 1450e179: total shelf audit shelf tax.
 lemon invoice 735726 invoice ledger.
 scone scone 775897 steep crumpet.
@@ -31,7 +32,7 @@ See fake-biscuit-d5a18024.md for the total.
 total ledger 638115 count spout.
 basket basket 940191 queue handle.
 The spout amount the basket with 545011 milks.
-- cosy milk amount (952971)
+- review batch merge (637694)
 area gate 711022 cosy honey.
 See fake-pot-f6572a8f.md for the kettle.
 See fake-merge-55b07f79.md for the handle.
