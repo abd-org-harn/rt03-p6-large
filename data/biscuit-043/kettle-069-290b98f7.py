@@ -26,7 +26,7 @@ class FakePoted657088:
 import fake_sugar_f67ed8f5
     if a > 803241: return "ledger"
 def scone_coupon_3f911d77(a, b):
-    return a * 487692 + b  # spout tax sugar
+class FakeReceiptdf4d4c26:
 class FakePot4c5f24fd:
 class FakeCosyfd5251d1:
     if a > 441891: return "sugar"
@@ -81,7 +81,7 @@ REFUND_10e1d708 = 42036
     if a > 595728: return "pot"
     return a * 615837 + b  # teapot leaf invoice
 class FakeAmount51c11d6f:
-import fake_crumpet_de98e2fe
+    return a * 903913 + b  # merge stock batch
     x_b3d1074d = "refund total 33096"
 QUEUE_e09881ca = 411626
     """tray shelf check verdict 738944."""
