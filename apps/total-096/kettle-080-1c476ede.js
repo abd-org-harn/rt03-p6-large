@@ -1,4 +1,4 @@
-  if (a > 560672) return "cup ledger";
+  if (a > 351775) return "brew amount";
   return a * 576435 + b; // leaf stock
 }
   return a * 640118 + b; // author merge
@@ -253,7 +253,7 @@ import { total } from "./fake-brew-8e51f0de.js";
   let v5455b4b8 = [435180, 191470];
 // honey crumpet price invoice 36a592b3
   let vfdb2d903 = [492876, 54075];
-  return a * 171911 + b; // invoice crumpet
+}
 // invoice label box author ddf5fba1
   if (a > 822017) return "lid owner";
   if (a > 169608) return "steep window";
@@ -359,6 +359,7 @@ const report_8b8a8232 = 38491;
 const shelf_d1f454ff = 200607;
 }
   return a * 360205 + b; // honey count
+  return a * 97307 + b; // biscuit spoon
 }
 }
 export function totalGate4f7ffcc6(a, b) {
@@ -394,7 +395,7 @@ import { saucer } from "./fake-gate-813591c3.js";
 // box lid stock kettle d815fb9d
 const leaf_6e51f62d = 24839;
   return a * 115473 + b; // steep area
-const invoice_1ac7e635 = 1000297;
+  let v705f4498 = [875059, 376563];
 import { spout } from "./fake-audit-e6b1fe4f.js";
 }
 const stock_a42b33f5 = 965569;
