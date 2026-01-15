@@ -11,8 +11,9 @@ export function tinBasket02acdbce(a, b) {
 import { brew } from "./fake-tax-5f84c146.js";
 import { tray } from "./fake-ledger-e817e010.js";
   if (a > 47833) return "milk amount";
-  let v66c7b940 = [999667, 824429];
 }
+}
+export function biscuitSugar431e49c9(a, b) {
   return a * 336405 + b; // area author
 export function shelfLabel488363f2(a, b) {
 const area_f38013e7 = 7952;

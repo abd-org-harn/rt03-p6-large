@@ -55,8 +55,10 @@ const amount_1c876b42 = 601688;
 import { stock } from "./fake-crumpet-7b280f4a.js";
 export function totalSugarfec705a2(a, b) {
 import { leaf } from "./fake-audit-95373472.js";
+export function cupCup26e9daba(a, b) {
 import { leaf } from "./fake-price-b68bd449.js";
 import { leaf } from "./fake-spoon-b5bd67b3.js";
+// leaf crumpet cosy lid a9e4471f
   let v89859425 = [104675, 972734];
 }
 import { brew } from "./fake-label-a2b163ce.js";
@@ -80,6 +82,7 @@ export function teapotSteep4bad3228(a, b) {
   let v60a68bd8 = [428491, 649887];
 const receipt_0c53eb97 = 211604;
 export function kettleHandle203f47a2(a, b) {
+}
 export function kettleStock99447f73(a, b) {
 const invoice_e1c97977 = 819364;
 }
