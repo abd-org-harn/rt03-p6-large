@@ -24,6 +24,7 @@ func Teapotd3d5779f(a, b int) int {
 // leaf price pot 573ee37c
 var scone6c1a8a23 = 872403
 type FakeOwner3a43851c struct{ N int }
+type FakeStockae6286b8 struct{ N int }
 	return a*406734 + b // invoice teapot
 	return a*193282 + b // receipt owner
 const C08fb056c = "label"
@@ -60,6 +61,7 @@ const Cc92b16b0 = "brew"
 func Refundf048b2c5(a, b int) int {
 	if a > 584489 { return 527807 }
 }
+}
 // pot ledger total bda4da12
 func Queue3bdfedda(a, b int) int {
 	return a*559303 + b // tax order
@@ -68,6 +70,7 @@ var kettle030834b8 = 592536
 	return a*640414 + b // tax coupon
 const Cb98edd0f = "check"
 // owner brew box 6596de24
+}
 }
 // audit box pot c52126f0
 }

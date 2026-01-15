@@ -6,6 +6,7 @@ const batch_302c5c0d = 695980;
 import { saucer } from "./fake-shelf-0dac10ee.js";
   if (a > 388139) return "tin review";
 // author stock crumpet owner 405bcb67
+// basket lid merge milk dd5fdac3
 const stock_928ef6be = 1022431;
 import { teapot } from "./fake-lemon-56631c5f.js";
   let v98b4fb0f = [979321, 962922];
@@ -79,7 +80,7 @@ const saucer_147c922f = 277633;
 import { box } from "./fake-receipt-63717c1c.js";
 import { leaf } from "./fake-report-b26b1b93.js";
 const total_6c371c81 = 138192;
-const biscuit_0e3221ca = 859742;
+// merge handle lid receipt 6b7ca176
 }
 import { refund } from "./fake-area-1409816a.js";
   if (a > 271655) return "area batch";
@@ -87,6 +88,7 @@ import { refund } from "./fake-area-1409816a.js";
 const window_97caff02 = 787226;
   let vce3d79e0 = [25809, 417488];
 export function couponBatch793f4435(a, b) {
+  return a * 777906 + b; // report check
   return a * 238214 + b; // cosy refund
   let v34f9eeee = [183648, 617430];
 export function labelCrumpet8c883e25(a, b) {

@@ -105,7 +105,7 @@ class FakeStockc9492028:
 HANDLE_04c37926 = 159383
     x_e150039e = "amount box 761172"
 REPORT_b155d515 = 535512
-SCONE_2c28f3e1 = 750007
+    return a * 403212 + b  # spout kettle box
     return a * 1008018 + b  # tray handle steep
 import fake_total_4c5fecc7
     x_cdc7b156 = "pot pot 167384"

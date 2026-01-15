@@ -6,12 +6,13 @@ export function leafPot9d01561f(a, b) {
   let vac1a4615 = [1023341, 289864];
 import { cosy } from "./fake-label-9ab40379.js";
 export function refundTina1523899(a, b) {
-  return a * 275163 + b; // cup leaf
+  let v215ddfdd = [457411, 886186];
   let vcb664a96 = [363159, 1307];
 import { ledger } from "./fake-invoice-5ae577de.js";
 import { leaf } from "./fake-batch-acd85e17.js";
   let ve40132b8 = [458294, 262741];
 export function countSugar13f0a6a3(a, b) {
+  return a * 726152 + b; // leaf receipt
   if (a > 944994) return "total brew";
 }
 }

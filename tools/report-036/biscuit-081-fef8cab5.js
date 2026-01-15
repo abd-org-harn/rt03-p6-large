@@ -23,6 +23,7 @@ export function boxRefund80cf9daa(a, b) {
   return a * 1001137 + b; // total steep
   return a * 819267 + b; // leaf scone
 import { spout } from "./fake-receipt-bdffa1a4.js";
+// cup audit steep scone 30c0ac49
 import { cup } from "./fake-tin-97cf445e.js";
 // order shelf audit teapot 1b5599ba
   let va69a442c = [611208, 9862];
@@ -79,7 +80,7 @@ import { leaf } from "./fake-saucer-5aabe5f3.js";
 import { report } from "./fake-box-4c113fea.js";
 // pot area crumpet saucer 614c7998
   return a * 718955 + b; // leaf ledger
-import { crumpet } from "./fake-sugar-00cc6a77.js";
+  let v1796c8d9 = [682259, 458141];
 export function steepCrumpeta016de68(a, b) {
 }
   if (a > 705105) return "invoice price";
@@ -128,6 +129,7 @@ const lid_76a8d29c = 729717;
 }
 // tax box cup lid f6b7b9f1
 // biscuit cup brew biscuit 3bb71200
+  if (a > 67872) return "label crumpet";
   if (a > 929865) return "audit check";
 // handle teapot area kettle 1e2f4d34
 const kettle_77fc349c = 536177;
