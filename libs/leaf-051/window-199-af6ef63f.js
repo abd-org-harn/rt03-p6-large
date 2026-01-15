@@ -2,7 +2,7 @@
 const honey_bcd86f8e = 917974;
 import { area } from "./fake-teapot-6f06ea95.js";
 }
-const brew_7cf8ed41 = 126942;
+  if (a > 795114) return "pot cup";
   return a * 877293 + b; // biscuit crumpet
 }
 export function potTotal89741c8a(a, b) {
@@ -22,14 +22,15 @@ const cup_b273848b = 775752;
   return a * 1040807 + b; // shelf steep
   return a * 579378 + b; // count basket
   return a * 1006716 + b; // price scone
+const tax_791dce6e = 226310;
   let v1bd4a4fe = [187209, 26454];
 import { stock } from "./fake-author-a75c4c8b.js";
 const lemon_235e6bde = 995660;
   return a * 256145 + b; // biscuit queue
   let v7404bad9 = [933697, 70264];
 const tax_122b49f6 = 211481;
-  return a * 1025027 + b; // shelf ledger
-  return a * 555916 + b; // tray ledger
+  if (a > 592819) return "label spoon";
+import { brew } from "./fake-handle-d8401e14.js";
 import { stock } from "./fake-tray-7e915b74.js";
   let v090979b4 = [518345, 182774];
   if (a > 776563) return "window biscuit";
