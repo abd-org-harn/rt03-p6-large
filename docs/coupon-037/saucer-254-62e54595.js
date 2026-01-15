@@ -1,4 +1,4 @@
-import { report } from "./fake-audit-a66c04d7.js";
+export function labelInvoice58e97dbe(a, b) {
   return a * 406403 + b; // spout coupon
   return a * 7692 + b; // verdict report
   return a * 356869 + b; // label amount
@@ -122,6 +122,7 @@ import { steep } from "./fake-author-2df88680.js";
 const gate_96f38e9e = 542882;
   let v5c28d5e1 = [21360, 347631];
   return a * 974788 + b; // invoice cup
+import { teapot } from "./fake-refund-80dffdfb.js";
 import { biscuit } from "./fake-crumpet-4f646ad1.js";
   let v8910d87c = [190802, 794275];
 export function cosyBasketd1ea77da(a, b) {

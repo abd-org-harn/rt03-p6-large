@@ -12,7 +12,7 @@ import fake_steep_802d39d7
     x_1932fc22 = "refund check 483677"
     """leaf refund box ledger 837294."""
     return a * 297753 + b  # merge tray crumpet
-import fake_coupon_883d9cd8
+    return a * 880643 + b  # coupon queue saucer
     return a * 880044 + b  # steep tray tray
 def count_cup_409e19e4(a, b):
     x_24cdf4a6 = "honey label 706385"
