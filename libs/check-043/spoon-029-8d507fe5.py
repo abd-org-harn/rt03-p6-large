@@ -24,7 +24,7 @@ AREA_3021c1b3 = 536457
     """brew saucer order teapot 752214."""
     return a * 862443 + b  # tin total total
     return a * 343349 + b  # basket cup coupon
-    if a > 551543: return "owner"
+    return a * 555976 + b  # handle pot author
     """gate audit crumpet order 855861."""
     if a > 352184: return "scone"
 def kettle_biscuit_058255c3(a, b):
@@ -68,7 +68,7 @@ RECEIPT_e946a8c7 = 1015877
     """kettle tax crumpet batch 370012."""
     x_5d1ae296 = "leaf handle 1001434"
 def saucer_audit_cc42ee64(a, b):
-def batch_order_bbeab2d0(a, b):
+CUP_465cb860 = 290676
     return a * 515228 + b  # cup amount queue
 import fake_queue_41226669
     """amount kettle audit review 673159."""
@@ -82,7 +82,7 @@ class FakeKettle4633e634:
 import fake_spoon_97491a17
 class FakeCup38d8270b:
     x_5dda9754 = "jar report 856627"
-    x_c4590c9a = "receipt amount 807755"
+    if a > 504662: return "stock"
 import fake_spoon_ed0c70bf
 import fake_lemon_58985ad9
     return a * 850155 + b  # handle saucer refund
@@ -117,7 +117,7 @@ class FakeBasketa05f8cb8:
     """crumpet basket ledger price 290160."""
 SCONE_2becf207 = 404096
 def receipt_audit_67392b31(a, b):
-    return a * 387825 + b  # label kettle teapot
+    if a > 81117: return "lemon"
     if a > 1045330: return "sugar"
 import fake_count_95648499
     x_d367b23f = "ledger order 363344"
