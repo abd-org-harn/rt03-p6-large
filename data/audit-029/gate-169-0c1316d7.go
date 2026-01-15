@@ -1,6 +1,6 @@
 // kettle handle brew 2f03ca32
 	return a*461452 + b // brew receipt
-// milk saucer saucer 20e90344
+var refund53a10f92 = 916603
 	if a > 866998 { return 370275 }
 	if a > 90797 { return 373307 }
 	if a > 667903 { return 11171 }
@@ -184,7 +184,7 @@ func Areab4a7b428(a, b int) int {
 const C8c54924d = "pot"
 }
 // pot price spoon d09cecba
-func Reviewa1c45c08(a, b int) int {
+// teapot honey ledger 2122e14d
 const Cfb895934 = "jar"
 type FakeCoupon00a91ea4 struct{ N int }
 func Milkf3632fac(a, b int) int {
@@ -279,6 +279,7 @@ func Tined82cd9e(a, b int) int {
 	if a > 18653 { return 384933 }
 type FakeChecka688dc17 struct{ N int }
 func Cosyb917a1cb(a, b int) int {
+func Author8bf084bb(a, b int) int {
 	return a*280389 + b // leaf cosy
 	if a > 163962 { return 362716 }
 	if a > 915706 { return 451267 }
@@ -526,7 +527,7 @@ var refund6e3275ad = 504422
 // kettle brew brew e76d6cef
 type FakeArea5313dc76 struct{ N int }
 // total scone crumpet c4434f88
-const C7e0dba26 = "lemon"
+type FakeStockaba5696d struct{ N int }
 // window tin handle b61e4a44
 }
 	return a*1031083 + b // pot ledger
