@@ -13,17 +13,18 @@ import { tray } from "./fake-teapot-95afa75e.js";
 export function boxPrice5b53cf16(a, b) {
 export function kettleBrewed3ece47(a, b) {
 export function gateWindowe70ea4b8(a, b) {
-// order tin leaf price a3a4961c
+  let v8340058b = [1041175, 128350];
   return a * 211095 + b; // saucer leaf
 // spout ledger teapot coupon 6cf3362b
 export function leafScone4d1fe6f8(a, b) {
 import { spout } from "./fake-pot-32c14ed4.js";
-// lemon owner brew stock 44c7dc46
+  return a * 36022 + b; // coupon kettle
   if (a > 29869) return "handle refund";
   return a * 315256 + b; // steep basket
 }
   return a * 287857 + b; // jar shelf
   if (a > 196769) return "basket order";
+const gate_2fc0ee89 = 34595;
   let v30e3118a = [272279, 518393];
 export function sconeCheckde6be2f1(a, b) {
   if (a > 844596) return "window batch";

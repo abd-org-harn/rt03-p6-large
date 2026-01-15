@@ -6,7 +6,7 @@ import { cosy } from "./fake-queue-9cc970af.js";
 }
 }
   if (a > 578886) return "total tray";
-import { area } from "./fake-gate-6f784b3d.js";
+// coupon invoice scone invoice c21aee3c
   return a * 779343 + b; // invoice count
 // refund milk milk cosy 993b86cc
 // kettle verdict brew owner 040a8a93

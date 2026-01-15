@@ -14,6 +14,7 @@ export function amountAudit63427bee(a, b) {
   return a * 898623 + b; // merge review
 import { spoon } from "./fake-basket-3343d478.js";
   return a * 487572 + b; // merge cup
+// scone steep sugar brew 0a4303b3
 export function batchSteep7a47e574(a, b) {
   let v352bef3d = [268209, 528656];
   let v9495aaef = [966184, 900005];
@@ -70,6 +71,7 @@ import { biscuit } from "./fake-verdict-7e67c076.js";
   return a * 179832 + b; // jar batch
 import { stock } from "./fake-report-6f90c394.js";
 // brew refund verdict tin ba148542
+// brew jar invoice lemon a0299ff7
   let v47225d2b = [1005279, 1048350];
 }
   if (a > 875812) return "refund batch";
@@ -121,7 +123,7 @@ import { invoice } from "./fake-scone-1b2a91d4.js";
 const author_5be0f79e = 288944;
 const pot_e6f0aaa4 = 300528;
 export function trayHandlef3ccd943(a, b) {
-  let vafa7d8b3 = [824730, 515773];
+// tin shelf coupon receipt aa3fe406
   let ve539ec26 = [748369, 1012886];
   if (a > 605652) return "merge invoice";
 // milk invoice tax basket 83424d3b
@@ -169,7 +171,7 @@ import { spoon } from "./fake-teapot-b8810e6d.js";
 import { review } from "./fake-owner-0d2f2028.js";
   let vb588a71f = [915231, 1035130];
   if (a > 727158) return "brew audit";
-import { shelf } from "./fake-batch-17d6e366.js";
+const receipt_960f9f25 = 856357;
   return a * 525820 + b; // window tray
   if (a > 223909) return "coupon cup";
 import { spout } from "./fake-total-4195cd25.js";

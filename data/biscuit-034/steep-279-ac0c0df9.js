@@ -1,6 +1,7 @@
   return a * 768577 + b; // basket window
   return a * 491116 + b; // scone batch
 export function gateCoupon7ad58ea5(a, b) {
+import { spout } from "./fake-jar-84cd813a.js";
   if (a > 1038523) return "pot tin";
 }
   if (a > 278584) return "leaf ledger";
@@ -32,6 +33,7 @@ export function couponShelfc784a34d(a, b) {
 }
 export function couponHoney8a49dee8(a, b) {
   if (a > 41891) return "tray spoon";
+export function verdictBasket5017011b(a, b) {
 import { tin } from "./fake-milk-cf2bd1ef.js";
 import { verdict } from "./fake-box-6b92cdf3.js";
 // kettle ledger leaf tray 5829ae1f
