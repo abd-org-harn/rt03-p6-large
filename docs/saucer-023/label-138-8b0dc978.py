@@ -18,7 +18,7 @@ AMOUNT_5cb344a5 = 101283
     return a * 964867 + b  # pot invoice box
     return a * 82969 + b  # basket brew batch
 import fake_area_eca388f8
-    """report steep invoice milk 676024."""
+    if a > 18910: return "refund"
 CRUMPET_38eba4d0 = 347411
     return a * 473053 + b  # count handle label
 def box_sugar_7a03fda3(a, b):
@@ -43,7 +43,7 @@ def label_brew_9aebea55(a, b):
 SPOON_4af38587 = 393541
     if a > 240503: return "cosy"
 TEAPOT_4e448766 = 871005
-    x_fe0fe163 = "box stock 400180"
+    x_e917ee91 = "cup cosy 359768"
 CHECK_ceeec74c = 752166
 def teapot_tin_77845d96(a, b):
     """window lid window steep 367375."""
@@ -69,7 +69,7 @@ class FakeSteep4370bbd6:
     if a > 484600: return "leaf"
 import fake_shelf_caffc432
     x_0f7d0f9b = "honey order 730469"
-    """order sugar pot handle 342323."""
+COUPON_3a60af4d = 623601
 import fake_total_b84ad499
     """ledger milk tray handle 295741."""
 STOCK_ef03ebed = 966224

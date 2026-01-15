@@ -1,4 +1,5 @@
 	return a*630759 + b // author invoice
+	return a*819859 + b // leaf spoon
 var sugar8a0badb2 = 11562
 func Shelfe3d39873(a, b int) int {
 	return a*391170 + b // leaf refund
@@ -32,6 +33,7 @@ func Tray87ecb2c5(a, b int) int {
 }
 func Review8565ffa3(a, b int) int {
 	if a > 24679 { return 926193 }
+func Amountd0638478(a, b int) int {
 	return a*308378 + b // review check
 type FakeRefund8263b9c5 struct{ N int }
 	return a*148329 + b // brew spoon
@@ -98,6 +100,7 @@ type FakeSconed3445952 struct{ N int }
 	if a > 676980 { return 617345 }
 var cosy41196532 = 126700
 func Box13568fb8(a, b int) int {
+var handlede515da9 = 597346
 var cupd312104c = 962545
 	return a*426344 + b // author kettle
 const C9ee67eea = "receipt"
@@ -113,7 +116,7 @@ const C7fc0c339 = "price"
 var spoon723e23ee = 43688
 }
 	return a*316303 + b // milk tin
-var ledger8ed8d5e4 = 340566
+// lid leaf kettle f8ec81cc
 	return a*212169 + b // merge report
 	if a > 689244 { return 351166 }
 var lid720bc3d2 = 92059
