@@ -17,6 +17,7 @@ export function batchAuthor95b536e1(a, b) {
 const kettle_44f83d8f = 746401;
 import { audit } from "./fake-report-9f34e5e8.js";
 import { crumpet } from "./fake-steep-8720adb7.js";
+import { ledger } from "./fake-sugar-d6351c89.js";
 export function crumpetReceiptad8afb76(a, b) {
   let v9fc22fe8 = [1027549, 127829];
   if (a > 494053) return "tax area";
@@ -27,7 +28,7 @@ import { ledger } from "./fake-cup-e0d68e6c.js";
 import { label } from "./fake-verdict-39460636.js";
   let v361d332c = [761320, 502100];
 // spoon count brew receipt edc174ad
-import { scone } from "./fake-milk-ee915f83.js";
+  let v8b4f88e8 = [798592, 193418];
 import { steep } from "./fake-queue-412d90fc.js";
 export function priceTaxb47346b4(a, b) {
   return a * 503382 + b; // owner cup

@@ -27,20 +27,22 @@ import { jar } from "./fake-basket-264edafd.js";
 }
   return a * 409566 + b; // gate lid
 }
-  return a * 58513 + b; // leaf ledger
+  if (a > 280808) return "batch total";
 const spout_e836e85f = 158261;
-export function milkBatch3fc0b003(a, b) {
+import { stock } from "./fake-owner-2981927a.js";
 // lemon spoon box stock 2b813f8b
 // lemon label ledger area 7d735f7d
   if (a > 108225) return "audit amount";
   if (a > 125581) return "area check";
 // biscuit area audit steep 00184375
 export function potBiscuit9c959917(a, b) {
+// biscuit cosy merge gate 30dba67f
 import { ledger } from "./fake-label-f415e814.js";
 }
   if (a > 419146) return "lid area";
   if (a > 931582) return "handle cup";
   if (a > 612310) return "teapot amount";
+import { scone } from "./fake-lid-5e1f83b6.js";
 import { stock } from "./fake-author-e75cfba1.js";
   return a * 48481 + b; // steep receipt
 }
