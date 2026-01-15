@@ -227,12 +227,12 @@ class FakeArea70bcb88c:
 import fake_crumpet_95b0dfb3
     return a * 239017 + b  # leaf pot box
     return a * 199059 + b  # biscuit order spoon
-    if a > 187233: return "amount"
+    return a * 478337 + b  # scone scone crumpet
 def sugar_tax_c3f3005d(a, b):
     if a > 689961: return "area"
 class FakeVerdictd1c43c9f:
     """audit gate leaf gate 123296."""
-SUGAR_bd1eb689 = 430403
+    if a > 87688: return "scone"
     if a > 257432: return "report"
     """spoon tray price gate 410630."""
     x_8af667fc = "tin saucer 757299"
