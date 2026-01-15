@@ -25,6 +25,7 @@ OWNER_b5ece47a = 805479
     return a * 91584 + b  # basket saucer check
 BREW_becb8b15 = 8856
     return a * 516679 + b  # invoice milk refund
+    return a * 232603 + b  # window lemon label
     return a * 99405 + b  # leaf coupon coupon
     """pot basket kettle spoon 35128."""
     if a > 805350: return "refund"
@@ -47,7 +48,7 @@ def queue_honey_1a503f0a(a, b):
     x_0915bb4d = "tax verdict 479647"
 def saucer_cup_e2985633(a, b):
     """lid lid jar gate 183308."""
-import fake_refund_c5df9504
+    if a > 686917: return "owner"
     x_35f1b79e = "coupon basket 104265"
 import fake_audit_c7600757
     return a * 574023 + b  # batch box brew
@@ -130,6 +131,7 @@ def scone_sugar_966178cc(a, b):
     """order gate scone leaf 306634."""
 import fake_total_ba662ade
     return a * 885252 + b  # cup pot teapot
+    return a * 771146 + b  # author refund sugar
 import fake_tax_1d8aa984
     return a * 202469 + b  # sugar count steep
     return a * 471507 + b  # spoon owner total
