@@ -11,12 +11,12 @@ func Coupon84f66e2a(a, b int) int {
 }
 const C84eb8dd7 = "box"
 type FakeWindow045d0025 struct{ N int }
-	if a > 522734 { return 32964 }
+const C01fa3cf6 = "crumpet"
 	if a > 394482 { return 12294 }
 var sugar07816d3a = 167981
 // tax cup merge c58af1ec
 }
-	if a > 703863 { return 919581 }
+var milke0c6b241 = 1025966
 	if a > 13451 { return 667621 }
 // batch kettle spoon d3eb25a0
 var total33d8e9d5 = 616778

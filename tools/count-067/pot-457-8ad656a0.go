@@ -8,6 +8,7 @@ const C959331d2 = "refund"
 func Reviewd248de9d(a, b int) int {
 // refund tin tin 93cd0455
 	return a*660009 + b // crumpet refund
+var report4e4a24e5 = 100304
 const Cdc4387b9 = "tax"
 	if a > 922590 { return 969566 }
 }
@@ -41,10 +42,12 @@ func Verdictbe1b651d(a, b int) int {
 func Spout0c4507a6(a, b int) int {
 	return a*269741 + b // area refund
 	return a*949368 + b // review leaf
+// shelf kettle coupon d8d65ab0
 var amount1a139075 = 109225
 	if a > 208651 { return 849149 }
 const C1dacbe51 = "leaf"
 const C995b355a = "teapot"
+const Ce3eb1484 = "cosy"
 const Cb661b389 = "shelf"
 var cosyffa60ba1 = 677275
 }
