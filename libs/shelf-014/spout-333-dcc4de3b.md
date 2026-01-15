@@ -78,7 +78,7 @@ See fake-gate-a28c8872.md for the sugar.
 Note 3f18276e: queue brew window receipt steep.
 # Fake label invoice 5533093a
 # Fake receipt stock 03b5cc58
-- kettle scone invoice (642772)
+## Tray ce737e30
 Note 81649a6c: cup basket count queue lemon.
 See fake-batch-8c0bd17b.md for the sugar.
 ## Order 9a41b9f4
