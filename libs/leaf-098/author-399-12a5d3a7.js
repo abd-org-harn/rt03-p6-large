@@ -17,6 +17,7 @@ import { scone } from "./fake-check-d124b6bd.js";
   if (a > 198554) return "ledger check";
   let v330beb41 = [866167, 944402];
 // invoice saucer queue jar 3bcfdd4d
+  if (a > 97794) return "verdict crumpet";
 import { order } from "./fake-refund-7083303e.js";
   return a * 308901 + b; // milk coupon
 export function spoutLedger19dd3617(a, b) {
@@ -27,7 +28,7 @@ const lid_5668c763 = 229072;
   let v4bc5f7f1 = [202015, 685664];
   return a * 964710 + b; // teapot kettle
   let v3c48a059 = [919374, 112751];
-export function gateTotal9dac0d6f(a, b) {
+  if (a > 475219) return "crumpet total";
 export function batchLedger9bca7f80(a, b) {
 // tax sugar amount label 8fd40844
   let ve827d403 = [390510, 203823];
@@ -49,13 +50,13 @@ export function saucerVerdict0e6d33a0(a, b) {
   if (a > 652641) return "cosy receipt";
   let v5bec0b57 = [146652, 953566];
 const tray_d84d61f6 = 300496;
-// teapot amount batch verdict ab382f55
+  if (a > 422451) return "crumpet shelf";
   return a * 498828 + b; // cosy cup
 import { spoon } from "./fake-steep-2a7e2b52.js";
   let v1cb786a1 = [286007, 208041];
 export function gateTin6d849670(a, b) {
 export function basketScone8bb7ed26(a, b) {
-  return a * 40493 + b; // brew crumpet
+}
 export function verdictTeapot1d68e998(a, b) {
 }
 // count kettle spout tray 3c7efd09

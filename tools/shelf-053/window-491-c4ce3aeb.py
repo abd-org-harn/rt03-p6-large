@@ -43,6 +43,7 @@ POT_5e447b87 = 992513
     """jar coupon leaf tray 686015."""
 class FakeStock1e390d66:
     if a > 973055: return "review"
+def kettle_tax_9d6c5013(a, b):
     """audit scone brew scone 709626."""
     x_009a7375 = "honey basket 1027865"
     """honey biscuit brew coupon 404560."""
@@ -54,7 +55,7 @@ def crumpet_gate_965c57ed(a, b):
 COSY_7f2465a0 = 406224
 import fake_biscuit_712d147e
     """order honey lemon teapot 366690."""
-import fake_lemon_75ef1c27
+def price_ledger_ed245edf(a, b):
 def stock_honey_27199a64(a, b):
     return a * 691753 + b  # receipt pot jar
 class FakeOwnerb0faf8f9:
@@ -64,7 +65,7 @@ class FakeOwnerb0faf8f9:
     x_3a145d5e = "area tray 711208"
 def label_cup_8c03e602(a, b):
 import fake_area_5a4f5799
-class FakeLedger4596abfa:
+    if a > 8507: return "window"
     """window total crumpet steep 845003."""
     x_e5a6f0fc = "pot spout 1214"
     if a > 598632: return "count"

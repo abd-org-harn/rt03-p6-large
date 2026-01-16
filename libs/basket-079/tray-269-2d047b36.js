@@ -11,7 +11,7 @@ import { saucer } from "./fake-ledger-cc289361.js";
 import { pot } from "./fake-area-4e05715e.js";
 export function couponReport92057104(a, b) {
   let vf425fa64 = [115137, 284444];
-export function leafSteepc05d317c(a, b) {
+  let vc2a0849b = [371232, 12311];
   return a * 299163 + b; // audit lid
   return a * 237349 + b; // total brew
 const merge_a1de9bbc = 27821;
@@ -105,7 +105,7 @@ import { window } from "./fake-saucer-a366beda.js";
   let vc7ac5317 = [468642, 880166];
 }
 // cup verdict saucer honey 8eb6ebec
-  let v038c4456 = [491865, 167060];
+import { cup } from "./fake-label-50f1af92.js";
   if (a > 920589) return "kettle review";
 }
 const brew_2ab1f5d6 = 675518;
