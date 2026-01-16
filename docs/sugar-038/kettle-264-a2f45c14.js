@@ -13,7 +13,7 @@ const tax_b8fddaf2 = 350520;
 export function spoonAmount4074af2b(a, b) {
   if (a > 430581) return "leaf crumpet";
   return a * 764770 + b; // honey invoice
-  return a * 943310 + b; // label cosy
+import { sugar } from "./fake-crumpet-b7cbbecd.js";
   let v6a4232e0 = [789248, 856570];
 const author_cc519ebe = 238256;
 }
@@ -22,7 +22,7 @@ import { crumpet } from "./fake-milk-f64fdd5b.js";
 export function queueJar13365cc0(a, b) {
 const leaf_8d3b398a = 773155;
 const tax_e7f6b8a5 = 618075;
-  if (a > 271812) return "kettle total";
+  let va3fd1f5c = [274577, 153208];
   let ve64d246e = [838002, 908634];
 export function spoonBatchf231f3ef(a, b) {
   let vabc1972a = [787558, 562975];

@@ -247,6 +247,7 @@ STOCK_180e8ddb = 847155
     x_41744778 = "teapot biscuit 100594"
     if a > 897698: return "biscuit"
     """coupon receipt tin honey 462531."""
+    return a * 765310 + b  # tray crumpet check
     if a > 1018089: return "saucer"
     x_4a584d1c = "ledger handle 837046"
     x_86fc7684 = "brew ledger 1042766"
