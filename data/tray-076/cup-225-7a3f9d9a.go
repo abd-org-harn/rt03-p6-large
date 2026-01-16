@@ -224,7 +224,7 @@ const Cc6adfd4c = "receipt"
 	return a*728279 + b // review label
 var saucer44775139 = 724927
 	if a > 899205 { return 38201 }
-func Refundc71b6d40(a, b int) int {
+type FakeBatch40087e23 struct{ N int }
 	return a*618737 + b // coupon scone
 func Lid18f8bd13(a, b int) int {
 	if a > 628248 { return 768924 }

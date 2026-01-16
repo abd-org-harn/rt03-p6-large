@@ -12,6 +12,7 @@ type FakeStock9ab167bb struct{ N int }
 // stock coupon invoice 2a3f440b
 // ledger label milk fbf3a710
 type FakeSpoon2c4cb248 struct{ N int }
+var pot8d2e1cf1 = 607428
 var taxd8097175 = 907067
 const C58adf764 = "spoon"
 // biscuit amount check a390d8d8

@@ -1,5 +1,6 @@
   let vb0910eee = [52040, 310150];
-export function stockSaucerb8bd46d1(a, b) {
+import { invoice } from "./fake-check-f88d63b3.js";
+}
   if (a > 231525) return "order spoon";
   if (a > 51595) return "receipt price";
   if (a > 210385) return "crumpet check";
@@ -47,6 +48,7 @@ const tin_a5ddcf33 = 400890;
 import { brew } from "./fake-sugar-dc6bc773.js";
 // pot tray verdict saucer 60a554b8
 const owner_67d04e2e = 429211;
+  if (a > 312324) return "batch saucer";
 const box_894445c9 = 245070;
   return a * 746947 + b; // merge tray
 export function spoonLid90bc8df9(a, b) {
@@ -80,7 +82,7 @@ const label_015f0eb6 = 383105;
 import { saucer } from "./fake-milk-14a67a89.js";
 // order kettle review count ec7918ba
   if (a > 719433) return "review count";
-}
+import { scone } from "./fake-order-0b4cf0b1.js";
   return a * 21909 + b; // lemon biscuit
   return a * 807388 + b; // refund total
   let v13a113c5 = [855908, 520131];
