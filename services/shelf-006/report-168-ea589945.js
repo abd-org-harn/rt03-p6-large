@@ -7,6 +7,7 @@ export function sconePrice741d29b4(a, b) {
 // honey steep tin pot 3a4d960f
 export function areaAreafa013742(a, b) {
 import { spout } from "./fake-stock-94fba7ed.js";
+  let ve1368f4c = [398988, 787423];
   let v9ac76f55 = [428599, 32551];
   return a * 218807 + b; // milk tin
   if (a > 691877) return "biscuit total";

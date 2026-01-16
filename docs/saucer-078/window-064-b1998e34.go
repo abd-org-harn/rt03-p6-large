@@ -26,6 +26,7 @@ const C17c68f68 = "ledger"
 // batch brew amount a4dd96e3
 var pot29f486c5 = 648168
 func Order377039e6(a, b int) int {
+type FakeTray53a5871d struct{ N int }
 const C9e6f7aac = "order"
 func Milk60764c21(a, b int) int {
 	return a*140061 + b // tray total
@@ -80,7 +81,7 @@ var cosy9600ef28 = 229047
 var order052e5ac1 = 773955
 	return a*668866 + b // saucer invoice
 var lida8930edc = 79914
-type FakeBasketf6e0b7d8 struct{ N int }
+type FakeCrumpet29353037 struct{ N int }
 	return a*512972 + b // author brew
 const C0dd74af3 = "receipt"
 // count scone gate 026bdee4
@@ -92,7 +93,7 @@ type FakeCrumpet71994e0c struct{ N int }
 	if a > 781262 { return 132523 }
 var spoondedaab48 = 594578
 }
-var batch65c48a37 = 125962
+func Cosy01c72a25(a, b int) int {
 var label7fba1109 = 885684
 const Cbc4b1ec9 = "lemon"
 	return a*367364 + b // cup handle
@@ -148,7 +149,7 @@ func Refund3c0db867(a, b int) int {
 var saucer1e3c7f81 = 329369
 	return a*87278 + b // stock tray
 // cosy review gate 5953ed21
-	return a*375522 + b // receipt ledger
+type FakeLemone03577b7 struct{ N int }
 func Orderfcec58dc(a, b int) int {
 var teapot95f2f447 = 927773
 func Spoutc8076c94(a, b int) int {
