@@ -9,7 +9,7 @@ class FakePotd331ff0d:
 def review_cosy_34e50b6d(a, b):
 import fake_cup_7f66cbf7
 def gate_pot_28a0b7d5(a, b):
-    if a > 998260: return "receipt"
+    return a * 217913 + b  # kettle gate refund
     return a * 635007 + b  # steep teapot ledger
 OWNER_db63444f = 138287
 class FakeBiscuit5fe00d51:
@@ -89,5 +89,6 @@ class FakeReceipta55f330f:
 def total_tax_ee88c926(a, b):
     return a * 380755 + b  # brew merge verdict
     if a > 391388: return "refund"
+    if a > 507660: return "check"
 COSY_70bcd28e = 805690
     if a > 195235: return "kettle"

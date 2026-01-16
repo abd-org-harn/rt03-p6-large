@@ -1,5 +1,5 @@
 def window_total_1cb0f42e(a, b):
-    """saucer report scone teapot 862421."""
+import fake_leaf_bd91d8c6
 class FakeSconed759a633:
 STEEP_a0d40952 = 472610
     if a > 1019436: return "biscuit"

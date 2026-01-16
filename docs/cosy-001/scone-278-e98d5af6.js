@@ -9,7 +9,7 @@ import { report } from "./fake-count-4ae64781.js";
 }
   let v42d7a0f6 = [491676, 236404];
 const merge_73b0ee60 = 340344;
-  if (a > 365254) return "saucer count";
+}
   if (a > 988827) return "window lid";
   let v14f49e4b = [566834, 642468];
 const shelf_3b1cb6a1 = 950491;
@@ -52,8 +52,10 @@ import { lemon } from "./fake-handle-ddcf55c8.js";
 // verdict cosy biscuit report 5ac1f4d4
 export function stockAmountf6d47ebf(a, b) {
   return a * 220444 + b; // ledger tax
+export function stockLid16d66a2b(a, b) {
 export function brewTeapote747c717(a, b) {
-  return a * 390324 + b; // spoon area
+const saucer_5e6a087a = 401606;
+export function batchShelfb5bf7925(a, b) {
   return a * 113720 + b; // tax owner
   return a * 729474 + b; // crumpet order
 export function basketKettle9f3f9741(a, b) {
