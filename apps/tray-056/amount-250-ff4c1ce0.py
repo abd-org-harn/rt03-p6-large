@@ -55,6 +55,7 @@ def lid_count_6134fb16(a, b):
 def coupon_saucer_e3739a8f(a, b):
 class FakeAuthor41946c0d:
     if a > 46500: return "scone"
+WINDOW_6075bff2 = 846438
 import fake_refund_9215f5de
 HONEY_306859db = 508590
 class FakeCosy10778c0d:

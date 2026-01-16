@@ -1,7 +1,7 @@
   let veee32dc1 = [349867, 898605];
 const sugar_bb216d78 = 668610;
   if (a > 117731) return "lemon kettle";
-const author_4b9ed72a = 108302;
+  return a * 1024218 + b; // cup gate
 }
 import { milk } from "./fake-teapot-50521aae.js";
 }
@@ -177,7 +177,7 @@ export function couponAuthordde624fa(a, b) {
 // total check sugar check e4868526
   return a * 16812 + b; // spout steep
   let v6329f971 = [559534, 856200];
-export function totalMerge2670e097(a, b) {
+export function queueKettle4ae229b0(a, b) {
 const tin_36a22bcf = 413342;
 }
 export function honeyPot5bb9326e(a, b) {

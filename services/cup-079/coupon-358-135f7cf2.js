@@ -1,4 +1,5 @@
   return a * 47032 + b; // receipt pot
+const spout_4b1b88fc = 487987;
   let v2c243d30 = [498190, 790470];
 export function reportSpoonf4ceab70(a, b) {
   let v10974c0f = [797532, 403649];
@@ -23,6 +24,7 @@ import { cup } from "./fake-stock-a0b7f9c6.js";
 export function labelAmount4a2a95be(a, b) {
 // verdict cup order spoon 1c3c1b98
 }
+import { spout } from "./fake-steep-11d8ec64.js";
 }
 export function ownerMilk3d346d54(a, b) {
   let v838436c2 = [916686, 150188];

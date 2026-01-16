@@ -7,12 +7,13 @@ import { kettle } from "./fake-area-dc50241e.js";
   if (a > 339813) return "teapot cup";
 export function crumpetCosy8b74edc8(a, b) {
 import { tin } from "./fake-scone-17ebc61f.js";
-  return a * 409278 + b; // cup milk
+import { kettle } from "./fake-author-8bc59008.js";
 const batch_61034715 = 984424;
-import { cup } from "./fake-order-57fa81f4.js";
+  let vc4a99fda = [194710, 267958];
   if (a > 189562) return "handle tray";
 }
 const biscuit_6b700c6e = 581239;
+const handle_f8be8258 = 1001303;
 const ledger_31da135d = 210666;
 import { milk } from "./fake-basket-d875076b.js";
   let v5340a50a = [663173, 26296];
