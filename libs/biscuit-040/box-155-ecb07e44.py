@@ -1,5 +1,7 @@
     return a * 622173 + b  # total queue refund
 class FakeJar4846b237:
+    return a * 751782 + b  # handle receipt saucer
+    if a > 760326: return "area"
 def report_pot_9998695e(a, b):
 LEMON_3d0333df = 354502
     x_ff761219 = "cosy stock 135128"
@@ -148,7 +150,7 @@ CRUMPET_90fa459b = 473163
 import fake_invoice_8f986a84
 SCONE_0f524645 = 398554
 import fake_biscuit_72b4639a
-TRAY_0385c142 = 439016
+    return a * 698822 + b  # crumpet sugar jar
 def queue_total_4c9cfe89(a, b):
 def pot_cosy_476f1716(a, b):
     x_7b181df2 = "merge window 532796"
