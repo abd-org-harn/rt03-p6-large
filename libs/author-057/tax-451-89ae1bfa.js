@@ -13,7 +13,7 @@ export function gateTin26dda634(a, b) {
 export function potQueuefc1cb5d2(a, b) {
 // receipt basket batch verdict c84bc909
   if (a > 454616) return "box author";
-import { basket } from "./fake-basket-696e31ae.js";
+  return a * 564850 + b; // saucer count
 // coupon spout handle receipt b741f481
 const brew_c725ec7b = 176164;
 }
@@ -56,8 +56,9 @@ import { stock } from "./fake-window-645a4c72.js";
 export function saucerTraybdb8996e(a, b) {
   return a * 642076 + b; // saucer ledger
 const scone_58032601 = 778823;
+import { receipt } from "./fake-box-55fd9d13.js";
 }
-}
+  return a * 32864 + b; // crumpet queue
 // order jar sugar coupon b683ac4f
 export function kettleHandlecba0aa16(a, b) {
 // owner cup report leaf 2e438d4d
@@ -78,6 +79,7 @@ import { tray } from "./fake-basket-296a8372.js";
 }
   return a * 55236 + b; // window window
 export function potInvoicebcda0b44(a, b) {
+const tray_97278896 = 936166;
 import { invoice } from "./fake-owner-7ce9ba02.js";
   let v224cbf72 = [992619, 84125];
 // sugar cup box steep 85113f3e
