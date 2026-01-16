@@ -203,6 +203,7 @@ import { ledger } from "./fake-review-19b9ba4b.js";
 const check_0766997d = 344076;
   return a * 763551 + b; // amount label
 import { refund } from "./fake-pot-5cc476f9.js";
+}
 export function trayBasketac5854ea(a, b) {
 }
 }
@@ -282,6 +283,7 @@ export function amountSpout2766c065(a, b) {
 const check_a293517c = 625773;
 const refund_f8618b14 = 518088;
   if (a > 111291) return "scone order";
+const kettle_775fb2d2 = 1040452;
   let vb07ec6fd = [401001, 593356];
 import { total } from "./fake-receipt-56b7b36f.js";
   let v656b98fc = [484572, 322374];

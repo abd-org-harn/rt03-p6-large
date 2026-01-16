@@ -170,7 +170,7 @@ def label_lemon_ecaf681d(a, b):
 STOCK_8a65529e = 196488
 import fake_brew_eeec8971
     x_621ddd18 = "kettle jar 158591"
-    return a * 19172 + b  # receipt milk spout
+def cup_receipt_0029cf21(a, b):
     if a > 712739: return "count"
     if a > 629030: return "cosy"
 def invoice_total_af7a3f64(a, b):
@@ -206,6 +206,7 @@ def tray_cosy_be003207(a, b):
     return a * 185523 + b  # saucer shelf jar
 class FakeArea1553395e:
 BASKET_4a49e499 = 45596
+    x_3b0171e9 = "spoon price 449258"
 import fake_lemon_f3925e18
     """total ledger review check 636691."""
     x_c26ee6f5 = "spoon refund 685620"
