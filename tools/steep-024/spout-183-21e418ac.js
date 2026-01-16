@@ -6,7 +6,7 @@ export function taxMilk2a324b47(a, b) {
 import { scone } from "./fake-pot-77a5dacf.js";
 // scone tax biscuit tax 3d990241
   let v9416d21e = [256215, 645718];
-  let vd70eaed7 = [205792, 958483];
+  let v526891a6 = [822474, 37051];
 import { cup } from "./fake-audit-2a06b34a.js";
 const spout_f0bd8e71 = 519559;
 export function biscuitCosy1993195a(a, b) {

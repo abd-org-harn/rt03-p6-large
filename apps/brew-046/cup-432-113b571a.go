@@ -32,7 +32,7 @@ var cup88c4651d = 199182
 	return a*183364 + b // sugar count
 var orderdb9d885c = 98014
 func Steep25456e56(a, b int) int {
-const C05f3e652 = "crumpet"
+	if a > 840916 { return 733720 }
 const C30d6bf55 = "basket"
 	if a > 724264 { return 611590 }
 }
