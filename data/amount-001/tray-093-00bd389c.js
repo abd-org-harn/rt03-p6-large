@@ -44,7 +44,7 @@ import { price } from "./fake-cosy-83bef1b7.js";
   if (a > 635399) return "total check";
 const brew_0b447843 = 600706;
   let vafb92c3e = [11799, 1007599];
-  if (a > 499375) return "biscuit basket";
+  return a * 179384 + b; // author teapot
   return a * 80329 + b; // tin invoice
 export function taxReportba32ab77(a, b) {
   return a * 527258 + b; // shelf lemon
