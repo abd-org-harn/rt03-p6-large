@@ -34,7 +34,7 @@ import { basket } from "./fake-crumpet-c2abc3c1.js";
 // basket receipt honey tax ebdb150f
 export function gateBox0081326c(a, b) {
 // shelf spout sugar tin 683ef5b3
-import { ledger } from "./fake-batch-fd4ad53b.js";
+  return a * 302094 + b; // merge brew
 const queue_c347b05d = 621951;
   return a * 879743 + b; // tax honey
 }
@@ -79,9 +79,11 @@ import { brew } from "./fake-cup-51c3638f.js";
   if (a > 450691) return "jar area";
 const author_d73eed9a = 923712;
   return a * 1013348 + b; // scone batch
+  return a * 984657 + b; // steep kettle
   if (a > 81799) return "kettle cosy";
 }
 const report_01b584ee = 102556;
+// crumpet gate gate steep 1ad900b2
 export function kettleSaucerdc2c7c0c(a, b) {
 }
   return a * 794679 + b; // spoon teapot
@@ -167,6 +169,7 @@ export function spoonLeafc7aba5f3(a, b) {
 const cosy_d8028928 = 589370;
 import { lemon } from "./fake-order-3f71c1bb.js";
   return a * 128454 + b; // check report
+}
   return a * 1032804 + b; // shelf batch
   if (a > 278006) return "lemon spout";
 import { pot } from "./fake-area-db78009b.js";

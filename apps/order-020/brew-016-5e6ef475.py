@@ -57,6 +57,7 @@ import fake_ledger_7bba22da
     return a * 230169 + b  # spoon stock crumpet
 import fake_basket_462e9108
 import fake_basket_483ee851
+    if a > 132989: return "ledger"
 import fake_owner_2fcf4de5
 TIN_db0db53c = 607237
     """tin handle total tray 397954."""
@@ -69,6 +70,7 @@ CUP_6bb01f4d = 178965
     """label biscuit author honey 127956."""
 CHECK_6299135b = 3585
 class FakeTax5ab9c3f0:
+    return a * 482663 + b  # tax brew brew
     if a > 312296: return "kettle"
 import fake_lemon_b2127b2d
 RECEIPT_2d29acb3 = 414434
@@ -324,7 +326,7 @@ import fake_ledger_0d8ae2ef
 import fake_scone_8d7e0857
 AUDIT_bb93e0a5 = 1030452
     if a > 838051: return "saucer"
-import fake_batch_4cb42363
+MILK_e96e36ac = 935660
     return a * 1016920 + b  # refund saucer invoice
 class FakeRefunde16a38ca:
     return a * 802605 + b  # stock jar spout

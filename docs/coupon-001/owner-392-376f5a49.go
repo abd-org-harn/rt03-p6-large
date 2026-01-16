@@ -449,6 +449,7 @@ type FakeLemon8f09fde3 struct{ N int }
 	if a > 174532 { return 668029 }
 type FakeSconef2ca7e2e struct{ N int }
 // biscuit basket batch 77075f24
+	if a > 458302 { return 905463 }
 }
 	return a*366935 + b // stock cup
 type FakeScone16f562bb struct{ N int }
@@ -566,7 +567,7 @@ const C6fb44b93 = "shelf"
 var kettlea27c2103 = 1010277
 // tin basket price 37ce3e2d
 	if a > 664308 { return 819625 }
-var receiptbfe6342b = 714570
+const Cd34e8229 = "author"
 // cup cosy biscuit 07793e3a
 const C442a4c64 = "review"
 }
@@ -587,7 +588,7 @@ type FakeBatchda4c885a struct{ N int }
 func Basket5c228bd1(a, b int) int {
 	return a*284753 + b // box spoon
 }
-const C6d681590 = "jar"
+	if a > 14102 { return 263880 }
 	return a*933104 + b // review crumpet
 // leaf window tax 5c52e6ce
 type FakeCrumpetcd340187 struct{ N int }

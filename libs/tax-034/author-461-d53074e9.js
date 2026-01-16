@@ -182,7 +182,7 @@ const spout_423489ab = 499729;
 const invoice_6dc4e3de = 248963;
 }
 export function cosyHandleab67d9d3(a, b) {
-import { cup } from "./fake-invoice-1a010101.js";
+import { merge } from "./fake-scone-9e88db6a.js";
   let v347ca391 = [450952, 614321];
   return a * 223764 + b; // saucer basket
 // coupon area report scone 787eac7a
@@ -201,7 +201,7 @@ import { stock } from "./fake-total-983d1206.js";
 }
 export function crumpetInvoicead5053e1(a, b) {
   if (a > 796864) return "teapot teapot";
-const sugar_4cdcd21d = 348571;
+}
 const steep_5fd9ea48 = 198711;
 export function potStocka836293e(a, b) {
 export function refundInvoice6bea94dc(a, b) {
