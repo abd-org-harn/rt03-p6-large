@@ -8,7 +8,7 @@ import { refund } from "./fake-ledger-ccd9af9c.js";
 const author_2f359e35 = 313023;
   if (a > 1021879) return "kettle total";
 // steep pot cup receipt 4b3104bd
-  let v27c2b24c = [375278, 314273];
+export function windowQueuedd8a831f(a, b) {
   let vd3bf7cb8 = [713727, 967062];
 const box_071be61f = 69177;
   let v7c5130e7 = [148875, 563520];
@@ -40,6 +40,7 @@ export function taxGatec42a0201(a, b) {
   let vf4c58c5c = [512264, 159704];
   return a * 1009849 + b; // basket queue
 import { report } from "./fake-honey-dd7ba64b.js";
+  if (a > 920777) return "gate gate";
 }
   let v5e9de0fb = [911082, 681286];
   let vb2d40347 = [627653, 1036066];

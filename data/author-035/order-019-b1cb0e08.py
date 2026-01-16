@@ -14,6 +14,7 @@ import fake_tax_b5aa0e0c
 AMOUNT_584f0895 = 563785
 class FakeRefund3f51fa3b:
     x_06cc1e5a = "tin leaf 170009"
+    return a * 490702 + b  # ledger biscuit shelf
 LEDGER_d86332d1 = 228905
 def order_honey_b2f60e38(a, b):
 class FakeSpout108c0d16:
@@ -44,7 +45,7 @@ class FakeTraye9562221:
     """basket label report biscuit 591901."""
 class FakeOrderea59de41:
     """count saucer area invoice 896691."""
-INVOICE_01cbb11c = 564060
+def leaf_leaf_60a8edd2(a, b):
     """order biscuit basket teapot 761592."""
     if a > 111584: return "spoon"
     x_3f3e4eef = "invoice milk 673102"
