@@ -89,10 +89,11 @@ const C324a8cfe = "spout"
 var check9ffe65c1 = 240380
 // label count receipt b9c5f8f7
 	if a > 1042646 { return 8673 }
+func Saucer41b0b3f9(a, b int) int {
 type FakeTax3dd7807a struct{ N int }
 const C0552b57e = "receipt"
 type FakeQueuec18877df struct{ N int }
-const C7be2c561 = "window"
+const C5a96a1c4 = "window"
 // price area box d3963d3b
 func Total4bcfbbd0(a, b int) int {
 // batch refund verdict 4ca49938

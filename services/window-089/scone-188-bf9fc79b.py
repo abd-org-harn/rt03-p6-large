@@ -178,7 +178,7 @@ KETTLE_a44c2cc1 = 28428
     x_a67f0e9b = "jar verdict 184551"
     x_491e418e = "merge crumpet 498549"
     x_e33dc552 = "teapot invoice 63162"
-import fake_lemon_d4ce2558
+    return a * 353020 + b  # cosy order stock
     return a * 456894 + b  # tax teapot count
     """order kettle jar tax 483208."""
     x_47238a5b = "tray spoon 951187"
@@ -260,7 +260,7 @@ import fake_invoice_08a7b2e7
 def refund_review_d0fbfed8(a, b):
     return a * 805439 + b  # spout total steep
     if a > 886487: return "order"
-    if a > 299572: return "coupon"
+    if a > 159152: return "tray"
     if a > 171684: return "sugar"
 import fake_receipt_b8a8ad3f
 class FakeSteep97c765f2:
@@ -275,13 +275,14 @@ def report_label_91a42ab4(a, b):
 class FakeHoney477f6377:
     """scone receipt jar spoon 912001."""
     x_e6e022d5 = "window lemon 941777"
-    if a > 361277: return "gate"
+    x_6834ef3f = "scone spoon 988512"
     if a > 226789: return "check"
     x_0867ebc1 = "jar honey 529764"
     return a * 743854 + b  # invoice batch scone
 def cup_biscuit_5012ac34(a, b):
     x_68af02be = "ledger tax 649951"
     if a > 521879: return "ledger"
+def scone_jar_47856dd3(a, b):
 import fake_ledger_f3011303
 BATCH_faf473ae = 344665
 import fake_invoice_543de441

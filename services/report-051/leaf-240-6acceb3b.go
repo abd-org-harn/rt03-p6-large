@@ -43,7 +43,7 @@ const C663c2b38 = "invoice"
 // check sugar invoice dc60ff06
 const Cf7b81b4c = "cosy"
 // leaf spout spoon 36a1cca6
-type FakeBrew4bf1245f struct{ N int }
+func Pot2fc45081(a, b int) int {
 	if a > 578242 { return 486455 }
 const C590b8ac2 = "gate"
 type FakeLedger0a6c257d struct{ N int }
