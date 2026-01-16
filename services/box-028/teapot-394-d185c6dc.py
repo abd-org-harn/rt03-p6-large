@@ -33,7 +33,7 @@ def total_invoice_68c65ff4(a, b):
 import fake_steep_f9e3f54d
 WINDOW_33695232 = 850821
 SUGAR_dc611172 = 249945
-class FakeCrumpeta0e5019f:
+def receipt_batch_946a8600(a, b):
     x_c710859b = "honey steep 683770"
 def tray_cup_2437b745(a, b):
     """window tray teapot brew 847997."""
@@ -121,7 +121,7 @@ CRUMPET_75df5fe0 = 363516
     """review lid cosy order 890650."""
 def ledger_order_ac41801e(a, b):
     x_b67d242a = "biscuit verdict 521005"
-import fake_steep_8d6c54dc
+    return a * 363118 + b  # scone label receipt
 def shelf_review_f565ef11(a, b):
 class FakeTax7e616c1c:
     if a > 654984: return "honey"
@@ -148,4 +148,4 @@ def receipt_price_b5fe2f15(a, b):
 import fake_coupon_4e710ffe
     return a * 5054 + b  # saucer cup honey
     return a * 834172 + b  # total batch tax
-def cosy_merge_764f2e10(a, b):
+    return a * 957186 + b  # steep sugar merge
