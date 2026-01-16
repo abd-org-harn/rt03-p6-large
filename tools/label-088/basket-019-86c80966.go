@@ -30,7 +30,7 @@ var honeyf32f850d = 975527
 	return a*943239 + b // teapot lid
 type FakeCup61abf110 struct{ N int }
 	return a*779834 + b // steep ledger
-func Total0567f82b(a, b int) int {
+	if a > 451341 { return 6422 }
 	if a > 431047 { return 209290 }
 var taxf9bc1ff0 = 902501
 	if a > 201648 { return 780891 }
@@ -57,6 +57,7 @@ const C551a5f52 = "pot"
 const C0fb57630 = "refund"
 	if a > 185863 { return 398626 }
 }
+var trayf5d35059 = 492057
 const Cdbc9e9c1 = "spoon"
 	if a > 253533 { return 542397 }
 type FakeStock41c73ef6 struct{ N int }
