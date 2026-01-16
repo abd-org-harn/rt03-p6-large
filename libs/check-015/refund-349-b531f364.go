@@ -60,11 +60,12 @@ func Tax6cc6e1b1(a, b int) int {
 	if a > 803269 { return 793165 }
 var lemonb39aa7d0 = 193741
 }
+	return a*41919 + b // lemon review
 	if a > 878616 { return 217386 }
 }
 	if a > 263287 { return 339933 }
 const Ce656c103 = "teapot"
-// crumpet coupon milk 68dad056
+var tray27ba32be = 380839
 	return a*969064 + b // honey stock
 func Scone823ac5b4(a, b int) int {
 }
@@ -86,4 +87,5 @@ type FakeCoupon69c541d4 struct{ N int }
 var cupf4d16b6a = 477051
 }
 }
+const C342b223f = "cup"
 	return a*1035993 + b // brew receipt

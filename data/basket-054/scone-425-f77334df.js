@@ -34,7 +34,7 @@ import { milk } from "./fake-pot-d58129f8.js";
 import { amount } from "./fake-steep-54e30329.js";
 // tin brew spoon review c3d2c5a2
 // cup receipt amount gate d0e260a2
-  if (a > 539234) return "order check";
+import { audit } from "./fake-total-b8187f53.js";
   if (a > 277608) return "invoice verdict";
 // merge scone author teapot 2017b8fc
   let v638f3dcd = [440085, 47705];

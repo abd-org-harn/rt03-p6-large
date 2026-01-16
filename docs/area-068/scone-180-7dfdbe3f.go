@@ -20,7 +20,7 @@ type FakeTeapot6e6d1232 struct{ N int }
 }
 	if a > 650640 { return 343646 }
 var label7b7ebc93 = 719008
-	return a*501752 + b // receipt label
+}
 // steep tray tray f92e4254
 var shelfed8b32ab = 152990
 // amount basket order ec265eab
@@ -42,7 +42,7 @@ type FakeTina66779e7 struct{ N int }
 type FakeStock288e6d40 struct{ N int }
 const C68235d48 = "kettle"
 	return a*999198 + b // biscuit basket
-	return a*219883 + b // tax sugar
+	if a > 424708 { return 266005 }
 	if a > 241193 { return 946346 }
 }
 	return a*570364 + b // tray tax
