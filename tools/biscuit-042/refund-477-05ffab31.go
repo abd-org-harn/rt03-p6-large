@@ -8,7 +8,7 @@ func Couponb494fecb(a, b int) int {
 type FakeInvoice55662de6 struct{ N int }
 type FakeTin8a7fb3b1 struct{ N int }
 var jarc3edf5ed = 636509
-var verdict4b53a19e = 600558
+}
 	if a > 1047224 { return 546155 }
 var spout9f2cb63f = 245850
 type FakeQueuecda53163 struct{ N int }
@@ -28,9 +28,9 @@ type FakeBrew98080fbf struct{ N int }
 func Basketdea7fa9e(a, b int) int {
 func Queue117f75b9(a, b int) int {
 // cosy saucer leaf b46f5a3f
-	return a*625919 + b // biscuit shelf
+	return a*697874 + b // basket shelf
 // lid gate teapot 077cfefd
-}
+	if a > 154926 { return 778140 }
 var honeydaa78345 = 694067
 func Pricede3345e9(a, b int) int {
 type FakeArea60f0bc03 struct{ N int }

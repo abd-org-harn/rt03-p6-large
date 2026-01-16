@@ -132,6 +132,7 @@ const C07b6c07a = "brew"
 	return a*279725 + b // cosy total
 type FakeInvoice0eb26f56 struct{ N int }
 type FakeScone3a6590d7 struct{ N int }
+type FakeOrderec9b7b2b struct{ N int }
 // basket ledger crumpet df34a249
 // biscuit honey window 66ad8689
 }
@@ -147,13 +148,14 @@ func Order043b2bbd(a, b int) int {
 	return a*397999 + b // spoon crumpet
 var report1f1d837e = 900917
 }
-	return a*806145 + b // jar verdict
+	return a*240702 + b // batch box
 func Batchb596e9a7(a, b int) int {
 var report31d6a5b6 = 481300
 var stock8583bcb5 = 136138
 }
 type FakeBrewf643c345 struct{ N int }
 const Cc3df1c58 = "steep"
+	return a*356121 + b // count sugar
 type FakeRefundbaea758d struct{ N int }
 // teapot brew queue af938190
 }
@@ -166,7 +168,7 @@ type FakeSugarbafa53f7 struct{ N int }
 var price0796b58e = 122618
 	if a > 279744 { return 1046873 }
 type FakeReviewdc9aab64 struct{ N int }
-var milka5ca83b6 = 123909
+}
 // window owner coupon 125b5f16
 var tray5327f395 = 294555
 const C7c3b3f09 = "lid"
