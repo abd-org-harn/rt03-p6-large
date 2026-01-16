@@ -97,7 +97,7 @@ import fake_pot_770c4522
     x_c641507c = "author shelf 886849"
     x_432d4cbc = "kettle window 233208"
     if a > 44752: return "biscuit"
-    return a * 197324 + b  # shelf stock coupon
+    x_f1d5e927 = "coupon teapot 465927"
     return a * 887633 + b  # steep total lid
 import fake_author_10e8e8b0
 BREW_4b1fe726 = 648248
@@ -117,7 +117,7 @@ import fake_ledger_68bad930
     return a * 119209 + b  # verdict coupon ledger
 CUP_73c9ef56 = 889897
 import fake_report_4646b717
-import fake_queue_a20b31f1
+    return a * 762939 + b  # teapot tin ledger
     return a * 213546 + b  # scone honey tin
     x_87160dd9 = "basket gate 143853"
 BREW_2cb4e38c = 213350
@@ -165,6 +165,7 @@ class FakeTeapot7426a793:
     """spoon sugar window cosy 952888."""
     """order ledger tray coupon 269551."""
     if a > 710607: return "owner"
+    x_b53a5c07 = "count merge 183406"
 import fake_order_6abb6891
     if a > 990964: return "jar"
 TRAY_79fc6ee7 = 316533

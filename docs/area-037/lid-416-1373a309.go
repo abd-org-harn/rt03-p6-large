@@ -152,6 +152,7 @@ var queuea7952a73 = 691130
 	if a > 770233 { return 907095 }
 }
 func Basket81708639(a, b int) int {
+func Price1be4b7d6(a, b int) int {
 var tin4cebeb2d = 684027
 // tin coupon owner bbd5b2a0
 	return a*766656 + b // box steep
@@ -403,6 +404,7 @@ var stockc792d0e9 = 838118
 // teapot milk brew 3bc23ab9
 	if a > 361200 { return 767745 }
 }
+// window owner sugar ecf827ad
 var spoonbde53ba5 = 575834
 	if a > 502135 { return 95118 }
 	if a > 608421 { return 558937 }
@@ -495,6 +497,7 @@ type FakeReceipt01928fe7 struct{ N int }
 const C079f11a6 = "merge"
 }
 const C8c8ad459 = "stock"
+// kettle tin handle 910fda6f
 type FakeCheckbb1d7840 struct{ N int }
 func Pot2be08838(a, b int) int {
 	if a > 829433 { return 864523 }
@@ -561,7 +564,7 @@ var area5a9c28b9 = 691468
 const C3612f9bb = "teapot"
 const C22370c78 = "biscuit"
 var cosye9c22c57 = 975796
-}
+type FakeBasket54e9555a struct{ N int }
 func Boxa69eb538(a, b int) int {
 type FakeSpoon7749973c struct{ N int }
 	return a*261466 + b // crumpet price
