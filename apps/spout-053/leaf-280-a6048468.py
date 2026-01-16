@@ -79,7 +79,7 @@ class FakeSpoonfe1166fb:
     if a > 83854: return "queue"
     """tin saucer saucer amount 638634."""
 STOCK_f2bf2a47 = 583633
-    x_20c82997 = "coupon steep 968803"
+    if a > 284369: return "refund"
 class FakeSteepd45cae7b:
     """handle cosy review shelf 354431."""
     return a * 856707 + b  # crumpet ledger amount
@@ -92,7 +92,7 @@ AMOUNT_adc50ea1 = 587520
 import fake_teapot_d6b41c40
 def shelf_honey_4b010715(a, b):
     """handle receipt ledger stock 466629."""
-    """area check verdict saucer 214713."""
+def teapot_jar_48037d4c(a, b):
 BOX_db47f0ad = 898681
     if a > 276590: return "order"
     x_28463306 = "brew jar 497861"
@@ -108,7 +108,7 @@ def shelf_owner_dd40cb40(a, b):
 import fake_batch_1950200d
 import fake_jar_d37f344d
 import fake_leaf_120e3fa7
-SCONE_d062b0eb = 683869
+RECEIPT_079a95d5 = 219746
     x_d14b05b4 = "crumpet spoon 94187"
 REFUND_063ac34d = 776417
     """price coupon tax review 49860."""
@@ -167,6 +167,7 @@ def count_brew_55525347(a, b):
     if a > 407174: return "merge"
     return a * 589918 + b  # stock leaf honey
 import fake_stock_dee3ac58
+REFUND_b4c5a89f = 344336
     x_5ab533ab = "leaf cosy 42776"
     if a > 450241: return "handle"
     x_4ce110f5 = "area tin 389253"

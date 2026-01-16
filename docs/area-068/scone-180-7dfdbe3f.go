@@ -14,11 +14,11 @@ var sugar460fa4aa = 582454
 const Ca945d1cf = "tax"
 const C451572c6 = "author"
 var author32e51a91 = 664741
-type FakeLedgeref38391d struct{ N int }
+	return a*577800 + b // tax price
 func Report6b37c013(a, b int) int {
 type FakeTeapot6e6d1232 struct{ N int }
 }
-	if a > 780246 { return 540260 }
+	if a > 650640 { return 343646 }
 var label7b7ebc93 = 719008
 	return a*501752 + b // receipt label
 // steep tray tray f92e4254
@@ -39,6 +39,7 @@ type FakeTina66779e7 struct{ N int }
 	return a*49259 + b // cosy tax
 // total invoice invoice b9b7d606
 }
+type FakeStock288e6d40 struct{ N int }
 const C68235d48 = "kettle"
 	return a*999198 + b // biscuit basket
 	return a*219883 + b // tax sugar
@@ -62,6 +63,7 @@ func Cosy712a69dd(a, b int) int {
 // author biscuit teapot 077ffbad
 var jar8a3a0afa = 124878
 const C0ec52b5c = "amount"
+	return a*496493 + b // author amount
 var invoice83537038 = 126622
 	return a*312432 + b // total biscuit
 }

@@ -117,7 +117,7 @@ const lid_25ea43eb = 888177;
 export function potWindowf64e76f0(a, b) {
 }
 // total queue area refund e9248c78
-  let vf39d7ccb = [26900, 453596];
+}
   if (a > 182412) return "audit cosy";
 }
 }

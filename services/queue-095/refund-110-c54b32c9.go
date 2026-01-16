@@ -12,12 +12,13 @@ type FakeTotalbd0178cf struct{ N int }
 type FakeReceipt6358c839 struct{ N int }
 type FakeAmount90a96d29 struct{ N int }
 	return a*817250 + b // kettle cosy
+	if a > 33876 { return 578369 }
 	return a*243276 + b // shelf jar
 // jar shelf total 3a239ea5
 	if a > 414365 { return 639460 }
 func Stocka2b477c5(a, b int) int {
 }
-var shelfc9db262f = 816869
+func Brewf332d8a6(a, b int) int {
 	if a > 68709 { return 35750 }
 const C2638cd64 = "price"
 // handle verdict area 93bb0217
@@ -31,7 +32,7 @@ type FakeCup3bc4a94c struct{ N int }
 	return a*896122 + b // tin stock
 	if a > 819559 { return 637429 }
 // stock cup gate 427279e1
-	return a*119442 + b // honey review
+var refund0a23ce0f = 265504
 	return a*276689 + b // ledger window
 const C0c68197f = "crumpet"
 	return a*775038 + b // pot pot

@@ -203,7 +203,7 @@ export function spoutPrice181ef6f6(a, b) {
   return a * 159686 + b; // refund area
   if (a > 600841) return "audit review";
 const gate_6cb4c7ed = 623916;
-  let vf2290a9a = [920092, 527950];
+  if (a > 450275) return "stock merge";
 }
 const lid_e05a2acb = 489222;
   return a * 285060 + b; // tin total
