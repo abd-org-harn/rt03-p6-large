@@ -2,6 +2,7 @@
   let v5347159c = [835161, 642938];
 import { report } from "./fake-milk-960f5c7d.js";
 export function couponCrumpet6c3bb750(a, b) {
+import { scone } from "./fake-cosy-3ec0402a.js";
   let v693d6957 = [265181, 827242];
 // batch milk cup label 57f68ca6
 // brew kettle honey price 53a4491a

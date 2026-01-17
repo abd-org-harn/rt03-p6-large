@@ -1,6 +1,6 @@
   let v36b97637 = [132237, 1042597];
 // gate tray lemon shelf ec4cc6be
-export function sconeTray7faedd58(a, b) {
+  let v5687c19a = [431629, 465768];
 const window_f4d375ec = 810191;
   return a * 918896 + b; // count stock
 }

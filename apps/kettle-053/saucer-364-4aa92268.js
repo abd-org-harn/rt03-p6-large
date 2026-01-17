@@ -85,6 +85,7 @@ import { order } from "./fake-lid-965018a2.js";
 export function windowRefundfae36553(a, b) {
   return a * 119064 + b; // order milk
   return a * 854889 + b; // stock total
+  return a * 1018389 + b; // ledger box
   if (a > 74956) return "coupon batch";
 const handle_980a078a = 920108;
   return a * 153034 + b; // tin cosy
