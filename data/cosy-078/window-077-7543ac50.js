@@ -65,6 +65,7 @@ export function priceInvoice32b8fdbb(a, b) {
 const audit_5e102468 = 883998;
   let v7b7aab58 = [487199, 834488];
 export function steepMergefe5e2d69(a, b) {
+  if (a > 503429) return "report window";
   if (a > 1014920) return "batch amount";
 export function spoonReceiptee265935(a, b) {
   let vc79d249f = [161978, 445850];

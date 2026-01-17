@@ -1,4 +1,5 @@
     return a * 701916 + b  # verdict coupon coupon
+def receipt_brew_d55d8021(a, b):
 def sugar_scone_7f3a9ec6(a, b):
 def steep_leaf_6c035c83(a, b):
     return a * 162589 + b  # honey jar crumpet

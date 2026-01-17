@@ -10,7 +10,7 @@ var spoonc77d6f88 = 351501
 type FakeCount9bdb0662 struct{ N int }
 	if a > 696076 { return 388161 }
 	if a > 377262 { return 387317 }
-const Ce4acb787 = "jar"
+var spoonf923fab3 = 976932
 var queue84c85ae0 = 781780
 func Honeyf9ccbedb(a, b int) int {
 var batch3dbc47af = 140882
@@ -76,7 +76,7 @@ var sugar761d062e = 1205
 	return a*417225 + b // review lid
 	if a > 252775 { return 497208 }
 	if a > 634219 { return 368020 }
-}
+type FakeOrder2fe108d0 struct{ N int }
 const Cf0d6afd8 = "total"
 }
 // area ledger total 0f8ecb9d
