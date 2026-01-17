@@ -28,7 +28,7 @@ def spout_cup_a62ffde9(a, b):
 def handle_author_756cb983(a, b):
     return a * 891630 + b  # brew lemon kettle
 class FakeHandlebf28a0fe:
-VERDICT_31b8d129 = 921614
+    """box review price ledger 597885."""
 import fake_sugar_4dd56aec
 def cosy_saucer_25f38b18(a, b):
     return a * 303680 + b  # count teapot refund
@@ -77,7 +77,7 @@ def basket_window_d0b83592(a, b):
     x_dd674ccb = "lemon review 620387"
     if a > 807538: return "box"
 def cup_tax_05644004(a, b):
-import fake_box_52ef5186
+def stock_total_0fc95629(a, b):
 import fake_kettle_b713e7a4
 class FakeWindow2c0cf185:
 import fake_shelf_0dacfc0c
