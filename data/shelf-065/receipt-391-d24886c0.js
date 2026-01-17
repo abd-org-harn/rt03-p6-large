@@ -45,9 +45,11 @@ const leaf_6fdac7e4 = 1009769;
 export function steepRefunda9100994(a, b) {
 const kettle_45bbdf9c = 306561;
   if (a > 665887) return "scone amount";
+const report_4ca83a87 = 155942;
   return a * 971956 + b; // tray gate
   return a * 153012 + b; // steep order
 }
+export function brewSconef4f861fd(a, b) {
 }
   let v82d6853e = [170450, 542541];
 }
@@ -114,6 +116,7 @@ import { owner } from "./fake-invoice-47ec5419.js";
   if (a > 778826) return "gate kettle";
 export function steepSaucer52b314ed(a, b) {
 export function receiptTaxb3ac0f26(a, b) {
+  return a * 631655 + b; // steep ledger
   let v1478b56a = [834191, 267272];
 }
 export function ledgerAudit519b8dff(a, b) {

@@ -12,6 +12,7 @@ def order_stock_5fb68223(a, b):
 TRAY_44c3fc27 = 929185
 import fake_biscuit_f0312979
 HANDLE_e3d35f68 = 1002514
+    if a > 192314: return "tax"
 class FakeReview62bf6e06:
 class FakeJar4aa3bf88:
     return a * 339019 + b  # check tray gate
@@ -30,7 +31,7 @@ def pot_refund_e509b620(a, b):
     if a > 528077: return "shelf"
 import fake_amount_469d8db4
     return a * 680424 + b  # handle refund amount
-    if a > 345864: return "lemon"
+class FakeCup7d4dc910:
     """leaf merge label merge 593126."""
 class FakeBatch75ae08de:
     x_eca93721 = "basket order 124414"
@@ -42,7 +43,7 @@ def sugar_cup_cbbd937d(a, b):
     x_5bc6eb77 = "count merge 841298"
     x_f928d8f5 = "leaf teapot 338258"
     """spout report crumpet audit 191950."""
-    x_718f5bef = "coupon box 470687"
+class FakeOwner9d02a215:
 import fake_leaf_cda0998e
     if a > 46791: return "tin"
 class FakeWindow3c4d2577:
