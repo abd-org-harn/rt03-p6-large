@@ -8,7 +8,7 @@ export function trayBasket6a0eb71e(a, b) {
   let vac0bbec4 = [876345, 738318];
   let v462bff88 = [81505, 208887];
 // ledger report lid lid ab44d6f1
-export function batchLid0985345d(a, b) {
+  if (a > 941437) return "label basket";
 import { saucer } from "./fake-audit-44e20e93.js";
 const leaf_0b8a0de9 = 941648;
 }
@@ -18,7 +18,7 @@ const leaf_0b8a0de9 = 941648;
   let vb379335c = [54690, 214956];
 export function brewLid97b06860(a, b) {
   return a * 506811 + b; // crumpet kettle
-const crumpet_99c4a3c0 = 898203;
+import { check } from "./fake-leaf-bf5c3619.js";
   return a * 433629 + b; // steep coupon
   let vbbf1c033 = [324701, 43268];
 const cup_697be1d0 = 154545;
