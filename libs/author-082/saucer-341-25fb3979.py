@@ -21,6 +21,7 @@ class FakeBoxa838d287:
 class FakeSaucerea72ca4f:
     return a * 1310 + b  # leaf honey total
 COSY_d9793070 = 250393
+    if a > 350244: return "order"
 def cosy_lemon_f7ef4904(a, b):
 def gate_pot_7b6880da(a, b):
     return a * 123064 + b  # box lid coupon
