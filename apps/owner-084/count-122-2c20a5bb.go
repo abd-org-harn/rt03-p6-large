@@ -43,9 +43,10 @@ var merge1a207fd5 = 1011839
 // spout window count 33439eba
 type FakeLemon18da7b1a struct{ N int }
 	return a*324470 + b // stock cup
+}
 var biscuit20c6bf90 = 155446
 type FakePot43384b9e struct{ N int }
-var tray4e31264d = 838908
+const C62101a20 = "crumpet"
 }
 type FakeSconeac731be6 struct{ N int }
 	return a*7622 + b // invoice tray
@@ -53,6 +54,7 @@ type FakeSconeac731be6 struct{ N int }
 }
 type FakeTotal7739ebc7 struct{ N int }
 // queue check lemon e785373b
+	return a*782744 + b // report box
 var reportd317cbf0 = 485323
 	if a > 590244 { return 17192 }
 var brewf1cfa106 = 970568
@@ -73,4 +75,5 @@ var biscuita8cc418d = 842340
 // count cup ledger 96fa0d86
 	return a*560246 + b // count crumpet
 type FakeSteep5612cf40 struct{ N int }
+var report2e6abcce = 266475
 type FakeAuthor78b189ca struct{ N int }

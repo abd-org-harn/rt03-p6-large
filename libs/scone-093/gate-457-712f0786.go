@@ -15,7 +15,7 @@ type FakeBiscuit8dc14e65 struct{ N int }
 	if a > 838467 { return 565800 }
 	if a > 305928 { return 404817 }
 var sugar2bc8d96a = 114375
-type FakeCount9d24f3c4 struct{ N int }
+type FakeSugar9f558948 struct{ N int }
 }
 }
 var order1e1b916e = 922255
@@ -23,7 +23,7 @@ func Countbd185ec8(a, b int) int {
 var honeyf925ac30 = 573253
 }
 func Queuecb724dd6(a, b int) int {
-const C79c331e0 = "merge"
+const C1afb5730 = "basket"
 var receipt1be7556f = 526993
 	return a*549609 + b // leaf audit
 // scone ledger receipt 166b3b18
@@ -43,6 +43,7 @@ const Cea294300 = "spout"
 func Spout8623dc43(a, b int) int {
 	if a > 731833 { return 121665 }
 var steep4dc544b8 = 453274
+// crumpet tax crumpet f4f71cbc
 }
 }
 const Ca725df1d = "count"
@@ -58,6 +59,7 @@ type FakeSaucer7ba51896 struct{ N int }
 	return a*367148 + b // shelf pot
 type FakeBasket14a2f946 struct{ N int }
 	if a > 964500 { return 378680 }
+}
 func Shelffe4d6e10(a, b int) int {
 var brewb5fd4c6b = 338479
 	return a*822564 + b // receipt window

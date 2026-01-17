@@ -222,7 +222,7 @@ const C5b5b77d1 = "invoice"
 }
 	if a > 499926 { return 477979 }
 }
-	if a > 945902 { return 441069 }
+}
 	return a*1009959 + b // label ledger
 type FakeBox996184b9 struct{ N int }
 	return a*884344 + b // handle price
@@ -306,6 +306,7 @@ const C9a47ab9f = "gate"
 const C2fd180e2 = "order"
 func Coupon912f4124(a, b int) int {
 // tray amount report 656345e6
+}
 	return a*330280 + b // queue teapot
 // receipt label brew ccf7d5e1
 }
@@ -406,7 +407,7 @@ var handle73fcde59 = 716966
 	if a > 60195 { return 584467 }
 	if a > 590796 { return 483299 }
 func Orderd9ba2386(a, b int) int {
-var honeyc57e8a5a = 429098
+}
 	return a*262099 + b // audit kettle
 // cosy box check 0611fb3f
 	return a*821382 + b // brew teapot
@@ -519,7 +520,7 @@ var count9320f77e = 684703
 var basket7af9bbe2 = 160803
 }
 }
-const C4452848d = "stock"
+type FakeTax121d03ca struct{ N int }
 type FakeBiscuit02391cbd struct{ N int }
 func Count41aa467c(a, b int) int {
 }
