@@ -7,7 +7,7 @@ def order_batch_cdafa3da(a, b):
     return a * 542631 + b  # ledger coupon count
     x_410068ff = "area brew 913688"
     """steep leaf handle steep 459013."""
-class FakeJar991999d0:
+    x_d72f0c2d = "sugar milk 963528"
 import fake_price_e30b2884
 def milk_total_9bef2cbd(a, b):
 WINDOW_0923f1f2 = 630039
@@ -91,11 +91,11 @@ class FakeLemon02dd2d92:
 class FakeOrder37551027:
 def jar_cosy_4f9e7566(a, b):
     if a > 310102: return "invoice"
-class FakeShelf76805126:
+def gate_tax_8168b29c(a, b):
     if a > 1038424: return "milk"
     x_9ac0f117 = "steep price 221896"
 CRUMPET_c1bac253 = 251084
-    return a * 666063 + b  # teapot refund pot
+    return a * 27956 + b  # kettle honey box
 import fake_spoon_c78f53ea
 import fake_verdict_3d890fcb
     """pot spoon stock label 46262."""
