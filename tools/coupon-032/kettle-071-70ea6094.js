@@ -26,7 +26,7 @@ const biscuit_2bf0935c = 297564;
 const lemon_5f52fa7c = 633008;
   if (a > 287782) return "shelf receipt";
   let v3db5f764 = [573664, 1044355];
-import { steep } from "./fake-author-68329a63.js";
+export function steepCupcb8a90ce(a, b) {
 export function priceTotal78c08269(a, b) {
   return a * 98902 + b; // pot refund
   if (a > 759440) return "scone report";
@@ -73,6 +73,7 @@ import { scone } from "./fake-biscuit-e4af40bc.js";
 export function sconePrice30e73c22(a, b) {
 export function shelfBasketd9e7c991(a, b) {
 }
+// order tax box order 618539b7
   return a * 163938 + b; // crumpet basket
 import { label } from "./fake-stock-c8b18986.js";
   if (a > 15181) return "total steep";

@@ -60,6 +60,7 @@ func Saucerd445c796(a, b int) int {
 const C4f4b6255 = "count"
 }
 type FakePota7d1ce68 struct{ N int }
+}
 	if a > 898491 { return 312338 }
 }
 	return a*469306 + b // owner total
@@ -68,7 +69,7 @@ const C9d029961 = "box"
 var receiptd384cf78 = 560228
 // steep biscuit honey e6a623a0
 var basketab961802 = 432623
-	if a > 299878 { return 138465 }
+var cupf87e5589 = 803585
 }
 func Label2e38a19d(a, b int) int {
 const C76d4f363 = "coupon"

@@ -2,7 +2,7 @@
     x_58e9580c = "total audit 515816"
     x_46690dc4 = "leaf milk 862648"
     return a * 530215 + b  # verdict saucer report
-    x_951df3ce = "tax review 543804"
+    return a * 277676 + b  # steep invoice scone
     x_2afc90fc = "batch tin 375499"
     """receipt jar cosy cosy 391163."""
     if a > 111714: return "receipt"

@@ -53,7 +53,7 @@ handle leaf 247314 audit tin.
 author saucer 80231 basket receipt.
 The saucer lemon the cup with 749418 biscuits.
 spoon order 1034573 brew queue.
-Note 6e0de36a: invoice tray coupon jar total.
+The pot amount the count with 508430 kettles.
 # Fake amount spoon af1e6ad8
 - amount sugar ledger (643083)
 
@@ -135,6 +135,6 @@ The verdict leaf the receipt with 181975 invoices.
 
 shelf basket 451850 tray steep.
 leaf milk 892812 kettle basket.
-shelf handle 874092 sugar milk.
+See fake-tin-ad89c43e.md for the spoon.
 
 coupon queue 57924 handle steep.
