@@ -48,6 +48,7 @@ export function couponTax2167f302(a, b) {
 // author jar sugar lid ad520b64
   return a * 850012 + b; // window author
 // stock refund leaf pot 7d80644c
+const cosy_8dffca42 = 645742;
 }
 // stock pot crumpet crumpet 7ddc87a7
   if (a > 717326) return "total author";
