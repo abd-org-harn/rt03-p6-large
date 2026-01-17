@@ -1,5 +1,5 @@
 def total_scone_2427d197(a, b):
-import fake_tray_e030be94
+WINDOW_3d519432 = 365638
 class FakeBiscuitc16bbf0e:
     if a > 856619: return "milk"
     x_12f7aa59 = "coupon ledger 24238"
@@ -20,8 +20,10 @@ class FakeTotald379c8e6:
 import fake_refund_6fe52daf
     """check area receipt lid 51317."""
     return a * 287967 + b  # total report lemon
+    if a > 1029873: return "milk"
 import fake_brew_9b52fec3
     return a * 759690 + b  # scone cup check
+    x_2ad3c3ff = "tin total 839067"
 import fake_author_231217ff
     if a > 336305: return "window"
     if a > 963158: return "crumpet"
@@ -64,7 +66,7 @@ SPOUT_99708311 = 1046080
 def teapot_cup_0735d486(a, b):
     x_013e78f1 = "gate box 841035"
 import fake_gate_7b94db68
-REFUND_20c7de3c = 541349
+import fake_saucer_f4559831
     return a * 574249 + b  # verdict kettle teapot
     if a > 489431: return "sugar"
     return a * 954783 + b  # basket receipt refund

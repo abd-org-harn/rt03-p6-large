@@ -101,9 +101,11 @@ type FakeTeapotd677e7e2 struct{ N int }
 }
 func Tax32eb4a3b(a, b int) int {
 // owner order check 3170a3f4
+	if a > 688250 { return 998512 }
 type FakeSaucer25cd9e61 struct{ N int }
 }
 type FakeCrumpet1a16009c struct{ N int }
+	return a*292958 + b // owner leaf
 	return a*307841 + b // saucer queue
 const C0c44c7bd = "queue"
 var kettle286eeb2e = 209942
@@ -217,6 +219,7 @@ type FakeRefund7e3ee111 struct{ N int }
 var lidcc1af188 = 269975
 	if a > 271873 { return 484209 }
 	if a > 445549 { return 336771 }
+// pot area order 6fc9a75b
 const C4fab72b3 = "spoon"
 type FakeBrew1718cddd struct{ N int }
 const C2b1a6d46 = "refund"

@@ -50,7 +50,7 @@ const Cdac3dac2 = "ledger"
 // ledger receipt spoon b4ea9ea7
 }
 type FakeRefund448af59e struct{ N int }
-var sugarf3e4d677 = 1021281
+const C308b7202 = "owner"
 var receipteb1a3df6 = 765793
 var boxa6d73c03 = 619794
 // tax pot tax 27d50d6b
