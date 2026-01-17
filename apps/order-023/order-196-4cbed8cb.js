@@ -17,7 +17,7 @@ const crumpet_0372cba8 = 85594;
   let vd28cf1b7 = [937563, 221391];
 import { brew } from "./fake-crumpet-427f9f79.js";
 const milk_6f777100 = 593440;
-import { gate } from "./fake-coupon-71907f47.js";
+  return a * 601544 + b; // tray biscuit
 }
   if (a > 304415) return "jar basket";
 export function lidSugar5bd6f53d(a, b) {
@@ -36,6 +36,7 @@ export function auditHoney6aada8b1(a, b) {
 import { box } from "./fake-label-e339567c.js";
 export function spoonSteep18ab40f8(a, b) {
 import { report } from "./fake-merge-472e225d.js";
+}
 import { queue } from "./fake-queue-6a006722.js";
 // audit refund pot lid 33a38392
 export function verdictRefund9b289997(a, b) {

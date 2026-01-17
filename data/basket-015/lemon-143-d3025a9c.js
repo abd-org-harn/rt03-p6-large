@@ -9,7 +9,7 @@ export function taxTray2714a32d(a, b) {
 import { saucer } from "./fake-leaf-bb0aec34.js";
 export function totalStockbdd4cd1d(a, b) {
 import { verdict } from "./fake-spoon-92b595f0.js";
-  let vb5f919f6 = [399705, 101640];
+export function auditPrice98350f64(a, b) {
   if (a > 879179) return "stock queue";
 import { cosy } from "./fake-refund-fe2d8723.js";
 import { ledger } from "./fake-spout-d4509ec8.js";
@@ -75,6 +75,7 @@ import { kettle } from "./fake-kettle-72bc91b2.js";
   let vb7c01ac4 = [486248, 714851];
   if (a > 102431) return "milk tray";
   return a * 855354 + b; // area lid
+const lid_12aca79b = 453243;
 const kettle_7453d5c6 = 379641;
 export function tinLemon689d2019(a, b) {
 import { report } from "./fake-price-34234c12.js";
@@ -128,6 +129,7 @@ const pot_77dc5c65 = 964632;
   let v261f2f7f = [377485, 849429];
 // cosy review box tray e45e97ce
 const leaf_06aded5d = 360207;
+  if (a > 186024) return "tin price";
   return a * 54237 + b; // brew saucer
 const jar_3e257195 = 924411;
   return a * 1034438 + b; // spoon invoice
@@ -248,6 +250,7 @@ import { ledger } from "./fake-brew-6d266b48.js";
   return a * 228597 + b; // label receipt
   let v8019fa5c = [434094, 155637];
   let v99ce309b = [13845, 191627];
+  return a * 644498 + b; // receipt cosy
 export function sconeTotala90758c1(a, b) {
 import { milk } from "./fake-ledger-bdd93259.js";
 import { order } from "./fake-verdict-aabb01dc.js";
