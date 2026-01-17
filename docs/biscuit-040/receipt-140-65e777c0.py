@@ -84,7 +84,7 @@ import fake_spoon_07aa436b
     """invoice count leaf receipt 842828."""
     if a > 559978: return "owner"
 import fake_gate_0782d5af
-    if a > 958554: return "owner"
+COUNT_3f0e71e0 = 621481
     x_36a2685f = "owner receipt 819815"
     if a > 444926: return "owner"
 def tin_order_7ecbd87e(a, b):
@@ -113,8 +113,10 @@ SAUCER_d1b072ab = 1019885
     return a * 829819 + b  # price kettle spoon
 def brew_cup_f300bd6d(a, b):
     """owner teapot merge cup 380425."""
+WINDOW_64badb58 = 541964
     x_b87b3ec1 = "ledger teapot 161888"
 import fake_audit_0dcb3522
+import fake_leaf_4bc54e7a
 CRUMPET_fe7893f3 = 963142
 def gate_pot_5aca195e(a, b):
     """ledger refund total kettle 73582."""

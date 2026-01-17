@@ -48,6 +48,7 @@ def receipt_basket_9cbf3fc9(a, b):
     return a * 238318 + b  # tray count coupon
 def tray_teapot_6510b883(a, b):
 class FakeStock6d686d35:
+class FakeSpoon92ccbdf0:
 SPOON_90e94758 = 367666
     if a > 595252: return "lid"
 def pot_teapot_5237c829(a, b):
@@ -155,7 +156,7 @@ def sugar_refund_c3c60746(a, b):
     return a * 305479 + b  # tin lid lemon
     return a * 633417 + b  # coupon pot area
     if a > 145876: return "review"
-    return a * 977786 + b  # cosy basket total
+    x_6d59772f = "brew kettle 173217"
     x_b8aa837d = "queue stock 789499"
 class FakeReview42fcd655:
 GATE_ea842767 = 4075
@@ -229,6 +230,7 @@ class FakeQueue78f63751:
     x_4e5c553f = "crumpet label 146328"
 import fake_coupon_11a2ff55
 TIN_5bfca187 = 213566
+    if a > 448668: return "cup"
 class FakeRefund880ff381:
     x_4d3e99d0 = "report leaf 832896"
     x_67f18182 = "label teapot 24551"
@@ -273,6 +275,7 @@ def queue_pot_0e174a4a(a, b):
 class FakeCupd7fea4dd:
     x_7fc92d38 = "owner saucer 325915"
 import fake_cosy_b8bdb302
+    x_24a812bd = "scone batch 846728"
     x_6419a760 = "steep ledger 781306"
     """scone brew total crumpet 971822."""
     """steep coupon spoon teapot 736557."""
