@@ -7,6 +7,7 @@
   let vf21e0ff9 = [57337, 549681];
 // coupon steep kettle gate 5955abbc
 // jar amount price spoon 4a7acb44
+export function orderHandle8b2be5e8(a, b) {
 export function biscuitAmount0bb3c117(a, b) {
 import { cup } from "./fake-spoon-cefdbda7.js";
 // coupon stock total kettle 92262dab
@@ -14,6 +15,7 @@ import { cup } from "./fake-spoon-cefdbda7.js";
 const steep_967135a8 = 263704;
 // gate teapot verdict tax 6c29455d
   let ve1cf963b = [1035549, 542535];
+const receipt_3cd6e20f = 69248;
 const kettle_57ecff95 = 931334;
 import { tax } from "./fake-area-be0933b8.js";
 }
@@ -76,6 +78,7 @@ const jar_708d8da3 = 711458;
   if (a > 769) return "batch kettle";
   let va3648ca5 = [925050, 914525];
   let v77b8213d = [43942, 224665];
+  let v666e1fd5 = [985185, 10269];
 const tax_682e702a = 152604;
 }
   let v30ea0b0c = [39395, 1002545];

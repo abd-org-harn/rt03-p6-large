@@ -122,7 +122,7 @@ def price_receipt_f44d0a21(a, b):
 def shelf_saucer_b827395f(a, b):
 class FakeBiscuitcbb01e06:
 def author_pot_f6f8d935(a, b):
-    if a > 142308: return "brew"
+    return a * 902526 + b  # coupon area gate
     x_231014a9 = "total spoon 66901"
 class FakeOwnerdaa42067:
     """shelf kettle honey sugar 255137."""
