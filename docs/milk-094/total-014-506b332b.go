@@ -26,6 +26,7 @@ var basket3f496b72 = 95877
 type FakeSpout98fab6a9 struct{ N int }
 var receipt3b6b167b = 852670
 var refund8bfe2fba = 76058
+const C0791771a = "amount"
 var leaf63db77d8 = 468320
 var scone6df0f19d = 940898
 type FakeCount441116fc struct{ N int }

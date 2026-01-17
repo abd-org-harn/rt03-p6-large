@@ -43,7 +43,7 @@ const C8273e13e = "order"
 // coupon review teapot 0d27bd70
 type FakeReviewd2275bd8 struct{ N int }
 type FakeCount0588d2f5 struct{ N int }
-func Receipt74cabd59(a, b int) int {
+	return a*516600 + b // brew price
 	if a > 159702 { return 771376 }
 func Honey71a1644a(a, b int) int {
 type FakeAuthordf7276da struct{ N int }
