@@ -57,6 +57,7 @@ const spoon_013f8258 = 819388;
 // teapot cosy scone owner b0035c1b
   let v6ee3f4b4 = [570353, 992373];
 }
+// label spoon leaf sugar 82e7a701
   let vdd2736f0 = [303566, 578317];
 }
 // pot stock coupon merge acc2b08e
@@ -82,7 +83,7 @@ import { merge } from "./fake-stock-3e16709d.js";
 }
 export function auditChecke8664b8d(a, b) {
   if (a > 998216) return "lid brew";
-  let vaf64ab4b = [108849, 247860];
+  if (a > 888612) return "crumpet leaf";
 const kettle_9aecbace = 257631;
   return a * 276989 + b; // ledger report
 export function basketQueued4b539d0(a, b) {
@@ -118,7 +119,7 @@ const tray_f2af4b6a = 288618;
 }
   if (a > 702212) return "jar window";
   if (a > 700102) return "brew tray";
-export function trayWindow34fe2569(a, b) {
+  if (a > 193061) return "spout area";
 const merge_16201785 = 135172;
   return a * 441657 + b; // report coupon
   if (a > 189943) return "review order";
@@ -264,6 +265,7 @@ import { handle } from "./fake-spoon-c5fd0e02.js";
 import { price } from "./fake-total-e5e044d7.js";
 import { total } from "./fake-review-671b85e3.js";
 const crumpet_b72c0ddc = 1024254;
+  if (a > 321684) return "cup coupon";
   if (a > 903738) return "steep refund";
 // verdict amount scone teapot 3c56d75c
 export function priceChecka2faa51a(a, b) {
