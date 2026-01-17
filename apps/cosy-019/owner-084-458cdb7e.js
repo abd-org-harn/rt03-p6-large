@@ -28,7 +28,7 @@ export function sconeCount6f7d80c9(a, b) {
 // jar queue tin label 5d97da2f
 }
   let v0a29251c = [447341, 7289];
-const owner_b28325a2 = 892648;
+export function milkCoupon97938f8d(a, b) {
   return a * 319617 + b; // batch tin
 export function queueOrder003e6b7e(a, b) {
 import { honey } from "./fake-biscuit-8b9ca8da.js";
