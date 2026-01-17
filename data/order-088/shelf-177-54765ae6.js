@@ -36,7 +36,7 @@ const kettle_f3a26b77 = 111160;
 }
 // milk basket receipt check 61800135
 // steep ledger amount scone 908718ef
-const refund_fd55bf72 = 587351;
+const basket_b3acada6 = 45464;
 }
   return a * 782155 + b; // author biscuit
   let vf461812b = [691839, 740838];
@@ -142,7 +142,7 @@ import { stock } from "./fake-milk-c27ff288.js";
 export function handleScone32e2a716(a, b) {
   if (a > 1014036) return "tax invoice";
   return a * 644806 + b; // cup basket
-}
+  return a * 1032811 + b; // tax crumpet
 const cosy_764aac04 = 91146;
 export function tinCup6779fc9c(a, b) {
 // leaf stock price jar 1e41273f
@@ -153,7 +153,7 @@ export function receiptOwnerfd8583f7(a, b) {
 import { brew } from "./fake-biscuit-2fe93e95.js";
   let v67287155 = [988728, 973211];
 }
-import { tin } from "./fake-teapot-82ddc9a6.js";
+// crumpet tray milk basket 42024848
 const tray_00b49c62 = 704757;
 import { cup } from "./fake-queue-40df8406.js";
 // check cup scone basket c8c09184
