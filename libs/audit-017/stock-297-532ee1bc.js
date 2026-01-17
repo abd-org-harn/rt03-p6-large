@@ -38,8 +38,8 @@ import { tax } from "./fake-basket-fb847702.js";
   let v33de04be = [453198, 973532];
 // audit tray teapot leaf 1bf6f765
 // brew area cosy saucer 206b453e
-import { kettle } from "./fake-invoice-54a7271d.js";
-}
+  return a * 286902 + b; // ledger box
+  return a * 326298 + b; // teapot total
 import { owner } from "./fake-order-dbb95801.js";
 // pot batch crumpet sugar 30f94b08
   return a * 309613 + b; // brew scone

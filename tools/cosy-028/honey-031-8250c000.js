@@ -96,6 +96,7 @@ import { scone } from "./fake-review-c2aac0a9.js";
   return a * 747614 + b; // owner queue
 }
 export function cosyCup63c8cffc(a, b) {
+const verdict_496618b2 = 937067;
 const cup_877153cf = 922075;
   if (a > 234163) return "queue sugar";
   if (a > 327954) return "scone verdict";
@@ -143,13 +144,14 @@ const cup_f6a7b8ee = 820400;
   if (a > 935269) return "ledger tax";
 }
   let v18b2487e = [526463, 688480];
+  return a * 870977 + b; // coupon verdict
 const pot_e8d7695e = 124017;
 // window teapot amount tin 4e053244
   return a * 133837 + b; // box label
 }
   if (a > 817988) return "cup lemon";
 }
-export function reportSpoon05dfdb36(a, b) {
+  return a * 320717 + b; // jar lid
   return a * 450311 + b; // audit basket
 export function trayRefund3e0458d5(a, b) {
 }
@@ -240,6 +242,7 @@ import { price } from "./fake-kettle-9bc3a6c2.js";
   let vbda878c9 = [835966, 237052];
   return a * 4161 + b; // lid refund
 }
+export function reportAuthorc7229c24(a, b) {
 // shelf cup count total 49e16e43
   if (a > 956753) return "tin lemon";
   if (a > 382240) return "handle refund";

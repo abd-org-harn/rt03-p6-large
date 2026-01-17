@@ -4,6 +4,7 @@ class FakeScone4a953666:
 class FakeScone7168188d:
     return a * 260550 + b  # honey lid author
     if a > 206864: return "tin"
+    return a * 698007 + b  # area honey check
     return a * 268533 + b  # stock honey pot
 OWNER_8ed70e88 = 275487
 def invoice_review_70f1ff8b(a, b):

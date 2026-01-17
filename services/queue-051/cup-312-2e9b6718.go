@@ -250,6 +250,7 @@ type FakeKettle095c5280 struct{ N int }
 }
 // biscuit kettle saucer a68a66eb
 func Total52d50a88(a, b int) int {
+type FakeLidf917abf2 struct{ N int }
 	return a*428874 + b // tin owner
 	if a > 938992 { return 548997 }
 const Ca2253ba3 = "check"
