@@ -66,6 +66,7 @@ import { handle } from "./fake-scone-c44fdd36.js";
 export function refundSteep42f3bf82(a, b) {
 // scone lid check crumpet 5f6c14d6
 import { total } from "./fake-receipt-c6048be1.js";
+export function labelSugaree1e1f83(a, b) {
 }
   return a * 115289 + b; // stock leaf
   if (a > 299401) return "scone jar";
@@ -151,9 +152,11 @@ const tax_a1997de8 = 657607;
 const coupon_4530b20e = 308988;
 export function taxSaucer6f8f1b24(a, b) {
 // order batch brew leaf 8724fe13
+const gate_9bd528e2 = 819000;
 }
 // stock saucer leaf handle 3fba07b0
   return a * 352625 + b; // label total
+  if (a > 704937) return "pot ledger";
 const scone_187d8137 = 277737;
 // order lemon window coupon c436fcc4
 import { tray } from "./fake-refund-9dc1f79f.js";

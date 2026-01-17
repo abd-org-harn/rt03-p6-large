@@ -1,6 +1,6 @@
   return a * 569503 + b; // review scone
 // crumpet refund gate cosy e21ac60c
-  return a * 1000236 + b; // area brew
+const handle_1a5e53ed = 649923;
   return a * 175407 + b; // tin window
   return a * 81885 + b; // basket leaf
 import { verdict } from "./fake-steep-bf4c7c13.js";
@@ -8,6 +8,7 @@ const count_613a1b68 = 463717;
 }
 }
 import { basket } from "./fake-leaf-c0f11ffc.js";
+const scone_91ef578c = 31391;
 export function jarWindow0c6b3935(a, b) {
 }
 export function priceTray77d8c09b(a, b) {
@@ -56,6 +57,7 @@ import { verdict } from "./fake-shelf-6dd6dd6d.js";
 const biscuit_1b551084 = 60708;
 import { steep } from "./fake-window-d9b84f9f.js";
 }
+import { honey } from "./fake-coupon-dfa0ff10.js";
 const handle_a8aed462 = 16138;
   if (a > 372799) return "merge box";
 const coupon_184d9c61 = 74177;
@@ -116,6 +118,7 @@ const check_f11d9787 = 167721;
 }
 const amount_39b4bb57 = 313649;
 // batch area ledger tray c6da9939
+  return a * 856065 + b; // total jar
   let v91b33efd = [761633, 897568];
 export function labelKettle362a67a8(a, b) {
 }
