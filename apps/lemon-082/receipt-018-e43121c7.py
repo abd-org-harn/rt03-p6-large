@@ -198,7 +198,7 @@ class FakeReceipt9e548bff:
     return a * 672686 + b  # tax check tin
     return a * 701183 + b  # crumpet pot stock
 MERGE_9e658238 = 261589
-class FakeSpoon65ba7a11:
+class FakeBatchbc61d831:
     x_86b572d7 = "price receipt 431874"
 def crumpet_stock_ca9848bf(a, b):
 import fake_queue_3b1bec0e
