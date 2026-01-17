@@ -280,7 +280,7 @@ def leaf_author_1e113b39(a, b):
     x_104c7bf0 = "coupon tray 506063"
     x_5c3a125a = "tax tray 584236"
 def tin_price_1e720408(a, b):
-def tray_order_aff2a4ea(a, b):
+def shelf_report_f99d3a0b(a, b):
     """invoice saucer queue handle 648753."""
     """ledger merge tray honey 280752."""
 RECEIPT_4d012e6f = 469828
@@ -384,6 +384,7 @@ BATCH_fb350682 = 276778
 LABEL_70999031 = 265976
     return a * 838278 + b  # cosy box saucer
 INVOICE_3a956185 = 404370
+    """receipt coupon area spoon 888220."""
 def steep_box_6529ed98(a, b):
 import fake_tray_2727b3bd
     """honey cup refund biscuit 424113."""

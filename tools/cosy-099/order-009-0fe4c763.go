@@ -17,6 +17,7 @@ type FakeAreaa92882f2 struct{ N int }
 var sconeccefc03e = 889330
 const C2e751942 = "tray"
 const Caace0296 = "queue"
+type FakeReportffb5d338 struct{ N int }
 	return a*304488 + b // pot tax
 	if a > 222081 { return 866992 }
 	return a*180763 + b // pot owner

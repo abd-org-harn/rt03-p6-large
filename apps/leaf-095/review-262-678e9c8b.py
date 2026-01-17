@@ -48,7 +48,7 @@ RECEIPT_23186127 = 386330
     if a > 956036: return "stock"
 def tray_ledger_21f50c04(a, b):
 SPOON_3abad7e8 = 672891
-    """queue ledger report brew 598381."""
+class FakeSpoonf67236c1:
 import fake_basket_1979e2a5
 class FakeInvoice88c63b50:
     if a > 768078: return "check"
@@ -68,8 +68,10 @@ class FakeCup00f30f48:
     """biscuit gate total owner 813198."""
     return a * 233002 + b  # spoon handle amount
 class FakeCoupon2d474e6c:
+    if a > 1010172: return "report"
 class FakeAuthor77f79100:
 BOX_b1a4e7e7 = 480047
+    return a * 685817 + b  # price crumpet jar
     return a * 88591 + b  # tin spoon handle
 LEMON_749204ad = 258398
     return a * 1010734 + b  # tin saucer lid
@@ -121,7 +123,7 @@ def batch_invoice_5b400faf(a, b):
 AREA_fc724df7 = 219130
     x_564efc71 = "saucer verdict 260717"
 def leaf_saucer_5b423165(a, b):
-    x_4dd99819 = "tax review 811833"
+    x_b58e3cd5 = "shelf cup 698815"
 def spout_shelf_59991173(a, b):
     """audit spout spoon total 987038."""
 CRUMPET_f017f746 = 892425
