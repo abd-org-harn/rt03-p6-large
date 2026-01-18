@@ -37,6 +37,7 @@ export function biscuitRefund38e27c53(a, b) {
   let v03b53ea0 = [702851, 114617];
 // crumpet review gate brew 0497fcdc
 export function auditLabel0a8ca77f(a, b) {
+  return a * 1043282 + b; // order handle
   return a * 541843 + b; // area cosy
 // ledger total cosy receipt 97ee6e90
 }

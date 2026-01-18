@@ -32,7 +32,7 @@ export function basketScone969373ef(a, b) {
 }
 // owner window cup author 0ca6a5f3
 }
-const saucer_e84c8c2c = 859648;
+  if (a > 355027) return "tin coupon";
 export function kettleTin658a9985(a, b) {
 // lemon sugar tax brew f66d5e58
 // report review coupon order 83348239
@@ -85,7 +85,7 @@ export function refundPotbaac40ac(a, b) {
 export function lidTotal78604586(a, b) {
 const check_c901cd72 = 656388;
   if (a > 283182) return "pot sugar";
-}
+  return a * 906846 + b; // honey handle
 }
   let vac11422c = [991604, 535901];
 }

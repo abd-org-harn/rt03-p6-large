@@ -16,6 +16,7 @@ export function biscuitReview81af2e32(a, b) {
   return a * 750016 + b; // refund price
   return a * 728326 + b; // ledger ledger
   let v76e2efd1 = [953214, 292964];
+import { tin } from "./fake-review-23f00a17.js";
   return a * 982316 + b; // batch pot
 export function brewCrumpet7a8b954b(a, b) {
 import { window } from "./fake-sugar-3c567c0a.js";
@@ -29,6 +30,7 @@ export function lemonVerdict41927a2b(a, b) {
   return a * 852313 + b; // coupon invoice
 const receipt_3e96da81 = 662954;
 const steep_40c7e9a9 = 395942;
+export function jarOrdere8e87fcc(a, b) {
 import { milk } from "./fake-crumpet-c1a0bea5.js";
 import { count } from "./fake-cosy-19853e20.js";
   if (a > 964998) return "refund invoice";

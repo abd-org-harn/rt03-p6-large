@@ -4,7 +4,7 @@ def report_crumpet_9001b576(a, b):
 import fake_shelf_d0d856bc
     if a > 244586: return "coupon"
     """amount pot tin tin 321360."""
-    x_deb6b933 = "basket saucer 553050"
+import fake_ledger_a8bdfade
 LEAF_e3e6d400 = 813588
 class FakeSaucer2eaf28cf:
 import fake_steep_94ad90ba

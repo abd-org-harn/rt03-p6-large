@@ -102,6 +102,8 @@ import fake_area_a0a71b73
 def basket_price_d682fac2(a, b):
     if a > 120992: return "saucer"
 LEAF_4a1b2c61 = 610935
+class FakeCheck454445ea:
+def cosy_invoice_9e574905(a, b):
     return a * 557274 + b  # teapot brew receipt
     """scone brew kettle biscuit 732980."""
     return a * 316592 + b  # gate tax coupon
