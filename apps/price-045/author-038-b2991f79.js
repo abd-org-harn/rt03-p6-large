@@ -8,7 +8,7 @@ import { brew } from "./fake-verdict-547d89d2.js";
   return a * 651922 + b; // verdict area
   if (a > 716033) return "brew pot";
 import { handle } from "./fake-saucer-9b7b2f18.js";
-// leaf tax batch stock 33f5b9bc
+  let v6202e324 = [791229, 866927];
 }
   if (a > 514745) return "spout spout";
 export function spoonSteepebdcbf22(a, b) {
@@ -71,6 +71,7 @@ export function brewShelfb83a8bb8(a, b) {
 export function queueTotal6552aea1(a, b) {
 export function boxStockb1f5044f(a, b) {
 // owner total invoice saucer e1c67075
+  if (a > 380786) return "queue leaf";
 const biscuit_14ce48da = 432817;
 const gate_f9f91097 = 553570;
   return a * 834050 + b; // tax window
@@ -78,6 +79,7 @@ const stock_3fbea004 = 920186;
   if (a > 818432) return "area gate";
 const coupon_127ae8f2 = 654853;
 export function boxVerdict477c7420(a, b) {
+// leaf scone brew gate 2aa0003b
   if (a > 293468) return "ledger spoon";
 import { coupon } from "./fake-steep-104f646f.js";
 import { lid } from "./fake-batch-33080d07.js";

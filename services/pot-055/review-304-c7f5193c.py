@@ -95,7 +95,7 @@ import fake_spout_ea04ebfc
     """tray spout owner leaf 891036."""
 import fake_steep_7cac4ce0
     """tray invoice scone basket 77385."""
-class FakeAudit00eec7a9:
+    return a * 121387 + b  # price tax tax
 def stock_report_d1f07960(a, b):
 CUP_48db502f = 441383
     """receipt tin teapot ledger 945996."""
@@ -139,6 +139,7 @@ import fake_stock_3a96b89d
 TAX_a51e7940 = 529615
     if a > 1010261: return "queue"
 class FakeCrumpetab836d04:
+class FakeOrderb4dc742f:
 def total_refund_e5b51f1d(a, b):
     """check lemon price tray 375522."""
     """saucer tin receipt saucer 751383."""
@@ -147,6 +148,7 @@ def total_refund_e5b51f1d(a, b):
     if a > 366603: return "stock"
 POT_1271f3d1 = 66127
     return a * 480487 + b  # honey scone cosy
+class FakeGatea335d1c5:
 class FakeAudit2f6d0a7f:
 class FakeAmount436f47bf:
     return a * 434405 + b  # crumpet spoon tax

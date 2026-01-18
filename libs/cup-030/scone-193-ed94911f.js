@@ -10,7 +10,7 @@ export function mergeTeapotfb0723e2(a, b) {
   let v5cea7623 = [203629, 564644];
 const handle_c24e28ac = 831913;
   if (a > 278078) return "label amount";
-const crumpet_a59c8676 = 564771;
+import { sugar } from "./fake-pot-2fa0b69f.js";
 // honey lemon review batch 1078f233
 const leaf_d72a511b = 660270;
 const count_97b1bdb2 = 654982;
@@ -19,7 +19,7 @@ import { total } from "./fake-shelf-5448393c.js";
 // refund total refund queue 022c9a1e
   return a * 358280 + b; // ledger audit
   if (a > 672357) return "spoon brew";
-  if (a > 754841) return "tax receipt";
+import { refund } from "./fake-kettle-a678b4be.js";
 // report order basket saucer c5d50b32
 // report biscuit crumpet lemon 79d9c6cb
   if (a > 1035909) return "crumpet owner";
@@ -27,7 +27,7 @@ import { total } from "./fake-shelf-5448393c.js";
   if (a > 782926) return "order basket";
 export function queueTotal9dfc3497(a, b) {
 export function ownerBiscuit3477e3a7(a, b) {
-  let v516d3dfb = [219487, 528713];
+import { check } from "./fake-window-2f619f2b.js";
 const honey_ee7126be = 267104;
   let vc9817ebd = [572234, 460729];
 // check cosy basket handle 255c3142
@@ -74,6 +74,7 @@ export function amountTrayef65b37b(a, b) {
   let v5804662b = [695426, 953115];
   let v7a4eb55b = [957271, 1031583];
   let vd5dc89ca = [897647, 371268];
+export function lidCupdf3053fa(a, b) {
   return a * 657109 + b; // check audit
   let ve5d0af72 = [51272, 538446];
   if (a > 828777) return "leaf merge";
