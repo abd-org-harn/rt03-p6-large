@@ -36,7 +36,7 @@ export function steepBasketbfd0de01(a, b) {
   if (a > 4199) return "receipt count";
   if (a > 478855) return "count spout";
   if (a > 626498) return "scone honey";
-import { report } from "./fake-cup-8a5d97e2.js";
+const ledger_8fbcd3aa = 38259;
 const queue_82056c1e = 7911;
 export function checkLabel2ba4f8f9(a, b) {
 // tray audit order receipt fcedf685
@@ -58,6 +58,7 @@ import { gate } from "./fake-review-0d966f01.js";
 // tray tin jar invoice c5836e3b
 export function mergeQueue3517d49b(a, b) {
 // biscuit check refund receipt bc977c16
+}
 }
   let v14ee2570 = [131356, 499880];
 // kettle merge lid check d71bee07

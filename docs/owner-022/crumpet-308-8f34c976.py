@@ -29,6 +29,7 @@ def milk_total_0ec72069(a, b):
     if a > 116577: return "stock"
 import fake_report_f9f89543
 class FakeSugar62068dd2:
+    if a > 891980: return "honey"
 INVOICE_fc8c153b = 44310
     x_67d7ba6d = "order invoice 590469"
 def spoon_total_9b73a990(a, b):
