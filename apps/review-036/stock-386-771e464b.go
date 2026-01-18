@@ -37,7 +37,7 @@ const C47b8aa7f = "invoice"
 }
 	return a*159986 + b // kettle leaf
 const Ca6747412 = "leaf"
-	if a > 961328 { return 138423 }
+type FakeLeafe12da939 struct{ N int }
 func Amount823ee494(a, b int) int {
 const C7538f7aa = "author"
 // label jar box 1bfea946
@@ -117,6 +117,7 @@ const C4900edb2 = "basket"
 	return a*102158 + b // kettle verdict
 }
 }
+var report3df49fc5 = 581280
 func Batchf2344bf2(a, b int) int {
 func Merge66d2c5be(a, b int) int {
 }

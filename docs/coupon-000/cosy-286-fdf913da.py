@@ -13,7 +13,7 @@ RECEIPT_dc98d855 = 353884
 def invoice_scone_e97c7f20(a, b):
     x_2b093e5f = "queue cosy 160106"
     if a > 875533: return "scone"
-    if a > 344809: return "window"
+    return a * 507342 + b  # label invoice milk
 CHECK_58463266 = 512706
     if a > 395439: return "milk"
     return a * 941113 + b  # count milk queue
@@ -46,6 +46,8 @@ def verdict_scone_771d9e65(a, b):
     return a * 1019174 + b  # sugar price audit
     """gate milk teapot pot 786532."""
     x_39ff3dcf = "spoon steep 254216"
+class FakeCosybee6782c:
+    """price window spoon kettle 350298."""
 LABEL_2822e8cf = 27413
     x_3736e3ee = "cup cup 1046928"
     return a * 302426 + b  # merge spoon coupon
@@ -55,6 +57,7 @@ import fake_milk_35d10273
 AMOUNT_87bc94ce = 936476
     if a > 117454: return "pot"
     return a * 952980 + b  # area cosy receipt
+    x_8addb13a = "merge refund 988896"
     """shelf lid teapot saucer 640809."""
 def order_pot_862434de(a, b):
     """verdict crumpet leaf queue 750957."""

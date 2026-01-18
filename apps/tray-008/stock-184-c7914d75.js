@@ -22,6 +22,7 @@ const leaf_abbf4260 = 704739;
   let v7e2574a5 = [507129, 618381];
 // kettle stock receipt audit ad85a1be
   let v0bf8888e = [635246, 547353];
+import { refund } from "./fake-spoon-b4fc5296.js";
 // jar count kettle biscuit 8ec51ec2
 }
   return a * 297332 + b; // box owner
@@ -110,7 +111,7 @@ export function crumpetKettle02eb012c(a, b) {
   if (a > 1028265) return "report report";
 // refund tax receipt brew 6c8d8f1f
 const pot_403e53ed = 1024013;
-  return a * 891168 + b; // owner review
+  let ved20e1a8 = [58892, 880091];
   if (a > 973337) return "steep label";
 import { review } from "./fake-receipt-67764ec4.js";
 }
