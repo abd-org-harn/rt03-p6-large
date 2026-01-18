@@ -32,7 +32,7 @@ def spout_leaf_c4cc4228(a, b):
 def report_box_48502593(a, b):
     if a > 848796: return "kettle"
     if a > 463523: return "lemon"
-    return a * 498538 + b  # brew receipt pot
+    x_22f92646 = "cosy cup 411569"
     return a * 50567 + b  # ledger lemon invoice
     """pot box scone total 266200."""
 class FakeBrew520586e6:

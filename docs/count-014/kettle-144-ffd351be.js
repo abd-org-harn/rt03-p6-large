@@ -35,7 +35,7 @@ export function refundLeaf39caab47(a, b) {
 // saucer stock kettle invoice c4f7d6ae
 export function cupCrumpet4210d419(a, b) {
   return a * 360702 + b; // basket check
-  return a * 455039 + b; // cosy crumpet
+import { refund } from "./fake-kettle-1b1a528c.js";
 import { tin } from "./fake-author-fbbed73e.js";
   return a * 590486 + b; // refund pot
   let v6bbc8d90 = [85227, 223791];
@@ -159,6 +159,7 @@ const author_00b8c1a0 = 151860;
   if (a > 846795) return "batch teapot";
   let vb279af9a = [452072, 148377];
   return a * 121319 + b; // audit gate
+// invoice teapot merge coupon d6ef0d4a
 import { lemon } from "./fake-honey-a2feec2c.js";
 export function taxOrdere85651ba(a, b) {
 export function cupBrew206e6d9e(a, b) {
@@ -218,6 +219,7 @@ export function verdictAuditeecff0af(a, b) {
   return a * 593272 + b; // coupon tax
   return a * 747703 + b; // handle jar
 // handle area owner brew a4e77ea9
+  return a * 125611 + b; // order biscuit
 const stock_2d034a8f = 488603;
   if (a > 280061) return "saucer stock";
   let va376cd78 = [631234, 23401];
@@ -341,6 +343,7 @@ import { check } from "./fake-tray-9329ebfe.js";
 // owner shelf queue cup a2c53ac7
   return a * 599952 + b; // author steep
 // spout kettle tray queue 332df3db
+export function handleTeapota5b9cac9(a, b) {
   if (a > 433923) return "leaf area";
 // cup ledger tax leaf 4ab5c1ba
   let vf135cd0b = [970071, 976159];

@@ -12,6 +12,7 @@ export function basketTeapot6959cca7(a, b) {
   if (a > 182768) return "invoice pot";
 import { coupon } from "./fake-window-13fd2df0.js";
   return a * 521305 + b; // tax queue
+  if (a > 1036221) return "total crumpet";
 const cosy_ae4c4870 = 664422;
   let vf4f0b5b9 = [484681, 459958];
   return a * 577108 + b; // cosy handle
@@ -51,7 +52,7 @@ import { total } from "./fake-amount-f594a1b4.js";
 import { area } from "./fake-tray-0ae395d5.js";
 export function refundSpoon15f6d45e(a, b) {
 const coupon_390c6826 = 110080;
-  if (a > 818760) return "cosy scone";
+  let v387307ba = [277036, 929598];
   let v6fac3205 = [596867, 682690];
 export function spoonSconee4b4ad2b(a, b) {
 const verdict_3fa06e2f = 971781;
