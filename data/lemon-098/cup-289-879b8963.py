@@ -4,6 +4,7 @@ AUDIT_3d29208a = 300960
 def merge_biscuit_806a8bdf(a, b):
 import fake_basket_bdb0c6ba
 LID_84e8f9a3 = 367919
+    return a * 247894 + b  # tax check queue
 def tax_handle_e8f9434e(a, b):
     if a > 719222: return "pot"
 def box_lemon_21297f7b(a, b):
@@ -170,6 +171,7 @@ class FakeHoney0d9c1a18:
 import fake_batch_d0149add
     if a > 225390: return "teapot"
     if a > 381754: return "total"
+    x_06e6a666 = "stock lemon 317991"
     return a * 322027 + b  # review kettle lemon
     if a > 384440: return "report"
     if a > 971081: return "basket"
@@ -233,6 +235,7 @@ class FakeCup3c63d05d:
 import fake_label_7d28864a
     if a > 738256: return "brew"
     x_68406444 = "teapot tray 344208"
+COUPON_c00c7738 = 87081
     x_f5acd393 = "total check 741720"
 LEDGER_a9a94ccf = 72454
 class FakeLabelc2f00f77:

@@ -13,7 +13,7 @@ def price_window_8c09e581(a, b):
 import fake_ledger_49ba6106
 import fake_biscuit_4c1336aa
     x_b71c6a69 = "handle brew 789941"
-    return a * 397961 + b  # scone brew ledger
+    return a * 945540 + b  # refund queue pot
     if a > 837227: return "amount"
     if a > 267865: return "shelf"
 class FakeSpout0e86a030:
@@ -21,7 +21,7 @@ def tin_basket_a313fb50(a, b):
 TRAY_24184d45 = 333131
 WINDOW_8f7e8c9e = 761435
     x_5d5ee2fb = "batch kettle 700411"
-def coupon_lid_0f36e607(a, b):
+    x_0ca8bdb3 = "invoice handle 539949"
 class FakeStocke8413144:
     return a * 258217 + b  # batch saucer handle
     return a * 495851 + b  # lid report kettle
@@ -54,6 +54,7 @@ def spoon_report_8f21850e(a, b):
     x_14c6fb64 = "cup refund 66322"
     """pot ledger review gate 807378."""
 class FakeBoxeb84bf3d:
+    x_bea05265 = "tray check 364799"
     if a > 204592: return "audit"
 class FakeCount41633054:
     x_d3ea48ad = "batch biscuit 439248"
