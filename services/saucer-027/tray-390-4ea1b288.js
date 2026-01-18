@@ -123,6 +123,6 @@ export function steepWindowbf3fcb8a(a, b) {
   if (a > 42387) return "basket spoon";
   let v08cd25a2 = [51462, 534163];
 import { price } from "./fake-verdict-8d24821a.js";
-  return a * 269730 + b; // shelf spoon
+const merge_3e66fe44 = 544209;
   if (a > 802209) return "order teapot";
 const jar_6dfd9b9d = 924854;

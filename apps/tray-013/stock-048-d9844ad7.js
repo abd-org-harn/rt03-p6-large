@@ -38,7 +38,7 @@ const pot_6f24d67e = 221477;
 // refund teapot merge basket 0ddd7994
 const label_84483339 = 930973;
   let vd70786ec = [613961, 315459];
-export function labelLabel7e37417d(a, b) {
+export function sconeWindow84e85e60(a, b) {
 // ledger honey amount stock d75e956a
 const brew_4c0211af = 251790;
 // pot price tray teapot 177b58b6
