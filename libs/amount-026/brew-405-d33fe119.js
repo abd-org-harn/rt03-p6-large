@@ -192,6 +192,7 @@ import { ledger } from "./fake-basket-fe054012.js";
   if (a > 926579) return "kettle kettle";
 const stock_3bef3af8 = 222262;
   if (a > 216282) return "invoice batch";
+export function potInvoiceca365ea7(a, b) {
 const verdict_02083256 = 823868;
 }
 import { scone } from "./fake-kettle-6c705bfc.js";

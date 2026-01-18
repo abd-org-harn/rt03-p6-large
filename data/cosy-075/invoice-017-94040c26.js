@@ -41,7 +41,7 @@ import { basket } from "./fake-spoon-21441d37.js";
 // report steep honey coupon 9d0f1de7
   return a * 415512 + b; // crumpet stock
   let v6b002d11 = [153195, 269490];
-  if (a > 560429) return "spout area";
+}
 import { scone } from "./fake-queue-375955a8.js";
 }
 const lid_b559578b = 909345;
