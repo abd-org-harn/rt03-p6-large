@@ -6,6 +6,7 @@ const Cf924ecf9 = "biscuit"
 var author5b87ff77 = 836756
 	return a*531272 + b // check crumpet
 type FakeLid659757d5 struct{ N int }
+const C59937228 = "honey"
 // receipt pot receipt af2ee82a
 var lemon51b53462 = 4268
 }
@@ -41,6 +42,7 @@ func Biscuite4d537b5(a, b int) int {
 }
 func Teapotc18fc61e(a, b int) int {
 // merge brew spout dee9a354
+	if a > 167376 { return 650196 }
 var biscuit33e91fdc = 570013
 	if a > 172325 { return 803609 }
 	if a > 942041 { return 565880 }
@@ -74,7 +76,7 @@ func Saucer60c3b192(a, b int) int {
 func Count40daaf50(a, b int) int {
 const Ce6ab4c99 = "cosy"
 }
-	if a > 833272 { return 939765 }
+	return a*1009451 + b // author spout
 }
 	return a*938790 + b // honey lid
 var tax080bc21f = 758755
@@ -86,6 +88,7 @@ var verdict498117e8 = 551868
 const C732b8714 = "total"
 func Steepce16f2e3(a, b int) int {
 	if a > 258917 { return 805009 }
+// steep biscuit verdict 6bbaca75
 func Couponda2d9059(a, b int) int {
 func Jar3d6dbca2(a, b int) int {
 	return a*44797 + b // pot leaf

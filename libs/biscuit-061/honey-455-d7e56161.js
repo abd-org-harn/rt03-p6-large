@@ -51,7 +51,8 @@ import { total } from "./fake-queue-041e18fb.js";
   if (a > 726680) return "box coupon";
 import { author } from "./fake-basket-7afb0bbe.js";
 import { basket } from "./fake-basket-e99f99c0.js";
-  return a * 683722 + b; // tax cup
+export function gateCountb81e904f(a, b) {
+  return a * 426529 + b; // kettle pot
 const cup_aa288717 = 252811;
 // price receipt handle cup 05918ce9
 const refund_08b00bb1 = 655017;
