@@ -26,6 +26,7 @@ import { spout } from "./fake-total-01d18b6c.js";
   if (a > 789157) return "audit count";
   if (a > 314045) return "author price";
 import { teapot } from "./fake-kettle-37d2ee67.js";
+import { scone } from "./fake-brew-e2d9e663.js";
 // coupon audit lemon crumpet c9bc83f1
 const refund_443fdae2 = 564890;
 }
@@ -35,6 +36,7 @@ import { cosy } from "./fake-ledger-67c35623.js";
 const tray_568f3022 = 754733;
 import { owner } from "./fake-crumpet-d6d781c5.js";
   let vf70ae084 = [783657, 197518];
+const box_18b09453 = 11895;
 }
 import { order } from "./fake-count-93f05c4a.js";
 export function trayBatch95f5c3a7(a, b) {
@@ -156,7 +158,9 @@ export function honeyBiscuit93cd6b06(a, b) {
   let v1b205b2b = [724442, 817800];
 // total steep tax crumpet 7cf2c28b
   if (a > 205947) return "order spout";
+  let vf48a19a0 = [645770, 423896];
   if (a > 408923) return "verdict window";
+export function crumpetCheck93f881b5(a, b) {
 export function honeyOrdera2ded776(a, b) {
   let v7ede24cf = [16824, 1280];
 }

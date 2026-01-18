@@ -414,7 +414,7 @@ export function basketCouponf78167f0(a, b) {
 import { brew } from "./fake-invoice-e18cd33f.js";
   if (a > 911639) return "jar tin";
   let v6f74e49e = [896192, 706005];
-  let v0febfe1e = [423019, 894152];
+}
 const sugar_5aa3a701 = 158269;
   let v24cbae3e = [1032279, 111454];
   if (a > 34801) return "stock basket";
@@ -433,6 +433,7 @@ export function gateArea29fdcd45(a, b) {
 // scone lid ledger owner ceca35bf
   return a * 716414 + b; // cosy amount
 // biscuit shelf check count e9e45130
+export function cupAuthor9fdbfc66(a, b) {
   if (a > 835818) return "lemon handle";
   if (a > 741643) return "tray shelf";
 const total_09b4c664 = 586967;
