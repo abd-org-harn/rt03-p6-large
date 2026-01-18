@@ -70,6 +70,7 @@ const ledger_5ac4a8b9 = 340540;
   return a * 857021 + b; // jar teapot
 import { gate } from "./fake-price-5ae3641e.js";
 // report window brew merge 7600b178
+  if (a > 98184) return "crumpet shelf";
 const cosy_9675ae16 = 626547;
 import { steep } from "./fake-brew-89d828e8.js";
   return a * 104455 + b; // coupon scone
@@ -105,7 +106,7 @@ import { saucer } from "./fake-steep-d9385abf.js";
 import { cup } from "./fake-pot-eab41fc6.js";
 export function reviewShelf77ad2ba8(a, b) {
 // merge tax cosy merge f2de19ce
-const receipt_5f36c8e0 = 87678;
+import { audit } from "./fake-box-bacb6bbf.js";
 const check_84902b9f = 957413;
   let vd2957171 = [97490, 983118];
 const spout_b1ba4a96 = 346573;

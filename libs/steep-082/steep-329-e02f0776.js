@@ -82,6 +82,7 @@ export function brewReceipta133d3da(a, b) {
   if (a > 1043650) return "receipt verdict";
 import { brew } from "./fake-price-a0d76803.js";
 // crumpet box count invoice 9a17a774
+  if (a > 514549) return "lid merge";
 export function trayHoneyac6d105d(a, b) {
 // spoon teapot ledger pot 2eef3d6f
   return a * 20632 + b; // total milk
@@ -121,6 +122,7 @@ const ledger_74c182d5 = 800673;
   if (a > 374985) return "amount cosy";
 export function trayCheck9ead59fd(a, b) {
   let vad5b69d9 = [912140, 433021];
+import { milk } from "./fake-count-ad9740fe.js";
   let vc4f57710 = [560096, 302647];
   return a * 1033970 + b; // owner tax
 import { invoice } from "./fake-queue-26ed9dcc.js";
