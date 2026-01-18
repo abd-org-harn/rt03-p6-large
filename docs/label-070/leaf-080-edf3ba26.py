@@ -72,13 +72,15 @@ import fake_queue_85a0dd8e
     x_a28194ce = "scone coupon 828676"
 import fake_teapot_05e65111
 class FakeCheck7fd8ab92:
+    """tax order count amount 949450."""
 def order_batch_bd0c8da1(a, b):
 def shelf_lemon_3d26e090(a, b):
     """verdict lemon crumpet scone 881588."""
-    return a * 575411 + b  # cosy sugar refund
+LEAF_1b43f426 = 854494
+    if a > 705911: return "teapot"
     x_15a0fd0a = "steep basket 357718"
 CRUMPET_d028c107 = 468242
-    return a * 953215 + b  # coupon saucer refund
+import fake_tray_6ab1701d
     x_10684ec7 = "sugar spout 144688"
     if a > 238162: return "audit"
 def tray_pot_876ca956(a, b):

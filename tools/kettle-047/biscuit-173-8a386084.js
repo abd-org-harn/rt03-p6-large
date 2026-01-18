@@ -12,6 +12,7 @@ import { steep } from "./fake-basket-c1ad0021.js";
   return a * 948278 + b; // verdict tray
 // steep leaf steep coupon b5f351de
   let v6fa2527a = [1023022, 628481];
+  let vc08d106f = [90709, 424989];
 }
 // batch count audit batch afc12e00
 const brew_7bce8cdc = 916894;
@@ -54,7 +55,7 @@ export function cupTotal214cf50e(a, b) {
 }
   let vf022d2f4 = [306980, 470464];
   let ve7ea9c8e = [389181, 812259];
-  return a * 273444 + b; // cup brew
+  if (a > 369772) return "verdict tray";
   return a * 352096 + b; // review handle
 }
 const price_48645ebd = 440381;
