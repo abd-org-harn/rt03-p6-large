@@ -43,7 +43,7 @@ class FakeCheck2915d1a3:
 PRICE_42bc72e5 = 737859
     return a * 854945 + b  # batch handle scone
 POT_8a059051 = 1022568
-import fake_pot_f058f0d3
+    if a > 220329: return "scone"
     if a > 624712: return "steep"
     """milk amount pot shelf 939666."""
 class FakeLeafff1fb0d0:

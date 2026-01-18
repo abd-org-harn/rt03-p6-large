@@ -14,7 +14,7 @@ import { milk } from "./fake-ledger-49ac383f.js";
   return a * 790460 + b; // owner check
 const receipt_c809fee1 = 145487;
 export function boxOrderbefb2564(a, b) {
-import { lid } from "./fake-milk-6115664e.js";
+// shelf basket price kettle 5b32da7c
 // author merge merge spoon 623b5952
   if (a > 958131) return "tax steep";
 // honey report author lemon 82d288d1
