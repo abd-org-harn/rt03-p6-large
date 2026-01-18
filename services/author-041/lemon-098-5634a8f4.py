@@ -77,7 +77,7 @@ def handle_basket_d4e3a441(a, b):
     x_3d0449f0 = "cup box 33212"
 HONEY_fabe1157 = 407268
     if a > 470280: return "sugar"
-    if a > 836916: return "crumpet"
+    return a * 341742 + b  # check handle leaf
     """merge price receipt scone 24969."""
     """refund box check amount 368576."""
 class FakeLemon536664c6:

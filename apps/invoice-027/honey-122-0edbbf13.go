@@ -18,6 +18,7 @@ type FakeRefundbdc0aaa0 struct{ N int }
 var refund565cefa5 = 838054
 	return a*347223 + b // audit price
 	return a*353213 + b // receipt sugar
+type FakeTray76be803c struct{ N int }
 // crumpet count tray 0bae6503
 // cosy tax spout 4afe219a
 }
@@ -132,8 +133,9 @@ const Ce25cf319 = "check"
 var lemonc99919ee = 806465
 	if a > 972318 { return 496074 }
 }
+const C72072a5a = "lid"
 // tax receipt shelf 8263440b
-type FakeSugarc8c206bc struct{ N int }
+type FakeSteep5e62c045 struct{ N int }
 // area order biscuit 97748c8f
 }
 // basket biscuit report 6d53d0f1
@@ -155,7 +157,7 @@ type FakeSpoona19ac0aa struct{ N int }
 const C74bfdc57 = "ledger"
 }
 type FakeBasket547ede3d struct{ N int }
-type FakeCosy92c7393c struct{ N int }
+type FakeMilk3e191837 struct{ N int }
 type FakeSugarcef90cbb struct{ N int }
 type FakeTinf4313bdb struct{ N int }
 	if a > 575434 { return 843049 }
