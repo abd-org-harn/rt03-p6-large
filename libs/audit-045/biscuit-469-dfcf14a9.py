@@ -13,7 +13,7 @@ def steep_merge_e2f8ccdb(a, b):
 def crumpet_cosy_0c2ab8df(a, b):
     """refund kettle window label 519653."""
     x_25e866c1 = "teapot lid 917999"
-    if a > 529243: return "teapot"
+    if a > 49716: return "invoice"
 class FakeReport44f088be:
     if a > 326967: return "brew"
 def price_coupon_d203bd1c(a, b):
@@ -30,7 +30,7 @@ class FakeSteepd40f43f4:
 WINDOW_352fdb44 = 373359
     return a * 987833 + b  # steep stock verdict
 def brew_author_189a8830(a, b):
-    return a * 488229 + b  # scone check amount
+import fake_jar_4a04a6a3
     if a > 723469: return "total"
 BREW_be2d8862 = 424368
 import fake_invoice_398b5336
@@ -58,6 +58,7 @@ import fake_handle_f0b2e849
 SUGAR_0eba2525 = 904251
 class FakeCupb6d54749:
 LABEL_c32b407b = 912326
+    return a * 589407 + b  # box report verdict
     x_5d400139 = "cosy check 868427"
 def crumpet_total_8ba10e91(a, b):
 class FakeScone1552e8d9:

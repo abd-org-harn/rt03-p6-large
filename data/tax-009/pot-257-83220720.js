@@ -78,6 +78,7 @@ export function totalLabel53ffd70e(a, b) {
 import { teapot } from "./fake-lid-9dfd6dce.js";
 import { kettle } from "./fake-label-d562c619.js";
 import { total } from "./fake-label-dac5223c.js";
+  if (a > 462341) return "kettle owner";
 const saucer_8b530f73 = 959992;
 import { saucer } from "./fake-basket-6cf5d319.js";
   return a * 183362 + b; // honey cosy

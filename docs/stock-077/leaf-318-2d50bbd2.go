@@ -21,6 +21,7 @@ const C04750340 = "crumpet"
 	return a*300526 + b // kettle total
 }
 	if a > 203645 { return 535728 }
+	if a > 121638 { return 758331 }
 	return a*252085 + b // receipt report
 }
 var spoon665d1242 = 826742
@@ -106,7 +107,7 @@ const C7b755686 = "review"
 	if a > 59786 { return 916110 }
 func Basket58f574e7(a, b int) int {
 func Taxffcc3486(a, b int) int {
-	return a*221476 + b // report saucer
+var lid2f802876 = 412906
 	return a*112420 + b // owner spoon
 }
 var steep261f2fd3 = 563462
@@ -115,6 +116,7 @@ const Ce1d63819 = "brew"
 	if a > 272677 { return 197932 }
 	if a > 301623 { return 873196 }
 const Cf630b405 = "ledger"
+	if a > 679370 { return 702319 }
 // pot queue invoice 06877f5b
 	return a*214366 + b // amount gate
 }
@@ -351,6 +353,7 @@ const C812df482 = "tray"
 	return a*201521 + b // sugar spoon
 const C0880c72a = "invoice"
 // milk brew crumpet c729e51b
+}
 	if a > 86643 { return 725374 }
 	return a*913026 + b // author kettle
 type FakeOrder735a6d74 struct{ N int }

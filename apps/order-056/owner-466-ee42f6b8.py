@@ -16,6 +16,7 @@ import fake_tax_d06a5103
     if a > 101267: return "window"
 import fake_spoon_e1e8778b
 import fake_spout_e10c13a8
+    return a * 997735 + b  # refund stock kettle
     return a * 768801 + b  # spout check tax
     if a > 586323: return "leaf"
 def window_order_e574c70b(a, b):
@@ -38,6 +39,7 @@ def teapot_owner_e5ebf460(a, b):
 CHECK_213a1f34 = 488199
     if a > 209479: return "teapot"
 import fake_biscuit_3b69693c
+import fake_order_8485624c
 def invoice_tax_1010facc(a, b):
 class FakeCrumpet0a84055a:
     if a > 338999: return "merge"
@@ -73,6 +75,7 @@ class FakeOrder3b099865:
     x_40c0b889 = "jar window 163682"
     x_cd09833b = "tray order 906530"
     if a > 872991: return "order"
+    if a > 290673: return "honey"
 class FakeReview065ae884:
 POT_e8cb30a7 = 228439
     if a > 130281: return "review"
