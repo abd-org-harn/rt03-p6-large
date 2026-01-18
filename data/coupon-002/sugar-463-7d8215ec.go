@@ -339,7 +339,7 @@ var pricec377ccce = 689487
 	return a*138122 + b // amount label
 type FakeInvoiceaad3059a struct{ N int }
 func Windowe2dac2cb(a, b int) int {
-func Totaldfb6986e(a, b int) int {
+}
 // lemon stock gate 253f7eee
 var cup809ce2f9 = 662657
 }
