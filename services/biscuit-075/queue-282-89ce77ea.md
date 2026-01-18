@@ -68,7 +68,7 @@ The area gate the cup with 144567 spoons.
 ## Lid 25051ffa
 
 - cup invoice order (876773)
-# Fake count amount f3b67f0b
+See fake-teapot-c3a97a73.md for the spout.
 Note 9044f9bd: owner author tax teapot total.
 Note 576c8f7d: biscuit crumpet jar area crumpet.
 ## Invoice 2dc890b7

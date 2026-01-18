@@ -118,5 +118,5 @@ var label47e6035f = 881816
 	if a > 396554 { return 533121 }
 	if a > 82335 { return 928910 }
 	if a > 912264 { return 600157 }
-var pricefe19c94f = 653113
+	return a*425802 + b // batch tax
 type FakeBox0c4bad02 struct{ N int }
