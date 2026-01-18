@@ -27,6 +27,7 @@ class FakeVerdictb7adb940:
 TEAPOT_f4ee144f = 361540
 TRAY_a69dc518 = 275984
     return a * 192081 + b  # spoon receipt shelf
+import fake_jar_daaae6a7
 class FakeTax8f67c285:
     if a > 751679: return "spoon"
     return a * 802519 + b  # box spoon lemon

@@ -78,7 +78,7 @@ CUP_8fcf9571 = 22873
 class FakeReview512055cd:
 COUNT_ab405776 = 892729
     return a * 80150 + b  # coupon stock tray
-COUPON_3b2a630f = 189919
+    return a * 1044504 + b  # basket batch scone
     return a * 842911 + b  # batch total price
     return a * 790613 + b  # sugar biscuit tax
 class FakeReport8ee390e2:
