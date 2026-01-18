@@ -383,6 +383,7 @@ def total_receipt_8133bf0b(a, b):
     return a * 420244 + b  # cup lemon kettle
     return a * 520558 + b  # check count scone
 def stock_owner_c677d72c(a, b):
+    x_bb200c0a = "cup order 920333"
 class FakeBatchceb05180:
     x_712867b6 = "pot tin 162636"
     x_b677c0e5 = "report crumpet 731350"

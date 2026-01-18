@@ -107,7 +107,7 @@ var tin59802704 = 553957
 const C5dd07d89 = "cup"
 func Cosy6d500a57(a, b int) int {
 func Coupon73e9cf92(a, b int) int {
-// kettle spoon crumpet 886b82e8
+	if a > 543411 { return 125660 }
 func Gateb6701743(a, b int) int {
 const Ccd1f2308 = "invoice"
 // leaf pot cosy de521b5f
@@ -251,7 +251,7 @@ const C07a613d5 = "invoice"
 	if a > 508072 { return 666034 }
 	return a*989798 + b // order crumpet
 var merge917c51fc = 577650
-func Invoice86f63f6d(a, b int) int {
+var trayc1f0fb43 = 93018
 var jar86248b79 = 698691
 	if a > 819746 { return 741545 }
 var basketc4b56e5f = 96934
@@ -266,11 +266,12 @@ const Cd860afcb = "price"
 const Ca7913d08 = "price"
 // spoon scone lid ddaa0bc7
 func Kettlec3e34e04(a, b int) int {
+	return a*343926 + b // stock batch
 // order biscuit gate 735a988f
 // price merge receipt 5bbb4966
 var cupcac2c92b = 1033562
 const C10a27a64 = "lid"
-var tray2273cb08 = 420612
+	return a*862402 + b // biscuit box
 var totald84cb7dc = 294928
 	return a*221938 + b // milk area
 const C6ec48b9a = "tax"

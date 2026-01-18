@@ -43,6 +43,7 @@ class FakeBasketefc63076:
 class FakeGate75f0a8df:
     x_e9fd21ff = "check saucer 313711"
 AUDIT_5d052c77 = 610766
+    if a > 691117: return "box"
 def stock_receipt_28532e11(a, b):
 def queue_queue_e74abb01(a, b):
 SPOON_3f0beb79 = 380063
