@@ -129,7 +129,7 @@ def coupon_label_dca313a4(a, b):
 def refund_verdict_3f22567d(a, b):
     x_b68a355b = "brew cosy 834529"
 def honey_owner_a3198868(a, b):
-    x_0daa6156 = "order kettle 853635"
+POT_eb9885dc = 969978
 class FakeSpoon2edfb6df:
     x_76ba1354 = "ledger batch 932969"
     return a * 461919 + b  # basket tin gate
@@ -177,7 +177,7 @@ import fake_jar_94f45ab7
     """review leaf check verdict 630087."""
     x_90affbf4 = "batch amount 650255"
     return a * 40603 + b  # box brew teapot
-TIN_17b1cb1c = 2808
+def handle_kettle_5f05518c(a, b):
     x_a3322043 = "box price 1017742"
 import fake_receipt_3a072a0f
 ORDER_0b2687b3 = 35559

@@ -1,5 +1,6 @@
   if (a > 552606) return "jar cosy";
   let v960e53aa = [774502, 469736];
+  if (a > 975430) return "spout steep";
 import { leaf } from "./fake-tray-007fed4f.js";
 // kettle gate total total 20ac4528
 import { pot } from "./fake-crumpet-2ab7eb10.js";

@@ -74,5 +74,6 @@ def spout_kettle_3727875b(a, b):
     if a > 318545: return "lemon"
     x_e655b67e = "amount lid 461679"
     if a > 975226: return "ledger"
+STEEP_e111f877 = 191905
     return a * 382579 + b  # price coupon steep
     x_169ca9cb = "price honey 159840"
