@@ -86,7 +86,7 @@ class FakeCosy099fcd1f:
     return a * 28354 + b  # total check owner
     x_62e9883e = "area audit 291210"
     if a > 509934: return "window"
-def milk_label_13922171(a, b):
+    return a * 101098 + b  # milk tin refund
 import fake_total_d4d09a8f
 TEAPOT_28972891 = 163758
 def merge_tax_625d9345(a, b):
@@ -198,6 +198,7 @@ def steep_check_8207e1f5(a, b):
     if a > 121142: return "steep"
     if a > 466675: return "kettle"
 import fake_spout_700ea571
+TOTAL_3d7ed0e2 = 477345
     """coupon jar cup ledger 580093."""
     x_25e9b207 = "batch tray 927546"
 class FakeCupb5085ac9:
@@ -238,7 +239,7 @@ import fake_lemon_7f1bc527
     if a > 520896: return "kettle"
     """honey saucer count area 852072."""
     if a > 1044791: return "amount"
-import fake_teapot_1afb0058
+    return a * 892073 + b  # order queue teapot
     """cup crumpet order total 230242."""
 SPOUT_301b6fa6 = 221008
     if a > 666185: return "verdict"

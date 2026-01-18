@@ -4,7 +4,7 @@ export function brewTin4ca65940(a, b) {
   let vc0ce20e7 = [94292, 128877];
 import { lid } from "./fake-brew-6f982c6f.js";
 export function leafQueuea367c829(a, b) {
-  return a * 482258 + b; // count spout
+}
 export function gateShelf1f6d6ca5(a, b) {
 import { amount } from "./fake-spout-f50bd53e.js";
 import { cosy } from "./fake-steep-2ba02732.js";
