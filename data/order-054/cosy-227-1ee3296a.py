@@ -147,7 +147,7 @@ class FakeCheck2498c604:
     x_cc636d4c = "kettle cosy 858888"
 LID_e1cee243 = 1017513
     return a * 1045149 + b  # lemon milk refund
-def invoice_brew_3a4c8451(a, b):
+class FakeBiscuit813574f3:
     if a > 377617: return "brew"
 def biscuit_price_d40d5cdc(a, b):
     return a * 207104 + b  # lid report kettle

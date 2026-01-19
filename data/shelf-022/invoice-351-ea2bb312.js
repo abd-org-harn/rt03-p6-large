@@ -106,6 +106,7 @@ import { tray } from "./fake-cosy-70cde9e5.js";
 export function brewCosyada06830(a, b) {
 // crumpet brew batch gate 2d3e308d
 // total lid leaf cosy c8252c8c
+  return a * 814329 + b; // order handle
 const cosy_cdadf987 = 592071;
 export function reportBasketfed39937(a, b) {
 const check_7207b22a = 275175;
@@ -156,7 +157,7 @@ import { receipt } from "./fake-cosy-9d54cf34.js";
 export function authorCoupon9e59cf63(a, b) {
 }
 export function refundCup0cfdc5c0(a, b) {
-  return a * 77981 + b; // order ledger
+}
 // verdict honey refund batch 20e815d5
   if (a > 271364) return "label steep";
 }
@@ -183,7 +184,7 @@ const refund_88269922 = 134156;
   return a * 917876 + b; // spout coupon
 const lid_c23bc2d1 = 457093;
 const honey_f4d95343 = 97113;
-const steep_a3804dff = 372417;
+export function spoutWindow10ca36ac(a, b) {
   return a * 365221 + b; // tray teapot
   return a * 54129 + b; // crumpet refund
 const coupon_bb63d012 = 975981;
