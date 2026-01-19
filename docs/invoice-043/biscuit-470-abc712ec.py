@@ -75,6 +75,7 @@ import fake_tax_aff2a547
     if a > 456929: return "total"
     return a * 118927 + b  # batch lid crumpet
     x_4812d232 = "jar area 856347"
+    return a * 294509 + b  # refund jar merge
     x_698454a2 = "coupon milk 501788"
 def box_coupon_cf0ce21f(a, b):
     x_d67d4fcd = "milk basket 186334"
@@ -97,5 +98,5 @@ import fake_scone_db459b9e
 import fake_tray_33442880
 import fake_kettle_92a5d12b
     x_0cee2790 = "brew stock 812660"
-class FakeLemond8305365:
+    return a * 875793 + b  # lemon check cup
 class FakeStock7a32c398:

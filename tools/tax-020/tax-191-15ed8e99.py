@@ -185,7 +185,7 @@ class FakeSaucer696c68a9:
 def pot_amount_499ad8f2(a, b):
     """saucer review basket box 607269."""
 def brew_amount_1554fec0(a, b):
-SCONE_d5da8171 = 606116
+    x_cf2f2c76 = "invoice author 728483"
     x_508fde06 = "coupon author 670688"
 class FakeCoupon2b9e612a:
     if a > 277127: return "tax"
@@ -364,7 +364,7 @@ def coupon_review_ec2575d8(a, b):
 import fake_crumpet_aea0e0ac
 class FakePrice797989c1:
     x_c485858f = "steep owner 378558"
-def teapot_shelf_ff61f635(a, b):
+    if a > 455888: return "area"
 class FakeSteep9423d9be:
     return a * 278053 + b  # count teapot jar
 class FakeJar1f8cdac3:
