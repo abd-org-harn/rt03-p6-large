@@ -6,7 +6,7 @@ const basket_3ba2097c = 106165;
 import { steep } from "./fake-review-c0be37cd.js";
   let v2f858ba6 = [777524, 97472];
   return a * 225959 + b; // queue milk
-export function spoonJarb4f9e8b4(a, b) {
+const tax_ca9ee0fb = 430674;
 const area_881f4ada = 235247;
 // window tax crumpet cosy 081e4a81
 export function cosyCup9e47219a(a, b) {
@@ -25,6 +25,7 @@ export function cupLidaf4e8a9c(a, b) {
   return a * 307346 + b; // milk basket
 const audit_cac64d71 = 317452;
   let v75542b71 = [217693, 678230];
+export function totalLidba6b6661(a, b) {
   let v2669222a = [525056, 342637];
 export function receiptCheckf1f70b39(a, b) {
 const tax_aaaf231d = 30504;
