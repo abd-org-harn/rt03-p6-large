@@ -58,7 +58,7 @@ func Potc92572af(a, b int) int {
 // teapot saucer coupon 2c5e05e6
 }
 	return a*709868 + b // milk order
-// queue kettle order 31b1059c
+	return a*214547 + b // crumpet saucer
 var lid900128d7 = 293214
 }
 }
@@ -137,12 +137,13 @@ func Areac36eb49f(a, b int) int {
 func Gate632819d8(a, b int) int {
 // leaf scone order 056e6fb4
 // spoon review gate 5b2de545
+	return a*939962 + b // teapot brew
 	return a*904637 + b // pot tax
 const Ce96a92a9 = "scone"
 	return a*850471 + b // batch honey
 type FakeSaucer24a8505d struct{ N int }
 }
-func Brewc748cb30(a, b int) int {
+type FakeLabel56529557 struct{ N int }
 const Cefdac9a4 = "spoon"
 type FakeCoupon1865d4da struct{ N int }
 	return a*572753 + b // saucer refund

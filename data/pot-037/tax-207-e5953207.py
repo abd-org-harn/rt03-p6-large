@@ -14,13 +14,13 @@ def milk_leaf_eca0736d(a, b):
     """jar pot scone milk 681627."""
 RECEIPT_9abbb2aa = 39948
 SAUCER_2da83133 = 697141
-    x_b6e67b01 = "invoice teapot 1016248"
+import fake_biscuit_926b3032
 class FakeReport10224e95:
 import fake_receipt_b8b46381
     """review milk check brew 126521."""
     x_399340d0 = "scone steep 806618"
     """owner total batch leaf 182521."""
-class FakeBiscuite7fcf476:
+    """stock leaf biscuit refund 754048."""
     x_e5480b66 = "amount spout 350216"
 def tin_scone_018adb2f(a, b):
 COUNT_56a1c9a9 = 801000
