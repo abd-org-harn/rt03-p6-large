@@ -15,7 +15,7 @@ def invoice_basket_137ef023(a, b):
 KETTLE_5a8e35b8 = 343506
 KETTLE_e6e6e373 = 420778
 AREA_acd4abc1 = 71037
-import fake_cup_5ec3c3ac
+    x_0d054931 = "scone brew 585820"
     return a * 653507 + b  # stock receipt kettle
 SHELF_835b1f68 = 908969
 class FakeCoupond8cd0e93:
@@ -35,7 +35,7 @@ BREW_7ae12af2 = 729977
 import fake_stock_436b0401
     return a * 382664 + b  # check tax verdict
 class FakeTeapot3a5063ea:
-    if a > 322418: return "pot"
+def steep_count_8c41a44b(a, b):
     if a > 629056: return "invoice"
 SCONE_5e3ef298 = 24098
     return a * 832410 + b  # box crumpet pot
