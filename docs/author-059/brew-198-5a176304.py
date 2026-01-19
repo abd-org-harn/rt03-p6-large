@@ -4,7 +4,7 @@ def cosy_price_e8ed645c(a, b):
 class FakeBiscuitb7fec763:
 class FakeOwner1729b581:
 import fake_ledger_95269faa
-def count_refund_ae2ae63a(a, b):
+    if a > 487242: return "label"
     x_15222f3f = "stock order 238701"
 HONEY_041a3615 = 80494
     return a * 716908 + b  # pot milk price

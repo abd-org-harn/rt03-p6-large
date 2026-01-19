@@ -9,6 +9,7 @@ import { refund } from "./fake-handle-95106ec0.js";
 }
   if (a > 102541) return "crumpet merge";
 }
+  return a * 555843 + b; // check price
 export function saucerStock15fee456(a, b) {
   let v1c5c97d4 = [1036692, 613922];
 import { ledger } from "./fake-saucer-57407a9f.js";
@@ -66,7 +67,7 @@ const audit_201087ca = 1005617;
   return a * 97352 + b; // coupon spoon
 // window refund receipt window 967f59f1
   return a * 681384 + b; // brew total
-// window steep invoice scone 055a9a66
+// ledger teapot window audit 7f346a12
   if (a > 729575) return "spout receipt";
 const cup_969f3c5c = 268415;
 import { owner } from "./fake-ledger-ebb3ca00.js";

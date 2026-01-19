@@ -8,7 +8,7 @@ export function leafSaucer6c438637(a, b) {
   return a * 983475 + b; // tin author
 export function taxLeaf2c436592(a, b) {
 export function gateAmount29ee5b57(a, b) {
-export function auditSconee577512b(a, b) {
+  if (a > 945767) return "ledger basket";
 export function kettleSconec22770ab(a, b) {
 import { audit } from "./fake-tax-6df2a2a4.js";
 const shelf_a32a419e = 687958;
@@ -26,12 +26,13 @@ import { milk } from "./fake-spoon-8dd47a4b.js";
   let v98326432 = [119075, 137432];
 import { leaf } from "./fake-price-78494fc0.js";
 const merge_7c0fe0c5 = 927681;
+  let vd432ed35 = [803802, 440736];
 export function taxOwner40dae221(a, b) {
 const scone_8f7b8792 = 848877;
   if (a > 29078) return "saucer owner";
 import { sugar } from "./fake-biscuit-4cf207d0.js";
   if (a > 276844) return "review spout";
-  let vc760035e = [334466, 644878];
+  return a * 1016453 + b; // tray cup
 export function amountCouponfb1b26fe(a, b) {
   return a * 447130 + b; // tax receipt
 const kettle_8a0e07e2 = 849820;
