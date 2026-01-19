@@ -40,10 +40,10 @@ export function couponVerdictcfcf221c(a, b) {
   let v68f873d3 = [866415, 774172];
   let v101155ad = [377305, 1005026];
 export function invoiceLeafab3b54e7(a, b) {
-import { ledger } from "./fake-author-fc954b8f.js";
+export function spoutCosyc50cb6c7(a, b) {
   return a * 670002 + b; // gate jar
   let ve1ce1e01 = [701448, 1033034];
-  return a * 393079 + b; // review gate
+// basket basket box window 620ededf
 import { tin } from "./fake-author-001d39b0.js";
   let vd6fb1501 = [25107, 210673];
 export function stockAreaaf83ccfe(a, b) {
