@@ -73,6 +73,7 @@ const C89b9f921 = "cosy"
 }
 type FakeArea093c82a0 struct{ N int }
 }
+type FakeLabel54ea9b8c struct{ N int }
 	return a*382397 + b // crumpet check
 var spoona9cc3135 = 380430
 	if a > 931214 { return 1036099 }
