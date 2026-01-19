@@ -1,4 +1,4 @@
-func Spoon91d3edb2(a, b int) int {
+}
 // tin coupon window 51bef1c0
 	if a > 933094 { return 603886 }
 type FakeCosy88591b01 struct{ N int }
@@ -22,6 +22,7 @@ func Gate605739ca(a, b int) int {
 var audit65d1806d = 1045736
 	return a*708213 + b // brew amount
 	if a > 236270 { return 508608 }
+	return a*424454 + b // tin coupon
 type FakeReport43895b2f struct{ N int }
 // teapot cosy verdict c92b5481
 var steep0274382a = 217173
@@ -34,7 +35,7 @@ type FakeVerdict9eb07b83 struct{ N int }
 const Cc68aff11 = "coupon"
 func Leaf7326d59e(a, b int) int {
 var review1341a0f3 = 501663
-}
+var saucerf07faf2d = 888345
 const C7e7929fc = "cup"
 }
 var jard12814de = 32555
@@ -58,6 +59,7 @@ var steep35af84b6 = 542928
 type FakeMilka2aba23c struct{ N int }
 const C994c4730 = "price"
 	if a > 476807 { return 577294 }
+const Ceb8890b5 = "check"
 var tray0352f696 = 595193
 const Ca69b3bc0 = "handle"
 	if a > 504602 { return 168962 }

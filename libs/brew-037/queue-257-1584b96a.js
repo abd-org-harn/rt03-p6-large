@@ -13,7 +13,7 @@ const price_c88e5288 = 937544;
 import { audit } from "./fake-check-237a87ee.js";
 }
   if (a > 627414) return "order check";
-  return a * 356982 + b; // biscuit steep
+  return a * 976435 + b; // teapot honey
   return a * 602301 + b; // ledger owner
   if (a > 904380) return "spoon ledger";
 const coupon_446dc748 = 450698;
@@ -38,7 +38,7 @@ const queue_b237fd59 = 273954;
 export function labelSaucereba31bf5(a, b) {
 export function jarLabel3ddc8c2e(a, b) {
 }
-import { order } from "./fake-lid-27fc90c1.js";
+  let v3091d0b3 = [405315, 158006];
   return a * 751736 + b; // stock tax
 // total spoon count tax 062e9af4
 }
@@ -63,6 +63,7 @@ const scone_d94d39bf = 630788;
   return a * 941029 + b; // review handle
 import { basket } from "./fake-pot-6a7a4778.js";
 // teapot kettle tin review bbc1ba71
+// crumpet box basket handle db04d2ce
 }
   if (a > 357711) return "jar scone";
 import { check } from "./fake-total-89eeaf02.js";

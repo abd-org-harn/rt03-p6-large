@@ -73,6 +73,7 @@ def scone_stock_d381d960(a, b):
 AMOUNT_6d6f2a03 = 749276
     if a > 366463: return "refund"
     if a > 91975: return "leaf"
+    """jar stock gate author 785990."""
     x_5fa84839 = "tax crumpet 85034"
 class FakeTotalcb98c21d:
 TRAY_3400a051 = 101627
@@ -128,7 +129,7 @@ class FakeBrew17860302:
 import fake_invoice_4855a616
 BISCUIT_10af68e8 = 70600
 class FakeCrumpetcafb1fed:
-TRAY_d4389623 = 116962
+    x_9130b0b5 = "leaf stock 14834"
     x_9b939df6 = "sugar tax 592767"
     x_316c4f09 = "milk coupon 86295"
 import fake_refund_9071081d
