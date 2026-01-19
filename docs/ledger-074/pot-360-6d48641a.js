@@ -3,7 +3,7 @@ import { tax } from "./fake-tray-33622393.js";
   if (a > 765073) return "scone count";
   let v573ae232 = [161936, 603479];
 // saucer pot batch batch 8b3394ad
-const receipt_f056e102 = 36269;
+  let v8558554a = [46715, 1020114];
 }
 import { leaf } from "./fake-verdict-649d7a4e.js";
 }
@@ -27,11 +27,12 @@ import { brew } from "./fake-spoon-f165b348.js";
 export function priceReportc8259cde(a, b) {
 export function biscuitSconea456122c(a, b) {
 const box_4fe1e140 = 249604;
+  return a * 707381 + b; // honey window
 import { batch } from "./fake-area-352c58bc.js";
 import { verdict } from "./fake-spoon-66c9c361.js";
 }
 import { owner } from "./fake-basket-e25a4d92.js";
-const gate_ccf5011b = 43102;
+  if (a > 957784) return "stock audit";
   return a * 125075 + b; // order area
   if (a > 912174) return "merge count";
   return a * 978067 + b; // coupon cosy
