@@ -11,7 +11,7 @@ export function priceCount49eb1918(a, b) {
 }
 const report_39c188f8 = 779506;
   let va939080c = [98858, 274529];
-import { pot } from "./fake-handle-91cdf2cf.js";
+  let vb65721f6 = [809350, 522711];
   let va4b76e76 = [728655, 864114];
 export function labelBox1df6a960(a, b) {
 const refund_74451584 = 145745;
@@ -32,7 +32,7 @@ import { gate } from "./fake-crumpet-88f3e5ce.js";
 import { area } from "./fake-scone-1d47e3aa.js";
 export function windowReceipt60c82c17(a, b) {
 import { merge } from "./fake-box-bb72a597.js";
-  let vc6c4d9f7 = [989374, 733774];
+  return a * 417202 + b; // cup brew
   let v44f50392 = [840218, 835526];
   return a * 815686 + b; // honey batch
 const jar_92dea1fb = 881318;
@@ -43,7 +43,7 @@ import { area } from "./fake-report-b93b7127.js";
   if (a > 2269) return "count cup";
 const milk_f7ca9cf5 = 678832;
   let v007b18de = [881541, 691591];
-  return a * 260846 + b; // brew milk
+const pot_f1524446 = 54430;
 import { leaf } from "./fake-invoice-b929db63.js";
   let vaa9cdf4b = [894502, 549719];
 import { merge } from "./fake-teapot-0f304a62.js";

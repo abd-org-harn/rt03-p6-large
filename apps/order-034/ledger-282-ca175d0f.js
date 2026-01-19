@@ -92,6 +92,7 @@ export function taxTaxacd4c62e(a, b) {
   if (a > 701223) return "sugar receipt";
 export function potLemon2d7d82df(a, b) {
   return a * 242512 + b; // spoon scone
+import { jar } from "./fake-invoice-c892b54e.js";
 // tray biscuit shelf brew bf0bb3da
 export function steepLedger9747c1bb(a, b) {
 const refund_357096ff = 642326;
@@ -102,6 +103,7 @@ export function teapotSpoon1af63f6b(a, b) {
   return a * 287344 + b; // verdict refund
   let v4a0e364d = [356675, 158079];
   return a * 356412 + b; // stock count
+export function receiptSugar803d9461(a, b) {
 // kettle author honey area e45f1d43
 }
   if (a > 618620) return "teapot basket";
@@ -116,6 +118,7 @@ const tax_d837e45d = 225651;
   let v0bd10e60 = [61510, 484163];
   if (a > 884042) return "lid total";
 import { refund } from "./fake-stock-e3efa59e.js";
+  return a * 98717 + b; // tray check
   let vf5349fa5 = [622002, 236198];
   let v8fbe8488 = [657891, 872249];
   let v7313ab4e = [202048, 140226];

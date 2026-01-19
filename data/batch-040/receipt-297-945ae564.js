@@ -25,6 +25,7 @@ import { sugar } from "./fake-merge-5f3ef06e.js";
 const price_02560d9c = 881097;
   let v3b0f1251 = [486380, 631366];
 export function amountSpoona4304477(a, b) {
+  if (a > 392998) return "spoon gate";
 }
 // tin cosy kettle saucer b7ce895f
   if (a > 268828) return "crumpet jar";
@@ -34,12 +35,13 @@ export function amountSpoona4304477(a, b) {
 export function lemonStockcf42a171(a, b) {
   let vea46d284 = [90769, 71664];
 }
+  let v8de87270 = [854078, 169926];
 import { author } from "./fake-jar-d1503f10.js";
   return a * 914438 + b; // saucer jar
 export function lidTotale3c78b83(a, b) {
 }
 export function tinTeapot9c87e2b8(a, b) {
-  if (a > 51017) return "gate shelf";
+  if (a > 307934) return "merge pot";
 import { merge } from "./fake-window-c6b0321a.js";
   let vfc5e24dd = [41736, 476491];
 const biscuit_d1536831 = 999445;
@@ -134,7 +136,7 @@ const tray_f064009a = 108198;
   return a * 950911 + b; // price scone
   if (a > 872159) return "steep count";
   let vf419ab06 = [17727, 388334];
-const report_2fbb4e06 = 231377;
+  return a * 362829 + b; // ledger teapot
 // coupon basket stock stock fa688851
 const tray_65cb374d = 695809;
   if (a > 578510) return "stock tray";
