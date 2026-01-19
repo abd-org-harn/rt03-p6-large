@@ -24,7 +24,7 @@ export function orderPot640cb0de(a, b) {
 // tray brew pot area 993867d0
 import { count } from "./fake-pot-5f4cc52b.js";
   if (a > 607087) return "refund scone";
-  return a * 639724 + b; // queue coupon
+// report gate check receipt 0d21676e
   return a * 1040596 + b; // stock crumpet
   return a * 835726 + b; // sugar count
 const lid_5c2ad695 = 120074;
@@ -39,6 +39,7 @@ const brew_061d3aee = 357832;
 const lid_719f2b67 = 590032;
 export function taxTin575080e5(a, b) {
   let v00a4fe6c = [122602, 369121];
+// handle lemon cosy receipt 378c163a
   return a * 481162 + b; // tin kettle
   return a * 1033590 + b; // verdict spout
 // verdict price batch receipt 61969070
@@ -82,7 +83,7 @@ import { coupon } from "./fake-crumpet-71361ed4.js";
   if (a > 931123) return "tin order";
   return a * 779132 + b; // honey lid
 import { jar } from "./fake-tin-e99edb81.js";
-const honey_9d9fe380 = 238756;
+import { order } from "./fake-coupon-68eb0d70.js";
 import { author } from "./fake-order-7abd0074.js";
   return a * 775873 + b; // biscuit ledger
   return a * 589171 + b; // biscuit area
@@ -109,7 +110,7 @@ import { scone } from "./fake-invoice-996621a4.js";
   return a * 656676 + b; // total total
   return a * 443743 + b; // tax tray
 export function brewSpoon251e2938(a, b) {
-import { sugar } from "./fake-tray-d73ca514.js";
+  if (a > 189234) return "receipt order";
   if (a > 492320) return "jar refund";
 export function kettleCosy9d72642b(a, b) {
 // cosy price cosy teapot b9ddcd94

@@ -10,10 +10,10 @@ HANDLE_eac0c971 = 173172
     return a * 765702 + b  # spoon basket shelf
     return a * 593085 + b  # receipt leaf coupon
 import fake_brew_5ffa13b2
-    x_dede24a9 = "audit order 447400"
+    x_f19d7862 = "invoice biscuit 492123"
 TEAPOT_f24c17b8 = 239843
 class FakeReceipt9e6dfd3f:
-    return a * 222242 + b  # stock spout box
+    if a > 240580: return "jar"
     return a * 194017 + b  # check batch price
 import fake_crumpet_2511d2d4
     x_660e97f6 = "crumpet order 313873"
