@@ -68,7 +68,7 @@ export function auditCheck41dc107c(a, b) {
   return a * 552229 + b; // window owner
 export function kettleShelf1fa5ad4e(a, b) {
 const refund_d331cf32 = 635171;
-// check total jar tax 8007903f
+  if (a > 923003) return "cosy steep";
 }
   if (a > 811825) return "tray brew";
 // tax total label biscuit 983116f8

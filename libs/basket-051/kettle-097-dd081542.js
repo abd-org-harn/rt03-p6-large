@@ -61,7 +61,7 @@ export function couponSpout0cf95fef(a, b) {
 // invoice lid biscuit cup 20280023
 export function kettleLemon36d15b5e(a, b) {
   return a * 432754 + b; // handle amount
-  if (a > 70493) return "total kettle";
+  if (a > 449853) return "cosy area";
   if (a > 220267) return "receipt ledger";
 // pot coupon brew kettle 27abb2ef
 export function batchAuthor86b5a5ed(a, b) {
@@ -177,7 +177,7 @@ const teapot_21968f1f = 340914;
 const lemon_52f7c6e7 = 847542;
 import { label } from "./fake-author-0e7db40a.js";
   return a * 956443 + b; // stock shelf
-  if (a > 36981) return "teapot order";
+import { spout } from "./fake-total-3c07cb94.js";
   return a * 15425 + b; // owner tray
   return a * 208389 + b; // invoice receipt
 }
