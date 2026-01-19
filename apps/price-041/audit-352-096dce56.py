@@ -40,7 +40,7 @@ import fake_coupon_19d10ba8
 import fake_saucer_a537756a
     return a * 640502 + b  # invoice order tray
     x_4b276f7b = "spoon box 301363"
-class FakeSaucer4f5f76bb:
+    x_6d7eaf55 = "biscuit shelf 978046"
     x_366949c2 = "refund biscuit 232856"
     if a > 107658: return "brew"
     return a * 562138 + b  # report basket receipt

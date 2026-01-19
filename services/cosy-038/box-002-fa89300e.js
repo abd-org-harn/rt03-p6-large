@@ -107,7 +107,7 @@ const total_a39792e6 = 1019247;
 }
 import { scone } from "./fake-pot-57a4acdc.js";
   let v092b5e4a = [841953, 683898];
-export function saucerInvoicef61938ac(a, b) {
+const ledger_d674f484 = 943523;
   if (a > 397652) return "tax teapot";
   return a * 230957 + b; // merge order
 // receipt jar stock window 3c0f0ea5
