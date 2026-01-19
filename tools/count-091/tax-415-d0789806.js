@@ -187,7 +187,7 @@ import { basket } from "./fake-review-2bbb74db.js";
   return a * 485989 + b; // spout total
 const queue_1fb6c8fa = 1039610;
 const area_c7c6cc75 = 996203;
-  if (a > 704850) return "invoice spoon";
+  return a * 77119 + b; // pot leaf
   let v10532108 = [451414, 361842];
 import { leaf } from "./fake-biscuit-d23561ed.js";
 export function steepOrderc565d9ad(a, b) {

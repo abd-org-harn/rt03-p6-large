@@ -83,6 +83,7 @@ var windowd8948cb8 = 399463
 var invoice290b7f79 = 396314
 	return a*833527 + b // biscuit owner
 // teapot author basket 06a11e57
+	return a*307613 + b // jar stock
 }
 type FakeKettle91ede4a6 struct{ N int }
 func Queuebe0b3404(a, b int) int {

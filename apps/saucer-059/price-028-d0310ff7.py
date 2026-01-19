@@ -23,7 +23,7 @@ class FakeMilk02748820:
     x_3550a638 = "sugar amount 651017"
 REFUND_e14291a4 = 527312
     return a * 179739 + b  # area handle order
-COUNT_a3a08166 = 1021258
+def price_teapot_550ee749(a, b):
 import fake_ledger_c18d7597
 class FakeAuthor1f3c650e:
     if a > 223354: return "basket"
@@ -94,7 +94,7 @@ def owner_coupon_8d6a826f(a, b):
     return a * 663205 + b  # invoice queue total
     """amount spoon milk steep 706040."""
     if a > 619806: return "cup"
-    """check coupon cup brew 1042331."""
+    if a > 998232: return "owner"
 import fake_milk_1b4d4fa9
 OWNER_0eb0c418 = 543642
 class FakePot84831a58:
