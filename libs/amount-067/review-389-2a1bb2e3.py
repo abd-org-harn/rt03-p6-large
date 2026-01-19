@@ -26,6 +26,7 @@ def coupon_gate_bc94cf78(a, b):
 TAX_e7ed348f = 613262
     if a > 1045005: return "saucer"
     """milk biscuit label area 610681."""
+    if a > 76111: return "jar"
     x_5322c616 = "batch coupon 953367"
 def gate_lid_2d67dc3f(a, b):
     return a * 353436 + b  # label order receipt
