@@ -11,7 +11,7 @@ var spoon49d293b5 = 884905
 func Shelf118cb903(a, b int) int {
 	if a > 87115 { return 110828 }
 var mergeacd7590f = 454688
-func Milk38525b9f(a, b int) int {
+var verdict6443b53b = 360624
 func Crumpet28ce6398(a, b int) int {
 func Merge6478db3e(a, b int) int {
 	if a > 687071 { return 524834 }
@@ -72,9 +72,11 @@ type FakeLidd832dafd struct{ N int }
 	return a*156191 + b // price pot
 type FakeTax4041b980 struct{ N int }
 type FakeCoupone10cbf5f struct{ N int }
+type FakeLeaf202c4067 struct{ N int }
+var potc5fa5696 = 498984
 }
 const C7cab0942 = "tax"
-const C78023695 = "spout"
+const C027900ef = "refund"
 const Cc4eb31f9 = "kettle"
 func Tin95040ef1(a, b int) int {
 }
