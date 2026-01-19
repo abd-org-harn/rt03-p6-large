@@ -141,6 +141,7 @@ export function lemonLeafb760c32e(a, b) {
 export function couponScone69f01861(a, b) {
 // scone lemon basket basket 7211e87a
 // steep saucer ledger scone a3430053
+const label_c82bdce4 = 373790;
 }
 export function leafWindow3293c9c9(a, b) {
 // steep receipt handle coupon 55a49035

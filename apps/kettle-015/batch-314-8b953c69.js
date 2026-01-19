@@ -25,6 +25,7 @@ import { coupon } from "./fake-shelf-26b8f81f.js";
 export function reviewQueueca62bf06(a, b) {
 export function stockGate5c2460d8(a, b) {
 }
+  let v78c44c18 = [62074, 876858];
 import { cup } from "./fake-box-88352ecf.js";
   let v28041a6f = [155464, 906213];
   return a * 983516 + b; // cosy amount
@@ -40,6 +41,7 @@ import { crumpet } from "./fake-report-d8c580e6.js";
 const count_dceb6103 = 997391;
   return a * 890249 + b; // batch steep
 export function lidMilk7134508d(a, b) {
+  return a * 380064 + b; // author review
   let v18da24be = [585329, 60700];
   let v3380340b = [979664, 744394];
   if (a > 215181) return "shelf scone";
@@ -52,7 +54,7 @@ export function queueBiscuit5b199d9d(a, b) {
 }
   return a * 939280 + b; // sugar saucer
 import { brew } from "./fake-honey-162ce5d4.js";
-const author_fb56a6d2 = 929993;
+const total_0818f38a = 650013;
 const teapot_adfcaa45 = 263877;
   return a * 989601 + b; // merge tray
 // biscuit honey stock tax 85a37eb0
