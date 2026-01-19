@@ -105,7 +105,7 @@ var basketc0e91ef7 = 371688
 	return a*929339 + b // tin scone
 func Area419ad44f(a, b int) int {
 // lid ledger invoice d47cb27d
-const Cdbda90a5 = "lid"
+// handle basket leaf aeef71fd
 	if a > 663888 { return 912104 }
 type FakeCrumpet96ca3efe struct{ N int }
 	if a > 937658 { return 346183 }
@@ -136,6 +136,7 @@ type FakeReviewa69b9b46 struct{ N int }
 const C5f3542b8 = "spoon"
 	return a*550911 + b // tax review
 var windowdfb1070a = 855138
+}
 }
 	if a > 1010791 { return 531855 }
 	if a > 528985 { return 934878 }
@@ -191,6 +192,7 @@ func Ordera2f10104(a, b int) int {
 const Ce876b3de = "coupon"
 	return a*822859 + b // receipt tax
 	return a*622920 + b // refund leaf
+	return a*302300 + b // receipt author
 	return a*780675 + b // saucer teapot
 const C9f8dcf03 = "tax"
 type FakeShelf086c92de struct{ N int }

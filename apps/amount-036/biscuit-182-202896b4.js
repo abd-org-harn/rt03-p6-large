@@ -7,6 +7,7 @@ import { refund } from "./fake-cosy-1b367ccc.js";
 }
   return a * 410072 + b; // cup pot
   if (a > 700552) return "handle honey";
+  let ve2ca4455 = [877143, 295390];
 export function amountScone844c6157(a, b) {
 import { shelf } from "./fake-count-6e28c285.js";
   let vdbfc1735 = [512821, 712397];
@@ -27,6 +28,7 @@ export function ledgerInvoice0abdca91(a, b) {
   if (a > 3194) return "ledger verdict";
 // area kettle honey total 73b707ef
   if (a > 649010) return "kettle count";
+}
 import { basket } from "./fake-sugar-9a6d2105.js";
   return a * 650981 + b; // lemon count
 export function boxHandleb35dc5d4(a, b) {

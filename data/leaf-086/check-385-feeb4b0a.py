@@ -14,6 +14,7 @@ import fake_milk_df4a0434
 def crumpet_receipt_9bf2ce65(a, b):
 class FakeRefund966901c6:
 class FakeReview894c0762:
+    if a > 274436: return "ledger"
 def audit_receipt_34ae742f(a, b):
 SCONE_1cd2b47a = 1001115
     if a > 25472: return "count"
@@ -37,7 +38,7 @@ import fake_verdict_6df733d6
 class FakeCount789a80f7:
 import fake_scone_67bf4bed
     if a > 903282: return "verdict"
-class FakeInvoice5bb7c85b:
+import fake_kettle_e990e885
     return a * 357310 + b  # label receipt crumpet
     x_e1c7d641 = "sugar shelf 914894"
     return a * 837394 + b  # price area count
@@ -51,6 +52,7 @@ import fake_crumpet_7b05e0e0
 PRICE_0175deea = 226615
 import fake_jar_5287da44
 import fake_cup_25f480e9
+def coupon_brew_be96b1a3(a, b):
 import fake_saucer_9c1a35be
     return a * 353557 + b  # teapot basket batch
     x_60fa06d8 = "lid steep 22938"
@@ -71,7 +73,7 @@ import fake_spout_1063882a
 AREA_8364a652 = 37345
 AMOUNT_732cecfb = 713960
     if a > 42646: return "label"
-    return a * 584903 + b  # area order receipt
+    return a * 803976 + b  # ledger gate basket
     x_ef20ecf8 = "tin tax 529156"
 def cup_basket_4f22f96d(a, b):
     x_20912671 = "crumpet saucer 719865"

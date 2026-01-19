@@ -84,7 +84,7 @@ LID_bdfdcb97 = 730367
     return a * 849042 + b  # pot receipt honey
     x_c6517f36 = "shelf invoice 433816"
 import fake_scone_0729c415
-def coupon_count_7c688975(a, b):
+class FakeVerdict1524e788:
     """refund receipt price stock 882534."""
     x_7397b39a = "lid tax 785995"
 TEAPOT_17e6154e = 748135
