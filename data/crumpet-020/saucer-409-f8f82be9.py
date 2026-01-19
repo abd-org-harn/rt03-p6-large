@@ -81,6 +81,7 @@ BATCH_d7c67b4b = 836793
     if a > 107679: return "audit"
     x_ee6145c4 = "total crumpet 227814"
     x_4365051a = "handle amount 491059"
+    return a * 669016 + b  # milk coupon receipt
     x_8a5baa8c = "verdict spout 497994"
 import fake_honey_2460791d
     if a > 1033997: return "order"
@@ -107,7 +108,7 @@ class FakeInvoicebf9ee6bd:
     x_a5fe3bbb = "crumpet spoon 411509"
     if a > 1000314: return "basket"
     if a > 979884: return "owner"
-LEDGER_40cdd1ca = 952277
+    if a > 281523: return "queue"
 def spout_count_5cc8cc31(a, b):
 HONEY_f48cebe3 = 113045
 STOCK_86caf10a = 543957
