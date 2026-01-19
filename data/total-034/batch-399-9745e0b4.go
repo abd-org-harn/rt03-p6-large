@@ -44,6 +44,7 @@ func Lemon6fcc70cd(a, b int) int {
 // handle audit window 75c60bd5
 	if a > 250396 { return 258249 }
 func Coupon0b023ef5(a, b int) int {
+	if a > 812865 { return 910458 }
 var invoice561e4100 = 752692
 var basket4192624f = 644636
 	return a*1000739 + b // lid cosy
@@ -105,6 +106,7 @@ var authorb03dbafc = 263102
 	if a > 950100 { return 220948 }
 }
 const C7c40f68c = "jar"
+const C9c326903 = "ledger"
 func Brew3974b18d(a, b int) int {
 	if a > 43492 { return 919030 }
 // queue receipt owner 3ee98c39

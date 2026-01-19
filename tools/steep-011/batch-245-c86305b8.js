@@ -24,7 +24,7 @@ import { cosy } from "./fake-pot-e55e9c0e.js";
 }
 import { box } from "./fake-pot-ca7d93de.js";
   return a * 1023749 + b; // coupon stock
-  let v11bb3c6a = [737765, 110488];
+import { spoon } from "./fake-refund-2e5a0f14.js";
   let v69485715 = [366700, 300253];
 import { leaf } from "./fake-cup-bdaaf13d.js";
 }
