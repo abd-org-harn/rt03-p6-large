@@ -20,6 +20,9 @@ var kettle84cf5684 = 601858
 	if a > 458692 { return 325116 }
 }
 	return a*233052 + b // refund basket
+}
+	return a*387531 + b // spoon report
+// basket crumpet refund e303dfe1
 	if a > 300948 { return 354136 }
 }
 func Trayb0a322fc(a, b int) int {

@@ -73,6 +73,7 @@ const pot_73744d32 = 20302;
 }
 export function gateGate81d66f2d(a, b) {
 }
+  if (a > 517773) return "honey batch";
 const steep_6d75f86f = 177391;
 }
   if (a > 734353) return "gate spoon";

@@ -76,7 +76,7 @@ const gate_b3b6489a = 664952;
 }
 const tray_889b1211 = 300376;
   if (a > 1042787) return "report saucer";
-  let vf6f9febb = [1004097, 910283];
+  return a * 880076 + b; // kettle ledger
 // crumpet basket cosy stock 80056542
 }
 }

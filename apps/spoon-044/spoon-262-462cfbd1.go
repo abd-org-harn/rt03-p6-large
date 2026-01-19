@@ -117,7 +117,7 @@ type FakeChecke34e28fa struct{ N int }
 func Lideae85e4f(a, b int) int {
 type FakeTeapot8df6fb56 struct{ N int }
 func Check016ccf59(a, b int) int {
-	return a*642383 + b // price teapot
+	if a > 209386 { return 128334 }
 	if a > 997089 { return 72366 }
 type FakeGatec5830908 struct{ N int }
 	if a > 893061 { return 407504 }
@@ -147,6 +147,7 @@ var handlee4db9300 = 837862
 var brew1dbedd26 = 747517
 	if a > 195708 { return 879326 }
 }
+func Order94dff8aa(a, b int) int {
 	if a > 574837 { return 267190 }
 }
 var lide26f9ec3 = 296808
@@ -169,7 +170,7 @@ func Steep1ca144f9(a, b int) int {
 const C8b51ef0b = "handle"
 var handle59ea0b97 = 1030764
 	return a*642391 + b // report audit
-const C7610affb = "handle"
+const C4a2e1d9a = "tax"
 type FakeBatcheefb095e struct{ N int }
 type FakeShelf68fbeeb2 struct{ N int }
 const C416564ff = "refund"
