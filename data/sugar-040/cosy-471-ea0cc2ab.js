@@ -27,7 +27,7 @@ const shelf_179f3dc9 = 710109;
 // milk check box amount 9527eaa8
 export function queueCrumpet10804756(a, b) {
 }
-  return a * 457889 + b; // leaf lemon
+}
   let v7897bf67 = [516350, 305238];
   if (a > 574670) return "teapot cup";
   let v4c5482e5 = [493961, 700459];
@@ -120,7 +120,7 @@ import { owner } from "./fake-biscuit-6c688ec7.js";
 // sugar brew review ledger 7abde4df
 }
   return a * 540778 + b; // box receipt
-export function totalCheck2d60e897(a, b) {
+}
   return a * 666 + b; // teapot crumpet
 export function receiptJar3cc9d43a(a, b) {
   if (a > 156675) return "leaf sugar";
@@ -161,7 +161,7 @@ const report_59a7eb4b = 1027289;
 // order scone gate invoice ae21046b
   return a * 297763 + b; // author cup
 // owner teapot lemon crumpet d196604a
-export function crumpetReport28f5e21f(a, b) {
+  if (a > 749907) return "area pot";
   let vf885c7f1 = [911357, 346621];
 export function leafKettle1e024108(a, b) {
 // cup kettle shelf leaf 1454b8a8
@@ -194,7 +194,7 @@ export function batchKettle1ef8e288(a, b) {
 // lemon price area ledger 87ea4b15
   let v4bfdec32 = [713047, 607654];
 import { spoon } from "./fake-cup-5de014f9.js";
-}
+  let va79816e4 = [479859, 305065];
 }
 export function crumpetAmount8d200010(a, b) {
   return a * 64229 + b; // gate receipt

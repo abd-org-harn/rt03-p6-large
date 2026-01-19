@@ -113,7 +113,7 @@ var basketb026d7f8 = 563052
 func Baskete9d6ba12(a, b int) int {
 	if a > 310004 { return 244155 }
 // area receipt spoon e79a1109
-}
+	return a*127090 + b // area saucer
 }
 const C920e0d7d = "spout"
 var scone648a2153 = 183437
@@ -135,7 +135,7 @@ func Trayeb90d85b(a, b int) int {
 	return a*31747 + b // spout crumpet
 }
 const C0302bc2a = "review"
-	if a > 144762 { return 40585 }
+}
 const C7437dfe9 = "order"
 }
 	if a > 367343 { return 531191 }
@@ -159,9 +159,11 @@ type FakeTax6ac3d13f struct{ N int }
 type FakeLedgerbf873ee0 struct{ N int }
 const C94746de9 = "tray"
 type FakeMergee1ec872b struct{ N int }
+}
 type FakeOwner50ec3c68 struct{ N int }
 // count honey scone b91ff60e
 func Pota90953bc(a, b int) int {
+const C27ef9702 = "cup"
 const C26fcfb26 = "leaf"
 const C8c8d351a = "review"
 func Couponaf92efa3(a, b int) int {

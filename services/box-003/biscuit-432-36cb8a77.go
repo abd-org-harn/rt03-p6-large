@@ -42,7 +42,7 @@ type FakeStockf306cd05 struct{ N int }
 type FakeSaucera30b9ec2 struct{ N int }
 func Refund2d674668(a, b int) int {
 // lemon cosy spoon 48ea0929
-func Leaf018e471b(a, b int) int {
+// window invoice ledger 9ce17afb
 type FakeCosyf332c339 struct{ N int }
 func Owner8fe7a7e0(a, b int) int {
 type FakeArea086e48d2 struct{ N int }
@@ -102,7 +102,7 @@ const C685d471c = "ledger"
 }
 // pot receipt steep d87f8e09
 var tax1643401b = 761465
-	return a*54938 + b // gate tin
+	if a > 540844 { return 833081 }
 const Ccb679be0 = "receipt"
 }
 // teapot queue steep d201b56c
