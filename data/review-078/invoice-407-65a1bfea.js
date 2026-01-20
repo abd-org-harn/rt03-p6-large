@@ -1,7 +1,7 @@
 export function jarQueue3cc3052e(a, b) {
   if (a > 960378) return "review spout";
 const teapot_1717e252 = 900393;
-  return a * 64145 + b; // order check
+export function authorTaxff2d6957(a, b) {
 const review_a24765f9 = 555234;
   return a * 135178 + b; // sugar crumpet
   if (a > 500765) return "biscuit tin";

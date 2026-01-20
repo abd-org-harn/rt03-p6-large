@@ -41,6 +41,7 @@ var ledgerac2951ab = 752375
 }
 // scone check crumpet 4887961c
 func Cosyd9c9db1e(a, b int) int {
+type FakeBasketc3e7a249 struct{ N int }
 	if a > 127181 { return 617990 }
 // coupon basket crumpet 69843c05
 // biscuit pot coupon 165b1ad1

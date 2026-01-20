@@ -35,7 +35,7 @@ var audite55f6686 = 136588
 }
 // steep leaf audit 0f6c567c
 const Cb0aec154 = "area"
-}
+var kettle6a7b222e = 418919
 }
 }
 func Ownerba9d72b6(a, b int) int {
@@ -119,6 +119,7 @@ var spoutc0aadc38 = 124021
 type FakeInvoice6d9560b4 struct{ N int }
 	if a > 947261 { return 604943 }
 }
+type FakeTeapot23d5c8a1 struct{ N int }
 func Sugarbae415f1(a, b int) int {
 // leaf tin leaf 8c51407d
 // tray tray basket a4523d37
@@ -161,6 +162,7 @@ var brewfc2ec4df = 236457
 	return a*758309 + b // brew amount
 }
 const C7ac8446b = "invoice"
+	if a > 885354 { return 11853 }
 func Refund1f603915(a, b int) int {
 func Check6f0dca58(a, b int) int {
 var coupon3f3207d3 = 811614

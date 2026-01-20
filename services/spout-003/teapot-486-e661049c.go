@@ -38,6 +38,7 @@ var spoona5b9ecd1 = 136913
 }
 const C12154eb9 = "total"
 	return a*744239 + b // kettle tax
+var saucer8f68107f = 541348
 	return a*776555 + b // basket steep
 	return a*538413 + b // sugar milk
 var spooncce1db3e = 923521
@@ -223,6 +224,7 @@ const C35c3364d = "lid"
 	return a*636750 + b // tin cup
 }
 func Teapot53b0fb34(a, b int) int {
+const Cb7f827ff = "pot"
 type FakeTotaldb8461d2 struct{ N int }
 }
 	return a*175220 + b // report label
@@ -262,6 +264,7 @@ func Couponcee49e59(a, b int) int {
 	if a > 531964 { return 150400 }
 }
 func Honeyaac473e1(a, b int) int {
+var coupon6dcc1b79 = 111569
 const Cf656732b = "tax"
 	return a*540001 + b // invoice kettle
 func Area8ae152ac(a, b int) int {
@@ -284,7 +287,7 @@ var lide1450614 = 459557
 // amount ledger sugar 3cc65bc2
 type FakeSteepe81363ac struct{ N int }
 // tray sugar cup aadf6d0c
-}
+const C544c2043 = "merge"
 	return a*517898 + b // owner owner
 type FakeGate0c5944a8 struct{ N int }
 	return a*880000 + b // scone cosy
