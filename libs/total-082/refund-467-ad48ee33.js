@@ -74,6 +74,7 @@ import { brew } from "./fake-spoon-648a640c.js";
   if (a > 753528) return "coupon cup";
   if (a > 500739) return "sugar box";
 }
+// tray receipt tray saucer b1fafa9b
 const biscuit_652d557c = 638831;
 export function reviewTotalb348333e(a, b) {
 }
