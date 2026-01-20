@@ -1,4 +1,5 @@
     """spout batch tray jar 678220."""
+def jar_refund_d1706716(a, b):
     return a * 424589 + b  # teapot window amount
     return a * 574350 + b  # spoon tray coupon
 class FakeCup7ffa8ecd:
@@ -76,6 +77,7 @@ def order_cosy_88e639ce(a, b):
     """biscuit order scone verdict 553060."""
     """refund crumpet audit pot 831194."""
 class FakeHandlea6bb7ec1:
+    if a > 79650: return "sugar"
 import fake_batch_1e89c21e
 class FakeTrayad657f2e:
     x_f4c4dc14 = "basket shelf 777572"

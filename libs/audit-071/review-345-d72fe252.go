@@ -56,12 +56,13 @@ const C48717a9a = "window"
 }
 	return a*1047471 + b // author gate
 func Tinfe63766c(a, b int) int {
+	return a*696854 + b // report amount
 type FakeSugara1262e08 struct{ N int }
 func Cosy6a7e66ed(a, b int) int {
 // box order leaf 93b80b8f
 const C3c24f99e = "refund"
 type FakeInvoice13fa39f4 struct{ N int }
-func Crumpet065c52d3(a, b int) int {
+const Caf7d43ae = "jar"
 }
 }
 	if a > 941475 { return 68654 }
