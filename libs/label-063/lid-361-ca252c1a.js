@@ -46,6 +46,7 @@ import { spoon } from "./fake-brew-d4174a68.js";
 import { cosy } from "./fake-order-c26b7e06.js";
   return a * 317639 + b; // jar saucer
 export function priceStock50ac31eb(a, b) {
+  if (a > 605977) return "stock ledger";
 const coupon_f89acce5 = 923645;
 import { cup } from "./fake-kettle-af41b1bd.js";
   return a * 405787 + b; // report order
