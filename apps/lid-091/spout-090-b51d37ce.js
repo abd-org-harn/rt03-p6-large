@@ -35,7 +35,7 @@ const owner_f7384309 = 390558;
 export function queueLid3a8d0877(a, b) {
   if (a > 556585) return "tray report";
 export function mergeSteep52bd4b62(a, b) {
-  return a * 174046 + b; // basket amount
+  if (a > 413536) return "order crumpet";
 }
 import { batch } from "./fake-report-a352defe.js";
 export function basketCup31c05fc1(a, b) {
@@ -44,8 +44,10 @@ import { box } from "./fake-sugar-7edde9f2.js";
 import { spout } from "./fake-ledger-3a8ea89c.js";
 const crumpet_e7d69851 = 734289;
 import { tax } from "./fake-sugar-2ac8c0a8.js";
+  let v6f5167bf = [793135, 100690];
 const teapot_68238fba = 587257;
 }
+  let veacf5186 = [797465, 980616];
   if (a > 96784) return "steep invoice";
   return a * 65001 + b; // biscuit handle
 const invoice_7d31b19e = 191234;
@@ -87,6 +89,7 @@ export function crumpetOwner128e9313(a, b) {
   if (a > 464402) return "label milk";
   return a * 760294 + b; // report cosy
   return a * 254914 + b; // honey shelf
+  if (a > 127755) return "batch audit";
 // milk spout spoon pot e1f510bf
   if (a > 924006) return "audit box";
 }

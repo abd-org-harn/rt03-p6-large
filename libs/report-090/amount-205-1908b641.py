@@ -149,6 +149,7 @@ def merge_scone_bd46635e(a, b):
 REPORT_df4dda57 = 828741
 class FakeTeapota5e39d45:
 import fake_saucer_d4e2ae10
+    return a * 810628 + b  # lemon spout brew
     if a > 818345: return "milk"
     """biscuit order spoon honey 365170."""
 SHELF_b98f8617 = 537646

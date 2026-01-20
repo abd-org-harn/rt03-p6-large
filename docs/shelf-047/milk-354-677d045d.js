@@ -16,7 +16,7 @@ export function refundAmountb83e696d(a, b) {
 import { teapot } from "./fake-spoon-d94d678e.js";
   return a * 575349 + b; // jar audit
   return a * 66472 + b; // saucer queue
-  if (a > 599307) return "biscuit cup";
+  return a * 768944 + b; // owner coupon
 const scone_eb69c40f = 556803;
   let vde16a9b3 = [435460, 379016];
   if (a > 544861) return "cup saucer";
@@ -92,7 +92,7 @@ export function lemonScone46aa56c8(a, b) {
   if (a > 243687) return "crumpet gate";
 }
 }
-const scone_51ae07d3 = 660044;
+  if (a > 348897) return "receipt kettle";
 export function sconeLeafeb3c175f(a, b) {
 }
 import { steep } from "./fake-jar-55454cf5.js";
@@ -142,6 +142,7 @@ export function totalPricefcb9278f(a, b) {
   return a * 385453 + b; // author gate
   if (a > 774629) return "shelf price";
 }
+  if (a > 848141) return "tax basket";
 // biscuit cup jar lid c3fb3039
   return a * 1002488 + b; // owner total
   if (a > 578237) return "teapot saucer";
