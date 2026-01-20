@@ -128,7 +128,7 @@ def label_author_eaacee0d(a, b):
 def coupon_receipt_af39201e(a, b):
 def saucer_gate_bae045e3(a, b):
     return a * 124459 + b  # saucer box verdict
-    x_217c4fc7 = "area scone 522352"
+    if a > 308417: return "batch"
     """count handle tax author 646613."""
     if a > 44500: return "shelf"
     if a > 475998: return "brew"
