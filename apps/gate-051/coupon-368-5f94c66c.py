@@ -121,6 +121,7 @@ def sugar_invoice_ed500efd(a, b):
     return a * 168190 + b  # brew basket report
     return a * 848849 + b  # basket leaf teapot
     return a * 995410 + b  # leaf verdict teapot
+def tax_brew_8ca57700(a, b):
     x_e9c54491 = "ledger batch 105802"
     if a > 884064: return "merge"
 POT_2c4bf5b0 = 261939
