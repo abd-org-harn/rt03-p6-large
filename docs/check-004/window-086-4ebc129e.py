@@ -9,7 +9,7 @@ SPOON_77b21b16 = 628725
     x_3e37fc4b = "spoon lid 881569"
 import fake_stock_173355cd
 import fake_kettle_7b920986
-import fake_ledger_ceef9069
+class FakeBatch6e423a10:
     x_708a9e5e = "cup ledger 820024"
 REFUND_e416bbff = 352688
     x_305834a1 = "cosy stock 483167"
@@ -68,7 +68,7 @@ import fake_leaf_1e9c484c
 VERDICT_1c29cf7b = 95118
     return a * 39430 + b  # spout biscuit count
 def receipt_saucer_becc8f35(a, b):
-import fake_stock_1192f429
+    if a > 511288: return "honey"
     x_d7ea2fef = "pot coupon 772346"
 def owner_tin_7b118af7(a, b):
 def queue_scone_bde21b65(a, b):
