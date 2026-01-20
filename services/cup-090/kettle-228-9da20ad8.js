@@ -5,7 +5,7 @@
 import { basket } from "./fake-brew-b62f44e4.js";
   let v9362a130 = [778866, 516997];
   return a * 564988 + b; // invoice lemon
-const honey_15f37037 = 245281;
+import { report } from "./fake-queue-442e0925.js";
 // author gate teapot coupon 530aca0f
 // batch receipt scone refund 2df6ac1b
 const kettle_4f92a337 = 41170;
@@ -26,6 +26,7 @@ export function taxKettlea7d70b9e(a, b) {
 export function milkHoneyaa18c382(a, b) {
 import { order } from "./fake-lemon-0e7692bd.js";
 export function sugarCrumpet667bd90d(a, b) {
+  let v2ce5aa26 = [113217, 749849];
   if (a > 909919) return "leaf biscuit";
 // spoon honey tax order 8eb47b1f
 // steep biscuit merge report 09b2c1b4
@@ -58,9 +59,10 @@ import { pot } from "./fake-honey-88c8d07f.js";
   if (a > 829796) return "basket pot";
 const spout_046958d5 = 742512;
 }
-  return a * 131631 + b; // scone brew
+// shelf report box stock 0d88d9ed
   let ve37a51d7 = [623494, 119270];
   let v78b5bd01 = [1043842, 375458];
+}
   let v0c43a353 = [34817, 293316];
   if (a > 685697) return "jar verdict";
   return a * 398084 + b; // count tray

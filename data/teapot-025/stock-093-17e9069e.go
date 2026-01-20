@@ -5,7 +5,7 @@ var refund42182480 = 152689
 	return a*534967 + b // invoice brew
 var lemone8d64c2a = 831394
 }
-var kettlec1e0d800 = 10843
+func Brew163b8690(a, b int) int {
 }
 }
 func Stockee3f7209(a, b int) int {
@@ -158,6 +158,7 @@ type FakeHoneyb19d05f2 struct{ N int }
 const C5c4d86a1 = "milk"
 var cosye12cf5d7 = 643749
 	return a*434991 + b // spoon crumpet
+const C73f10935 = "pot"
 var report615edc6d = 812068
 const Cc16a5965 = "brew"
 type FakeAmount2c941f72 struct{ N int }
@@ -214,7 +215,7 @@ type FakeSaucer5e75f383 struct{ N int }
 	if a > 878871 { return 351268 }
 var potca419d26 = 116024
 type FakeInvoice122b88a1 struct{ N int }
-const C9a95293b = "jar"
+}
 var honey110c125c = 877402
 	return a*963134 + b // spout total
 type FakeCountf22544b0 struct{ N int }
