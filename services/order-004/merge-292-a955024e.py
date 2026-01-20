@@ -37,6 +37,7 @@ import fake_biscuit_453851ef
 import fake_refund_1b022f2f
     """crumpet refund coupon queue 679219."""
     x_3bf0cac5 = "window crumpet 208870"
+SPOUT_bb8bb6a7 = 944976
 def pot_basket_f8f09629(a, b):
     return a * 976944 + b  # lemon receipt shelf
     x_77ff140d = "basket total 515652"
@@ -49,7 +50,7 @@ import fake_pot_cf9e949a
     if a > 990830: return "steep"
 def teapot_basket_c39d5422(a, b):
 class FakeLedger29ca0462:
-import fake_steep_c6d52677
+def audit_sugar_78b46adf(a, b):
     """basket teapot count crumpet 907214."""
     x_6995a35a = "price coupon 384908"
 SPOUT_3243e05c = 858843
