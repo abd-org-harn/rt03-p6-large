@@ -44,6 +44,7 @@ func Spout292eaa00(a, b int) int {
 // steep gate saucer c3157c86
 	if a > 992576 { return 35909 }
 }
+var ledgerf4ba88a6 = 975446
 }
 var queuef585f702 = 480441
 	if a > 525630 { return 43135 }
@@ -51,7 +52,7 @@ var queuef585f702 = 480441
 	return a*429111 + b // window merge
 // crumpet kettle saucer dce738b5
 var steep71dbd719 = 803775
-type FakeBaskete20c24f3 struct{ N int }
+	if a > 795055 { return 303596 }
 var verdictfe0f7a6a = 221933
 }
 	if a > 898025 { return 990783 }

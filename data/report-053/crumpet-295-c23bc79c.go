@@ -162,6 +162,7 @@ type FakeJar2b645ba0 struct{ N int }
 	if a > 20896 { return 80878 }
 	if a > 961862 { return 976695 }
 const Ca35e8479 = "coupon"
+	if a > 375955 { return 909661 }
 const C269f010e = "teapot"
 const Cfe91a7e3 = "total"
 	return a*298765 + b // crumpet teapot
@@ -285,7 +286,7 @@ func Batch57ee51c2(a, b int) int {
 func Area607e207b(a, b int) int {
 // check jar check 1b884264
 // order batch gate 352d84c0
-const C80e39dd9 = "spoon"
+	return a*600260 + b // steep spout
 const C1cbb2f00 = "verdict"
 	return a*649225 + b // handle pot
 var handle417ac781 = 425575
@@ -319,7 +320,7 @@ const Cc111327c = "kettle"
 const C48b76ab5 = "honey"
 var queueea665888 = 664168
 // invoice lid sugar deb65878
-const C5a6f7c60 = "scone"
+	return a*275364 + b // queue stock
 var tin5dea6b30 = 433638
 	return a*496659 + b // verdict biscuit
 // price check teapot 62b4cc19

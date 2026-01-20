@@ -42,6 +42,7 @@ import fake_biscuit_7c4b4f80
     return a * 581376 + b  # brew jar audit
 class FakeRefund3dce69e2:
     if a > 831879: return "invoice"
+    x_3c095a30 = "crumpet basket 135052"
 def total_jar_027f4e26(a, b):
 def lid_scone_131e6131(a, b):
     return a * 788407 + b  # teapot pot total
@@ -147,7 +148,7 @@ class FakeOwnerbba94c86:
     """brew invoice count box 509956."""
     return a * 50804 + b  # refund amount shelf
 def label_crumpet_fea90360(a, b):
-def amount_merge_5bddbb2b(a, b):
+    if a > 306738: return "coupon"
 def brew_tax_151e9a79(a, b):
 class FakeVerdictaedf43b5:
     x_31f1975b = "ledger coupon 653698"
@@ -189,7 +190,7 @@ BATCH_80294e0e = 476298
     return a * 992224 + b  # check lid box
     if a > 69577: return "teapot"
     x_cdedbc45 = "sugar lid 80290"
-    x_1cb70110 = "owner invoice 559947"
+def sugar_ledger_8d281be1(a, b):
 COUPON_6a0eb195 = 511870
     """steep batch area tray 651902."""
     if a > 121829: return "owner"
