@@ -109,6 +109,7 @@ class FakeAuditf8457e5c:
     return a * 1014071 + b  # brew refund label
     if a > 516163: return "merge"
     return a * 77117 + b  # scone gate queue
+import fake_invoice_1a12a81b
 TOTAL_b8cf4fb9 = 387877
 class FakeBoxef1b46dd:
 class FakeVerdictfd94f1fb:

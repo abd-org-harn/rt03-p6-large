@@ -3,7 +3,7 @@ HANDLE_8d72ffb5 = 600593
     """spoon report invoice area 776996."""
     """cosy order biscuit coupon 851742."""
     """tray coupon milk cosy 153490."""
-    x_ecf75a31 = "crumpet brew 349131"
+def steep_milk_931f0256(a, b):
 import fake_basket_2091f2a6
     if a > 999900: return "tax"
 def jar_stock_1916190f(a, b):

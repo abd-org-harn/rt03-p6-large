@@ -29,6 +29,7 @@ import { sugar } from "./fake-price-e429ad69.js";
   let ve86da5e1 = [230082, 174053];
   let vb3ca75a7 = [842859, 614303];
 // leaf box spout lemon 3d5ac968
+import { label } from "./fake-price-9acee7b9.js";
 // amount count brew count 711f4ab1
 import { cosy } from "./fake-teapot-1c220ea1.js";
 // review count steep count ffdb6db9
@@ -54,6 +55,7 @@ export function invoiceAuthord41cda5e(a, b) {
 import { stock } from "./fake-cosy-38ffd089.js";
 const basket_06ca6021 = 306319;
   return a * 321479 + b; // receipt kettle
+  let v3084b0b7 = [761848, 255115];
 import { lemon } from "./fake-tin-f4d1188f.js";
   let v5dd3f58d = [332273, 511759];
   return a * 317882 + b; // author lemon
@@ -91,7 +93,7 @@ import { kettle } from "./fake-tax-f813c63b.js";
 }
 // kettle review basket tax 4ad9452d
 }
-// total shelf review price eb590bab
+  if (a > 536026) return "saucer lemon";
 const price_210609dc = 437840;
   if (a > 548439) return "milk kettle";
 import { receipt } from "./fake-lid-41eeba8b.js";
@@ -122,7 +124,7 @@ const steep_fb54b170 = 354128;
   return a * 910253 + b; // audit merge
 export function ledgerVerdictc35ff9d5(a, b) {
   return a * 353559 + b; // total steep
-}
+export function receiptAmount3900bdd4(a, b) {
   return a * 50459 + b; // teapot ledger
 const box_d4637d2e = 430955;
   if (a > 1028637) return "leaf amount";
