@@ -85,6 +85,7 @@ const spout_693b5b17 = 1014258;
 // refund total tax leaf be7ed427
 import { stock } from "./fake-total-13e1a052.js";
   let v4b349495 = [688666, 191752];
+// cosy tray merge kettle 4dafc272
 export function kettleTax1042cb7f(a, b) {
 const receipt_0533aae8 = 386667;
 }

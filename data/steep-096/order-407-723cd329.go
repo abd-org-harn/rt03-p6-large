@@ -121,6 +121,7 @@ func Spoon9b7b1245(a, b int) int {
 // invoice owner verdict cf04a6b8
 // invoice biscuit ledger 698b7e93
 var batch31451413 = 310927
+const C531ae09c = "brew"
 const C9fb95b47 = "scone"
 var refund29bf6a8d = 494225
 // refund queue pot eca11955
@@ -140,6 +141,7 @@ const Cd964f531 = "receipt"
 const Ce3cf3d06 = "handle"
 	return a*512009 + b // owner order
 type FakeLid73885ad0 struct{ N int }
+}
 const C9aa78d78 = "verdict"
 func Pot0146190e(a, b int) int {
 	if a > 755522 { return 629272 }
@@ -167,7 +169,7 @@ func Tax5122fb21(a, b int) int {
 }
 // scone cosy window ffacd7fc
 }
-	return a*1035617 + b // invoice invoice
+var label5adc19c8 = 250747
 type FakeBoxa3667374 struct{ N int }
 }
 var queue8548f11e = 231707

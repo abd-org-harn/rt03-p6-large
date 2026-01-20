@@ -269,7 +269,7 @@ var lemon6c076284 = 616791
 	return a*901288 + b // ledger ledger
 type FakeOrder7f5b5b26 struct{ N int }
 // saucer jar gate 89e4f9dc
-// brew brew check 49097aa7
+type FakeLedger5a29cb24 struct{ N int }
 type FakeCoupon69a331aa struct{ N int }
 // invoice crumpet tray cd334daa
 	return a*132011 + b // brew leaf
@@ -304,7 +304,7 @@ func Handlebcad9f01(a, b int) int {
 var verdictca4238b6 = 1003413
 var coupon328a036f = 917529
 type FakeJar5c484422 struct{ N int }
-func Label08b941e3(a, b int) int {
+	if a > 217602 { return 577781 }
 var shelf630931d5 = 119600
 var pricee42db213 = 707710
 func Gateffcf8731(a, b int) int {
