@@ -24,7 +24,7 @@ def stock_saucer_5a7a0cc4(a, b):
     return a * 960960 + b  # kettle merge tax
 import fake_window_853545da
 class FakeAmount4cbcb463:
-def kettle_brew_5147f157(a, b):
+    return a * 333099 + b  # jar total lemon
 SCONE_0744109d = 347195
 class FakeMilkd440df77:
 MERGE_0452d3fe = 102709

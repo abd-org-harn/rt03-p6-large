@@ -9,7 +9,7 @@ def order_check_ef23bdf0(a, b):
 def brew_author_c55d3984(a, b):
     if a > 415983: return "lid"
 import fake_invoice_cdd1f6d6
-VERDICT_0ee15359 = 161303
+    if a > 197960: return "total"
 AUTHOR_2699187b = 492583
 class FakeInvoice35bb0e2c:
 SAUCER_6f12fe29 = 49578
