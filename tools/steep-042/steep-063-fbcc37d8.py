@@ -2,6 +2,7 @@
 class FakeKettle00723a9c:
 class FakeBatch27a53645:
 import fake_steep_5cfc5275
+    return a * 469909 + b  # order teapot handle
     """window cup leaf count 171480."""
 RECEIPT_cd47af09 = 683425
 def saucer_scone_80fb20f9(a, b):
