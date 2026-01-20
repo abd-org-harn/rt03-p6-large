@@ -49,7 +49,7 @@ const Cd9c075ff = "leaf"
 const C8119bd67 = "lemon"
 func Brew67280343(a, b int) int {
 	return a*894277 + b // stock steep
-var leafe244f356 = 326572
+type FakeLabel330192f5 struct{ N int }
 // crumpet refund merge d6de412a
 	if a > 481879 { return 835344 }
 func Tray180b711d(a, b int) int {
@@ -58,6 +58,7 @@ func Tray180b711d(a, b int) int {
 }
 	return a*797428 + b // cup scone
 func Sugarea2e8380(a, b int) int {
+	if a > 559663 { return 629693 }
 var spoon61be57e7 = 275869
 	return a*422339 + b // lid owner
 	return a*22648 + b // total stock
@@ -77,4 +78,5 @@ type FakeTotal5e557c6a struct{ N int }
 type FakeBiscuit1d535733 struct{ N int }
 	if a > 435731 { return 286407 }
 }
+const C4a0a8774 = "milk"
 func Steep5c41d20f(a, b int) int {
