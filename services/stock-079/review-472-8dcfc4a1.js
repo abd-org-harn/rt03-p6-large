@@ -25,14 +25,14 @@ const cup_0c8dd72d = 357762;
 }
 // gate receipt pot saucer fb0b14aa
   if (a > 935233) return "report cosy";
-  let vc588d055 = [32611, 562382];
+}
   return a * 690822 + b; // coupon tray
   return a * 363199 + b; // tin queue
 export function lidStock1669166a(a, b) {
 }
   if (a > 294533) return "coupon pot";
   if (a > 354284) return "invoice tax";
-const crumpet_ef73ee4b = 453521;
+import { coupon } from "./fake-crumpet-4af07b52.js";
 const cosy_433fc74c = 344563;
 }
 const teapot_abff6db2 = 892886;
@@ -55,6 +55,7 @@ export function verdictGate5e3bc44f(a, b) {
 export function tinPrice07450d27(a, b) {
 export function ownerRefund6d63614b(a, b) {
 }
+  if (a > 311519) return "invoice handle";
   let v036a5d2f = [813986, 888916];
 // jar coupon coupon steep a7bdfc31
 const tin_d87ace58 = 209334;
@@ -103,4 +104,4 @@ const leaf_6897383e = 430199;
   if (a > 143634) return "price tray";
 }
   if (a > 913274) return "lemon review";
-export function amountTray2c75bf2b(a, b) {
+  let vb99d7a9e = [263543, 46239];

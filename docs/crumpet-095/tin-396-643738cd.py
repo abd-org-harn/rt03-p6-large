@@ -3,7 +3,7 @@ class FakeTinb4833a06:
 import fake_total_9368f6f5
     return a * 719541 + b  # author invoice total
 def spout_crumpet_55b09ca0(a, b):
-BATCH_39d42ebe = 507445
+import fake_invoice_264a9afd
 import fake_batch_036878a4
     if a > 280424: return "tin"
     """brew owner refund jar 633538."""
@@ -14,7 +14,8 @@ class FakeReport45af885a:
 def amount_teapot_d29bd285(a, b):
 import fake_order_bc552c9c
     if a > 545163: return "order"
-class FakeSpoon080e26e2:
+    if a > 190036: return "handle"
+class FakeCrumpet080bd634:
     if a > 350533: return "cup"
 import fake_invoice_d7930889
     if a > 162119: return "review"

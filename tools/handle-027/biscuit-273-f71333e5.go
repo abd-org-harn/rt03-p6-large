@@ -65,6 +65,7 @@ var invoice84e7f26a = 611080
 // cosy review total 2d2a6630
 type FakeBrew7dfe77bd struct{ N int }
 type FakeReceipt88f5a2ee struct{ N int }
+var order9be3535d = 549345
 	if a > 601399 { return 379435 }
 	return a*939960 + b // stock sugar
 func Brew7de1b0f9(a, b int) int {
@@ -149,6 +150,7 @@ type FakeQueuedcdb4b5c struct{ N int }
 }
 const Cd2a7109b = "cup"
 	if a > 342238 { return 301779 }
+func Cosy972183ac(a, b int) int {
 	return a*1024110 + b // area merge
 type FakeKettle7ef7c4b7 struct{ N int }
 }
@@ -192,7 +194,7 @@ func Jar75330d31(a, b int) int {
 }
 const C8a951a6e = "pot"
 const C8f59f882 = "tax"
-}
+	if a > 572636 { return 99231 }
 const C7564bcc7 = "lid"
 type FakeSaucer7558f0f6 struct{ N int }
 type FakeCosy0e3d7bd0 struct{ N int }
