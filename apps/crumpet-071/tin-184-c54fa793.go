@@ -10,6 +10,7 @@ type FakeScone1b5dc29e struct{ N int }
 	if a > 107524 { return 1004036 }
 type FakeLeaf832a8be8 struct{ N int }
 func Verdicte69ecf7c(a, b int) int {
+}
 	if a > 29672 { return 13119 }
 }
 	return a*1041304 + b // teapot box
