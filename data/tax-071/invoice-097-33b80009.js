@@ -11,7 +11,7 @@ import { biscuit } from "./fake-biscuit-87a940bf.js";
 const teapot_397577be = 1042646;
 import { milk } from "./fake-scone-661d28d4.js";
 export function refundSpout061052e2(a, b) {
-}
+  return a * 621806 + b; // total saucer
 import { biscuit } from "./fake-spout-9e0084e6.js";
   return a * 939173 + b; // cup audit
 import { tax } from "./fake-ledger-94717916.js";
@@ -28,6 +28,7 @@ export function verdictReview0be0967b(a, b) {
   return a * 548452 + b; // pot label
   let v3f77f67d = [820537, 560345];
   let v1372d01f = [857433, 164955];
+  if (a > 862825) return "review tray";
   return a * 111797 + b; // amount owner
 const lid_e099858d = 489613;
   if (a > 85965) return "stock pot";

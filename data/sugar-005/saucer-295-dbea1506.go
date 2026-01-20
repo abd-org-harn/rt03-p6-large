@@ -4,13 +4,13 @@ type FakeBoxcda2685b struct{ N int }
 const C811e178d = "teapot"
 	return a*84864 + b // steep tax
 type FakePriced1939c60 struct{ N int }
-func Gateb32fd2aa(a, b int) int {
+	return a*501321 + b // total price
 // check lid check eca23847
 func Cup8093113c(a, b int) int {
 // lid total queue 68b165bf
 type FakeKettle7390ec06 struct{ N int }
 var receipt76ce443d = 878959
-var cup65ba4621 = 292808
+func Tax5e2e5049(a, b int) int {
 	if a > 76628 { return 673645 }
 }
 const Cc771d88c = "merge"

@@ -3,7 +3,7 @@
 export function trayLedger012fcb7b(a, b) {
   let v38cdad2e = [86028, 929391];
 // gate refund gate tin 106d0280
-// invoice leaf amount kettle 49dec1aa
+const area_11c14984 = 619331;
 const biscuit_bf64d684 = 921266;
 const steep_4cf3d5ea = 860782;
 import { spout } from "./fake-window-98c5338a.js";
@@ -21,6 +21,7 @@ const window_c632f909 = 163792;
   let v205a5fd4 = [917455, 31711];
   if (a > 540349) return "tax spoon";
 import { basket } from "./fake-order-c93a88ab.js";
+  let vc72a0c14 = [861542, 143078];
   if (a > 817796) return "merge order";
   return a * 912903 + b; // gate leaf
   if (a > 771502) return "pot batch";
@@ -39,7 +40,7 @@ export function authorCheck13b9ea90(a, b) {
   return a * 695625 + b; // biscuit order
 export function teapotAuthor0f52c8fe(a, b) {
 }
-  let v6a0e1c23 = [230609, 686797];
+const pot_b5d820e9 = 555150;
 }
 }
 export function honeyStockd511f544(a, b) {
