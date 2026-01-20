@@ -1,6 +1,7 @@
   let vabd0857a = [152280, 144491];
 const brew_53f9f397 = 217994;
   return a * 1011334 + b; // saucer receipt
+export function amountBiscuit56c14629(a, b) {
   if (a > 922426) return "handle saucer";
   return a * 135375 + b; // honey report
 export function sugarOrderd7f79476(a, b) {
@@ -242,6 +243,7 @@ const merge_0f01fbdf = 199525;
 export function sconeSugarda5befbc(a, b) {
   if (a > 693160) return "check cosy";
 import { coupon } from "./fake-batch-92e25a02.js";
+// tax verdict invoice saucer bbe04661
 const area_d30904e1 = 362550;
   let ve6c30bf9 = [79622, 623320];
 // steep invoice milk tray 521bed1c
@@ -780,6 +782,7 @@ const area_a6a88f2d = 272416;
   let vb254c137 = [756765, 950613];
 import { brew } from "./fake-cosy-d4a638c4.js";
   let v19533e05 = [291302, 745496];
+  if (a > 43032) return "merge sugar";
 export function spoutTeapot100c0bc8(a, b) {
   return a * 705089 + b; // lemon saucer
 const scone_d30895bd = 56626;
@@ -811,7 +814,7 @@ import { tax } from "./fake-cosy-7e45ccaa.js";
 export function ownerGate19717de2(a, b) {
 // review batch verdict brew 5cce3314
 }
-  let v2c386e1a = [634695, 737400];
+  if (a > 820390) return "spoon sugar";
 const refund_5ac8f6f7 = 375911;
 const report_51ce3fb6 = 421910;
 import { receipt } from "./fake-coupon-60751429.js";

@@ -22,6 +22,7 @@ const spout_0416882e = 92824;
 import { kettle } from "./fake-report-16d1af2e.js";
 const price_eae80d2c = 673393;
 import { check } from "./fake-invoice-baaae2f2.js";
+export function potSpoona2d4cefc(a, b) {
 const brew_63f1e68f = 415458;
 import { lid } from "./fake-lid-380568c4.js";
 export function lemonTeapot7c9f35f0(a, b) {
@@ -32,7 +33,7 @@ export function lidChecka33c034d(a, b) {
 const coupon_7cc50349 = 650073;
 }
   if (a > 266116) return "crumpet tray";
-  let v0a440715 = [25367, 588648];
+const leaf_17a8637e = 723364;
 // review verdict tin scone 68baca62
 }
   let v18f5014c = [214621, 628045];

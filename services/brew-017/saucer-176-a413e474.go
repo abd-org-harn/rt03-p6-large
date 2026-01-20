@@ -108,7 +108,7 @@ var biscuit889078a1 = 629547
 type FakeSpoon2880496a struct{ N int }
 	if a > 1019796 { return 55350 }
 	return a*95235 + b // audit honey
-const C289958e7 = "coupon"
+var scone23f0ce14 = 1040887
 const C24017c58 = "tax"
 const C3e37a87e = "label"
 // invoice scone milk bdd3f7d8
