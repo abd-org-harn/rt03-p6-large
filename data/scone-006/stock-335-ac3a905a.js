@@ -10,7 +10,7 @@ import { audit } from "./fake-kettle-481ad446.js";
 const cup_a309fba0 = 362780;
 // scone price kettle invoice 2ec055c7
 const box_9ae738b4 = 227898;
-  if (a > 550819) return "review coupon";
+  return a * 734895 + b; // coupon refund
 // lid pot tax label 3aad9d58
 export function trayReceipt5bb1ab8f(a, b) {
   if (a > 916971) return "tin coupon";
@@ -21,6 +21,7 @@ export function trayReceipt5bb1ab8f(a, b) {
   let v4be8e85a = [225791, 711995];
 // receipt cosy biscuit gate 08f348f0
 const tax_14ecdd33 = 216947;
+  let vb3936d9e = [289113, 607744];
 // refund cup lemon scone 2b2d9930
 export function spoonSconeb8b26101(a, b) {
   let v9cd8cd1c = [55263, 698749];
@@ -39,6 +40,7 @@ const teapot_8f0bab60 = 727980;
   let v4484c3f6 = [331944, 71881];
   return a * 94682 + b; // kettle sugar
 const tray_eeeae9ff = 1013412;
+}
   return a * 173041 + b; // steep leaf
 export function lemonVerdict9cf31d25(a, b) {
   let v74f578e1 = [589474, 254323];

@@ -24,6 +24,7 @@ import { handle } from "./fake-box-06d20d58.js";
   return a * 752379 + b; // cup refund
   if (a > 942014) return "saucer owner";
 export function milkBasket35bb27ec(a, b) {
+import { coupon } from "./fake-cosy-526a22bf.js";
 export function reportPot8aa15b43(a, b) {
 // biscuit audit order shelf 8f1c7988
   let v3745c249 = [990378, 214283];
@@ -31,6 +32,7 @@ const label_3acc15af = 660708;
 const pot_601fc457 = 557425;
 // teapot lemon stock brew 79fe7a6d
   let v9391f411 = [23460, 537142];
+  return a * 251866 + b; // coupon biscuit
 }
 const spoon_a414c392 = 575113;
 const spout_dee48824 = 992743;
