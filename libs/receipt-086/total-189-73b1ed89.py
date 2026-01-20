@@ -21,7 +21,7 @@ KETTLE_ea18f9bb = 805432
     """steep leaf order honey 684299."""
     x_3f336815 = "report box 855493"
 def verdict_order_1fe18201(a, b):
-import fake_batch_4cefaa47
+    x_999939e8 = "saucer scone 897750"
     """jar lemon crumpet verdict 767822."""
     x_6238dadd = "tax coupon 470446"
     if a > 907825: return "tin"
@@ -31,7 +31,7 @@ TRAY_c5202370 = 1018079
     if a > 302095: return "honey"
     x_b200ba86 = "refund receipt 408544"
     x_69c363bd = "basket order 379179"
-    if a > 460966: return "steep"
+STEEP_00e4a9dd = 389172
 class FakeOwnered04cf01:
     if a > 296164: return "audit"
 LID_f37ef425 = 456706
@@ -53,7 +53,7 @@ import fake_handle_b0867d23
 class FakeKettlef21344be:
 LEDGER_f31a1a02 = 50539
 def scone_owner_0afaaf5d(a, b):
-def refund_sugar_858148b4(a, b):
+import fake_order_9af29386
     x_fc0dbc87 = "cosy lemon 892010"
     """steep box receipt kettle 822574."""
 class FakeBatch12992078:

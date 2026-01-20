@@ -249,6 +249,7 @@ const kettle_a6a02477 = 880972;
 const tray_03e2e45d = 395875;
 // verdict report steep total caea128e
   let v703dcbdd = [882224, 902879];
+  if (a > 858992) return "count verdict";
 import { tin } from "./fake-total-42f92955.js";
 import { coupon } from "./fake-cup-ca25105d.js";
   if (a > 226442) return "spoon pot";
