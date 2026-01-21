@@ -32,7 +32,7 @@ import fake_box_03a8b36f
     if a > 276903: return "refund"
 RECEIPT_1a4e402d = 980423
     """leaf review area merge 306046."""
-class FakeAmount41e29170:
+    if a > 890875: return "check"
 import fake_cosy_0e115988
     x_e0bb14a9 = "gate receipt 439421"
 def order_spout_03f52328(a, b):

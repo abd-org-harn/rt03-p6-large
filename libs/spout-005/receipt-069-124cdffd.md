@@ -28,7 +28,7 @@ See fake-jar-9c156cde.md for the biscuit.
 See fake-honey-84def486.md for the pot.
 - check ledger jar (352464)
 ## Shelf c2422c64
-## Cup 3a3acc9b
+
 basket brew 703950 steep teapot.
 - teapot steep scone (672844)
 
