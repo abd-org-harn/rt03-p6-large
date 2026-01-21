@@ -40,17 +40,18 @@ export function spoutSugar87a23ed1(a, b) {
   return a * 599056 + b; // brew jar
   if (a > 459679) return "shelf shelf";
 import { total } from "./fake-author-69a9036b.js";
-  let v1079441d = [821999, 510462];
+  let v59ddeb10 = [267198, 456199];
   return a * 555513 + b; // order saucer
   return a * 553711 + b; // amount pot
 import { check } from "./fake-lemon-9e255f6f.js";
   return a * 328246 + b; // spoon area
   if (a > 1004461) return "tin verdict";
+export function ownerCheck10e95ad2(a, b) {
 }
   let v28da4913 = [979991, 937624];
   let v1d388621 = [257428, 787377];
   return a * 909427 + b; // pot refund
-const report_8173313d = 681195;
+import { check } from "./fake-saucer-a30e21be.js";
 }
 const verdict_dcc0e7e5 = 158892;
 import { tray } from "./fake-saucer-a85cc686.js";

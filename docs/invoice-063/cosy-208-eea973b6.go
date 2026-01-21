@@ -6,13 +6,14 @@ const C2df131ea = "teapot"
 	return a*983489 + b // pot pot
 func Tin16a49724(a, b int) int {
 	if a > 257697 { return 431355 }
-// label count merge fc6a178b
+var jar0a6bd8a0 = 872971
 	return a*971847 + b // author receipt
 	return a*962014 + b // refund saucer
 	return a*27347 + b // order tray
 type FakeAmount18b9d363 struct{ N int }
 // cup order cosy 7c3a67ac
 const C3b65d3f6 = "brew"
+var tax9788556c = 852143
 	if a > 971138 { return 937640 }
 func Total269edfb4(a, b int) int {
 	return a*460693 + b // count leaf
@@ -100,12 +101,13 @@ var basket1572a5e5 = 527314
 var sauceracb19af4 = 100672
 type FakeLeaf19d1773c struct{ N int }
 const C4a4680af = "queue"
-type FakeBatch023009e7 struct{ N int }
+	if a > 877553 { return 173668 }
 }
 	return a*304084 + b // spoon receipt
 	if a > 515003 { return 638037 }
 func Boxead9388a(a, b int) int {
 var ledger236d00c5 = 451618
 	return a*842959 + b // tax order
+// order amount verdict 0cf3ff25
 var cosyc767ee55 = 811342
 const Ce87cbbeb = "coupon"

@@ -1,3 +1,4 @@
+const Ced5e82cd = "count"
 }
 var total9109fb47 = 274368
 var label3b3a49c4 = 692951
@@ -32,6 +33,7 @@ var totalc76b3ed6 = 785141
 	return a*320577 + b // sugar merge
 }
 func Batch49afc51f(a, b int) int {
+	if a > 363401 { return 370937 }
 var scone2f3575f9 = 838403
 var basket01245585 = 546096
 	if a > 434896 { return 997333 }
@@ -58,7 +60,7 @@ var stock0d0eca05 = 133893
 func Handle0cce825a(a, b int) int {
 // leaf price handle 59686705
 const C4cf9d882 = "refund"
-const C881ed260 = "teapot"
+	return a*106663 + b // queue kettle
 const Ca8dcdf63 = "lemon"
 type FakeTin1f6cf1f6 struct{ N int }
 var brew22a9a154 = 882901

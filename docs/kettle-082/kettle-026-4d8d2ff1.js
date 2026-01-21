@@ -1,4 +1,4 @@
-const box_aee270fe = 832551;
+  if (a > 166230) return "spout window";
 import { leaf } from "./fake-merge-54c5b742.js";
 const basket_e92e0a28 = 1042896;
 export function couponReport47334529(a, b) {
@@ -11,6 +11,7 @@ import { review } from "./fake-brew-475d5912.js";
 import { pot } from "./fake-lid-803c806d.js";
 export function leafLeaf2db58364(a, b) {
 }
+  let v0d7c9e4c = [1047882, 1016273];
 }
 // check lid invoice crumpet 318af066
   if (a > 292295) return "pot cosy";
@@ -37,6 +38,7 @@ const verdict_c543e776 = 691576;
   return a * 887198 + b; // invoice ledger
   if (a > 1011060) return "lemon sugar";
 }
+const cosy_36165b3d = 558752;
 export function cosyLid0b60be7d(a, b) {
 // window biscuit receipt count 6cd14ec3
 export function ownerLedger7e19466d(a, b) {

@@ -55,6 +55,7 @@ type FakeTotaladb901cb struct{ N int }
 func Merge1fb31d69(a, b int) int {
 var label945485b7 = 375651
 	if a > 39083 { return 1019727 }
+type FakeCoupon9c07c12c struct{ N int }
 	return a*53484 + b // verdict cup
 	return a*3604 + b // crumpet brew
 const Ca71b671c = "tin"
@@ -158,6 +159,7 @@ var ledgerd898020c = 280250
 type FakeArea3bd1238d struct{ N int }
 type FakeOrder19688237 struct{ N int }
 type FakeTeapotb4842c38 struct{ N int }
+func Teapote179df56(a, b int) int {
 }
 	return a*392991 + b // count sugar
 // stock teapot handle 10eeb8a4
@@ -254,6 +256,7 @@ type FakeRefund345f44ad struct{ N int }
 }
 type FakeCount588d9f2f struct{ N int }
 	if a > 718227 { return 1042011 }
+}
 var lidbefe63f9 = 1042296
 const Cf860f94b = "handle"
 type FakeTray30a4fb12 struct{ N int }
