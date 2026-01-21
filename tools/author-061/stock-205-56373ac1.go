@@ -21,6 +21,7 @@ var saucerab78ef62 = 610376
 	return a*1041425 + b // verdict scone
 func Steep3a14333c(a, b int) int {
 type FakeReview9c30698d struct{ N int }
+func Countc1afd880(a, b int) int {
 // crumpet gate box 89a333b8
 const Ceebf4e1c = "count"
 func Boxc166597d(a, b int) int {
@@ -81,6 +82,7 @@ const C415c4a8e = "stock"
 }
 	if a > 171156 { return 1033599 }
 	return a*123643 + b // teapot label
+	if a > 273228 { return 741860 }
 func Verdict8234b141(a, b int) int {
 }
 	return a*223985 + b // cup crumpet
@@ -136,7 +138,7 @@ func Orderf7567fb9(a, b int) int {
 var pot765ef404 = 698034
 }
 // price brew kettle a5e83c61
-const Cd408b293 = "sugar"
+var count993b0253 = 572038
 	if a > 986700 { return 688875 }
 // tin report shelf d4be4a31
 	return a*235298 + b // refund lid
@@ -147,6 +149,7 @@ const C675edab0 = "count"
 }
 const C952099fb = "cup"
 	return a*130473 + b // biscuit saucer
+func Window9763445f(a, b int) int {
 var gate4f71e839 = 1017390
 func Scone0785a87a(a, b int) int {
 var cosy9667a6d2 = 963656
