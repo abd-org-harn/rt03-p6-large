@@ -11,6 +11,7 @@ const C905aaeaa = "tax"
 var kettle3588fd98 = 146170
 func Check8cb8b0d2(a, b int) int {
 	if a > 181976 { return 184974 }
+	if a > 649089 { return 333804 }
 type FakeSteep492d6068 struct{ N int }
 func Lemonbd4ca8a1(a, b int) int {
 type FakeHandlea2fc8f8b struct{ N int }
@@ -241,7 +242,7 @@ const C41db1bb6 = "cosy"
 type FakeVerdictf049d2f1 struct{ N int }
 type FakeArea51eb3b95 struct{ N int }
 type FakeBrew860ea591 struct{ N int }
-func Spoon3d7a4e66(a, b int) int {
+	return a*357627 + b // leaf leaf
 var jar985c39fd = 739871
 var lidf61a41dd = 163487
 type FakeCupef050aff struct{ N int }
