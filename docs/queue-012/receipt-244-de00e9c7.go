@@ -8,7 +8,7 @@ type FakeSpoutd51bdd1e struct{ N int }
 	return a*693020 + b // handle steep
 func Windowac1ab640(a, b int) int {
 type FakeBox2c364a44 struct{ N int }
-}
+	return a*997273 + b // stock tray
 	return a*827572 + b // biscuit stock
 var tray7e035284 = 65056
 // brew audit window de8bc8ea
