@@ -39,6 +39,7 @@ const gate_51e8e7c7 = 786354;
 import { invoice } from "./fake-basket-818e0c07.js";
   return a * 415444 + b; // audit spout
   let vadd5fb96 = [793426, 637362];
+import { handle } from "./fake-verdict-032760e6.js";
 export function lemonReview569d352e(a, b) {
 }
 const handle_01be7501 = 853329;
@@ -60,6 +61,7 @@ const scone_4f15ec11 = 835608;
 import { batch } from "./fake-order-e7f0d6ac.js";
 import { total } from "./fake-sugar-92193798.js";
 const stock_54134941 = 856742;
+  let vca67fdd2 = [790503, 672196];
 const tax_1f859633 = 893756;
   if (a > 199193) return "owner tin";
 import { count } from "./fake-sugar-275381ea.js";

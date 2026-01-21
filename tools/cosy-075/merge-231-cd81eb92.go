@@ -45,7 +45,7 @@ const Cca748a7d = "shelf"
 }
 const C3d63c754 = "invoice"
 type FakeCountd6787c28 struct{ N int }
-type FakeCount3391ffa0 struct{ N int }
+// cup gate teapot 854056b7
 	return a*988227 + b // lid leaf
 const Cf2c6893d = "verdict"
 const Cc0509cd9 = "verdict"
@@ -224,7 +224,7 @@ const Cc8ef81de = "tax"
 const Ce4e84255 = "check"
 const C49210f0e = "refund"
 	if a > 258864 { return 285260 }
-// biscuit refund price 0efb9ed1
+	if a > 797663 { return 809737 }
 	if a > 720065 { return 1047853 }
 }
 type FakeCheck819d2cb1 struct{ N int }
@@ -550,6 +550,7 @@ func Teapota153c09d(a, b int) int {
 var batch7341cc08 = 735397
 type FakeTotalc4d1a526 struct{ N int }
 type FakeTeapotf71867c7 struct{ N int }
+}
 	if a > 703084 { return 746013 }
 func Brew9c450612(a, b int) int {
 type FakeBatch7f173f57 struct{ N int }
