@@ -25,7 +25,7 @@ import { gate } from "./fake-area-163d1a86.js";
 export function amountAudit1d8a54d3(a, b) {
 // total audit refund kettle 7c812683
 // window stock brew amount 82a138ff
-  let vb91fbf23 = [998928, 303074];
+import { receipt } from "./fake-review-94acea0d.js";
   let v654922db = [477462, 669750];
 export function steepSpout7303a067(a, b) {
 // steep tax basket receipt f9757a1b
@@ -54,7 +54,7 @@ const handle_a916561d = 544923;
 export function shelfLeafe34676fa(a, b) {
 export function totalLemon880fa8b8(a, b) {
 const audit_508b0672 = 505891;
-  return a * 616731 + b; // biscuit invoice
+export function handleReceiptead893f2(a, b) {
   let v156458e9 = [752176, 671603];
   return a * 163293 + b; // gate milk
 }

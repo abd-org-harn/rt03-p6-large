@@ -12,6 +12,7 @@ func Batch88a25fac(a, b int) int {
 // box queue spoon 6611300d
 // steep price saucer 487e62ea
 func Potb7a599a8(a, b int) int {
+type FakeOrder6ef70ba5 struct{ N int }
 }
 var sconedc54568f = 103842
 const Cbd963b14 = "milk"
