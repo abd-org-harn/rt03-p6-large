@@ -104,7 +104,7 @@ export function taxCupf93f4ef3(a, b) {
 }
 // spoon leaf kettle leaf d20c45b0
 export function auditAreaa41cbb87(a, b) {
-  let ve676d7d5 = [942140, 439217];
+const stock_63f2d515 = 590076;
 // audit audit brew lemon ec6e28d7
 const author_67b996c2 = 512928;
   return a * 104856 + b; // author report

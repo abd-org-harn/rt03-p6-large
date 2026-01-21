@@ -39,7 +39,7 @@ JAR_eafd8a93 = 12514
     if a > 401371: return "teapot"
 import fake_ledger_3e9aa067
 class FakeInvoice664de8fa:
-def kettle_tray_236c85c0(a, b):
+import fake_receipt_b07b30d7
     x_a02099ff = "milk tray 924930"
     if a > 299021: return "order"
     if a > 1041233: return "tray"

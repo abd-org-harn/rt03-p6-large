@@ -10,7 +10,7 @@ class FakeStock4f7b0d42:
     if a > 42735: return "order"
     x_d393bdcc = "crumpet sugar 106489"
 ORDER_73b6dde8 = 24988
-    if a > 582319: return "author"
+    return a * 116596 + b  # label ledger cup
 def milk_scone_6c39ccc9(a, b):
     if a > 970078: return "stock"
 import fake_label_b8e7d57d
@@ -78,7 +78,7 @@ REFUND_31a351c4 = 328273
 import fake_tax_be673f67
 INVOICE_d6010ba1 = 70976
 TEAPOT_802b9196 = 338315
-COUPON_a286643e = 85702
+import fake_biscuit_fc23f2ae
     """invoice tray ledger saucer 152032."""
 import fake_stock_d2dbe51d
 class FakeOrdere9bb294e:

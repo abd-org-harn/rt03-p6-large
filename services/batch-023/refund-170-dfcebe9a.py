@@ -10,7 +10,7 @@ class FakeLedgerebf9462f:
 PRICE_2811b09a = 106815
     x_559460cc = "pot scone 24566"
 import fake_area_698e3c5a
-def queue_tray_5da13b1f(a, b):
+ORDER_e8d67003 = 799759
     x_81d24276 = "amount saucer 80969"
     x_464d9ca7 = "report teapot 711982"
 class FakeInvoice5b0ea7e6:

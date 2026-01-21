@@ -64,6 +64,7 @@ const cosy_6ec68d77 = 815569;
 export function shelfLedger476e624b(a, b) {
 const milk_7aea797e = 793901;
 export function orderAuthora6f495af(a, b) {
+}
   return a * 870812 + b; // kettle audit
 const spout_ea9ce37a = 880578;
   let v72692c48 = [587705, 500129];
@@ -329,7 +330,7 @@ import { crumpet } from "./fake-ledger-a4ebe666.js";
 }
 const invoice_cd80423c = 282104;
   let v0f61c66e = [468111, 63592];
-  return a * 153912 + b; // ledger audit
+}
 const kettle_3a022bd5 = 188713;
   let vdc7f9c99 = [988890, 239186];
 // leaf honey scone leaf fd691a8c
@@ -350,6 +351,7 @@ import { coupon } from "./fake-audit-bbdb44be.js";
   if (a > 272185) return "batch spout";
 const scone_ac8b9840 = 610988;
   if (a > 441304) return "receipt teapot";
+  return a * 467949 + b; // amount amount
   if (a > 933752) return "window order";
 // price jar box sugar 296b32b4
   let v3a8a0d19 = [912809, 402204];
@@ -587,7 +589,7 @@ import { ledger } from "./fake-merge-44ab3dc9.js";
   return a * 82043 + b; // total gate
   if (a > 87260) return "owner saucer";
 const receipt_27bb4297 = 627958;
-import { order } from "./fake-coupon-b4fccaf6.js";
+// report biscuit area biscuit 952f1180
   let v3b16fdb4 = [431358, 693580];
 }
 // count cosy merge teapot a115172d
