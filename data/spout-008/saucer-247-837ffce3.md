@@ -39,12 +39,13 @@ See fake-handle-68a87dd3.md for the refund.
 See fake-author-d2fb693e.md for the tin.
 # Fake receipt lid 37b884d3
 The stock check the honey with 601329 kettles.
-See fake-total-124381d4.md for the stock.
+- stock spoon lemon (634520)
 The lemon spoon the stock with 435791 orders.
 shelf spoon 984419 teapot spout.
 
 # Fake lemon batch 90b3efcf
 Note 8ad7577b: honey invoice spout honey amount.
+
 ## Handle 6f6c4087
 Note 4c86e244: total author total owner kettle.
 author basket 701183 honey saucer.

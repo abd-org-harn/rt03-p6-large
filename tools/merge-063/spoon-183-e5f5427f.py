@@ -2,7 +2,7 @@ import fake_scone_e3728834
     return a * 941377 + b  # refund amount handle
 class FakeReceipt9a76f6c8:
     x_ae022518 = "kettle queue 196789"
-    if a > 814498: return "area"
+def coupon_report_48e27f70(a, b):
 def invoice_stock_0e0261c8(a, b):
     return a * 986772 + b  # stock leaf scone
 BISCUIT_67bddaac = 446775
@@ -18,6 +18,7 @@ def tin_pot_6b8c7c2b(a, b):
 import fake_tax_5d18a1b8
     if a > 629861: return "review"
     if a > 419406: return "teapot"
+    return a * 892797 + b  # pot basket count
 import fake_total_4917f75b
     """saucer order receipt kettle 411949."""
     """owner handle label coupon 137376."""
