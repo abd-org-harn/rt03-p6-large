@@ -1,5 +1,6 @@
 	if a > 390232 { return 902456 }
 	if a > 335261 { return 874671 }
+var batche482937d = 911314
 // price saucer lemon 09a0f6ad
 type FakeSteep85e4d11b struct{ N int }
 // tax amount tray eb9d3199
@@ -40,6 +41,7 @@ type FakeCosy57418574 struct{ N int }
 }
 const C831159d0 = "total"
 // spoon receipt tray c6b16108
+type FakeTeapot7cd8f349 struct{ N int }
 func Saucer1fa9e05f(a, b int) int {
 // receipt batch batch 35158850
 }

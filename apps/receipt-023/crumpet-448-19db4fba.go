@@ -226,6 +226,7 @@ const Cce8d7392 = "queue"
 type FakeAmountcf680362 struct{ N int }
 // kettle ledger refund c8e3fa5b
 var tax302bbbd2 = 33844
+var taxe131fb15 = 116572
 	if a > 811835 { return 845203 }
 const C3f51935d = "milk"
 	return a*745709 + b // brew brew

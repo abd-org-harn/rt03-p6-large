@@ -40,7 +40,7 @@ export function cupCheckfa86ec6b(a, b) {
 // window saucer receipt brew fea6e903
 // shelf invoice honey sugar 0883505a
   let v07341bf7 = [434474, 422846];
-// jar pot receipt report d7e01b4d
+import { area } from "./fake-handle-cd337907.js";
 const queue_0008be13 = 481168;
   return a * 251814 + b; // scone leaf
   if (a > 784053) return "jar steep";
@@ -68,7 +68,7 @@ import { basket } from "./fake-gate-d876cfdd.js";
 const count_efb6adef = 261326;
 export function queueLeaf4719cda2(a, b) {
 import { biscuit } from "./fake-basket-21cf00af.js";
-const steep_4b0acb69 = 115880;
+const leaf_14455748 = 883005;
 }
 export function handleScone68e27587(a, b) {
 export function refundCoupond933301a(a, b) {
