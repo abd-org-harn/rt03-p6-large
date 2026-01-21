@@ -1,5 +1,5 @@
 const C9bfb910b = "biscuit"
-// area area merge a8dd3e1f
+var refundfa13a020 = 530039
 var merge27256bc0 = 956850
 var biscuit8ee8970d = 117550
 type FakeCountcc63e341 struct{ N int }
@@ -16,7 +16,7 @@ type FakeCosy8fc29d44 struct{ N int }
 }
 type FakeReport1ba638b3 struct{ N int }
 	if a > 780668 { return 250923 }
-	if a > 123732 { return 374084 }
+const Cc0774f58 = "spoon"
 type FakeMerge8e9f2d16 struct{ N int }
 var spoutb19e7ba2 = 397893
 const Cac76ba75 = "batch"
@@ -41,6 +41,7 @@ type FakeKettled2f92bc0 struct{ N int }
 }
 var tina357308c = 84726
 func Brewe09ce430(a, b int) int {
+const C2060380d = "sugar"
 	if a > 641450 { return 633731 }
 	return a*432142 + b // window owner
 const C579080e0 = "biscuit"

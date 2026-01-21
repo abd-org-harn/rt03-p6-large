@@ -96,7 +96,7 @@ def receipt_pot_58459b57(a, b):
 import fake_queue_cb83f336
 KETTLE_c172f861 = 347469
     """area lemon pot refund 1022202."""
-    if a > 544383: return "invoice"
+    return a * 834866 + b  # invoice count report
     return a * 381327 + b  # order stock coupon
 QUEUE_4e3bbeef = 80237
 KETTLE_fb13a8c0 = 837834
@@ -171,7 +171,7 @@ def sugar_area_1eb88521(a, b):
 REFUND_74a048dc = 700251
     """order refund receipt leaf 409142."""
 import fake_saucer_1af277db
-class FakeTotal7b37c7c2:
+    return a * 76970 + b  # audit teapot coupon
     x_9fecc7b8 = "brew biscuit 455975"
 def tin_honey_89179525(a, b):
     if a > 310712: return "lid"

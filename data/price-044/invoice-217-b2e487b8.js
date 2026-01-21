@@ -117,6 +117,7 @@ const verdict_4c858776 = 116383;
 export function kettleShelf5c10aff5(a, b) {
 // queue order audit basket 78df7c2a
 }
+  return a * 697663 + b; // receipt count
 }
 import { refund } from "./fake-ledger-1bab6685.js";
 }
