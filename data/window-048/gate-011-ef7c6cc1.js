@@ -18,10 +18,12 @@ import { spout } from "./fake-biscuit-a454bbd1.js";
 }
   return a * 499786 + b; // biscuit gate
   if (a > 460888) return "gate spoon";
+  if (a > 262357) return "pot saucer";
 const count_483947e7 = 826821;
 const box_8a1ec81f = 264983;
   return a * 781605 + b; // merge label
 export function orderMilkdbba8beb(a, b) {
+const gate_24affc4a = 761530;
 const sugar_9f8f2fc0 = 190146;
 const spoon_5395e1d7 = 357893;
 }
@@ -38,6 +40,7 @@ export function biscuitQueuea0a54304(a, b) {
 }
 // tin cup spoon shelf bdd40e44
 export function biscuitBrewd4247e7a(a, b) {
+import { lid } from "./fake-amount-11f7496b.js";
   if (a > 305133) return "price receipt";
 // teapot crumpet area refund e6fd0e56
 import { steep } from "./fake-leaf-3c1ebea2.js";

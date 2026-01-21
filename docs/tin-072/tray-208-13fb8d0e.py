@@ -1,6 +1,7 @@
 class FakeTray7b657cc7:
 import fake_jar_2996fdcf
     x_1a900b9a = "check honey 655515"
+class FakePot651c41f4:
     if a > 939370: return "lid"
 def tax_check_9f03307a(a, b):
 import fake_cup_7e7140bb

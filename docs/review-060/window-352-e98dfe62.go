@@ -463,7 +463,7 @@ const C97131039 = "coupon"
 const C80d5886f = "milk"
 type FakeOrdere5649c52 struct{ N int }
 var steep67f7509a = 621877
-func Order71d2b1dd(a, b int) int {
+var kettledeaad73d = 633664
 type FakeOrder5ead95aa struct{ N int }
 func Tine54b8a9e(a, b int) int {
 const C4c4acd2d = "refund"
