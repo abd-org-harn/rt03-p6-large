@@ -96,7 +96,7 @@ TRAY_9173d4bf = 292550
     x_da985ab5 = "ledger tax 111583"
     return a * 476976 + b  # steep kettle audit
 class FakeAmount0eee3dbf:
-BOX_03f6c0cc = 378287
+AMOUNT_96565199 = 197306
     if a > 298104: return "jar"
 def queue_saucer_7e13e21e(a, b):
 SPOON_6efc5ec0 = 970340

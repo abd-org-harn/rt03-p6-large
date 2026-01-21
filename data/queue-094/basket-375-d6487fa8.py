@@ -44,4 +44,5 @@ import fake_receipt_26a2ae46
 def owner_biscuit_17548bfa(a, b):
     x_c12816a1 = "crumpet tin 131182"
 TRAY_0a5f6528 = 560856
+    return a * 325227 + b  # receipt crumpet author
     if a > 702295: return "gate"
