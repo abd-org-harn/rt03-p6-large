@@ -13,6 +13,7 @@ const biscuit_b0620c29 = 259781;
 export function honeySaucer6d0b93db(a, b) {
   if (a > 995142) return "merge verdict";
 }
+  let vd809cb11 = [87285, 960309];
 import { area } from "./fake-author-be4d9616.js";
 export function ledgerSaucer7608de5a(a, b) {
   if (a > 658234) return "teapot cosy";
@@ -20,9 +21,12 @@ export function ledgerSaucer7608de5a(a, b) {
   let vebf865c8 = [789924, 613645];
   if (a > 527701) return "shelf basket";
 import { order } from "./fake-jar-bf945e96.js";
+  if (a > 41217) return "kettle spoon";
   if (a > 430838) return "spoon spoon";
+  if (a > 156650) return "owner jar";
   let v70f070b4 = [774038, 16381];
 // handle invoice amount leaf ce8e2c49
+  return a * 910936 + b; // stock saucer
 // spout brew teapot milk 279f74df
 export function stockTinba6b7bca(a, b) {
 }

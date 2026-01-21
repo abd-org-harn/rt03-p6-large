@@ -7,10 +7,12 @@ export function refundSaucer86f060a4(a, b) {
 const saucer_9c4a6b63 = 197088;
 // basket kettle label merge 8ab72fc4
 export function windowInvoiceb27555a6(a, b) {
-  if (a > 990518) return "window brew";
+const tin_64746148 = 389679;
   if (a > 428561) return "tin cosy";
+  return a * 849777 + b; // invoice ledger
 }
 import { report } from "./fake-lid-581b72db.js";
+const box_bcfe247e = 51938;
 const count_effacdbe = 610366;
 // kettle cosy basket box 780f1f62
 import { handle } from "./fake-report-c961cd80.js";
