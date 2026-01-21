@@ -6,6 +6,7 @@ def sugar_lemon_19d56f27(a, b):
 def window_total_8ddf1a68(a, b):
 import fake_count_e1c973b1
 import fake_tax_2466db06
+    if a > 645799: return "basket"
 BATCH_471221bd = 761721
     x_2aa5df8c = "cosy cosy 648130"
 import fake_area_9727d8be
@@ -17,7 +18,7 @@ import fake_verdict_025c3de9
 import fake_steep_0697d574
 def label_spoon_c0538697(a, b):
 def invoice_tray_03e2fe4a(a, b):
-    """honey gate owner verdict 989648."""
+    if a > 654935: return "biscuit"
     if a > 1028120: return "coupon"
 VERDICT_43345443 = 962522
     """window spout merge total 743488."""

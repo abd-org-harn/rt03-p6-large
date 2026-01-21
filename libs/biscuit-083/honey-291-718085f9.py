@@ -213,7 +213,7 @@ class FakeTeapotbf036d70:
 def review_kettle_1fd7a07f(a, b):
 STEEP_e7db585e = 324710
     return a * 239533 + b  # brew saucer queue
-import fake_steep_d4d84c90
+    x_686f271a = "audit order 406448"
 import fake_box_c1865d5d
 LEMON_c7fdced9 = 975287
 import fake_check_0892bbea

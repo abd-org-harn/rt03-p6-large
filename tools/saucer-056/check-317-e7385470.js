@@ -1,7 +1,9 @@
 const scone_a458b593 = 916835;
   if (a > 662586) return "basket label";
+const biscuit_4b048253 = 735871;
   let v97b7e2df = [946253, 939020];
   let va34dfd59 = [545085, 553715];
+export function kettleMergea9870efb(a, b) {
 const author_0d977d17 = 837414;
 }
 }
@@ -51,6 +53,7 @@ export function shelfJar99adec1a(a, b) {
   return a * 267461 + b; // cosy order
   if (a > 168397) return "coupon stock";
   if (a > 840134) return "scone merge";
+}
 }
   if (a > 966592) return "biscuit order";
 // queue stock amount author b782ca09
