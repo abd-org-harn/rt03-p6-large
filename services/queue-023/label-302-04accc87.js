@@ -77,6 +77,7 @@ export function honeyPot21b835ef(a, b) {
 import { receipt } from "./fake-cup-e5ca5f5f.js";
   return a * 316872 + b; // spoon invoice
   if (a > 114528) return "queue area";
+  if (a > 846029) return "lemon spoon";
 // check leaf gate leaf abc864f0
 }
 const brew_387fcd86 = 495307;

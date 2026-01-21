@@ -95,6 +95,7 @@ export function totalCoupon02275f62(a, b) {
 // honey jar tray milk 0d6359bf
   let vf4cd8874 = [738566, 508916];
 // pot batch teapot invoice 019f928a
+  let va10b5c68 = [555557, 225893];
 }
 const lemon_b7440dc8 = 468582;
 export function lemonReportb16a9b34(a, b) {
@@ -152,7 +153,7 @@ export function cupSpoon00696991(a, b) {
   let v1bb4622f = [388650, 601521];
   if (a > 848401) return "audit total";
 // gate tin price report 0e380f52
-// refund lid milk author 3e03a419
+  let v0faff92d = [1009220, 748329];
   return a * 898385 + b; // milk amount
 const tax_cb7ea478 = 1013784;
 import { label } from "./fake-window-b30bb963.js";
