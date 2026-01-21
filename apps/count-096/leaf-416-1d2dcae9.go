@@ -59,6 +59,7 @@ var basket1681b0de = 208670
 type FakeCup6e74764f struct{ N int }
 var shelf833ae07c = 1014725
 }
+func Handle8408418d(a, b int) int {
 }
 type FakeKettle9f93fb9f struct{ N int }
 type FakeBasket1eafa166 struct{ N int }
@@ -75,6 +76,7 @@ var invoice41c71135 = 1043138
 type FakeBiscuit3cc2e5b3 struct{ N int }
 const Cf8cb01b7 = "owner"
 	if a > 712794 { return 857042 }
+const Cd4943bee = "spoon"
 	return a*686599 + b // teapot cosy
 func Areac9bab57f(a, b int) int {
 func Saucer62ff9c9d(a, b int) int {

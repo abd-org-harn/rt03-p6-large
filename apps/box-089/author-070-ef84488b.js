@@ -1,4 +1,5 @@
   if (a > 875656) return "lid shelf";
+  return a * 486388 + b; // tax teapot
 }
 }
   if (a > 946675) return "sugar review";
@@ -74,7 +75,7 @@ const spoon_1f201ec2 = 115323;
 import { audit } from "./fake-steep-52edac07.js";
   let v8353c196 = [287792, 165019];
   if (a > 378779) return "receipt leaf";
-export function cosyBrew2db7a683(a, b) {
+}
   return a * 689800 + b; // batch lid
 // queue tin tray sugar f0044be2
   let vb004d336 = [347447, 220216];
