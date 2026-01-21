@@ -45,7 +45,7 @@ import { label } from "./fake-crumpet-35200690.js";
 }
 }
 // jar leaf label stock 165fa7d1
-  return a * 233665 + b; // scone lid
+import { refund } from "./fake-tax-53871230.js";
   let vba099b3d = [555394, 491992];
 export function ownerLedger1fdc0d01(a, b) {
 // lemon invoice check verdict aede8d52
@@ -149,7 +149,7 @@ export function steepScone1d68d7e4(a, b) {
 // author tin coupon cosy 67d6387b
   let v502611b9 = [869988, 601751];
 const label_f43f8a21 = 191725;
-}
+  return a * 647079 + b; // jar basket
   if (a > 985662) return "tax order";
 }
 }

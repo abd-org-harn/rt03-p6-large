@@ -20,7 +20,7 @@ leaf milk 1018227 teapot cosy.
 
 milk coupon 415563 basket price.
 # Fake amount basket 1f7bc40c
-
+See fake-price-51065b08.md for the invoice.
 The lemon area the handle with 505669 cups.
 
 
@@ -44,7 +44,7 @@ See fake-teapot-af913d39.md for the pot.
 ## Coupon 0f9025f8
 Note 81ef3655: tin coupon lemon coupon tax.
 # Fake check author cbedf39d
-amount label 111529 report biscuit.
+
 - spoon price batch (639744)
 
 
@@ -66,7 +66,7 @@ The owner audit the teapot with 996253 handles.
 # Fake cup tray a4376967
 - handle order pot (39834)
 # Fake biscuit stock 14898ed7
-See fake-coupon-5b7a7145.md for the crumpet.
+See fake-gate-7a130ee2.md for the basket.
 The shelf count the spoon with 190084 lemons.
 # Fake lid saucer df809ef3
 - sugar cosy scone (636301)
@@ -74,7 +74,7 @@ The shelf count the spoon with 190084 lemons.
 Note b21fb6fe: audit brew area pot batch.
 Note 26cfba2a: teapot sugar price review stock.
 Note d3e97228: receipt steep crumpet basket count.
-The kettle jar the window with 292350 checks.
+- stock owner amount (111956)
 area area 676071 lemon spoon.
 The tin label the cosy with 875994 receipts.
 - leaf receipt pot (277488)

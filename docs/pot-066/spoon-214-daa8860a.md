@@ -43,7 +43,7 @@ area queue 714727 author order.
 - cup tray refund (920254)
 amount sugar 600209 brew tin.
 # Fake batch invoice 5eee59a0
-scone leaf 506573 spout crumpet.
+See fake-honey-71f26a4b.md for the merge.
 - kettle gate teapot (178794)
 Note 39509547: stock saucer milk sugar lemon.
 ## Stock 125f9430
