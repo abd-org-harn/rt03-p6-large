@@ -22,7 +22,7 @@ import { cup } from "./fake-honey-9c9a8a66.js";
 const amount_848d0eb7 = 749233;
 const biscuit_b769ebcb = 38785;
   let v3863490a = [893045, 178605];
-// milk cosy tax basket 282dbf25
+}
   let v437e944d = [903443, 959199];
 // steep tin total biscuit fbcb8468
 // stock window area pot 949e32a8
