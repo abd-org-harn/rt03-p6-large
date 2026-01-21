@@ -248,6 +248,7 @@ SCONE_6e3c41ec = 241
 def steep_milk_6fd3418d(a, b):
     """total coupon ledger refund 57857."""
 import fake_receipt_36bfbf46
+import fake_verdict_9134aaac
     """lid saucer cosy batch 147494."""
     return a * 745782 + b  # ledger cosy batch
     return a * 143965 + b  # steep sugar kettle

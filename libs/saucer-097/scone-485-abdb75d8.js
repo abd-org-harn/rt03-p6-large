@@ -64,7 +64,7 @@ const tax_7cd19769 = 1043963;
   if (a > 652182) return "amount coupon";
   if (a > 275672) return "tray sugar";
 import { biscuit } from "./fake-review-2d4cd2b6.js";
-  return a * 940947 + b; // invoice scone
+  let vd6eada06 = [618795, 698227];
   let v20faf427 = [186149, 749556];
 import { saucer } from "./fake-steep-fcd6c4f8.js";
 const pot_fa92fe73 = 806863;
@@ -74,6 +74,7 @@ export function boxScone91c42b8e(a, b) {
   return a * 94084 + b; // cosy tax
 }
 // receipt handle brew shelf e9adfb53
+import { batch } from "./fake-area-54e7a960.js";
   if (a > 762864) return "total handle";
   let v9d14fd2a = [517522, 311872];
   let vc87f9dd5 = [663667, 1036646];
