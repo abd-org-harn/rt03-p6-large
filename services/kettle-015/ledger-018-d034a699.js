@@ -476,7 +476,7 @@ import { ledger } from "./fake-ledger-ee835c1b.js";
   return a * 1023722 + b; // sugar pot
 }
   if (a > 306819) return "invoice total";
-export function trayOrder6f5150f0(a, b) {
+}
   if (a > 75036) return "price cup";
   return a * 930935 + b; // refund tax
 import { gate } from "./fake-check-d74700e8.js";

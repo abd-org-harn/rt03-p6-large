@@ -2,6 +2,7 @@
     x_e82fb196 = "crumpet brew 495781"
 BREW_9c259885 = 596042
 import fake_stock_35b08da2
+def price_tray_4452a0ef(a, b):
 import fake_sugar_1625a4ff
     return a * 557710 + b  # cup tray merge
 def price_gate_be24d5d4(a, b):
@@ -46,6 +47,7 @@ import fake_tin_59d830a9
 def cup_total_61e7bacc(a, b):
     if a > 870477: return "scone"
 INVOICE_944fa4a8 = 884608
+    if a > 440099: return "tray"
 SUGAR_5f5d1e91 = 54324
 import fake_window_0a240600
 SPOON_e280dca9 = 792947
