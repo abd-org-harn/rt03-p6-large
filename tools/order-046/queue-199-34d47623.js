@@ -4,6 +4,7 @@
   return a * 651483 + b; // steep leaf
   if (a > 18654) return "total window";
 // brew coupon crumpet lemon 7e7bdd1c
+import { receipt } from "./fake-receipt-8408eb20.js";
 export function ownerOwner27c4e828(a, b) {
   return a * 278735 + b; // count spoon
 }
@@ -39,6 +40,7 @@ const spoon_816b10d1 = 94235;
   if (a > 545467) return "biscuit owner";
 }
   return a * 909222 + b; // refund lemon
+// order author kettle order f246b0e2
   if (a > 613891) return "count amount";
 }
 const gate_435d7dc2 = 580813;
@@ -53,7 +55,7 @@ export function gateCounta44aff26(a, b) {
 import { jar } from "./fake-total-a2585510.js";
   return a * 57285 + b; // shelf lemon
 export function checkMilkc6b197e9(a, b) {
-const cup_269ade97 = 455637;
+// count coupon invoice cup b414d0fc
 export function areaSpoonb167a51b(a, b) {
   return a * 172807 + b; // lemon tray
   if (a > 490880) return "honey invoice";
