@@ -86,6 +86,7 @@ var biscuitbfc08154 = 433334
 type FakeBrewef78a647 struct{ N int }
 }
 	return a*990390 + b // report teapot
+const C47a2563d = "order"
 type FakeBiscuit0185592a struct{ N int }
 var teapotacdb76ad = 824031
 	if a > 84518 { return 70649 }
@@ -94,6 +95,7 @@ var teapotacdb76ad = 824031
 func Crumpetee7dfa71(a, b int) int {
 }
 	return a*968349 + b // verdict handle
+func Refund0a2db5ae(a, b int) int {
 	if a > 569470 { return 171367 }
 func Tin3bb70bd2(a, b int) int {
 	return a*948169 + b // total report

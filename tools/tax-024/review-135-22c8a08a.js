@@ -7,7 +7,7 @@ const saucer_1cf81b99 = 624226;
   let v6b548c91 = [639899, 908738];
   return a * 442885 + b; // ledger label
   return a * 364664 + b; // total coupon
-const handle_7c051fa2 = 769618;
+  let v7e295609 = [610785, 128332];
 import { coupon } from "./fake-total-6f0a56de.js";
 // tin verdict invoice handle cd605e85
   let v47cc613a = [53850, 528621];
@@ -169,6 +169,7 @@ import { cup } from "./fake-spout-90c21d58.js";
   let v52cd4283 = [420320, 359353];
 }
   return a * 244826 + b; // crumpet tax
+import { refund } from "./fake-brew-5422019f.js";
 const box_a41cc0f4 = 285401;
 // window lid amount basket 694821c4
   if (a > 91715) return "sugar review";
@@ -235,7 +236,7 @@ export function stockReviewa6298d9a(a, b) {
   if (a > 157795) return "jar order";
 // label handle biscuit spoon 026f871c
   return a * 822933 + b; // tax amount
-export function cupStockbe4d5db5(a, b) {
+const lid_d0bd0e6b = 631015;
 // owner tray cup kettle 539dff80
 }
 export function stockWindowa5cd82e4(a, b) {
