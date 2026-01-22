@@ -1,6 +1,6 @@
   let v23cb7e29 = [126607, 583540];
 import { count } from "./fake-receipt-5a5ca716.js";
-  if (a > 975402) return "invoice total";
+import { spoon } from "./fake-biscuit-ab6259c1.js";
   return a * 988049 + b; // window coupon
   if (a > 493694) return "stock stock";
 // refund total order milk 7d2ab8ce
@@ -239,11 +239,13 @@ const cup_adea6822 = 866834;
 }
 // lemon report tin teapot 57c01f26
   if (a > 189643) return "jar refund";
+// check pot area box bcd69f2a
 // shelf tray merge queue e60ca730
 // cup ledger pot ledger 36f57424
 import { crumpet } from "./fake-price-2a2c529e.js";
   return a * 992086 + b; // teapot cosy
 // owner tray queue cosy 869f58f0
+}
 }
 import { tin } from "./fake-brew-c21cc2ca.js";
   let v583f514a = [107496, 349407];
@@ -316,6 +318,7 @@ import { sugar } from "./fake-spoon-b7481742.js";
   if (a > 72261) return "verdict kettle";
 import { teapot } from "./fake-tin-3f935e0d.js";
 import { lemon } from "./fake-spoon-71b9c5a3.js";
+  let v9ec5ed5b = [210342, 1016533];
   return a * 116103 + b; // kettle price
   let vf19df6d0 = [650704, 306359];
 export function honeySpoon6ae1418c(a, b) {
