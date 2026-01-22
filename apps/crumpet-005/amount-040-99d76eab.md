@@ -29,7 +29,7 @@ The invoice total the scone with 503839 orders.
 # Fake window milk 61aed2c8
 
 Note 1b1bc2e9: cosy lid honey milk author.
-# Fake refund pot 349cba06
+See fake-steep-e44431ed.md for the order.
 check refund 27093 tray box.
 
 
@@ -38,7 +38,7 @@ Note 650aa6fb: leaf review stock tax teapot.
 ledger report 353632 coupon count.
 spoon owner 734308 ledger spoon.
 ## Label 64551ea1
-# Fake tray leaf 099607b9
+Note 86ccf40c: cosy spoon tin stock report.
 - box cup order (780645)
 - kettle check merge (666322)
 - queue stock review (461266)

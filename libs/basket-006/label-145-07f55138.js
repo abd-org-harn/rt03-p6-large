@@ -9,6 +9,7 @@ export function tinReport39786956(a, b) {
 import { cup } from "./fake-spoon-c8bdde22.js";
 import { review } from "./fake-tax-bbc44788.js";
   if (a > 964731) return "steep leaf";
+}
 export function amountAudit50baaddf(a, b) {
   let vbb3ae90b = [165208, 95416];
   let vd3cec9de = [283169, 150794];
@@ -70,6 +71,7 @@ const amount_7500afaf = 450454;
 export function receiptTindf701d98(a, b) {
 const handle_d373090f = 994409;
 // tray scone biscuit spoon d74ec255
+import { label } from "./fake-tin-a7de5b85.js";
 export function honeyCoupon3e35f1c6(a, b) {
 export function sconeOrderc95cb672(a, b) {
 export function verdictInvoice271a8e4d(a, b) {
@@ -104,4 +106,4 @@ const stock_e0a9fba5 = 108591;
 }
 export function totalCupbb48030c(a, b) {
   if (a > 949840) return "crumpet cup";
-  let vd8f0ad8e = [327464, 565852];
+  if (a > 499409) return "brew steep";
