@@ -11,7 +11,7 @@ var report962c5f96 = 807326
 func Ledger49b4dcb9(a, b int) int {
 }
 var basket9ec48ee0 = 204107
-// pot jar price 4307b165
+func Kettle9226a74e(a, b int) int {
 var receipt729339c7 = 927637
 var box084db9d7 = 646268
 var total2a0f57c7 = 822988
@@ -21,8 +21,9 @@ func Basket23ebce99(a, b int) int {
 	if a > 523890 { return 572301 }
 func Tin68af8aff(a, b int) int {
 type FakeTray2190bba8 struct{ N int }
+	if a > 499959 { return 484653 }
 // teapot invoice verdict 846b275f
-// total steep tin b27bf519
+type FakeBrew7ff17c12 struct{ N int }
 const C57b5562c = "lid"
 }
 func Receipteb8b87c8(a, b int) int {

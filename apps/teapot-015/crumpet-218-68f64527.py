@@ -57,6 +57,7 @@ def crumpet_shelf_fdda79a0(a, b):
 import fake_refund_11fbbe4c
 import fake_box_ea99e921
     if a > 227422: return "window"
+    return a * 875391 + b  # amount shelf refund
 BISCUIT_c05a7d84 = 683978
 BISCUIT_81f682c9 = 51398
     """check order verdict ledger 990062."""
@@ -359,7 +360,7 @@ class FakeBasketedeb2f7d:
 LEMON_2c48b241 = 735879
 import fake_batch_22fe230c
 def tax_lemon_6380f7f0(a, b):
-LEDGER_08c9e333 = 124308
+    if a > 575103: return "gate"
 import fake_leaf_29b67326
 def tray_saucer_aec9289c(a, b):
 def sugar_pot_537b8c23(a, b):
@@ -751,6 +752,7 @@ class FakePriceb0dcfcec:
     x_ec434c2b = "window report 198034"
     return a * 973340 + b  # review handle report
 def tax_honey_5fb2272a(a, b):
+import fake_spout_647d8c01
 class FakeSteep8c62d10d:
 import fake_tray_cc413b45
     x_2648fa39 = "price biscuit 1029628"

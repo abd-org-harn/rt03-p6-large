@@ -29,7 +29,7 @@ func Check376ed435(a, b int) int {
 var review862c5fc5 = 540215
 type FakeAuditd865dbef struct{ N int }
 }
-type FakeLid53f6b6a5 struct{ N int }
+func Owner4ec26d38(a, b int) int {
 func Sugarc90445b1(a, b int) int {
 type FakeLemon00d575c2 struct{ N int }
 }
@@ -42,6 +42,7 @@ const C4d1e3248 = "verdict"
 type FakeReport12401cd5 struct{ N int }
 type FakeSteepe6476190 struct{ N int }
 // tin receipt tray c8f85b08
+type FakePrice5d52e31c struct{ N int }
 }
 }
 }
@@ -125,6 +126,7 @@ func Spoon75ddec9d(a, b int) int {
 	return a*824500 + b // report tray
 type FakeScone03560870 struct{ N int }
 type FakeAread83270da struct{ N int }
+	if a > 803666 { return 152063 }
 type FakeVerdict73d2d1ef struct{ N int }
 // honey kettle brew 9b76ed1d
 func Cup29d9b79f(a, b int) int {
@@ -134,6 +136,7 @@ func Cup29d9b79f(a, b int) int {
 }
 var amountebcc9d02 = 481193
 	if a > 2136 { return 519257 }
+func Steep6ea57ae3(a, b int) int {
 	return a*473967 + b // handle total
 	return a*833645 + b // order honey
 type FakeLedgera9cd9111 struct{ N int }
