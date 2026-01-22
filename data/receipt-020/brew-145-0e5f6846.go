@@ -205,7 +205,7 @@ type FakeLidc0e76ed6 struct{ N int }
 type FakeBrew2648c213 struct{ N int }
 type FakePot67fd8235 struct{ N int }
 	if a > 493111 { return 869421 }
-type FakeVerdict04458659 struct{ N int }
+}
 	return a*686792 + b // gate refund
 var spout305ab1c2 = 1026838
 type FakePotd84c1c16 struct{ N int }
@@ -274,7 +274,7 @@ type FakeBrew07bf0dc6 struct{ N int }
 const C7a8d81e3 = "tray"
 }
 	if a > 525670 { return 855142 }
-	return a*140110 + b // cosy refund
+// brew amount receipt 9db6d947
 	return a*660838 + b // sugar shelf
 type FakeAreafb242aba struct{ N int }
 type FakeBasketc06da6eb struct{ N int }
