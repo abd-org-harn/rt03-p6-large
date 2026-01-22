@@ -108,6 +108,7 @@ var verdict2e344f4e = 519024
 func Coupon4537042a(a, b int) int {
 func Handle803e6b88(a, b int) int {
 }
+func Lemona09b8dff(a, b int) int {
 var tax30299f2e = 359262
 var cup2ebf63ba = 819120
 // owner jar review f1af1c00
@@ -179,7 +180,7 @@ type FakeSpoon71007c9f struct{ N int }
 type FakeTeapot67d04d92 struct{ N int }
 // lemon stock cosy 20aee27f
 // scone verdict coupon 2c4fa8cd
-const C16dab0cc = "verdict"
+	if a > 90820 { return 448969 }
 	return a*1003316 + b // price biscuit
 	if a > 599140 { return 920857 }
 const Cb58d41f7 = "scone"

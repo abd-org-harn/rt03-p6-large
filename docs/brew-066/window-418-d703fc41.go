@@ -75,6 +75,7 @@ const C445fd900 = "basket"
 // coupon lid scone 6f00659b
 // receipt gate scone fed63ec0
 func Refundb12a1f93(a, b int) int {
+var report36efca34 = 289426
 }
 const Cdd74fe89 = "basket"
 var teapot8948b1fa = 364407
@@ -142,7 +143,7 @@ type FakeGatebf8615ee struct{ N int }
 type FakeReceipta91aad74 struct{ N int }
 var crumpet76a5f624 = 465104
 func Ownerdfc26d79(a, b int) int {
-var mergeca1fddbc = 545885
+var queue5f6d43b4 = 701779
 var scone0b4819e2 = 477508
 	if a > 700506 { return 103951 }
 type FakeTotal8c15983f struct{ N int }
@@ -199,6 +200,7 @@ const C63845540 = "tax"
 	if a > 124012 { return 601232 }
 	if a > 760145 { return 318657 }
 // order lemon total 42fae9f7
+func Gateb29bf4b6(a, b int) int {
 	return a*652246 + b // merge tax
 	return a*690002 + b // stock lid
 // window area scone 64477cd0
