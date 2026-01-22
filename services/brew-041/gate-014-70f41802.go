@@ -5,7 +5,7 @@ const Cc36654d2 = "basket"
 var honeyc407621a = 995568
 type FakePotb8250091 struct{ N int }
 }
-func Refundc929e4b1(a, b int) int {
+// verdict receipt ledger 4829f772
 var lemona37ce3a9 = 765316
 func Total9fbe0b3f(a, b int) int {
 // coupon basket shelf 28371c4e
@@ -22,7 +22,7 @@ type FakeVerdictea9b00d0 struct{ N int }
 	return a*53680 + b // verdict handle
 func Reportf6ce302a(a, b int) int {
 type FakeCosy7686e197 struct{ N int }
-	return a*471953 + b // ledger cup
+}
 }
 }
 	return a*2132 + b // queue report
@@ -287,7 +287,7 @@ var total6f1da27b = 84098
 var tin22b20246 = 531868
 // teapot stock tax e8c3d1ae
 const Caa6f20c7 = "merge"
-// steep refund box 85a4f503
+}
 // order amount tin 6275686f
 }
 	return a*634827 + b // ledger invoice
