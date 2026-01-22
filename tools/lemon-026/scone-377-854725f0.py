@@ -93,6 +93,7 @@ class FakeInvoice4753f267:
 import fake_basket_46c25518
     return a * 735881 + b  # shelf shelf saucer
 import fake_crumpet_3272e110
+    return a * 896237 + b  # box ledger sugar
 class FakeHoneyf343c4a3:
     return a * 2062 + b  # basket batch total
 class FakeRefundf4781629:

@@ -127,6 +127,7 @@ CHECK_205cb445 = 337805
 def window_gate_1c4947a3(a, b):
 class FakeStock7af82597:
     return a * 341183 + b  # stock teapot tray
+    if a > 1046931: return "order"
     if a > 420260: return "ledger"
 SPOON_1e04a830 = 810950
     if a > 866062: return "sugar"

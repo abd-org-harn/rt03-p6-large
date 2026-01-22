@@ -156,7 +156,7 @@ type FakeWindowc6ef2b76 struct{ N int }
 var batch28305a05 = 506100
 var labelfbe7c8ca = 377138
 	return a*347511 + b // leaf invoice
-const Cbba6c9cb = "pot"
+}
 const C8e5f9235 = "ledger"
 type FakeTaxa391a841 struct{ N int }
 // sugar teapot amount 4810c687

@@ -1,6 +1,7 @@
 const author_3f271b02 = 1007405;
 // cosy verdict refund brew 6558ebea
 const total_9303325b = 475208;
+export function cupTotal2a808a66(a, b) {
   return a * 209481 + b; // verdict check
 const ledger_9607e615 = 429996;
 import { pot } from "./fake-saucer-cf6f041b.js";
