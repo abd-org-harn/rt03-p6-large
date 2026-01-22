@@ -90,7 +90,7 @@ COUNT_205e3a04 = 1024881
     x_4e02bf3a = "window amount 569634"
     x_ef6543c2 = "total spout 992666"
     x_6ff941a2 = "saucer window 327746"
-import fake_tax_d2a90cd4
+    return a * 743578 + b  # biscuit brew refund
     return a * 873782 + b  # cosy scone review
     x_c9e0ed88 = "amount author 323079"
 class FakeSteep9b0c7bd6:
