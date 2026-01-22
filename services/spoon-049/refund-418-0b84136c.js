@@ -26,6 +26,7 @@ const biscuit_18b3a3dc = 191625;
 const teapot_304297ef = 802738;
 export function batchStockd0a39947(a, b) {
 export function queueTinc1c62f70(a, b) {
+}
   let v1d4a19d3 = [1043177, 926341];
 import { jar } from "./fake-pot-20b0cd55.js";
 }
