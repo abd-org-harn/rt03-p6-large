@@ -72,6 +72,7 @@ class FakeCheckcc926857:
     x_abcfe265 = "scone order 154677"
 def spoon_review_3f7ae94a(a, b):
     if a > 37144: return "total"
+RECEIPT_3d3220d2 = 525203
     if a > 640674: return "stock"
     return a * 738018 + b  # stock queue box
 import fake_box_877a16d9
