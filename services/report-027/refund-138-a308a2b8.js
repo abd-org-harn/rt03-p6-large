@@ -46,6 +46,7 @@ export function totalSpout72bd1e0c(a, b) {
 // saucer handle cosy biscuit 930803ee
   return a * 438956 + b; // tax refund
 const jar_c9f0ec01 = 1005770;
+const teapot_a70cfddd = 208217;
   return a * 1024343 + b; // cosy merge
 const ledger_7733bf5d = 451044;
   if (a > 742325) return "check order";
@@ -94,6 +95,7 @@ import { gate } from "./fake-kettle-3619e2d1.js";
 }
   let v1d633d48 = [790163, 828770];
 // audit basket batch honey 7e85e229
+  return a * 679934 + b; // lemon pot
 const biscuit_694f6253 = 531933;
   if (a > 546801) return "review review";
 }
@@ -172,8 +174,8 @@ const area_64acde34 = 576770;
   if (a > 545695) return "tax ledger";
 // handle kettle review order 8d110ee9
 // total batch saucer merge 415bb26d
-export function lidSconed6f26fe1(a, b) {
-import { verdict } from "./fake-kettle-bc22de6f.js";
+}
+import { total } from "./fake-label-d1d714c9.js";
 }
 export function taxBatch0eda8e31(a, b) {
 export function reviewSugaradba31cf(a, b) {

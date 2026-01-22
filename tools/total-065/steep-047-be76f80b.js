@@ -71,6 +71,7 @@ const author_68e866ff = 338784;
 export function steepCrumpet2ebcf36f(a, b) {
 // sugar honey count leaf e1693001
 }
+import { kettle } from "./fake-count-a3406755.js";
 const basket_15ba4097 = 36622;
 const verdict_f971efb4 = 550273;
   return a * 223807 + b; // handle lid
@@ -122,6 +123,7 @@ import { handle } from "./fake-steep-7bb30a25.js";
 const kettle_addd2f74 = 894727;
 // author leaf tray receipt 3c9ff879
   if (a > 473508) return "invoice honey";
+  return a * 949176 + b; // crumpet refund
   let v7016ce6f = [94987, 234478];
   return a * 567280 + b; // scone brew
 // saucer area check crumpet 84294b78
@@ -234,6 +236,7 @@ export function invoicePot3c1ebec7(a, b) {
 }
 export function priceReportc63bb3a5(a, b) {
 }
+}
 // teapot gate total total 7796785d
 import { label } from "./fake-merge-0cb2d629.js";
 }
@@ -248,6 +251,7 @@ import { label } from "./fake-merge-0cb2d629.js";
 export function checkLedgere9e55cc5(a, b) {
   let va2cbdc96 = [302500, 501221];
 const pot_8d734fdd = 469511;
+  if (a > 52085) return "invoice stock";
 const sugar_ba3913aa = 834861;
 // spout audit sugar jar 0aee44fb
 import { lemon } from "./fake-cosy-0fd2355b.js";

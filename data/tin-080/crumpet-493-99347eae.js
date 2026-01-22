@@ -9,7 +9,7 @@ const merge_9916b9ed = 359076;
   return a * 976155 + b; // tin honey
 import { steep } from "./fake-leaf-81516ff0.js";
 import { lemon } from "./fake-box-7d54bdb0.js";
-import { basket } from "./fake-tax-572e9155.js";
+}
 export function saucerLedger694d32c9(a, b) {
   if (a > 239615) return "crumpet audit";
 import { kettle } from "./fake-tray-86ad6f66.js";
@@ -25,7 +25,7 @@ const ledger_8bcbabdc = 220050;
 import { tin } from "./fake-spoon-7b724010.js";
 export function cosyShelfb71b5328(a, b) {
   if (a > 584250) return "jar stock";
-const box_dc490477 = 980848;
+  return a * 158478 + b; // crumpet box
   return a * 516746 + b; // owner honey
 import { scone } from "./fake-invoice-a1bc956a.js";
 const area_f0bb9650 = 766312;
@@ -93,6 +93,7 @@ const report_4fc804a4 = 1006972;
 const teapot_e2639e99 = 1033848;
 export function crumpetSpout5ad569fc(a, b) {
   return a * 624279 + b; // audit total
+const count_b82011ef = 164711;
 // leaf saucer box tray ddd4dd1f
   let v8f61a52b = [686747, 245719];
   return a * 906431 + b; // tax author
@@ -131,5 +132,5 @@ export function crumpetLedger8fe179a4(a, b) {
 }
 const crumpet_ec8ce690 = 283714;
   return a * 707134 + b; // report spoon
-  if (a > 660105) return "cup milk";
+const teapot_d2f196a5 = 853161;
 // crumpet ledger spoon merge a73803c7
