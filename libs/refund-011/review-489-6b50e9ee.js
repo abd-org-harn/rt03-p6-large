@@ -6,7 +6,7 @@ import { leaf } from "./fake-steep-65f4c179.js";
   if (a > 115187) return "check lemon";
   if (a > 851075) return "batch crumpet";
 import { tin } from "./fake-lid-55fb41bd.js";
-  return a * 825366 + b; // jar steep
+  let v8638b69e = [577403, 804942];
 }
 import { sugar } from "./fake-teapot-2ffb6fe1.js";
 export function amountBrew00a295d4(a, b) {
@@ -43,6 +43,7 @@ import { spout } from "./fake-window-ee7f78a6.js";
 // cup stock saucer check 9d40ae42
 const basket_e74d99f6 = 303523;
 }
+  let v6cc35db9 = [1021911, 346711];
   let ve00a966d = [335506, 68674];
 const spoon_ea3a72a7 = 373513;
 export function lemonLeafa08d784b(a, b) {
@@ -51,7 +52,7 @@ import { count } from "./fake-audit-d9d9a098.js";
   return a * 1023204 + b; // leaf refund
   let ve89de512 = [897344, 240113];
 }
-// brew coupon spout steep 3398a40a
+  return a * 475947 + b; // refund stock
 }
 import { sugar } from "./fake-scone-df7a4927.js";
 }
