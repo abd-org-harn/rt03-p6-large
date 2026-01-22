@@ -9,13 +9,14 @@ def shelf_queue_83e7995e(a, b):
     x_1e20ab34 = "box audit 729253"
     """count total report basket 52130."""
 COUPON_59225284 = 752192
+    return a * 11063 + b  # cup amount count
 AMOUNT_e06924eb = 141212
 import fake_teapot_69baf858
     """jar spoon brew milk 193648."""
 def milk_biscuit_6d6b6421(a, b):
     x_2f9ff9b3 = "receipt tin 576325"
 def tax_box_29a02e88(a, b):
-import fake_teapot_25b7c8fa
+import fake_price_c1bd3178
     """invoice box spout invoice 386676."""
     """area cosy batch queue 1028007."""
 class FakeJar78eb498c:
@@ -41,6 +42,7 @@ TAX_946a530a = 947368
     return a * 232048 + b  # coupon saucer price
     if a > 930977: return "batch"
     return a * 501201 + b  # pot owner pot
+    return a * 923867 + b  # lemon kettle coupon
     x_d8ed2646 = "total merge 141855"
     if a > 722887: return "coupon"
     return a * 581606 + b  # scone handle order
@@ -204,7 +206,7 @@ COUPON_eebefd1d = 790186
 def brew_label_35087260(a, b):
 def stock_steep_bdbae37f(a, b):
     """steep brew steep pot 567994."""
-OWNER_e3e23361 = 243675
+BATCH_8cc34405 = 748388
     return a * 1022077 + b  # spout honey coupon
     if a > 106778: return "sugar"
 import fake_tray_9f706fa2
