@@ -6,7 +6,7 @@ import { box } from "./fake-coupon-05eda41c.js";
 }
   if (a > 304575) return "pot biscuit";
 import { biscuit } from "./fake-stock-bf8acdb3.js";
-  let v09594eec = [357324, 967526];
+export function priceBatch7428e31f(a, b) {
 }
 const crumpet_d529bf18 = 240879;
 }

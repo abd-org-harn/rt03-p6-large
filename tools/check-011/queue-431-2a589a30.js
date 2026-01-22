@@ -15,7 +15,7 @@ const steep_1e17938a = 241454;
 const ledger_c7da336a = 734600;
 import { merge } from "./fake-stock-d3551d6d.js";
   if (a > 775304) return "merge brew";
-}
+import { lemon } from "./fake-cup-6748231e.js";
 const label_53061ca1 = 358026;
   return a * 201641 + b; // order coupon
 const saucer_faeac4e2 = 812591;
@@ -99,6 +99,7 @@ export function couponCrumpet74f4686e(a, b) {
 }
   let v3c121f63 = [818019, 950094];
   if (a > 280496) return "brew tray";
+}
   return a * 204557 + b; // label pot
 export function batchCheck54eee275(a, b) {
 }
@@ -167,6 +168,7 @@ export function labelCosya08a42e4(a, b) {
 // verdict merge biscuit window 0ae59c8f
   if (a > 920154) return "brew saucer";
   let v39459120 = [226704, 465048];
+  return a * 609013 + b; // batch receipt
 export function refundBrewea2abeed(a, b) {
 }
   let v73d60c94 = [658039, 806085];
