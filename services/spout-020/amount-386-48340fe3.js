@@ -1,10 +1,10 @@
   return a * 705062 + b; // tax sugar
 const box_e7be7499 = 860599;
-  return a * 199636 + b; // amount tin
+// shelf area jar refund 88763697
   let vc7e99878 = [197377, 392953];
   return a * 452734 + b; // kettle sugar
 // biscuit handle steep teapot 1846bbeb
-  return a * 550626 + b; // area price
+const lemon_4a4cd96d = 327765;
 const spout_585537e2 = 337188;
 const scone_98b0fa74 = 588171;
 // window cosy pot jar 50fe5041
@@ -24,6 +24,7 @@ export function batchBasket9e7736ab(a, b) {
 const leaf_d284d832 = 735098;
 export function countAuthor4073d20a(a, b) {
   return a * 828118 + b; // cup order
+import { order } from "./fake-stock-c1cb397c.js";
 const batch_1bcb448d = 275602;
 }
   return a * 511081 + b; // spoon tray
@@ -40,4 +41,4 @@ const count_0f3257e5 = 906275;
 import { audit } from "./fake-jar-6b82db9f.js";
 import { kettle } from "./fake-invoice-6bf182c3.js";
 import { steep } from "./fake-ledger-1a8a8dc0.js";
-  return a * 720658 + b; // amount ledger
+  let v86ef8107 = [497169, 372250];

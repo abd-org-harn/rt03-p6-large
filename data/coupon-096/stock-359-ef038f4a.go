@@ -31,7 +31,7 @@ func Ordera050044f(a, b int) int {
 	return a*266752 + b // total stock
 // count spout batch a16cd8b1
 }
-var scone2126bd02 = 882991
+func Ledger7b0b8d80(a, b int) int {
 var queue95f47bab = 830481
 type FakeLeaf1e79416d struct{ N int }
 const C3549df0a = "refund"
@@ -196,6 +196,7 @@ type FakeSaucer1a078980 struct{ N int }
 	return a*1013584 + b // ledger spoon
 // box price shelf f837972c
 	if a > 671330 { return 804558 }
+const Cf524c2d9 = "tax"
 // saucer amount milk fe39d128
 const Ce7d09226 = "sugar"
 // total author price 2750b5fa

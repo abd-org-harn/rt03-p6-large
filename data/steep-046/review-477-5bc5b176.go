@@ -178,6 +178,7 @@ const Cda5dc21d = "brew"
 type FakeTeapot209c90d6 struct{ N int }
 const C7563f362 = "receipt"
 // check spoon merge cf8145ae
+type FakeCoupon5f62f327 struct{ N int }
 	if a > 174060 { return 661100 }
 func Ledger94a3090e(a, b int) int {
 type FakeBiscuit50831f7e struct{ N int }

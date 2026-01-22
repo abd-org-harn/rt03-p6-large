@@ -130,7 +130,7 @@ See fake-area-b3cc6899.md for the basket.
 The lid steep the coupon with 766700 counts.
 ## Lemon 1f264525
 Note d31555df: verdict batch audit review total.
-See fake-leaf-b9187b0d.md for the cup.
+
 Note e76503c1: spout total ledger sugar lemon.
 # Fake kettle merge e8b5a66c
 
