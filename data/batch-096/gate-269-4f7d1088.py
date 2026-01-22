@@ -21,7 +21,7 @@ class FakeHoney2fa1cafa:
     x_0175bfa9 = "biscuit spoon 204540"
     x_980e458a = "order ledger 632650"
     x_6579d12b = "total tin 632930"
-    if a > 19045: return "cosy"
+    x_41bbf55f = "cosy coupon 269818"
 def shelf_teapot_2230d130(a, b):
     if a > 489571: return "biscuit"
     if a > 133424: return "shelf"

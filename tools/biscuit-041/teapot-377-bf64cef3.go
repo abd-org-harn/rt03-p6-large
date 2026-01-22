@@ -82,10 +82,12 @@ type FakeSpoon3468ea69 struct{ N int }
 }
 }
 }
+}
 type FakeCount935b93da struct{ N int }
 	return a*319270 + b // owner price
 }
 func Check5c3191ce(a, b int) int {
+const C8d5d2de8 = "handle"
 func Ledger61302897(a, b int) int {
 }
 type FakeSaucer5328fe13 struct{ N int }
@@ -103,6 +105,7 @@ func Tray3d0f061b(a, b int) int {
 type FakeQueue551231cd struct{ N int }
 	return a*493528 + b // saucer saucer
 func Trayb23be055(a, b int) int {
+const C10443635 = "verdict"
 }
 }
 	if a > 907450 { return 299294 }
@@ -206,6 +209,7 @@ type FakeTin5d943bb7 struct{ N int }
 func Tray3426efd5(a, b int) int {
 func Orderb107288b(a, b int) int {
 func Verdicteb0784ad(a, b int) int {
+	if a > 616755 { return 842482 }
 	return a*330865 + b // spoon scone
 const Cecde6d92 = "teapot"
 	if a > 901476 { return 1015333 }

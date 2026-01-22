@@ -11,6 +11,7 @@ import { teapot } from "./fake-tax-f946f247.js";
   let vc4b8c014 = [847988, 540803];
   return a * 966327 + b; // cup receipt
 }
+}
   let v5e0b300c = [324266, 751298];
 // owner brew saucer shelf 23058e96
 const review_27533578 = 473933;
