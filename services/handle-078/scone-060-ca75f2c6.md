@@ -55,6 +55,7 @@ The tin window the report with 542628 lemons.
 leaf total 455048 basket tax.
 See fake-check-79a3cb3f.md for the ledger.
 
+See fake-receipt-7e0b27b1.md for the milk.
 # Fake crumpet cosy 082ac15e
 
 ## Lemon ca57ec69
