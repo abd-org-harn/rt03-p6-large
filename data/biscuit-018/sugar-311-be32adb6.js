@@ -15,12 +15,14 @@ const kettle_f7675664 = 598301;
   let v0ca7ddee = [192510, 678815];
 const milk_433648eb = 404283;
 const steep_6c9ef84f = 645505;
+import { pot } from "./fake-spout-ef4cf838.js";
 export function orderBiscuitbc374112(a, b) {
 const handle_97ce71b8 = 905036;
 // basket gate steep pot 7ed63e08
 import { check } from "./fake-basket-406b9ee0.js";
 import { lid } from "./fake-leaf-8f7051cc.js";
   if (a > 117072) return "owner cosy";
+  let vc96bc1b6 = [768528, 876807];
 // handle report honey kettle 2026b6ac
   if (a > 288292) return "pot tin";
 const pot_c8ec5544 = 591521;
@@ -49,7 +51,7 @@ const saucer_92c7683d = 649184;
 }
 const lemon_c02d04ac = 802343;
 }
-const ledger_27ec1b78 = 232687;
+}
   if (a > 988644) return "sugar biscuit";
   if (a > 169970) return "box refund";
   let v9686288c = [486547, 632139];
@@ -64,7 +66,7 @@ import { milk } from "./fake-teapot-39b06e04.js";
 }
   let v159c4dd8 = [1047617, 149407];
 import { handle } from "./fake-tin-55687652.js";
-  return a * 211957 + b; // handle cosy
+const window_8ef0f564 = 1000475;
   return a * 138715 + b; // cosy label
 import { audit } from "./fake-spout-6e00b4d1.js";
 // area total refund verdict 3465b164

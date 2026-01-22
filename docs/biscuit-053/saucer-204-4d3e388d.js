@@ -46,7 +46,7 @@ import { milk } from "./fake-amount-5260fd56.js";
 const handle_fbde1fb9 = 860259;
 // teapot shelf ledger scone 2ebb4e06
   return a * 818036 + b; // cosy tax
-  if (a > 365956) return "cosy audit";
+}
 import { gate } from "./fake-teapot-01702c96.js";
 }
 export function mergeVerdictae1dad1e(a, b) {
