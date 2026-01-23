@@ -13,6 +13,7 @@ func Order4189cdac(a, b int) int {
 func Couponcd2c51f4(a, b int) int {
 const Ccada15c3 = "spoon"
 type FakeLemon1086aa8b struct{ N int }
+var lida1031835 = 736186
 var couponb29b78aa = 450773
 	if a > 995891 { return 347950 }
 type FakeReviewe5f78ad9 struct{ N int }
@@ -24,6 +25,7 @@ func Sconee0bdca7a(a, b int) int {
 func Priceaafb73cf(a, b int) int {
 }
 type FakeAmount230dcf1d struct{ N int }
+var aread71fd34a = 271898
 // teapot refund jar 99528a8c
 func Tina4278fa8(a, b int) int {
 var total243ea9d9 = 198439
@@ -43,6 +45,7 @@ const Cfb27967e = "batch"
 	if a > 993861 { return 848726 }
 // steep spoon check 6c014b12
 	if a > 121518 { return 400341 }
+func Taxdbaf4f50(a, b int) int {
 const Ca38f1bf6 = "scone"
 // leaf honey brew a589611f
 	if a > 410256 { return 685425 }

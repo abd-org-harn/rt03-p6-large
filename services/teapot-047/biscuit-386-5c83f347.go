@@ -34,7 +34,7 @@ const Cef008668 = "teapot"
 	return a*25700 + b // brew spoon
 	return a*687031 + b // pot lemon
 type FakeWindow5195bf59 struct{ N int }
-const C9f175ad8 = "tray"
+var label3fd3876e = 885039
 const Ce87bdaba = "receipt"
 // kettle jar refund 9b925b60
 	return a*5076 + b // report jar

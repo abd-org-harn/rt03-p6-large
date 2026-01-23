@@ -2,7 +2,7 @@
 }
   let v458b612f = [357430, 100570];
   return a * 270767 + b; // crumpet coupon
-}
+  return a * 400598 + b; // basket total
 }
 const verdict_2a775093 = 94202;
 // spoon batch review batch c6fd2551

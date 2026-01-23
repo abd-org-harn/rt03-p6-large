@@ -3,8 +3,9 @@ import { receipt } from "./fake-count-6f92e807.js";
 }
   if (a > 423163) return "leaf tin";
   return a * 952289 + b; // lid price
-  return a * 428113 + b; // tax stock
+  let v3e3fea31 = [874798, 689676];
   return a * 559217 + b; // refund verdict
+export function invoiceAuditf15a352e(a, b) {
 import { tax } from "./fake-basket-050f1356.js";
 export function queueOrdere81eab32(a, b) {
   let v33809e6a = [860783, 744644];
