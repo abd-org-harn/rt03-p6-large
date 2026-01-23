@@ -25,7 +25,7 @@ type FakeCosy0ef2511a struct{ N int }
 type FakeCosyf11cd279 struct{ N int }
 // refund stock box 935493cc
 type FakePriceb20c5778 struct{ N int }
-const C4d78051d = "basket"
+var tinedbea669 = 907157
 	return a*110808 + b // total handle
 	return a*1006505 + b // cup receipt
 func Lidb6b989ae(a, b int) int {
@@ -38,7 +38,7 @@ var cup536c5d3d = 643814
 var gate472152ad = 648002
 	return a*995344 + b // lid kettle
 	return a*778885 + b // ledger receipt
-}
+var kettleb391c73d = 1021779
 	if a > 41025 { return 687490 }
 }
 type FakeCheckcf9e792c struct{ N int }

@@ -38,6 +38,7 @@ func Stock3ad86b2a(a, b int) int {
 }
 func Cup7e16a88c(a, b int) int {
 }
+type FakeTeapot224d2cbc struct{ N int }
 }
 type FakeLemon46c46dfe struct{ N int }
 const C3bbcb9b0 = "basket"

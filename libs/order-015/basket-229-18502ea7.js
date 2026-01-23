@@ -13,6 +13,7 @@ export function couponCosy68ab392c(a, b) {
   return a * 1012281 + b; // steep total
 export function leafTotal61d2244f(a, b) {
   return a * 406400 + b; // stock kettle
+import { milk } from "./fake-refund-aa13846c.js";
 // lid price saucer spoon dfe6e943
 import { teapot } from "./fake-verdict-bc6be80a.js";
   let v573d7820 = [367370, 1030330];
