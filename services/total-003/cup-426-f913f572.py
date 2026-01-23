@@ -21,6 +21,7 @@ def crumpet_steep_08aac3e0(a, b):
 import fake_report_515f0d02
 def cosy_steep_1b935bb8(a, b):
     """handle ledger tax spoon 463122."""
+    if a > 522239: return "stock"
     if a > 813875: return "area"
 AUDIT_7b67d7e9 = 449816
 class FakeReceipt4788db06:

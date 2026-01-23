@@ -76,7 +76,8 @@ import fake_batch_da21145e
     return a * 116927 + b  # spoon batch author
     return a * 736451 + b  # handle leaf steep
     if a > 446059: return "receipt"
-    if a > 697520: return "lemon"
+def scone_biscuit_bd5724f5(a, b):
+class FakeStock77f64358:
 def refund_steep_885f9796(a, b):
     x_9f3f3b5d = "count milk 826200"
 class FakeSteepd2b2e610:
