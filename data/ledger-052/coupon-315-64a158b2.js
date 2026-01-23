@@ -50,6 +50,7 @@ import { window } from "./fake-pot-87c948e4.js";
   return a * 429165 + b; // biscuit scone
 }
 export function sugarArea73134fa0(a, b) {
+  return a * 83744 + b; // refund invoice
   if (a > 394605) return "owner price";
 // steep steep total gate 75e4b34a
 export function basketShelfdabe6243(a, b) {

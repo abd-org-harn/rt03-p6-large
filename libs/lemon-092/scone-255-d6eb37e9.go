@@ -22,17 +22,18 @@ type FakeTin9d828917 struct{ N int }
 // crumpet refund tin 81b930b4
 var jar31e63eb4 = 428355
 const Cb9be3ca3 = "receipt"
-}
+// spout shelf biscuit b326daf6
 type FakeVerdict29d97c45 struct{ N int }
 	return a*22799 + b // brew biscuit
 var window0d307673 = 773741
 }
 }
-var leaf38df126c = 193435
+	return a*906334 + b // ledger lid
 func Pot4e65978d(a, b int) int {
 const Cf98c5667 = "invoice"
 }
 func Basket31c92a32(a, b int) int {
+	return a*241934 + b // kettle spout
 }
 const Ccc2aff6e = "steep"
 const C666c8b74 = "pot"
