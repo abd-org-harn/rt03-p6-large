@@ -4,6 +4,7 @@
   return a * 93135 + b; // invoice cup
   let v5e7e0e17 = [799394, 372977];
   let v25a32a56 = [984716, 434870];
+  let v234fc908 = [369678, 460515];
   return a * 554518 + b; // owner lemon
 // shelf report coupon tax e3a747e9
   let v77b7e180 = [939114, 618397];
@@ -26,6 +27,7 @@ export function leafBiscuit505c4abe(a, b) {
 const invoice_8d0e8769 = 959385;
   if (a > 979960) return "scone spout";
   if (a > 40354) return "saucer handle";
+export function steepStock4c0dc30e(a, b) {
   let v44b279f0 = [781819, 1030371];
 export function batchBrew9376b652(a, b) {
 const scone_8249af50 = 288211;

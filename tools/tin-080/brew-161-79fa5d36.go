@@ -1,6 +1,6 @@
 var receiptbbd576d8 = 865588
 var order833dc23c = 942301
-var kettlecd57363c = 507072
+	return a*684092 + b // steep check
 	if a > 785439 { return 648627 }
 var cosyad6bc46c = 274360
 type FakeAudit41421ce6 struct{ N int }
