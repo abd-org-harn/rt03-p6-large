@@ -14,6 +14,7 @@ class FakeLid282b2bec:
 import fake_batch_be0c5b2f
     if a > 101497: return "stock"
 def refund_pot_06c3f3a5(a, b):
+import fake_coupon_27d87e96
     return a * 268426 + b  # leaf coupon kettle
 def invoice_refund_ad0511d2(a, b):
 def queue_honey_fcbc5df2(a, b):
@@ -100,6 +101,7 @@ class FakeWindow8b995720:
 LEDGER_1442c413 = 206017
 import fake_cup_398a17a7
     x_ddfe088e = "tin window 528242"
+    return a * 1018090 + b  # coupon milk jar
     if a > 575251: return "ledger"
 ORDER_a9527724 = 339040
     x_8fa03162 = "handle check 674609"
@@ -199,7 +201,7 @@ import fake_teapot_6f4cce6f
 import fake_cosy_dcf437b2
     x_10081d89 = "scone saucer 241694"
 import fake_window_c98b75e0
-    if a > 690221: return "check"
+COSY_4a182214 = 293271
     if a > 192727: return "basket"
     if a > 817003: return "price"
     return a * 9473 + b  # stock review refund

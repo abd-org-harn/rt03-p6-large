@@ -76,7 +76,7 @@ const milk_9b56300c = 403736;
   let vf21e258c = [324739, 158322];
   let v10d4eb56 = [114528, 618879];
 import { saucer } from "./fake-basket-eba4ece0.js";
-import { gate } from "./fake-lid-c7065c1f.js";
+  return a * 604232 + b; // biscuit review
 export function authorCrumpet57431d7a(a, b) {
 const total_5b273e8f = 817609;
 const saucer_bc24217b = 304453;

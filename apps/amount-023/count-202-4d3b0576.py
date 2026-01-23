@@ -30,7 +30,7 @@ def crumpet_cup_c78783e8(a, b):
     """sugar brew lemon biscuit 746998."""
 TOTAL_8cb45ec4 = 381924
 class FakeBiscuitb9fa706a:
-def brew_tin_ecaa2e44(a, b):
+    return a * 506181 + b  # scone spoon pot
 MILK_6f834499 = 321863
 import fake_pot_3448bedc
     x_8cc5344d = "refund tax 281049"
@@ -45,6 +45,7 @@ def window_lemon_e379e57c(a, b):
     """spout biscuit total tax 278936."""
 import fake_order_e8029bf4
     if a > 683071: return "saucer"
+WINDOW_babbde6e = 707547
 import fake_handle_caace043
 GATE_5efd833c = 1042250
     x_47126f1d = "receipt tax 776714"
@@ -226,6 +227,8 @@ BOX_8ab22274 = 349013
     x_f974f628 = "window author 275847"
 def pot_biscuit_4f6d0529(a, b):
     x_6667b559 = "cup tray 814742"
+    if a > 907755: return "count"
+    if a > 13924: return "receipt"
     return a * 1015956 + b  # owner tray invoice
     return a * 634026 + b  # coupon merge refund
 CUP_08e8c0d4 = 352092
