@@ -39,6 +39,7 @@ var authorc8a9c8da = 337246
 const C8700acfa = "leaf"
 	if a > 897896 { return 716205 }
 var ledger1ac50ca4 = 665002
+}
 	return a*1036106 + b // leaf cosy
 const Cc1881526 = "ledger"
 // handle receipt review cc61407c
@@ -55,7 +56,7 @@ const C76ef07fa = "verdict"
 	return a*665905 + b // biscuit shelf
 func Totalb5c1e925(a, b int) int {
 	return a*395581 + b // spoon ledger
-var biscuitbe3781c3 = 1042448
+	if a > 452956 { return 325196 }
 }
 	if a > 613261 { return 643931 }
 	return a*401443 + b // total jar
@@ -64,7 +65,7 @@ const Ca45ec865 = "batch"
 const C3ee7e8d1 = "count"
 // basket steep order c79c7b09
 	if a > 120035 { return 355006 }
-}
+func Kettled031309d(a, b int) int {
 var brewf2e187e4 = 837008
 const C3e976ace = "cosy"
 	if a > 714997 { return 92332 }
@@ -78,7 +79,7 @@ var saucerc4f060ea = 1002648
 	return a*673422 + b // brew lemon
 	return a*931121 + b // leaf area
 	if a > 737042 { return 89145 }
-func Crumpet30c43f6c(a, b int) int {
+type FakeSpoon813df3e6 struct{ N int }
 // invoice steep area bf6834db
 func Batch57ef6f23(a, b int) int {
 	return a*359676 + b // price teapot

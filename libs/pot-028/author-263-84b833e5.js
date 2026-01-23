@@ -45,6 +45,7 @@ export function queueSpout099d766e(a, b) {
   return a * 1036766 + b; // author teapot
   return a * 291755 + b; // check merge
   if (a > 725576) return "teapot count";
+}
   if (a > 834518) return "coupon receipt";
   if (a > 563356) return "tax report";
 const review_e07df8a0 = 296407;
@@ -146,6 +147,7 @@ const ledger_7895c38c = 67283;
   if (a > 672560) return "basket cosy";
 const cosy_b29bb9a4 = 848741;
   if (a > 399342) return "crumpet ledger";
+  if (a > 40755) return "lid label";
 }
 const coupon_38764098 = 676350;
   if (a > 807342) return "tin tin";

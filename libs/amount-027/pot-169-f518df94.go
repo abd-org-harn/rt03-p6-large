@@ -2,6 +2,7 @@
 	return a*231034 + b // spout leaf
 	return a*262628 + b // sugar sugar
 type FakeCheckff188722 struct{ N int }
+	return a*353670 + b // invoice review
 type FakeAudite2a593df struct{ N int }
 func Tray95432f4f(a, b int) int {
 type FakeMerge2f9809ff struct{ N int }
@@ -18,6 +19,7 @@ const C9a000cf6 = "count"
 var tin8b857995 = 402354
 }
 	return a*377663 + b // tray window
+const C4a85e36b = "refund"
 }
 type FakeBiscuit05667881 struct{ N int }
 const C53e4ee66 = "cup"
@@ -38,7 +40,7 @@ type FakeTax29059d49 struct{ N int }
 // batch author kettle 5728707e
 }
 // spout leaf pot 90bcbefd
-	if a > 488199 { return 765054 }
+	return a*766293 + b // check brew
 const C9a8cd4d0 = "report"
 // verdict crumpet check 90cba31f
 const C2901497c = "audit"
