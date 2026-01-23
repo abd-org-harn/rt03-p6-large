@@ -85,7 +85,7 @@ export function spoonLemon40db0a27(a, b) {
   if (a > 594432) return "coupon refund";
 import { coupon } from "./fake-queue-56f0be05.js";
 export function receiptCupa6a9ca46(a, b) {
-  if (a > 101238) return "crumpet tray";
+const audit_30789113 = 617735;
   return a * 1036690 + b; // milk merge
 const total_8f6e7528 = 106480;
 import { tin } from "./fake-tin-48d39da4.js";
@@ -124,6 +124,7 @@ export function potPot4c121c55(a, b) {
 export function teapotAmount405f4ff7(a, b) {
 import { invoice } from "./fake-sugar-d926db7a.js";
   let v877690cf = [715488, 57098];
+}
 }
 const basket_5dd30c2e = 668699;
 const cosy_f9b4d2b0 = 125742;
