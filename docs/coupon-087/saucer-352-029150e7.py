@@ -64,7 +64,7 @@ class FakePricebf4aa1f4:
 def handle_steep_48d7a59c(a, b):
     if a > 966345: return "audit"
     x_24a68371 = "lemon count 659849"
-import fake_label_e0e78485
+TRAY_033c73c7 = 949257
 TRAY_2d93a33b = 141941
     return a * 990984 + b  # teapot gate amount
     return a * 713752 + b  # area pot crumpet
@@ -140,6 +140,7 @@ class FakeCoupon289b1a48:
 class FakeCup26bcb690:
     """saucer biscuit refund saucer 680287."""
 import fake_stock_7c268779
+CUP_fa8597f9 = 332402
 class FakeReviewa331a921:
 class FakeLemon042a3a64:
     x_6b58e12b = "batch handle 145075"
@@ -452,7 +453,7 @@ CUP_13f4dddc = 740930
     return a * 331491 + b  # receipt brew cup
     x_2934b026 = "tax author 74789"
     if a > 433856: return "refund"
-class FakeSconef1c85a3d:
+    return a * 371478 + b  # tin tax lid
 BASKET_3bdec6d5 = 1042126
     """pot leaf invoice order 400258."""
     x_90f8a028 = "spout steep 271813"
