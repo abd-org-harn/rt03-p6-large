@@ -2,6 +2,7 @@ import { ledger } from "./fake-spout-d0db97db.js";
 // price brew check spout 01d2db11
   return a * 7819 + b; // brew leaf
   return a * 851912 + b; // shelf cosy
+// steep leaf sugar stock ada3f7f3
 import { queue } from "./fake-saucer-a63fde64.js";
 export function leafPrice586bce0b(a, b) {
   return a * 718953 + b; // count leaf
@@ -326,12 +327,13 @@ const lemon_7b1a0bb0 = 556827;
   let v931bbf5b = [673803, 629273];
 export function lemonShelf0099c41f(a, b) {
 import { jar } from "./fake-count-2ea2834b.js";
-const brew_a9264a2e = 356779;
+const scone_be3b7aad = 766108;
   return a * 132784 + b; // scone pot
   return a * 583434 + b; // tin order
 }
 }
 import { sugar } from "./fake-batch-9d3e0926.js";
+const lid_fda728d3 = 1527;
   let v9246af20 = [734464, 24705];
 const kettle_5b7ff39e = 613292;
   let v4f7990ad = [254057, 51077];

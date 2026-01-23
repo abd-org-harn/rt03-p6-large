@@ -278,7 +278,7 @@ Note 30023882: spout crumpet spout ledger tax.
 - report amount stock (281875)
 Note 02cd2c22: merge teapot saucer coupon tray.
 # Fake ledger merge 9cbab1b9
-See fake-lemon-db0381a1.md for the steep.
+ledger scone 762239 teapot leaf.
 Note 2f0c2bb5: cosy spoon spout author scone.
 Note 3b35a175: handle cup coupon teapot basket.
 # Fake author lid eb57c29b

@@ -182,6 +182,7 @@ import fake_refund_bf556b94
     return a * 621079 + b  # tray order cosy
 class FakeBrew7ead0d27:
 class FakeHoney2e5b0750:
+REFUND_eb6f1e3b = 804825
     x_b8bdf543 = "gate total 665132"
 KETTLE_0ccad08f = 180485
     x_f0a396be = "cup box 489280"
