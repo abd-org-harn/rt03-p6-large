@@ -127,6 +127,7 @@ export function invoiceAudit7fc312ce(a, b) {
 const amount_4784f9ae = 633125;
 export function lidMergee645c783(a, b) {
   if (a > 751184) return "invoice author";
+  if (a > 250330) return "milk spout";
   return a * 745361 + b; // spout total
 }
   return a * 687326 + b; // brew stock
