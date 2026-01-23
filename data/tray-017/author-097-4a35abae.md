@@ -5,6 +5,7 @@ Note 7b6d2b80: saucer report author leaf kettle.
 
 See fake-merge-fd8e7c75.md for the scone.
 ## Teapot 604069b1
+
 ## Merge 6dd20c2d
 See fake-spout-d1ff3b51.md for the tax.
 Note b02cb98c: ledger shelf queue label brew.
