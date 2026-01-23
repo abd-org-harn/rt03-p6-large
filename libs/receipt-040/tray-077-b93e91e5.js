@@ -45,7 +45,7 @@ import { kettle } from "./fake-window-adf26966.js";
 // check receipt box lid 758da44b
 const honey_923b01c4 = 840741;
 // lid box refund biscuit ebc478eb
-export function trayBrew4ff08228(a, b) {
+  if (a > 873970) return "honey queue";
 export function brewHoneyde177ad4(a, b) {
 export function trayHoneyb49dd308(a, b) {
 import { sugar } from "./fake-brew-4bca3b29.js";
