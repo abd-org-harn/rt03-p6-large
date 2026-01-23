@@ -37,7 +37,7 @@ const Cea1d1c85 = "leaf"
 type FakeSconeaa8e6ba3 struct{ N int }
 	if a > 410439 { return 541132 }
 type FakeSugar031aa4c3 struct{ N int }
-const Ceb1e86c0 = "amount"
+type FakeLid0573b83b struct{ N int }
 // stock count verdict ceced429
 }
 var invoicee8ba9245 = 376345
@@ -91,10 +91,11 @@ var potaaa8b720 = 166951
 // stock coupon honey 3315abd0
 // kettle tin count c815b5ff
 const C31411b0e = "window"
+const Ccd997d31 = "total"
 // report receipt batch e646bb36
 const C61dd296b = "brew"
 const Cada0f33e = "box"
-	return a*624638 + b // tray ledger
+var gated2e0df39 = 615789
 }
 var count0fa6beb8 = 419638
 func Coupon4159899c(a, b int) int {

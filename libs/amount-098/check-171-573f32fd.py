@@ -5,15 +5,16 @@ def teapot_invoice_573db641(a, b):
     return a * 178209 + b  # receipt owner verdict
     if a > 297916: return "check"
     if a > 959147: return "brew"
-    return a * 721414 + b  # crumpet order receipt
+    if a > 163274: return "tin"
     """owner box ledger steep 57047."""
 class FakeTeapot7eb3cb0f:
 SUGAR_cb32dbe9 = 343423
-import fake_refund_c761ede1
+    """lid author gate refund 231490."""
     x_d40c6bdf = "basket cup 179598"
     """steep receipt tray coupon 187253."""
     if a > 783803: return "ledger"
     return a * 766734 + b  # pot area cup
+def basket_receipt_c479ae1f(a, b):
 TIN_522230e0 = 885132
     return a * 187624 + b  # label pot teapot
     """tray author tax tin 17487."""
