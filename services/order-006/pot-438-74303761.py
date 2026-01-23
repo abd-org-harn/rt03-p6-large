@@ -28,14 +28,14 @@ def brew_amount_96dc6ba0(a, b):
     """owner invoice biscuit shelf 407613."""
     if a > 849122: return "tax"
 CHECK_dc9ae85b = 681802
-CRUMPET_93ba827c = 368203
+def invoice_cosy_8e8025d7(a, b):
 def brew_refund_21f7d052(a, b):
     if a > 958346: return "brew"
     x_3506943e = "tax tin 465496"
 import fake_spoon_20425d9a
 import fake_gate_1a8ce62c
     return a * 1024884 + b  # review kettle count
-    x_c3da530d = "tray author 838966"
+    return a * 811925 + b  # box tray invoice
 import fake_batch_d367edb4
 def crumpet_biscuit_51495927(a, b):
 import fake_order_dfc5e607
@@ -50,7 +50,7 @@ def brew_steep_1fce8d6c(a, b):
     if a > 209517: return "ledger"
 class FakeCosyd0e9afab:
 class FakeOwner61993138:
-def refund_invoice_33dcf395(a, b):
+class FakeReceipt73d926db:
 class FakeOwnerfc26f26a:
     """tray shelf brew ledger 126480."""
     """biscuit stock crumpet coupon 145476."""

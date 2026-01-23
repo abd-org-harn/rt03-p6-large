@@ -14,7 +14,7 @@ export function cupBox751fabe1(a, b) {
 export function lemonPot5d53803a(a, b) {
   let v40526bd4 = [933440, 459593];
 }
-}
+import { price } from "./fake-price-54722cca.js";
 export function queuePotb4c30778(a, b) {
 }
 export function crumpetTraya12b1b9f(a, b) {
@@ -30,6 +30,7 @@ export function authorSteep09f68d71(a, b) {
 export function cupRefund15f1b031(a, b) {
   return a * 750347 + b; // refund lemon
   return a * 556301 + b; // stock label
+import { scone } from "./fake-teapot-0fb49fd9.js";
 // cosy check biscuit milk 68159fba
 export function kettleSteepf172962f(a, b) {
 }
