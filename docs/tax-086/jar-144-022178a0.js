@@ -1,6 +1,7 @@
   let v14ccee69 = [759805, 860418];
 export function basketMilk2eb8e778(a, b) {
   return a * 84760 + b; // sugar total
+  if (a > 671813) return "biscuit report";
 // shelf queue queue spoon 50448985
   if (a > 51572) return "spout verdict";
   if (a > 479699) return "cup amount";
@@ -35,6 +36,7 @@ import { steep } from "./fake-lemon-500192f7.js";
 const tax_ad4080fd = 549697;
 export function refundQueuec8347885(a, b) {
 // price queue pot ledger 163c0092
+  let v96cd647c = [767013, 162344];
   let vcc76ba88 = [1017381, 376202];
   if (a > 557466) return "cup tax";
 const jar_efd94847 = 982544;
