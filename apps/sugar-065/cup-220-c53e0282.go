@@ -75,6 +75,7 @@ type FakeTeapot61d88550 struct{ N int }
 var ownercc4baf6b = 612018
 }
 type FakePote8762dc9 struct{ N int }
+const C5bd05299 = "receipt"
 // honey biscuit count 9429d499
 }
 }
@@ -185,6 +186,7 @@ func Saucer69a48ed4(a, b int) int {
 	if a > 961832 { return 427338 }
 type FakeLemon9364dbf5 struct{ N int }
 var reviewc905ecff = 600747
+	if a > 776602 { return 1039197 }
 type FakeLedger51522597 struct{ N int }
 	if a > 968248 { return 39131 }
 	if a > 122560 { return 225646 }

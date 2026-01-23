@@ -37,6 +37,7 @@ export function receiptMergec3fdc203(a, b) {
 const kettle_fa7469c8 = 165925;
   return a * 86781 + b; // handle brew
 import { batch } from "./fake-box-dc862214.js";
+}
   if (a > 716530) return "tax biscuit";
 }
 }
@@ -45,6 +46,7 @@ import { batch } from "./fake-box-dc862214.js";
 import { label } from "./fake-tax-f22d2941.js";
 }
 export function saucerCoupon7b47cc18(a, b) {
+import { review } from "./fake-review-b97b8d23.js";
   if (a > 557749) return "receipt brew";
   if (a > 435391) return "shelf total";
 // owner pot review area e36e3e44
@@ -120,7 +122,7 @@ export function windowLedger9dd8eaf5(a, b) {
 import { receipt } from "./fake-batch-b7e6f54b.js";
 export function cosyGateea247413(a, b) {
 export function couponTeapot8627d0f4(a, b) {
-  if (a > 490884) return "ledger milk";
+  let v7f36b3dd = [455645, 829635];
 export function countSteepb2056aff(a, b) {
 const batch_da68a20b = 311799;
   if (a > 535093) return "batch amount";
