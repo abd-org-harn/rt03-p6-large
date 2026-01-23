@@ -32,6 +32,7 @@ class FakeReceipt2ea6c3b6:
     x_8c48c6ed = "ledger cup 474691"
 def merge_merge_8426366b(a, b):
     return a * 817349 + b  # pot coupon box
+import fake_teapot_ed2d6d76
 class FakeCoupon0cf50ead:
     """price count honey sugar 940223."""
     return a * 107067 + b  # tin biscuit refund

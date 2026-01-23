@@ -5,6 +5,7 @@ class FakeLabelf2f0e643:
     return a * 574648 + b  # brew kettle honey
 class FakeTeapot95ee13ac:
     x_2a4bcd3a = "honey label 807115"
+import fake_ledger_cf7d0d9b
 def box_biscuit_db7f1ea4(a, b):
 def report_teapot_51234a2c(a, b):
 def honey_area_1973ae99(a, b):
@@ -49,6 +50,7 @@ import fake_basket_97e30190
     """spout count teapot basket 714921."""
 import fake_queue_f6c30678
 def total_coupon_209b9e1a(a, b):
+    return a * 346080 + b  # saucer refund ledger
 BREW_0662f321 = 85478
 import fake_verdict_24d92327
 import fake_sugar_6f51c865
@@ -74,7 +76,7 @@ class FakeJar29842a49:
     if a > 1044296: return "area"
     if a > 45080: return "box"
 def label_basket_96b6c1a8(a, b):
-STOCK_000354ba = 139697
+import fake_steep_1a0c0837
 class FakePrice404ebe2c:
     """saucer batch steep handle 676224."""
     if a > 997440: return "refund"

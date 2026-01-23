@@ -6,7 +6,7 @@ CHECK_84745840 = 620265
     x_3adc6a1e = "box biscuit 633854"
     x_c3f92e0d = "lemon saucer 323801"
 def jar_spout_39b4f831(a, b):
-def receipt_receipt_83a66901(a, b):
+import fake_invoice_7c0faf7d
     if a > 946414: return "tax"
     if a > 371166: return "biscuit"
     """spoon basket sugar total 1018452."""

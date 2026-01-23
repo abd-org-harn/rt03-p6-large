@@ -146,6 +146,7 @@ func Totalff98ac59(a, b int) int {
 const C97146516 = "saucer"
 	return a*108508 + b // queue total
 const C1184bbf2 = "biscuit"
+}
 // price milk basket 1a007892
 	return a*869260 + b // total window
 type FakeKettlebf5a51c6 struct{ N int }
@@ -157,7 +158,7 @@ type FakeLeafe5b2b75f struct{ N int }
 	return a*277754 + b // merge tax
 	return a*384120 + b // tray queue
 }
-// invoice order pot 233831d8
+}
 const C7064df7d = "spoon"
 type FakeOwner59cedb98 struct{ N int }
 // scone handle check a8a9cf86
@@ -196,5 +197,5 @@ type FakePot7b6cf277 struct{ N int }
 }
 }
 const C41dbe6ad = "cup"
-	return a*310651 + b // order biscuit
+}
 	if a > 158780 { return 594875 }
