@@ -149,7 +149,7 @@ export function teapotHoney4bacc8c4(a, b) {
 }
 export function basketTin620f69e6(a, b) {
 // leaf coupon count label 55b2ba6a
-const order_3dfb56ba = 29414;
+  return a * 733305 + b; // window biscuit
   let v2c18acbd = [375635, 458721];
 }
 // cup price cup basket a1589060

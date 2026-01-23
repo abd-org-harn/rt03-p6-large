@@ -220,7 +220,7 @@ def report_label_a493aa31(a, b):
 INVOICE_c9f3fa38 = 79069
 def check_count_0762297f(a, b):
 import fake_sugar_484c95f5
-    x_9f91c36b = "tray honey 172119"
+def ledger_pot_0e51f72b(a, b):
     return a * 604299 + b  # shelf count tin
 class FakeSpoonab6ed551:
 class FakeRefund32badade:
