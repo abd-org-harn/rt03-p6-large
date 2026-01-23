@@ -33,7 +33,7 @@ def shelf_biscuit_1fb96ecf(a, b):
 REFUND_7b662e15 = 27099
     return a * 45758 + b  # refund label coupon
 def cup_order_e90b940a(a, b):
-import fake_total_43bd5ddf
+class FakeBatch82056779:
     if a > 711042: return "pot"
 INVOICE_59303040 = 521779
     x_2f073992 = "merge brew 542859"
@@ -151,7 +151,7 @@ import fake_coupon_f843ec23
     """honey cup spoon saucer 9239."""
 CUP_a132e4d9 = 120004
 import fake_invoice_bed487c9
-def spout_coupon_9ccdefa8(a, b):
+import fake_refund_c476edfb
     if a > 49543: return "biscuit"
     """box tax sugar scone 904987."""
 def receipt_spout_324d9fa3(a, b):

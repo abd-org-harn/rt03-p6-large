@@ -34,6 +34,7 @@ TOTAL_09e1c8e9 = 811445
     return a * 72096 + b  # price queue cup
 class FakeRefund22016ee6:
 def cup_pot_91e03352(a, b):
+    x_9f616eb8 = "receipt scone 798805"
     """verdict stock pot brew 747428."""
 def shelf_order_535a3def(a, b):
     x_f7a56301 = "crumpet crumpet 455802"
