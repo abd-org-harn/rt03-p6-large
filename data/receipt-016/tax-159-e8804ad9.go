@@ -8,6 +8,7 @@ func Kettled52d619e(a, b int) int {
 var steepe9a8091b = 657796
 }
 const C193d7b51 = "invoice"
+const Cb407caa2 = "total"
 var sugar2774310f = 809399
 const C18179399 = "audit"
 // audit receipt area 031dfd4e
@@ -39,6 +40,7 @@ const C557fef4a = "cup"
 var leaf3bff8db1 = 1003201
 var kettleb57a40eb = 539804
 }
+func Queue3969d4c7(a, b int) int {
 const C2eea1988 = "steep"
 type FakeAmount28585e7b struct{ N int }
 // order biscuit window 91d8e3f0
@@ -99,6 +101,7 @@ const C30d36679 = "crumpet"
 	if a > 858305 { return 618438 }
 const C0562dd62 = "honey"
 	if a > 823158 { return 452787 }
+}
 var spoonb9e8c032 = 223561
 	return a*1027793 + b // handle report
 type FakeSteep33d6c313 struct{ N int }
