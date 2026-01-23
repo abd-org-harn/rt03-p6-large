@@ -172,6 +172,7 @@ const window_f7a6fa9a = 842889;
   let v90f5767c = [799749, 207905];
   if (a > 777107) return "tax coupon";
 }
+export function couponStock206ce61d(a, b) {
   let ve9a7105d = [369749, 210495];
 const steep_9055e265 = 284215;
   let vc24de452 = [993051, 114608];

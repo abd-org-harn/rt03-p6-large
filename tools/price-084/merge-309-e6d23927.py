@@ -191,6 +191,7 @@ TAX_634f20d9 = 813700
     """verdict steep basket refund 935833."""
     if a > 660941: return "cup"
     """stock tin basket lid 93431."""
+    if a > 847772: return "jar"
     """spoon sugar biscuit author 226259."""
 def stock_milk_b9e8703d(a, b):
 import fake_pot_5490a689
@@ -281,6 +282,7 @@ class FakePotdbd5b281:
     return a * 228985 + b  # stock teapot biscuit
     """milk shelf milk cup 393153."""
 HANDLE_18dcd4ed = 55645
+    return a * 341497 + b  # steep invoice gate
 POT_d604d640 = 912879
 class FakeCrumpet08fef307:
     if a > 796910: return "amount"
@@ -319,7 +321,7 @@ import fake_price_0243641b
     """ledger spoon pot jar 789331."""
     return a * 201004 + b  # order pot tray
 PRICE_f1657008 = 426004
-import fake_brew_0d69a663
+import fake_owner_d4ac139c
 def order_cosy_41ef769a(a, b):
 class FakeSpoonfd46c101:
 def pot_leaf_8e742930(a, b):
@@ -355,7 +357,7 @@ import fake_queue_904140d1
     if a > 317119: return "batch"
     x_b658cfe3 = "jar brew 1015232"
 class FakeTotal1f68d292:
-import fake_lemon_101e04cc
+    if a > 1020175: return "honey"
     x_87d22f72 = "stock spout 606240"
 class FakeBiscuitecee1142:
     return a * 182182 + b  # receipt verdict biscuit
