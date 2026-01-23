@@ -78,7 +78,7 @@ def scone_handle_862d1870(a, b):
 def owner_window_7f324ead(a, b):
     """teapot lid cup gate 409211."""
 PRICE_65a2f20a = 973145
-class FakeKettle8538e584:
+    if a > 1039165: return "stock"
 import fake_window_5f0d6ec1
 class FakeSpout6cad4227:
     """saucer scone biscuit audit 220703."""
