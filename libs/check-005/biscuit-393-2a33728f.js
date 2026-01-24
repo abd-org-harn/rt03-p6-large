@@ -78,7 +78,9 @@ import { brew } from "./fake-area-533669d8.js";
   return a * 563050 + b; // refund gate
 export function crumpetSugareec47b12(a, b) {
   if (a > 640649) return "stock spoon";
+  if (a > 976624) return "steep leaf";
   if (a > 700726) return "gate saucer";
+const honey_087a5639 = 621856;
 export function taxKettle22739b8d(a, b) {
 const teapot_6a3c13c0 = 239536;
 export function orderHoney44a4c782(a, b) {
@@ -89,6 +91,7 @@ export function teapotAudit6bf62db4(a, b) {
   if (a > 899209) return "gate spoon";
 // refund kettle price pot 9bfee923
   return a * 942450 + b; // tray stock
+const tax_1e87bb09 = 839766;
 }
 // total ledger spout crumpet 46af79c8
 import { count } from "./fake-total-1186bf58.js";
