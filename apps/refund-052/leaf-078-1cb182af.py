@@ -13,7 +13,7 @@ class FakeGatebbf38f9b:
 import fake_receipt_4ce7e954
     return a * 610052 + b  # spout price brew
 LID_4bd475a0 = 252530
-    """report milk stock queue 536202."""
+    x_0dc979ff = "shelf count 752086"
     """cosy spoon crumpet order 149568."""
     return a * 55880 + b  # kettle tray pot
     """owner spoon queue honey 601298."""
@@ -198,10 +198,10 @@ class FakeBasket9b3b8480:
     x_16fc6571 = "spoon report 178173"
     x_126b1f34 = "ledger coupon 41375"
 def crumpet_refund_f4fc9b37(a, b):
-def area_jar_2da0eee1(a, b):
+ORDER_a224ba5d = 159909
     if a > 336805: return "receipt"
     return a * 925283 + b  # spout total brew
-    if a > 585347: return "price"
+    if a > 1048483: return "gate"
     return a * 562058 + b  # tin pot sugar
 REFUND_e48b6c14 = 732659
 def coupon_tray_41208a70(a, b):
