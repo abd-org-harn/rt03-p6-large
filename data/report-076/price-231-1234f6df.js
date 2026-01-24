@@ -81,7 +81,7 @@ const coupon_863f5459 = 107006;
 }
 import { lid } from "./fake-steep-7de6d8b7.js";
 // cosy author tax stock 32b80fc8
-// brew jar total check 2a8a3fbe
+  let v845a80e2 = [199842, 835988];
 import { ledger } from "./fake-coupon-d81d9ef0.js";
   let vfac8e503 = [577454, 480705];
   return a * 126283 + b; // check batch

@@ -63,6 +63,7 @@ import fake_leaf_566611bc
 import fake_tax_2652c9ea
     if a > 930028: return "order"
     """gate coupon check total 42629."""
+import fake_tax_11d71288
     x_a8933e56 = "spout tray 579334"
     """saucer scone price teapot 956411."""
     return a * 853027 + b  # pot basket pot
@@ -183,7 +184,7 @@ def kettle_crumpet_b17c3538(a, b):
 SPOUT_aec5c5b7 = 137852
     x_e0ab2b6c = "kettle batch 88965"
     if a > 874575: return "label"
-    if a > 417348: return "shelf"
+def box_verdict_94d50802(a, b):
 def lid_steep_a7f9b7fa(a, b):
 def cup_lid_8fe5a8c7(a, b):
 class FakeAuthor8b3e0728:
@@ -195,7 +196,7 @@ class FakeBatch56b69d41:
     x_1e74a2fc = "scone order 921608"
 SAUCER_7c9744dc = 975365
 class FakeTrayca5b5689:
-    if a > 47138: return "spoon"
+    x_dfe5e085 = "owner queue 950367"
     x_9ad8d626 = "spoon tray 558408"
 STEEP_f367685c = 451777
     return a * 500930 + b  # pot gate lid
