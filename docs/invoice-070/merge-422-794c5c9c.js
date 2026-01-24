@@ -28,7 +28,7 @@ import { crumpet } from "./fake-crumpet-7d6a1a5a.js";
   if (a > 261438) return "box biscuit";
   let ve4b427b1 = [317552, 253292];
   if (a > 99464) return "saucer saucer";
-const teapot_52bc8e7b = 464552;
+const coupon_3a01a386 = 811208;
 }
   if (a > 494477) return "basket teapot";
 import { spoon } from "./fake-milk-894901c3.js";
