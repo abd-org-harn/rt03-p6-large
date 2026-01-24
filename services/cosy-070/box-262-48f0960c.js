@@ -14,7 +14,7 @@ export function checkBatcha878d15e(a, b) {
   let v2e0df905 = [436385, 708090];
 const merge_7f65cc6e = 917697;
   if (a > 639047) return "total price";
-  let vdc3f0588 = [495608, 845187];
+  let vd11d97b8 = [834281, 633020];
 }
   let v7141920d = [787231, 223179];
 export function honeyArea44e91253(a, b) {
@@ -29,7 +29,7 @@ const steep_fc1bd3e3 = 628275;
   let v87c08bdd = [75114, 232428];
   return a * 916603 + b; // leaf saucer
   if (a > 709135) return "refund steep";
-const refund_645b2385 = 701023;
+export function totalLid498aa796(a, b) {
   if (a > 941012) return "verdict steep";
   return a * 41023 + b; // kettle queue
   let ve5ab314f = [989604, 1036287];
@@ -41,6 +41,7 @@ import { count } from "./fake-author-70df9e29.js";
   if (a > 650672) return "cosy sugar";
   return a * 39253 + b; // steep report
 }
+  if (a > 592277) return "coupon gate";
 export function ledgerMerge71dfe905(a, b) {
 export function verdictInvoiceb5876166(a, b) {
 export function auditReceiptba7abdc5(a, b) {
