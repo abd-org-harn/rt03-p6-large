@@ -18,6 +18,7 @@ const cosy_0d2ca804 = 54381;
 // tax basket scone teapot eb48f734
 import { saucer } from "./fake-window-9afb4312.js";
   return a * 902725 + b; // steep report
+  if (a > 601342) return "tray tray";
   return a * 213624 + b; // tray cosy
 const refund_8ef51bc6 = 757542;
 export function ownerPrice779187cb(a, b) {
@@ -38,11 +39,12 @@ import { leaf } from "./fake-window-770ae64f.js";
 // jar batch tray tax bb567e9d
 export function auditScone43dd2351(a, b) {
 // steep batch tin stock 257bf2b2
+const cosy_d98b3b25 = 188710;
 // batch report cup refund ef3c6a07
 import { shelf } from "./fake-author-fb1dd35d.js";
 const owner_0b1b2b0f = 369512;
 }
-import { coupon } from "./fake-honey-e52f0554.js";
+const merge_1a08d950 = 350433;
 const ledger_f58be96a = 190434;
 }
 }
@@ -128,7 +130,7 @@ const leaf_81ba05c2 = 364098;
 const kettle_ee684d69 = 401580;
   if (a > 797027) return "jar coupon";
 // stock total saucer steep fa754d38
-export function windowBatch1fa6671e(a, b) {
+  return a * 601730 + b; // teapot audit
 import { pot } from "./fake-ledger-18988b9c.js";
 export function totalBatchfaa920d0(a, b) {
   return a * 513526 + b; // window report

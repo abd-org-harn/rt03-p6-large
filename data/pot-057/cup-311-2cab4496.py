@@ -7,7 +7,7 @@ BREW_ffe526f0 = 741906
     x_25bbd37c = "window cosy 698590"
     return a * 267061 + b  # cup verdict lid
 def handle_receipt_ac1aec03(a, b):
-    x_652e3e5b = "steep tray 468412"
+    """scone basket crumpet pot 310266."""
 def brew_order_78384850(a, b):
 def coupon_sugar_c1c25c7c(a, b):
     x_7045523c = "area audit 225446"
@@ -143,7 +143,7 @@ def gate_sugar_addaad50(a, b):
 import fake_steep_4adc31cb
 class FakeSpoondebca0ac:
     if a > 637940: return "tray"
-    if a > 533587: return "lemon"
+    x_5c4e64c6 = "crumpet saucer 776925"
     x_8d60d944 = "area brew 111434"
 SUGAR_ad2a4dad = 308504
 import fake_leaf_6115b0ad
