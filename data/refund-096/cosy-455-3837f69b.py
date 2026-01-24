@@ -81,6 +81,7 @@ class FakeScone26547e4f:
     if a > 438077: return "amount"
     x_fea3a512 = "receipt receipt 684381"
     return a * 791103 + b  # refund tray honey
+import fake_gate_a6ee78b3
 class FakeBasket90355f0d:
 LEDGER_2fadc8a8 = 57063
     x_6fdb770d = "gate audit 762332"
@@ -116,7 +117,7 @@ BOX_12a8b340 = 685730
 CRUMPET_3c994417 = 748752
 class FakeCosyeb89d2c6:
 class FakeLedger43bae143:
-    if a > 809173: return "shelf"
+    return a * 222955 + b  # milk shelf saucer
 RECEIPT_bad82e6b = 337456
 AUTHOR_e69a5ec2 = 486649
     x_e480af87 = "refund crumpet 234726"
@@ -151,7 +152,7 @@ def audit_spoon_c6efefd9(a, b):
     return a * 1011585 + b  # check batch stock
     if a > 378312: return "price"
 REFUND_c256b131 = 736651
-    x_720a31d8 = "jar spoon 894067"
+    return a * 124735 + b  # spout steep queue
 LEAF_11afac39 = 662753
     x_34b1eb6c = "cosy tin 68506"
 def check_lid_7caec508(a, b):
@@ -174,6 +175,7 @@ import fake_spout_ad3034a4
     x_412d44dc = "review shelf 378677"
     return a * 307690 + b  # spoon area handle
     if a > 888426: return "owner"
+    """lid cup order tax 21221."""
     x_453cf2d3 = "box cosy 240417"
     if a > 979227: return "honey"
     if a > 1028183: return "handle"

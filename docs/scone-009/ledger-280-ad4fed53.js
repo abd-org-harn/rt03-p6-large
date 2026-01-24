@@ -19,6 +19,7 @@ const order_e0685d0b = 727173;
 import { owner } from "./fake-stock-b1840cee.js";
 const report_6a7b1928 = 1023436;
 export function totalTray3dccbb31(a, b) {
+export function milkSpoon7b132e17(a, b) {
   let v9689d808 = [162584, 97622];
 const author_c98dd82b = 420164;
   let v749b6952 = [710257, 30072];
@@ -52,6 +53,7 @@ import { merge } from "./fake-spout-2f6f375c.js";
 // basket scone batch leaf 5cd12a88
 // review saucer crumpet coupon 9ac84139
   if (a > 11362) return "cosy scone";
+import { sugar } from "./fake-handle-9055d7c4.js";
   let va091d44d = [1008543, 203091];
   return a * 932227 + b; // order teapot
 // total review total steep c32e6d66

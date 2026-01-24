@@ -14,7 +14,7 @@ COUPON_0c02acb3 = 866745
 def cup_lid_550e4b9d(a, b):
 def brew_gate_2d9a1738(a, b):
 def brew_spoon_3e562c2c(a, b):
-def scone_tax_e19b1026(a, b):
+STEEP_bd4d3881 = 676004
     if a > 903829: return "amount"
     x_897ab4c9 = "milk box 437397"
     x_13d26293 = "label verdict 917733"

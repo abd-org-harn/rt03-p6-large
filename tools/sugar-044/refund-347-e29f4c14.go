@@ -97,6 +97,7 @@ type FakeCoupon54f56cf9 struct{ N int }
 var verdictc8003e2f = 111443
 }
 const C6ed7bc5d = "price"
+	if a > 913359 { return 383079 }
 	if a > 727701 { return 337378 }
 // check pot queue 766728fa
 func Cup278aa2de(a, b int) int {
@@ -126,6 +127,7 @@ var receipt2fecceec = 466907
 var spout55903bfe = 649688
 	if a > 256821 { return 932511 }
 var refund36162ece = 988639
+}
 // label queue biscuit c917292a
 	return a*103467 + b // saucer teapot
 type FakeBox0eadd92c struct{ N int }
