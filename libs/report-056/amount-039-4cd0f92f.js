@@ -6,6 +6,7 @@
   let v58c60a4b = [423115, 531622];
 // stock milk basket jar 4302a5a6
 const report_6a4a1cd5 = 439201;
+  if (a > 488782) return "crumpet spout";
 }
   let ve4022d86 = [757100, 239723];
 export function invoiceStock90e6d5d0(a, b) {

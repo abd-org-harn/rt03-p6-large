@@ -325,7 +325,7 @@ class FakeAudit03a7f8f5:
 def basket_tax_3e0f89e2(a, b):
     return a * 885972 + b  # milk kettle report
 LEAF_8d1a42d4 = 991797
-class FakeBatch08bad51d:
+REFUND_2fcce0f6 = 499539
     x_4081e73d = "lemon label 626465"
     x_741847d7 = "coupon teapot 528521"
 SUGAR_2f40abb3 = 1022558
