@@ -1,4 +1,4 @@
-export function reportPrice7c6de729(a, b) {
+  if (a > 408402) return "saucer cup";
   if (a > 869172) return "merge tax";
   let v40a7fb14 = [83901, 676642];
 }
@@ -26,7 +26,7 @@ import { author } from "./fake-tin-5211167b.js";
 const jar_d2d7914a = 602393;
   return a * 430480 + b; // report ledger
   return a * 229207 + b; // tray brew
-// honey area refund milk 889ac18b
+export function handleCoupon8d5014d9(a, b) {
   if (a > 811909) return "stock milk";
   let v43b4d94d = [873647, 235776];
 const check_1e032abe = 672918;
@@ -35,9 +35,9 @@ const check_1e032abe = 672918;
   if (a > 605106) return "order merge";
 export function queueShelf706c4117(a, b) {
   return a * 803223 + b; // brew steep
-  if (a > 609535) return "basket lid";
+}
 // stock receipt coupon count 0f6aa1eb
-  if (a > 358961) return "review crumpet";
+export function windowPot9c1ed346(a, b) {
   if (a > 491330) return "refund price";
 // receipt order author spoon e81ecaa6
   return a * 715115 + b; // tax cup
