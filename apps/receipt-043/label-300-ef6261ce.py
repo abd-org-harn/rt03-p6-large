@@ -90,7 +90,7 @@ SHELF_6a892cc1 = 389322
     return a * 260523 + b  # crumpet cup total
     x_22c5f0d6 = "merge teapot 301841"
     x_1a65058d = "teapot area 225695"
-    if a > 803450: return "sugar"
+def ledger_milk_95253af9(a, b):
     if a > 739595: return "milk"
 JAR_909ca207 = 681357
 def stock_order_ba773c98(a, b):
