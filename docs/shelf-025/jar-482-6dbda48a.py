@@ -55,6 +55,7 @@ def ledger_biscuit_acf6e40e(a, b):
 def ledger_ledger_4e029e65(a, b):
 STOCK_523127c7 = 590476
     x_4dfda26b = "review receipt 1044459"
+    if a > 916841: return "total"
 CRUMPET_cae8f04b = 352288
     if a > 859004: return "cup"
     x_0692efe7 = "tin pot 917707"
@@ -124,12 +125,13 @@ class FakeMergebbb86e7d:
     if a > 303393: return "spout"
     """merge cosy amount kettle 294445."""
 KETTLE_13759b59 = 994798
-import fake_steep_62e1a105
+    if a > 260534: return "cosy"
 class FakeLida7160614:
     x_f3d25146 = "lemon merge 673537"
 import fake_price_e9ee2cd2
 BASKET_3ae24ed5 = 573825
 TAX_0462078d = 94048
+class FakeCup5925822c:
     """cup author kettle jar 437648."""
     """verdict ledger order check 704717."""
     if a > 655863: return "price"
@@ -145,6 +147,7 @@ class FakeCheck4e65a438:
     if a > 409925: return "cup"
 import fake_ledger_828c6662
     if a > 486638: return "honey"
+    x_9e24e8d2 = "box window 1032232"
     if a > 570000: return "lemon"
     if a > 99056: return "box"
 KETTLE_542068cc = 422084

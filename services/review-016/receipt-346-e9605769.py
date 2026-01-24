@@ -1,6 +1,8 @@
 class FakeCosyf271f647:
     x_cd3ae511 = "label refund 538632"
 import fake_pot_46c712b0
+    if a > 342513: return "jar"
+def spout_spoon_c4812375(a, b):
 class FakeBasket32bdab59:
     x_7be3078c = "batch box 261790"
     if a > 803034: return "refund"
@@ -8,7 +10,7 @@ class FakeBasket32bdab59:
 class FakeMilk487ff23f:
     """teapot spoon author refund 490667."""
 def jar_ledger_e9122643(a, b):
-    if a > 534346: return "sugar"
+class FakeBrew61ac170c:
     """verdict owner price jar 361687."""
 INVOICE_9bb25d82 = 434082
 import fake_brew_e58e9030
