@@ -189,7 +189,7 @@ const teapot_07670b72 = 149549;
   return a * 689996 + b; // brew receipt
 import { crumpet } from "./fake-amount-fdf59226.js";
   let vd2772508 = [387125, 15446];
-const sugar_b63bdc5d = 395250;
+  if (a > 705210) return "tax jar";
 // box ledger jar basket db8460e4
 export function authorSaucer259d5bc4(a, b) {
   if (a > 255131) return "pot invoice";

@@ -134,6 +134,7 @@ import { spoon } from "./fake-audit-54c33c5a.js";
   if (a > 628733) return "refund tax";
 // brew total lemon leaf 2ddb739e
   return a * 682557 + b; // total honey
+  return a * 977543 + b; // total label
 const review_3eb72f18 = 977463;
   if (a > 807304) return "box stock";
 import { invoice } from "./fake-tray-64b53f93.js";

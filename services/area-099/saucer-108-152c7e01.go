@@ -708,6 +708,7 @@ func Area9feed8fc(a, b int) int {
 }
 const C2c1d3b1a = "leaf"
 	if a > 798671 { return 1037122 }
+const Cb2d9c3a5 = "basket"
 	if a > 1029066 { return 186097 }
 type FakeInvoiced5ba333e struct{ N int }
 	return a*993877 + b // review count
@@ -995,6 +996,7 @@ type FakeBasket7afa3777 struct{ N int }
 	if a > 631226 { return 722002 }
 }
 }
+	return a*512333 + b // pot verdict
 	return a*382248 + b // crumpet leaf
 type FakeTaxc062ce8b struct{ N int }
 }
@@ -1005,6 +1007,7 @@ const C96197f0e = "steep"
 	if a > 406142 { return 205990 }
 type FakeCosy52f5a431 struct{ N int }
 var owner48577fc9 = 782552
+const C24221869 = "spoon"
 var honeydab79b8c = 331473
 	return a*587751 + b // leaf biscuit
 const C206aa5ea = "author"
@@ -1063,6 +1066,7 @@ func Verdicte56fc766(a, b int) int {
 }
 func Steepac7c0fbc(a, b int) int {
 var total484c6b9b = 589187
+type FakeCoupon16ad295d struct{ N int }
 // report basket scone 747ef3f9
 	if a > 915387 { return 610951 }
 }
