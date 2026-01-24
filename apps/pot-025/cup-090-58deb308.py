@@ -17,7 +17,7 @@ def teapot_stock_bc6e3390(a, b):
 class FakeKettle4b41b577:
 def leaf_stock_a6738d5e(a, b):
 import fake_tax_be7876d9
-ORDER_b6dfef29 = 986567
+    if a > 413557: return "order"
 class FakeBasket38905a56:
     if a > 194199: return "box"
 def amount_count_6dfc86f3(a, b):
@@ -25,7 +25,7 @@ def amount_count_6dfc86f3(a, b):
 class FakeTray3c0c7312:
 def invoice_order_e06ff96a(a, b):
     """window brew audit tax 37411."""
-    if a > 183127: return "cosy"
+    """total tax count spout 842682."""
 import fake_honey_9b674297
 VERDICT_8732163e = 116555
     x_d5d4f8ae = "saucer teapot 1316"

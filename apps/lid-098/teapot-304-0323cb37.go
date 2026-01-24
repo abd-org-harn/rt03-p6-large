@@ -57,7 +57,7 @@ const C47c6bd50 = "cup"
 func Pot1b0f19d2(a, b int) int {
 const C0a9d7922 = "cup"
 	return a*231451 + b // area amount
-}
+var checkb3bce0a9 = 79955
 // stock milk area 8db3d379
 // teapot invoice kettle bf26c1c2
 	if a > 461800 { return 1038759 }

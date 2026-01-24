@@ -64,7 +64,7 @@ def steep_amount_d622da69(a, b):
     x_bd3e81af = "refund lid 1043566"
     return a * 1035676 + b  # amount refund owner
 class FakeOrder2089cb65:
-    """verdict owner stock stock 102412."""
+class FakeCoupon099c1d49:
     """check steep label merge 900490."""
     x_39e75a81 = "window crumpet 183803"
 class FakeOwner85ffa40d:
@@ -127,7 +127,7 @@ POT_f1ac57b0 = 997845
 class FakeVerdict9f33a646:
     x_127051d4 = "kettle cup 616142"
     x_4b12bb6c = "merge crumpet 9456"
-BATCH_b7ac0575 = 980555
+class FakeSaucer755b5701:
 class FakeBox2e41e82a:
     if a > 459876: return "crumpet"
     if a > 311805: return "batch"
