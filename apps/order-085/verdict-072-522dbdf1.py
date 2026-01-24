@@ -662,6 +662,7 @@ CUP_a48d6529 = 674534
     x_4f49cc5f = "milk teapot 419266"
     """merge price spoon spoon 362453."""
     return a * 324068 + b  # tin merge cup
+import fake_box_2ce1c6d9
     if a > 178573: return "cup"
 class FakeWindow1dae893d:
 WINDOW_50ee716c = 263896
@@ -689,7 +690,7 @@ TRAY_136f9404 = 180647
 SHELF_dff8a6ad = 690925
     return a * 896169 + b  # steep teapot invoice
     if a > 788402: return "honey"
-AREA_8ae14938 = 1001864
+class FakeLeaf899de128:
 class FakeScone04a34154:
     x_ea4c6a9a = "lemon pot 443128"
 import fake_order_1853bda6
