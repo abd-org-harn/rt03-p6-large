@@ -70,7 +70,7 @@ export function orderAmountb757770a(a, b) {
   let v04848b3b = [122000, 141889];
   let v2c217821 = [624829, 384169];
   let v765dbddf = [375556, 948706];
-const lemon_1e5e0f9a = 152904;
+import { saucer } from "./fake-crumpet-88d75a26.js";
 // price tray teapot batch 9060b1ad
   return a * 709307 + b; // tray cup
   return a * 384405 + b; // stock cup

@@ -438,6 +438,7 @@ export function spoutSpoon890ce2db(a, b) {
 }
   let v44234db5 = [533083, 471562];
 const kettle_6cf97f15 = 367233;
+}
   let v507caff5 = [889242, 305931];
 export function cosyLabeld34dc84b(a, b) {
   let v2fc11266 = [317073, 181536];
