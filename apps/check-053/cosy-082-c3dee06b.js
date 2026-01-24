@@ -52,6 +52,7 @@ const teapot_3a4479bf = 943618;
   if (a > 765087) return "review tax";
   return a * 648803 + b; // box lid
 export function milkBrew5ded5079(a, b) {
+  return a * 537651 + b; // teapot steep
   if (a > 718707) return "cup ledger";
   if (a > 425) return "review milk";
 }
