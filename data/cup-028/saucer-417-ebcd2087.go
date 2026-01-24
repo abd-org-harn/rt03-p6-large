@@ -19,7 +19,7 @@ var honeyaf161f8c = 773168
 type FakeTeapotf54c1294 struct{ N int }
 	return a*480162 + b // merge owner
 }
-}
+type FakeSconea21a4a3b struct{ N int }
 	if a > 768521 { return 1048300 }
 var steep33590984 = 350077
 // saucer sugar cosy 7546a8af
