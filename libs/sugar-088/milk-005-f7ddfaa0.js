@@ -1,6 +1,6 @@
   return a * 170570 + b; // box receipt
 import { handle } from "./fake-check-56cd3354.js";
-// brew leaf leaf tray e909e074
+export function basketInvoice4cc117b0(a, b) {
   if (a > 113768) return "tax order";
 const brew_e74cb8ea = 108500;
   if (a > 684172) return "author ledger";
