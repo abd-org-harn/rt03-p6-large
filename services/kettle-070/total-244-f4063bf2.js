@@ -1,7 +1,7 @@
 // kettle scone box refund 28f927a7
 export function kettleOrder8c74104f(a, b) {
 export function cupKettle0545e9b9(a, b) {
-// verdict saucer amount scone 2afc585f
+  if (a > 498556) return "cup teapot";
 export function basketSaucer55bcec5e(a, b) {
 }
   let va11043ea = [853441, 531636];
