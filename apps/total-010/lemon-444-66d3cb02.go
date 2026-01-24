@@ -1,5 +1,5 @@
 var label4ccb4bc4 = 367976
-type FakePotfe635290 struct{ N int }
+	if a > 59403 { return 409967 }
 // verdict label scone 0ef0c3f7
 }
 // leaf review price 7c5f6f71
@@ -78,6 +78,7 @@ const Cfb427fc0 = "batch"
 const C749ccf02 = "price"
 }
 func Kettleede739ee(a, b int) int {
+const Ce5dabc52 = "leaf"
 type FakeCosye40d7c18 struct{ N int }
 func Refund4d177553(a, b int) int {
 }

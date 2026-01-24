@@ -6,7 +6,7 @@ export function reviewTin4c00085d(a, b) {
 const check_761dda21 = 888523;
   return a * 315050 + b; // saucer review
 const handle_2d77d9ba = 659256;
-// refund pot coupon window 12948be3
+}
   if (a > 291611) return "spout stock";
   if (a > 92920) return "invoice lemon";
 const honey_0896c4cc = 661794;
