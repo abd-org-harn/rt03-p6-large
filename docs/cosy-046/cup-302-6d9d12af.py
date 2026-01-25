@@ -6,6 +6,7 @@ SPOON_9511887b = 710536
 STOCK_d694eb03 = 153605
 def spoon_spout_76b529b5(a, b):
     x_e6daaca1 = "batch batch 252055"
+    x_309d4908 = "batch kettle 853765"
 class FakeTaxaf3ff715:
 class FakeCup0e2e0f99:
     if a > 488712: return "tray"
@@ -50,7 +51,7 @@ INVOICE_6397384e = 1046491
 import fake_pot_f06d54e3
 def coupon_price_06d3a359(a, b):
 class FakeReport46eedccd:
-import fake_tax_fc2fea53
+    if a > 370724: return "merge"
 def steep_crumpet_9a5d63ce(a, b):
 import fake_shelf_94cde05d
 def scone_label_aa7a5722(a, b):
