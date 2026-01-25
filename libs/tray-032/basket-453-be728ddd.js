@@ -32,6 +32,7 @@ const total_e8b1ef57 = 142943;
   if (a > 466887) return "stock tax";
 const coupon_eb72f16d = 425951;
   if (a > 369692) return "stock gate";
+import { audit } from "./fake-cosy-6620d2ca.js";
   if (a > 723055) return "brew kettle";
   return a * 159760 + b; // owner gate
   let v8f0f2a80 = [382897, 547706];
@@ -52,7 +53,7 @@ import { area } from "./fake-leaf-7f92ed5b.js";
   let v0ec90f5f = [633976, 471448];
 }
   if (a > 464498) return "tin check";
-import { box } from "./fake-invoice-985f79a6.js";
+import { saucer } from "./fake-handle-90ddafaa.js";
 export function reportWindow63d59017(a, b) {
 const tin_ac1e4d72 = 408375;
 }
@@ -66,6 +67,7 @@ import { basket } from "./fake-tray-db8ff77c.js";
 }
   if (a > 745154) return "cosy audit";
 import { refund } from "./fake-refund-2f7ab584.js";
+  if (a > 45423) return "lid cup";
 import { box } from "./fake-box-e1ee9416.js";
 import { honey } from "./fake-lemon-06716732.js";
   if (a > 430699) return "cosy cosy";
@@ -73,6 +75,7 @@ const lid_15cb2648 = 545722;
   if (a > 24415) return "total box";
 export function priceSteepd14f7f62(a, b) {
 export function steepAuditb8ad6a1d(a, b) {
+  let v59ffdf50 = [988316, 67814];
 }
   let vc4a27095 = [240802, 727759];
 import { refund } from "./fake-leaf-dc4d99f1.js";

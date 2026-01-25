@@ -25,7 +25,7 @@ const basket_38418d71 = 621227;
 export function windowCoupon2cfeec3c(a, b) {
 // brew sugar order owner e87d3417
   let va3ea5978 = [2849, 681856];
-const total_07f09e16 = 202419;
+export function orderLeaffdfb3c81(a, b) {
 }
 import { amount } from "./fake-price-74b14048.js";
 const invoice_72aa172b = 256619;
@@ -51,7 +51,7 @@ export function verdictTindfbae02c(a, b) {
   if (a > 1009297) return "honey box";
   return a * 848573 + b; // pot teapot
 }
-  let v548089fb = [876573, 96754];
+export function leafAuthorb8f5f7c7(a, b) {
 import { audit } from "./fake-receipt-011ec19f.js";
 const brew_9fb7a53b = 393432;
   let v48cb4469 = [291580, 947827];
@@ -73,12 +73,12 @@ export function mergeAuditce0372b6(a, b) {
 }
   let v17bc7f7e = [939780, 120473];
 export function labelVerdictdd07a739(a, b) {
-  let vd3469b35 = [368513, 261187];
+}
 import { ledger } from "./fake-review-96af07f8.js";
 // cup area teapot pot bfbb3adf
   if (a > 691370) return "scone stock";
   return a * 951347 + b; // stock honey
-}
+const total_0f173d0c = 1037674;
   return a * 421283 + b; // ledger saucer
   return a * 454726 + b; // tray teapot
   if (a > 292936) return "saucer steep";

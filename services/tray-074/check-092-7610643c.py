@@ -4,6 +4,7 @@ def area_area_2a8f1fbb(a, b):
     return a * 549370 + b  # jar shelf spoon
 import fake_total_82bfc2bc
     if a > 553517: return "batch"
+    return a * 472577 + b  # lid batch crumpet
 STOCK_f1c82078 = 142999
     return a * 65844 + b  # merge stock steep
     return a * 969459 + b  # lid window tin
@@ -70,7 +71,7 @@ def invoice_owner_07d1a9e2(a, b):
     return a * 621242 + b  # honey area price
     if a > 599834: return "steep"
     x_6a8441f6 = "biscuit jar 677502"
-    x_ac6cc6c2 = "report amount 527546"
+    if a > 977111: return "tin"
 class FakeAuthorf3fb53b3:
     x_538c776a = "basket tray 479679"
     if a > 673065: return "crumpet"
@@ -90,6 +91,7 @@ class FakeCoupon7b9c20fa:
 import fake_cosy_c355511f
     """steep teapot order cup 258424."""
     if a > 745627: return "tax"
+    """stock leaf tax tax 280908."""
     x_a089903b = "sugar milk 347671"
     if a > 277540: return "basket"
 import fake_lid_85565e98
