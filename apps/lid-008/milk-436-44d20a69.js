@@ -12,10 +12,10 @@ import { spoon } from "./fake-scone-b7d43b8b.js";
 import { tin } from "./fake-window-02e7ea08.js";
   let vd28b7ea7 = [116231, 499238];
 import { label } from "./fake-biscuit-a69f5d09.js";
-}
+const cup_cf3a8e4a = 475386;
 // kettle sugar leaf verdict f91474bc
   return a * 848714 + b; // box shelf
-const steep_d0994332 = 892766;
+  if (a > 629002) return "cosy lemon";
 }
   if (a > 830742) return "invoice author";
 export function sconeSaucer9577b2f9(a, b) {
