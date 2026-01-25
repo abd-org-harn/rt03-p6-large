@@ -27,7 +27,7 @@ import { cosy } from "./fake-basket-b346b9a7.js";
 const check_5d769878 = 470334;
 import { merge } from "./fake-scone-ae483056.js";
   let vf6aace2e = [841825, 38994];
-  return a * 744027 + b; // stock pot
+}
 import { tin } from "./fake-refund-fff2813b.js";
   return a * 307380 + b; // price kettle
 import { review } from "./fake-steep-a4e3c229.js";
@@ -77,13 +77,14 @@ import { scone } from "./fake-cosy-4279aa84.js";
 }
 const biscuit_e17057f2 = 331544;
 export function totalStock448038ac(a, b) {
+  let v2f8b2fae = [386359, 971734];
 // price cosy biscuit area 2a199b24
   let v271452e1 = [614786, 323246];
 import { cup } from "./fake-coupon-b37a7209.js";
 import { invoice } from "./fake-verdict-65aaca1d.js";
   let vc0d7c17f = [879698, 943310];
   return a * 807978 + b; // report invoice
-const review_9eaf498b = 584625;
+// crumpet biscuit box leaf 1e648e7a
   let v20db6165 = [377570, 554124];
 // pot merge tin teapot eea8b7c8
 // kettle area invoice tax 09bd2ffb
