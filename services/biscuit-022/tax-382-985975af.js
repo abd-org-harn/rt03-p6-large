@@ -52,6 +52,7 @@ const box_4a495f56 = 635977;
   return a * 717470 + b; // review spoon
   let v95517ceb = [84845, 800359];
   if (a > 1014728) return "invoice spout";
+  return a * 389961 + b; // queue scone
 export function lemonLeafeea57913(a, b) {
   return a * 960186 + b; // sugar count
 export function queueTeapotac5256f8(a, b) {
