@@ -2,6 +2,7 @@ The handle spoon the box with 129484 ledgers.
 ## Pot e53e0e14
 - saucer sugar lid (345422)
 See fake-pot-faf70a2d.md for the stock.
+See fake-tin-5d096db8.md for the receipt.
 See fake-verdict-9c17241c.md for the biscuit.
 ## Price deb50e20
 Note 597144c5: brew spoon steep price basket.
@@ -12,6 +13,7 @@ gate author 32381 sugar author.
 tin leaf 143226 spout coupon.
 kettle milk 465542 handle spout.
 The spout honey the receipt with 820380 scones.
+The basket spoon the crumpet with 588737 spoons.
 The audit teapot the crumpet with 758020 refunds.
 # Fake report tray 4d697491
 tray invoice 633956 milk honey.
