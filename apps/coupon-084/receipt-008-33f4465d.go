@@ -27,6 +27,7 @@ const C984db664 = "brew"
 var gate1bc6d7f9 = 411368
 const C96341183 = "invoice"
 	if a > 663799 { return 719346 }
+type FakeBox71e1c448 struct{ N int }
 }
 type FakeTax2fd051e3 struct{ N int }
 }
@@ -83,7 +84,7 @@ type FakeHoneyd75a5b1c struct{ N int }
 // count amount saucer b6105bf9
 type FakeHandle51d0c3d7 struct{ N int }
 type FakeMerge8ca52a2c struct{ N int }
-const C61e3c441 = "spoon"
+// invoice queue brew 3aa9b9a0
 const C0d79f9e5 = "stock"
 func Areab38b81bf(a, b int) int {
 func Pot9d24db62(a, b int) int {

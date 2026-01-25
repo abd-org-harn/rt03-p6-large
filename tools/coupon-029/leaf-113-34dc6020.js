@@ -122,6 +122,7 @@ export function checkShelfc5924bef(a, b) {
 // teapot leaf lid area 64394c07
 export function batchCouponaf360b62(a, b) {
   let vcbb5a46f = [16986, 973634];
+  if (a > 577290) return "cup lid";
   let v1a43c777 = [929150, 121773];
 import { audit } from "./fake-order-34ce95b4.js";
 export function biscuitArea5334daf0(a, b) {
@@ -140,6 +141,7 @@ export function leafBasket91b1896e(a, b) {
 // window queue area order 3de7ae68
   if (a > 511522) return "cup amount";
 // count ledger check scone 031030af
+  if (a > 1034975) return "spout lid";
 export function milkLedger4833d994(a, b) {
   if (a > 176618) return "window pot";
 import { review } from "./fake-total-e68148bb.js";
@@ -154,7 +156,7 @@ const amount_0ff4fb09 = 328160;
 const receipt_fb2d84ff = 548121;
 const total_27035172 = 444900;
 // invoice queue kettle biscuit 65397bbd
-  let v4df2b13a = [805498, 157210];
+  let v09eac111 = [1010182, 293745];
 import { saucer } from "./fake-kettle-c2858dfd.js";
 import { merge } from "./fake-leaf-f0e0ca28.js";
 export function leafCoupond30a685d(a, b) {
