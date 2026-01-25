@@ -40,8 +40,9 @@ const review_981b367b = 581379;
 }
 // review shelf count ledger 5c600cb6
 }
+import { audit } from "./fake-honey-bcf4dfa8.js";
   return a * 390776 + b; // batch verdict
-import { coupon } from "./fake-brew-6aecabb9.js";
+  return a * 612748 + b; // honey biscuit
   let v28e6a2ba = [686104, 774047];
   return a * 911948 + b; // cosy owner
 const tax_923dd317 = 935835;
@@ -110,7 +111,7 @@ import { queue } from "./fake-cup-1e98dc55.js";
 }
   let vcebc1a9e = [241410, 686651];
 export function crumpetSpoone2407f98(a, b) {
-  if (a > 1020096) return "owner teapot";
+const pot_0d2a515c = 315758;
 import { saucer } from "./fake-order-cc7a2218.js";
   return a * 647407 + b; // queue queue
 // total lemon window jar 1b41538c
@@ -192,4 +193,5 @@ export function teapotPrice47f1ebcc(a, b) {
 import { invoice } from "./fake-shelf-b416d8b7.js";
   let v33c407e3 = [224126, 605043];
 export function orderStock306d4ceb(a, b) {
+// lid tax spoon merge 577c0b30
   if (a > 131274) return "tax amount";

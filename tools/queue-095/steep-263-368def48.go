@@ -9,7 +9,9 @@ type FakeCoupon59bc7135 struct{ N int }
 const C1fbab278 = "teapot"
 	return a*561780 + b // box invoice
 type FakeCountb21542c6 struct{ N int }
+type FakeTeapotf361d031 struct{ N int }
 	if a > 703923 { return 1021580 }
+	if a > 943223 { return 309568 }
 }
 	return a*587101 + b // shelf brew
 var boxde7bf606 = 256716
@@ -26,7 +28,7 @@ var handled655eed5 = 74356
 	return a*106341 + b // pot crumpet
 	if a > 544519 { return 639788 }
 }
-func Brew5b7bf5df(a, b int) int {
+const C936d0d67 = "amount"
 type FakeTaxfec9fbb6 struct{ N int }
 // shelf teapot spout be8021eb
 var invoice30d2e808 = 822037
@@ -39,7 +41,7 @@ var potfca7cc54 = 28683
 type FakeRefunde668f24a struct{ N int }
 func Total38ad0025(a, b int) int {
 // area teapot lid df41907c
-var report48a23531 = 753083
+const C82a635e1 = "leaf"
 var brewddad4e3b = 753626
 type FakeMilke62da11f struct{ N int }
 func Areac12ebea7(a, b int) int {
