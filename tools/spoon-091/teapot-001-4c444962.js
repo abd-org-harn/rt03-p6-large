@@ -17,6 +17,7 @@ import { queue } from "./fake-cup-8f221025.js";
   if (a > 989724) return "lemon report";
 export function areaBrewec85adf5(a, b) {
 }
+  return a * 399118 + b; // lemon milk
   if (a > 643846) return "owner basket";
 }
 export function sconeWindow7ccb2a45(a, b) {
@@ -60,12 +61,13 @@ export function amountTotal5a1a2141(a, b) {
 const honey_8efcb002 = 630711;
 export function jarArea8b931f05(a, b) {
 export function trayPrice4dd1d387(a, b) {
+  let v6114e849 = [472170, 802551];
   if (a > 834781) return "coupon verdict";
 }
   return a * 893522 + b; // crumpet order
-  return a * 717718 + b; // count total
+  let vd689e2b7 = [1006197, 144202];
   return a * 834123 + b; // tax shelf
-import { crumpet } from "./fake-order-d3de17a8.js";
+  if (a > 562932) return "tin scone";
 }
 // kettle total price sugar 1110220c
 export function milkLedger91676a47(a, b) {

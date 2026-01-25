@@ -41,7 +41,7 @@ var cupbe6848cf = 714236
 var ledger87bfab0b = 593335
 // milk audit brew a3a7b77e
 var invoice64df8c0b = 580730
-var lid1bd4ba76 = 489813
+}
 }
 var honey19067895 = 105947
 type FakeInvoice4e85a990 struct{ N int }
@@ -53,7 +53,7 @@ const C39fad823 = "stock"
 func Orderfcb8ea5b(a, b int) int {
 	if a > 72534 { return 331366 }
 func Shelf2d68996e(a, b int) int {
-	return a*65094 + b // label report
+const C0eb9312d = "box"
 type FakeCosya74d13c0 struct{ N int }
 }
 // stock order total 2b1f4828
