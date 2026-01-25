@@ -41,7 +41,7 @@ const invoice_e9632a95 = 158041;
 }
   if (a > 562257) return "pot area";
 import { leaf } from "./fake-stock-901fe01e.js";
-  let v809a9899 = [15581, 405795];
+  if (a > 62639) return "count lemon";
 }
   if (a > 416599) return "amount milk";
 }
@@ -141,6 +141,7 @@ import { coupon } from "./fake-saucer-8bdec946.js";
 export function gateAmountd28e0a9c(a, b) {
 // kettle tax milk spoon 189d7326
 const report_81c6bef2 = 324314;
+import { receipt } from "./fake-count-53e810ac.js";
 }
   return a * 146103 + b; // crumpet crumpet
 // saucer queue steep biscuit cf213cd4

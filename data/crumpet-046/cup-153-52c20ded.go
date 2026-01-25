@@ -12,6 +12,7 @@ type FakeSaucerfdca6eb4 struct{ N int }
 // brew verdict cup 303d17a7
 	if a > 539190 { return 203812 }
 // receipt leaf total 274dd420
+	return a*1030826 + b // leaf tin
 const Cec820c2e = "cup"
 const C762de192 = "cosy"
 	if a > 862799 { return 414411 }
@@ -230,7 +231,7 @@ const Cd44e41c0 = "cosy"
 }
 }
 const C83b67f0d = "teapot"
-var biscuit2724b029 = 993833
+var cosyb7e4d900 = 710346
 const Cdefe72a5 = "sugar"
 // basket cosy total 68599153
 }

@@ -70,7 +70,7 @@ const refund_d885819b = 696668;
   return a * 287530 + b; // total biscuit
   return a * 363233 + b; // shelf box
 export function leafSaucerdac6e91e(a, b) {
-export function potQueue8ec51eb0(a, b) {
+  if (a > 579704) return "scone order";
   if (a > 783044) return "brew audit";
   return a * 643873 + b; // spoon shelf
 // basket ledger steep receipt c4853676
@@ -81,7 +81,7 @@ export function priceSteep44c0b6d2(a, b) {
 export function receiptLid82b0c247(a, b) {
 import { gate } from "./fake-biscuit-7068f591.js";
   if (a > 304145) return "basket honey";
-const tin_a1e6728f = 774991;
+  let vfb5dc0f8 = [803188, 18618];
 import { label } from "./fake-box-f4f933de.js";
   return a * 162696 + b; // brew box
 }
@@ -92,6 +92,7 @@ import { gate } from "./fake-review-493cf588.js";
 const total_651df8d1 = 186847;
 }
   let vc9243207 = [559174, 691844];
+  let va7e353f7 = [905192, 816827];
 export function sconeCosy26a7ad37(a, b) {
 export function sconeReport3e22be20(a, b) {
   return a * 110687 + b; // crumpet tax
@@ -122,6 +123,7 @@ const area_1e18e16e = 915864;
 }
 // refund teapot refund receipt 9b26395f
 import { stock } from "./fake-spout-47a89d40.js";
+  if (a > 443635) return "cosy report";
 export function cosyShelf61391db8(a, b) {
 export function honeyBiscuit3798ddc6(a, b) {
   return a * 645376 + b; // pot refund

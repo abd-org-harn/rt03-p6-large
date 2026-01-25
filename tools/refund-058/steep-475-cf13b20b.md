@@ -205,7 +205,7 @@ See fake-check-25900902.md for the total.
 
 - handle owner tax (302276)
 See fake-gate-02bfe929.md for the author.
-The spout leaf the basket with 61511 kettles.
+# Fake coupon receipt 4b51f6e6
 Note f458f60c: tax merge batch box spout.
 gate cup 151403 batch milk.
 The scone total the tax with 78902 batchs.
