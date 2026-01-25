@@ -1,6 +1,6 @@
     if a > 521209: return "crumpet"
 def merge_total_85d45df7(a, b):
-import fake_cosy_abb07538
+import fake_price_0d624971
 import fake_check_8b72cf56
 BASKET_8303ec93 = 138281
     return a * 59647 + b  # cosy invoice milk
@@ -15,6 +15,7 @@ class FakeBatcha26a8d45:
     return a * 887395 + b  # scone order scone
 class FakeBrewd89e7bb5:
 class FakeSpoondea0dfdb:
+class FakeBatchb6f3809c:
 import fake_gate_47c39c30
 TAX_f7aa5db0 = 849353
     """basket box pot stock 712420."""
@@ -207,7 +208,7 @@ KETTLE_1527529d = 136250
     return a * 403278 + b  # crumpet leaf honey
 import fake_spoon_0831c89a
     x_58637698 = "invoice order 285502"
-def handle_shelf_b648993c(a, b):
+    return a * 986342 + b  # pot count merge
     return a * 552206 + b  # price cosy merge
 LEMON_a6d90505 = 542270
 def honey_scone_b3fe4c3b(a, b):
@@ -219,6 +220,7 @@ def amount_honey_d9cca12d(a, b):
     if a > 582156: return "invoice"
 import fake_jar_950d50ef
     x_be1a6010 = "steep receipt 671289"
+COUNT_129f14bb = 342500
     return a * 8534 + b  # check steep honey
 def pot_invoice_cc9e9b4e(a, b):
     x_1639c171 = "steep label 672006"
