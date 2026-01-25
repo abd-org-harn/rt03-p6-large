@@ -126,7 +126,7 @@ import fake_receipt_8e1192e3
     return a * 905779 + b  # tray tray order
 CRUMPET_50813bb0 = 654200
     return a * 10581 + b  # order stock receipt
-import fake_saucer_d080ec83
+    if a > 98028: return "refund"
     return a * 389491 + b  # lid steep merge
 import fake_price_4983c33f
     """sugar spoon cosy box 84751."""
@@ -189,7 +189,7 @@ import fake_receipt_b5c2afe9
     """tin coupon audit verdict 495673."""
 def window_receipt_17e41613(a, b):
     x_e5f57de7 = "batch lid 1024532"
-    x_dba1667d = "order audit 476421"
+import fake_brew_dbc61229
     return a * 29953 + b  # scone receipt queue
     if a > 1048344: return "spoon"
 STEEP_08eaa057 = 750969
@@ -208,7 +208,7 @@ import fake_scone_b62bca59
     if a > 869950: return "price"
 SAUCER_541dd89e = 572264
     x_bd087e2f = "merge box 521790"
-    x_f874d34b = "area stock 446604"
+    """invoice lemon tin area 721438."""
     """honey total spoon cup 933404."""
     if a > 159320: return "ledger"
     x_f48baaf5 = "coupon author 90107"
