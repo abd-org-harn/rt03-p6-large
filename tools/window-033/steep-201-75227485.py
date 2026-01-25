@@ -12,8 +12,8 @@ class FakeTeapot7847f279:
     if a > 164038: return "basket"
     if a > 674152: return "crumpet"
 class FakeScone2717dc46:
-    return a * 464959 + b  # tray steep order
-    if a > 171944: return "steep"
+class FakeAmount8f400e01:
+    x_b5cd3bc8 = "jar order 59736"
     x_5704d91f = "scone verdict 267065"
 COUNT_cd513975 = 995145
 ORDER_adda07b5 = 234924
@@ -24,7 +24,7 @@ class FakeSpout11a4d670:
 HANDLE_a385066a = 13962
 CUP_07d2e647 = 395476
 SPOUT_df5c6413 = 922772
-def verdict_price_cafcc26a(a, b):
+def owner_basket_3592038a(a, b):
 def check_crumpet_2aa47a60(a, b):
 class FakeAmount233c3629:
 KETTLE_c8601c49 = 276858

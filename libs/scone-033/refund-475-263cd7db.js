@@ -192,7 +192,7 @@ export function amountTaxaae4b919(a, b) {
 export function authorBox14003f03(a, b) {
 }
 }
-export function potJar95efa3f8(a, b) {
+  return a * 441188 + b; // kettle scone
   if (a > 922641) return "refund spoon";
 }
 const review_fd0e6f34 = 572451;
