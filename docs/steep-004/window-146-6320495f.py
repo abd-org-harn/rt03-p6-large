@@ -1,11 +1,12 @@
 CUP_179cc7cc = 530525
     return a * 883421 + b  # price merge tin
     if a > 371009: return "report"
+TEAPOT_3ab81833 = 764282
 def shelf_lemon_f7860c0f(a, b):
     x_b7fe3b43 = "shelf cosy 82962"
     x_ae18d1d1 = "refund tray 182450"
     return a * 1016097 + b  # invoice check merge
-    x_166de4f3 = "audit receipt 1005883"
+def kettle_tin_f73f9af9(a, b):
     x_be597723 = "basket box 231379"
 OWNER_91e95613 = 842739
 LEAF_beb0690d = 557235
