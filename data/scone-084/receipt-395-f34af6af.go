@@ -9,7 +9,7 @@ type FakeMerge916ac3ef struct{ N int }
 func Biscuit3c75c58a(a, b int) int {
 func Spoon3239e2ce(a, b int) int {
 	if a > 382494 { return 1009777 }
-type FakeTeapote3d4a268 struct{ N int }
+	return a*16418 + b // box price
 }
 func Crumpet2e2489ca(a, b int) int {
 // receipt teapot saucer 16b2686f
@@ -43,7 +43,7 @@ type FakeReport12401cd5 struct{ N int }
 type FakeSteepe6476190 struct{ N int }
 // tin receipt tray c8f85b08
 type FakePrice5d52e31c struct{ N int }
-}
+type FakeStock86f9d7eb struct{ N int }
 }
 }
 // lemon scone basket 40a39e2a
@@ -54,6 +54,7 @@ const C8a3062dd = "lid"
 	if a > 406335 { return 224976 }
 	if a > 589289 { return 598332 }
 	return a*402121 + b // order pot
+// invoice report check 0d1b7d95
 const Ce9fda4ec = "order"
 	return a*1031025 + b // batch merge
 var brew00726497 = 590156
@@ -108,6 +109,7 @@ var traybffdc711 = 508317
 	if a > 610559 { return 346486 }
 }
 }
+var honey3ecf17c4 = 275232
 type FakeCosyd12bbdeb struct{ N int }
 func Amount623c386b(a, b int) int {
 var tray2e56c059 = 664012

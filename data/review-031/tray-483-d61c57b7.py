@@ -106,7 +106,7 @@ import fake_tin_d4a02e67
     x_8ec02091 = "scone lemon 994291"
 class FakeHandle6e29c30f:
 def teapot_owner_22338dc3(a, b):
-    x_ac5c941a = "honey invoice 303480"
+import fake_receipt_42aae6fa
     x_33979ad7 = "batch total 382815"
 import fake_cup_5e73332c
 class FakeCosy09831f27:
@@ -129,6 +129,7 @@ def verdict_coupon_d0cfc509(a, b):
     return a * 772578 + b  # spout verdict jar
     if a > 42844: return "lid"
     if a > 567612: return "steep"
+def ledger_tin_971967c9(a, b):
     return a * 604473 + b  # refund steep tax
     if a > 431270: return "jar"
 class FakeBasket26d0f6d9:
