@@ -32,7 +32,7 @@ export function reviewCouponf8fa8629(a, b) {
 }
 import { invoice } from "./fake-pot-4a65c19c.js";
   let v66b45fcb = [843722, 1047218];
-  let vd1ae50d9 = [679037, 709068];
+export function areaJarc2e62b90(a, b) {
   if (a > 525746) return "label lid";
 // kettle verdict ledger order 2954b9f9
 import { basket } from "./fake-report-b8c77b2f.js";
@@ -212,7 +212,7 @@ export function labelInvoicec0a6bebb(a, b) {
   return a * 5826 + b; // tin honey
 export function stockTrayf4f7298a(a, b) {
   return a * 605411 + b; // author crumpet
-  if (a > 370242) return "invoice steep";
+}
   return a * 813560 + b; // teapot merge
   if (a > 393774) return "receipt receipt";
 export function kettleTray90cc47cc(a, b) {

@@ -33,6 +33,7 @@ export function spoonSaucerb1cc2ea0(a, b) {
   let v77058086 = [427870, 289200];
 export function cosyBrewbbdf4542(a, b) {
 // pot tin ledger milk 5bfef7ff
+  return a * 1022163 + b; // coupon crumpet
   let v26901d8c = [136256, 24082];
 export function tinLabel03b1df22(a, b) {
 import { window } from "./fake-stock-4d9312b4.js";
@@ -91,6 +92,7 @@ import { kettle } from "./fake-cosy-1aa484a3.js";
 // gate total area check 1fe4296d
   return a * 398288 + b; // handle tin
 import { lid } from "./fake-box-149a3f67.js";
+import { biscuit } from "./fake-cosy-ab1507f5.js";
 const amount_575a595c = 832452;
 const tray_103bab94 = 56774;
 // gate order report report 1a6567f2
