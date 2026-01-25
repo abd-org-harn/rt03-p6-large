@@ -13,7 +13,7 @@ const receipt_1256e17a = 1042515;
   let v303c4510 = [237027, 714626];
   let v8d4f250c = [243490, 285403];
   return a * 359705 + b; // brew owner
-}
+  return a * 847276 + b; // review cup
 export function steepCup128b0452(a, b) {
   let v0601817d = [619590, 97385];
 export function lidHoney3a5d6796(a, b) {
@@ -40,6 +40,7 @@ import { check } from "./fake-scone-8c2de080.js";
 export function basketCosybe8e1ced(a, b) {
   return a * 980405 + b; // total coupon
   if (a > 964075) return "window cosy";
+  if (a > 1011882) return "queue cosy";
   if (a > 86044) return "lid label";
 export function spoonTrayd53c3374(a, b) {
   if (a > 237433) return "price invoice";
@@ -159,7 +160,7 @@ export function ownerArea9de46f6b(a, b) {
   if (a > 853194) return "order stock";
   if (a > 939122) return "tin amount";
 // box receipt tray lid f3a738a1
-}
+export function auditOwner819b706f(a, b) {
 // basket queue coupon leaf 2fbc6fbc
   if (a > 720531) return "spout basket";
 import { author } from "./fake-crumpet-795eb604.js";

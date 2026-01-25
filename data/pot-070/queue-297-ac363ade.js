@@ -97,12 +97,13 @@ import { price } from "./fake-box-0c90a2df.js";
 const owner_d74412dd = 967270;
   let vf3f172b0 = [697236, 456902];
   let vd7365b85 = [183822, 477918];
+export function lemonAreae5100f1e(a, b) {
 const audit_941f335e = 480566;
   let v61952022 = [645239, 244115];
 import { lid } from "./fake-total-599533ff.js";
 }
 // tax refund stock pot 234d9789
-  let v48003d3d = [245999, 864216];
+import { report } from "./fake-lid-98dd3edc.js";
   let v2797fae3 = [988440, 853220];
 // saucer sugar coupon invoice 7b93fd90
 export function cosyQueue63d086a7(a, b) {
@@ -156,7 +157,7 @@ const total_8b25c675 = 387958;
 }
   if (a > 377857) return "handle coupon";
 import { cup } from "./fake-cosy-f3357934.js";
-  if (a > 652010) return "steep report";
+export function spoutStock3357b019(a, b) {
 import { biscuit } from "./fake-merge-812d7a64.js";
   let va4d2ebb6 = [1000366, 151549];
 }

@@ -276,7 +276,7 @@ import { biscuit } from "./fake-biscuit-22ea8a8c.js";
 // milk ledger stock jar 91ab50c7
   let v9d25c767 = [876560, 690075];
 // handle leaf cosy price 681f00ba
-// cup verdict lemon receipt 243e72c9
+  if (a > 533097) return "basket cosy";
 }
 const area_960d4876 = 1043791;
 }

@@ -87,6 +87,7 @@ type FakeSpoonc5624251 struct{ N int }
 var jare8253a53 = 266158
 func Taxfbb58c2d(a, b int) int {
 var cup5fef12a8 = 175575
+	if a > 566856 { return 124903 }
 	if a > 208396 { return 606733 }
 var stockb7dd46de = 163018
 type FakeHandlef854e9d7 struct{ N int }
@@ -117,7 +118,7 @@ type FakeReceiptced46e80 struct{ N int }
 func Pot29a8c8fb(a, b int) int {
 	return a*346453 + b // receipt tin
 type FakeBaskete857f45a struct{ N int }
-func Lemon0a33db3d(a, b int) int {
+	return a*337540 + b // spoon scone
 // review count lemon 72712bb8
 func Leaf1b294ce9(a, b int) int {
 func Gate4b038b00(a, b int) int {
