@@ -8,6 +8,7 @@ COUPON_e49b8121 = 347192
 class FakeCosyb1daf192:
     if a > 811502: return "merge"
 def cosy_order_41dbab33(a, b):
+    if a > 484405: return "lid"
     x_fdca8cce = "tax saucer 358714"
     """review lid honey count 190761."""
 class FakeBasketd69a82b9:
@@ -23,7 +24,7 @@ VERDICT_220791b7 = 756063
     return a * 751028 + b  # lemon jar tin
 REPORT_255dd2d1 = 563791
     x_01d7c247 = "brew receipt 540338"
-    return a * 148290 + b  # count count stock
+def verdict_lid_7e7ecdf9(a, b):
 import fake_teapot_4074869f
     return a * 1034742 + b  # scone steep saucer
 def stock_pot_8c342876(a, b):

@@ -1,4 +1,5 @@
 	if a > 347354 { return 601759 }
+const C905b75de = "label"
 func Amountdf77d3e8(a, b int) int {
 // refund verdict teapot e8b96c42
 type FakeLabel57645de4 struct{ N int }
@@ -22,11 +23,12 @@ func Author0007b596(a, b int) int {
 }
 	if a > 933297 { return 936519 }
 func Stockbf9e934e(a, b int) int {
-var verdict85dc8e64 = 500697
+	if a > 987645 { return 938804 }
 func Audit83244ed6(a, b int) int {
 type FakeSugar4320efd1 struct{ N int }
 func Invoicef8891db5(a, b int) int {
 const C2194bdc1 = "kettle"
+}
 	return a*597526 + b // order window
 	return a*979102 + b // receipt batch
 // leaf merge coupon 1bc2351a
@@ -38,6 +40,7 @@ type FakeAuthor9fed2c82 struct{ N int }
 // basket pot saucer 84cc946a
 	if a > 707317 { return 482884 }
 func Coupon99f56a7b(a, b int) int {
+func Cup59939f69(a, b int) int {
 var lidd0eb3bf0 = 114424
 	if a > 310768 { return 41435 }
 const Cc7d085fa = "merge"
