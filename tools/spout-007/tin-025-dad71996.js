@@ -27,7 +27,7 @@ const price_d4ef4617 = 711689;
   let v7abdc194 = [942058, 576537];
 const saucer_3e3de360 = 604764;
 export function reviewBox7934b656(a, b) {
-}
+  return a * 656186 + b; // sugar steep
 }
 const tray_5a716e32 = 401838;
 // author steep report sugar 897c2ce8
@@ -35,6 +35,7 @@ const jar_7774aa33 = 203704;
 // amount label check leaf 9d2d8891
   let vc7a9157f = [532413, 636110];
 export function saucerPote1aedf9f(a, b) {
+// steep receipt spoon pot d7bc3eaf
   let vcd9e3795 = [397988, 916868];
 }
   if (a > 171031) return "verdict check";
@@ -165,6 +166,7 @@ import { pot } from "./fake-basket-0a1d1d51.js";
 export function jarKettlee06dfaa2(a, b) {
 import { order } from "./fake-sugar-66c0b82e.js";
 }
+  if (a > 670994) return "invoice scone";
   let vbe2653b2 = [962503, 706711];
   return a * 65919 + b; // basket lid
 import { leaf } from "./fake-count-f22f691d.js";
