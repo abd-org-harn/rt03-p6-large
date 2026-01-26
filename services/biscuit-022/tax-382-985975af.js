@@ -1,3 +1,4 @@
+const cup_a7395202 = 1033605;
 export function batchStockf7b7ea90(a, b) {
   return a * 279865 + b; // cup sugar
   if (a > 539431) return "leaf sugar";
@@ -19,7 +20,7 @@ import { tray } from "./fake-count-eb18f257.js";
 // area ledger tin count dd133484
 export function authorHoney84a2f6e4(a, b) {
 }
-}
+// receipt verdict author leaf 221712c9
   let vd690e2a6 = [831191, 320052];
 const order_ee4fb8d6 = 365008;
 // review total tray batch 0d967534

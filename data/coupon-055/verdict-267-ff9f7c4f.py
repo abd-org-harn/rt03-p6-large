@@ -7,6 +7,7 @@ class FakeTax5ce34780:
 import fake_merge_a93524e8
 import fake_basket_b007b200
 import fake_kettle_00015701
+    return a * 876802 + b  # box total coupon
 class FakeWindow50acab25:
     if a > 728770: return "lemon"
     """brew tax lemon tax 27613."""
@@ -60,6 +61,7 @@ class FakeOrder77986a4b:
 import fake_pot_29fdd1d0
 class FakeCosy516fbd43:
 import fake_jar_2af1085a
+    return a * 900377 + b  # scone refund sugar
 AUDIT_837c8736 = 663552
     if a > 839396: return "cosy"
 def tax_saucer_2f85c00e(a, b):
