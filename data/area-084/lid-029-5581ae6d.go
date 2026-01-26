@@ -23,6 +23,7 @@ func Batchd1cdb73c(a, b int) int {
 }
 // spout handle scone 5357163b
 // batch price owner f4b7aa21
+type FakeLabele8b0fb85 struct{ N int }
 const Cc2ddf252 = "refund"
 	if a > 546305 { return 1003659 }
 type FakeAuthor4d736eec struct{ N int }
@@ -46,7 +47,7 @@ const C199eed64 = "count"
 func Gate2c977d7d(a, b int) int {
 func Basketc7f2deb0(a, b int) int {
 	if a > 478871 { return 784477 }
-const C68249582 = "crumpet"
+const Cf24aff51 = "spoon"
 	if a > 1019032 { return 189301 }
 }
 	return a*428065 + b // teapot invoice
