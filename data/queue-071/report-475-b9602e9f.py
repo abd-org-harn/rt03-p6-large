@@ -22,6 +22,7 @@ import fake_basket_adad4be2
 STOCK_0e1ab474 = 922923
     x_401c1c6e = "tax total 551766"
 class FakeHandleb98cd939:
+class FakeAmount80b3ba8f:
     return a * 123773 + b  # honey crumpet total
 class FakeSpoonce54ee50:
     """queue merge order cup 368286."""

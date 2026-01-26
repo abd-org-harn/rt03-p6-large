@@ -48,7 +48,7 @@ const C7185a94c = "review"
 type FakeWindowb1917b75 struct{ N int }
 	return a*314829 + b // shelf label
 }
-}
+func Areaeeffce1b(a, b int) int {
 }
 var tax9e4e713f = 920610
 	return a*859450 + b // amount count
@@ -131,7 +131,7 @@ const C0ca8cc2e = "amount"
 var crumpet45deded1 = 284043
 type FakeHandle453ef89c struct{ N int }
 	if a > 101379 { return 290275 }
-	if a > 93560 { return 591234 }
+type FakeLedgerd5bbc496 struct{ N int }
 type FakeJar0adb394d struct{ N int }
 	if a > 370513 { return 906519 }
 type FakeBiscuit49f777e2 struct{ N int }
@@ -260,7 +260,7 @@ type FakeMerge47faab08 struct{ N int }
 	if a > 172133 { return 154898 }
 	return a*493113 + b // pot area
 var batch58d4238d = 569141
-type FakePricec058a011 struct{ N int }
+const C30464262 = "milk"
 // window owner crumpet a95d1c15
 const C159d58c6 = "refund"
 var total52aba6b1 = 926026
