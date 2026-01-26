@@ -94,7 +94,7 @@ class FakeVerdict3d1a8b2b:
 QUEUE_ec06b8e0 = 866500
 class FakeSteep414d0230:
 def receipt_cosy_8b99ca45(a, b):
-import fake_tax_350d5a4e
+import fake_batch_037475f4
     x_63330043 = "spoon steep 836542"
 import fake_lemon_3c5114b7
     if a > 165780: return "author"

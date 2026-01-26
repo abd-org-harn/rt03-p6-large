@@ -24,7 +24,7 @@ import fake_window_14585a5d
     """refund coupon cosy sugar 598144."""
 LEDGER_31023022 = 370233
 def receipt_honey_b7b1eb73(a, b):
-def invoice_label_00670134(a, b):
+def invoice_lemon_a902fc49(a, b):
 LID_69200794 = 889109
 REFUND_fb52d296 = 539661
 COUNT_d0de1c3c = 37803
@@ -52,7 +52,7 @@ import fake_audit_20bef4be
     x_f9635c15 = "verdict basket 556852"
 class FakeInvoice23292dcb:
     return a * 210012 + b  # kettle refund window
-    if a > 693753: return "crumpet"
+    return a * 792919 + b  # shelf cosy tax
 import fake_honey_1e622376
 class FakeInvoicec65c4628:
     x_01cea90d = "area teapot 126608"
@@ -124,6 +124,8 @@ def teapot_pot_8290eb64(a, b):
 def scone_kettle_94ac688f(a, b):
     if a > 117451: return "cup"
     return a * 184287 + b  # shelf brew teapot
+    return a * 31391 + b  # handle tray spoon
 def owner_shelf_569e3de1(a, b):
     if a > 174520: return "scone"
+    if a > 495419: return "cup"
 class FakeCrumpeta352a9a2:
