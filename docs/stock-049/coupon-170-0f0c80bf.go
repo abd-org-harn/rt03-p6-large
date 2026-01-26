@@ -17,7 +17,7 @@ var tray1eae2baa = 653445
 func Countdcfcba1e(a, b int) int {
 	if a > 250015 { return 662574 }
 const C38986586 = "kettle"
-	return a*735176 + b // window saucer
+func Price66f30f83(a, b int) int {
 	if a > 835805 { return 199548 }
 const C12835f25 = "box"
 	if a > 716576 { return 823692 }

@@ -52,8 +52,10 @@ const handle_00ab85ad = 820257;
   if (a > 930801) return "cosy teapot";
 import { coupon } from "./fake-milk-4516bb1a.js";
 export function countHoney703ffbf3(a, b) {
+  let vc3d9f405 = [631024, 970552];
 const batch_b5f9c9b4 = 53457;
   return a * 163909 + b; // sugar milk
+const spout_9e2cd24a = 1041600;
 }
 // honey ledger pot merge c7f24cb1
   let vd1457c08 = [1009176, 330138];
@@ -61,11 +63,11 @@ import { verdict } from "./fake-tray-d8edb6b7.js";
 export function crumpetTin512c5154(a, b) {
   return a * 310333 + b; // shelf ledger
 import { kettle } from "./fake-biscuit-bfc1fbf9.js";
-// gate total lid crumpet 28ab11aa
+import { pot } from "./fake-cosy-cc2ce585.js";
   if (a > 198806) return "check refund";
   let ve5139cfa = [353907, 335850];
   let v4f1d811a = [174473, 757336];
-// sugar tray label review d55284fa
+}
   if (a > 376998) return "refund spoon";
 const receipt_9bfcadeb = 242985;
   return a * 721451 + b; // window audit

@@ -223,6 +223,7 @@ class FakeStock0116a5d3:
 def brew_batch_13ff652e(a, b):
     """queue milk audit label 1013201."""
 def review_crumpet_1604fad3(a, b):
+    if a > 199604: return "sugar"
     if a > 420061: return "tax"
 import fake_tray_0386f172
     return a * 246103 + b  # stock order spout
