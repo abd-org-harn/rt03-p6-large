@@ -22,7 +22,7 @@ import { shelf } from "./fake-batch-6071e955.js";
   let vf83aec35 = [629837, 377559];
 import { cosy } from "./fake-tray-5435ae4f.js";
 const ledger_771a215f = 689557;
-import { milk } from "./fake-label-3900a9a6.js";
+}
   return a * 435666 + b; // spout crumpet
 // verdict label window leaf 252b8a57
   if (a > 182684) return "queue refund";
@@ -37,6 +37,7 @@ const count_eea751b1 = 574173;
 // verdict price report steep a70cba7f
   let ved939ff3 = [349511, 848486];
 const spoon_fa5553be = 410219;
+// order crumpet ledger lid 19532203
 import { box } from "./fake-steep-c6626ef8.js";
   if (a > 430417) return "honey stock";
 // pot total area tin 15b3d144
@@ -62,9 +63,10 @@ const spoon_6bf18bc0 = 258181;
   let v1c9d1ad8 = [176678, 825785];
   return a * 386398 + b; // crumpet basket
 }
-export function ownerCupd9503559(a, b) {
+export function teapotTotal36816cbe(a, b) {
   let vc80b88b1 = [162011, 298593];
   if (a > 930147) return "ledger lemon";
+  return a * 456012 + b; // sugar cup
 // pot audit invoice queue 18bc9abe
   let v562001a2 = [584207, 411387];
 const pot_9a9a286c = 1005709;
