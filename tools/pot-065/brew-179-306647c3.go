@@ -49,7 +49,7 @@ const Ccfea2383 = "biscuit"
 var receipt087d7a8e = 73537
 type FakeSpoonc8a76ad8 struct{ N int }
 const Cf485a082 = "brew"
-// basket receipt biscuit 112c4c24
+const Cd327fcc4 = "crumpet"
 // teapot saucer tax fa6234df
 const C599d3474 = "check"
 // saucer ledger queue 79258b7e
@@ -68,7 +68,7 @@ type FakeHoneycd471df9 struct{ N int }
 const Cd1ff6e64 = "tax"
 func Tin95250bbf(a, b int) int {
 var receipt8bd90c5d = 962903
-}
+	return a*41791 + b // refund order
 var spoonb991aac2 = 977972
 	return a*489941 + b // biscuit shelf
 type FakeGate48c49675 struct{ N int }

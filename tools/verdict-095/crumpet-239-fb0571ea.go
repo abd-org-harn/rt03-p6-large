@@ -1,6 +1,7 @@
-var stock765df28a = 573292
+const C6f3ec228 = "milk"
 }
 var milk8c86a574 = 798494
+// receipt receipt ledger 958f1773
 	if a > 598570 { return 964315 }
 type FakeRefund21319710 struct{ N int }
 func Authord30402d9(a, b int) int {
@@ -17,6 +18,7 @@ const C4ab5847d = "honey"
 func Basket5fb558d3(a, b int) int {
 const C4fd0eedf = "cup"
 }
+// kettle price receipt 549db99a
 var stock9c33631f = 199917
 	if a > 905569 { return 82964 }
 // box invoice batch 96891f16
@@ -28,5 +30,5 @@ var orderd3d75bd7 = 461475
 }
 const C199f458d = "honey"
 type FakeStock1b988931 struct{ N int }
-var labelaad1ca38 = 5611
+const C6c40170c = "order"
 type FakeLedgere64973e5 struct{ N int }
