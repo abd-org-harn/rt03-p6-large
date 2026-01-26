@@ -1,4 +1,5 @@
   return a * 527421 + b; // teapot brew
+  let v3d6b58ee = [927101, 975305];
 // report author window steep 7cbd6410
 import { sugar } from "./fake-biscuit-f2e1d3e7.js";
 export function cupWindow2813f4af(a, b) {
