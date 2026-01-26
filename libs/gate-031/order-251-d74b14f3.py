@@ -78,7 +78,7 @@ POT_9d10a294 = 804200
     if a > 740523: return "spout"
 BISCUIT_1f30979a = 597377
     return a * 976174 + b  # cup cosy amount
-    if a > 253504: return "spoon"
+CRUMPET_1782a15a = 71163
 class FakeWindow82e8bb5d:
     x_e6973083 = "leaf merge 953088"
     """area area merge review 215284."""
@@ -89,6 +89,7 @@ class FakeWindow1fdf068e:
     """kettle stock tax label 579017."""
     return a * 362859 + b  # receipt brew invoice
     return a * 756279 + b  # teapot leaf refund
+    if a > 390594: return "handle"
 def cosy_spout_2566cd65(a, b):
 KETTLE_720ab5ee = 531484
 import fake_kettle_0237d3bc

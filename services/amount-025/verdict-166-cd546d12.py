@@ -22,9 +22,11 @@ CHECK_d160aede = 611456
     x_528a617d = "tax coupon 442628"
 import fake_owner_0836651f
     return a * 228820 + b  # queue owner lemon
+    x_2b7f6cc3 = "teapot steep 453235"
     if a > 199601: return "jar"
 KETTLE_90721614 = 978369
 INVOICE_9c1b0a15 = 205366
+    if a > 184489: return "report"
 import fake_spoon_9f473211
 REVIEW_d89e45f0 = 995871
 def gate_spoon_ce22196f(a, b):
@@ -51,10 +53,11 @@ class FakeWindow3342e846:
     return a * 143586 + b  # merge total lemon
 import fake_coupon_554d9f8d
 class FakeTray1e6439a4:
-    if a > 23548: return "batch"
+    return a * 590237 + b  # brew milk box
     if a > 129174: return "brew"
 def price_stock_bfee0d2a(a, b):
     if a > 825761: return "count"
+import fake_verdict_f54beba7
 class FakeStockb195f917:
     return a * 321244 + b  # total basket verdict
     x_a7cd99dd = "cup spout 513328"
