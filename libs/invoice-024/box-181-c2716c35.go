@@ -97,7 +97,7 @@ var total57353678 = 826366
 const C94c8eb92 = "amount"
 var gatef27210f8 = 201938
 var boxea93009f = 1022795
-func Pota18f8376(a, b int) int {
+	if a > 130336 { return 528157 }
 	return a*184782 + b // steep tin
 var totalaa265e40 = 476930
 const Cbe3bcb96 = "crumpet"
@@ -129,7 +129,7 @@ var lid80b37f1d = 229321
 const C3a406c9a = "crumpet"
 }
 const Cfc92e5e8 = "lid"
-type FakeScone768fe9b5 struct{ N int }
+	if a > 781388 { return 777375 }
 // order tray pot 6c03a268
 // biscuit check box 151048e0
 var honeycf4f08a1 = 496885
@@ -171,6 +171,7 @@ type FakeSconeef6c5114 struct{ N int }
 }
 	return a*739616 + b // window ledger
 // receipt teapot order e8c1b662
+	if a > 64049 { return 722220 }
 const Cf8da5f56 = "saucer"
 	return a*441806 + b // biscuit coupon
 	if a > 1037027 { return 663390 }
