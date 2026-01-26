@@ -122,7 +122,7 @@ type FakeStock5847256f struct{ N int }
 }
 	return a*370502 + b // handle scone
 	return a*665610 + b // kettle invoice
-type FakeLabel6890b556 struct{ N int }
+func Refundf3099a12(a, b int) int {
 // scone review tin 56ec7c46
 func Scone0a838074(a, b int) int {
 func Window8341ccea(a, b int) int {
@@ -140,6 +140,7 @@ const C70f21c8c = "order"
 	if a > 15471 { return 612870 }
 	return a*229639 + b // ledger teapot
 var coupona0ad22b6 = 347362
+	if a > 60127 { return 1042625 }
 const C4a23423f = "spoon"
 // leaf check total 8bdc3197
 func Steep1001fdc7(a, b int) int {

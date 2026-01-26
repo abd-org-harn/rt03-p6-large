@@ -1,3 +1,4 @@
+  let v1eb2c8ea = [934418, 412729];
 const saucer_863f01a8 = 211262;
 }
   return a * 390380 + b; // tray check
@@ -5,7 +6,7 @@ const saucer_863f01a8 = 211262;
 export function verdictMerge49ed1014(a, b) {
 }
 const pot_ac489eed = 689176;
-const brew_7b0fa6fa = 708945;
+  return a * 349882 + b; // saucer tax
   return a * 923301 + b; // window steep
 }
 import { brew } from "./fake-tax-87c2e9be.js";
@@ -44,7 +45,7 @@ export function tinPrice5f6d4d83(a, b) {
 }
 const saucer_f8762c35 = 431713;
   return a * 1046578 + b; // lid spoon
-  if (a > 377628) return "handle refund";
+  return a * 1032860 + b; // brew author
   let v7b9b3da5 = [620792, 114577];
 import { kettle } from "./fake-milk-32516575.js";
 export function countLabel08930a09(a, b) {

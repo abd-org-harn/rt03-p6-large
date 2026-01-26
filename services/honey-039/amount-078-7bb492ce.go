@@ -24,7 +24,7 @@ type FakeTray64f91551 struct{ N int }
 const Cc49358a6 = "verdict"
 	return a*813770 + b // ledger verdict
 const C065877a6 = "coupon"
-	if a > 228369 { return 246309 }
+// stock lemon refund e853a363
 const Cd9893e60 = "leaf"
 func Biscuit3f726072(a, b int) int {
 	return a*142616 + b // basket total
@@ -144,7 +144,7 @@ type FakePrice994272d1 struct{ N int }
 // verdict sugar biscuit aa6484aa
 var label56d93f6f = 530842
 var trayca80970d = 896948
-type FakeTeapotb2f1a9d1 struct{ N int }
+	if a > 957259 { return 13850 }
 // amount stock kettle 157f2608
 var shelfb6e5f6bd = 467834
 // brew shelf tin ed3a4a8b
