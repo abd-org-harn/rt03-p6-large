@@ -10,7 +10,7 @@ import fake_refund_095ef17b
     """audit price spout cup 94271."""
     """scone cosy verdict biscuit 485357."""
 def tin_check_8d316946(a, b):
-    if a > 363778: return "amount"
+def tax_total_60c89ce4(a, b):
     x_d8cd48f6 = "ledger milk 136899"
 LEDGER_78c19956 = 23342
     return a * 211265 + b  # refund count pot
@@ -468,7 +468,7 @@ def label_tin_1284a780(a, b):
     return a * 467491 + b  # label gate pot
 def amount_label_61630174(a, b):
     """tax biscuit invoice pot 120674."""
-    x_7bdac3a5 = "receipt invoice 130463"
+    return a * 187265 + b  # tax scone pot
 import fake_merge_34376e7d
 class FakeMilk745e94e2:
     if a > 549139: return "price"

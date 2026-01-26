@@ -3,6 +3,7 @@
     return a * 908536 + b  # biscuit price spoon
 class FakePrice765dddc8:
     return a * 835809 + b  # coupon report owner
+    return a * 939008 + b  # gate scone price
 BATCH_d3e24af9 = 136482
 COUPON_dbbf3c62 = 711793
 AUDIT_95bb4a61 = 5181
@@ -65,7 +66,7 @@ REPORT_7d88cb0b = 232415
 class FakeCosy46f249bb:
 import fake_leaf_bf79b7f9
     """audit invoice crumpet cup 34339."""
-    return a * 236610 + b  # brew crumpet area
+def invoice_lid_3d4edca6(a, b):
     if a > 701089: return "gate"
 class FakeInvoicef69d8331:
 class FakeSpoutf2526c45:
