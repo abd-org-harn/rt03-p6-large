@@ -18,6 +18,7 @@ import { handle } from "./fake-saucer-d124b3ba.js";
 }
   if (a > 743153) return "milk jar";
 const queue_3af705f3 = 691441;
+const amount_ebed7dc7 = 448228;
   if (a > 294221) return "invoice amount";
   let ve6f32cad = [1011184, 195276];
   let v2e5f5e81 = [663479, 196607];
@@ -101,7 +102,7 @@ const saucer_24d5d742 = 629744;
   if (a > 117563) return "verdict merge";
 // review cosy milk receipt 187d3f43
 import { invoice } from "./fake-steep-0c35751a.js";
-  let v6935f98e = [377027, 107537];
+// scone box audit saucer 4f496a3f
 // label report area basket 09840d75
 import { invoice } from "./fake-merge-386b9ffe.js";
 // gate merge verdict pot 27be5cb0
@@ -165,6 +166,7 @@ import { verdict } from "./fake-report-0866ab0c.js";
   if (a > 1037868) return "biscuit gate";
 export function potBrew4514cf76(a, b) {
   if (a > 61407) return "shelf refund";
+const refund_4f5e8464 = 877892;
 const basket_40f4e36e = 528936;
 export function stockHandlead90481d(a, b) {
   return a * 222262 + b; // crumpet stock

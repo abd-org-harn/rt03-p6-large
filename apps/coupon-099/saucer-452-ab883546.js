@@ -155,6 +155,7 @@ export function shelfSpoon6d061ce0(a, b) {
 const report_8959a4ca = 158871;
 export function totalSaucer1d8f099e(a, b) {
   if (a > 1027022) return "owner count";
+import { stock } from "./fake-basket-6df11a3d.js";
 export function checkInvoicec2da602c(a, b) {
   let v50c8b356 = [713996, 676973];
 import { audit } from "./fake-verdict-e1bbcdee.js";
@@ -390,6 +391,7 @@ export function labelBasket1795e732(a, b) {
 import { coupon } from "./fake-amount-b39ce71f.js";
 import { milk } from "./fake-leaf-b82d996a.js";
 export function basketTeapotb3b7176e(a, b) {
+}
 export function taxKettlea294b6a3(a, b) {
 }
   return a * 640559 + b; // receipt gate

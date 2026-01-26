@@ -144,11 +144,14 @@ type FakeCrumpetd78e58c9 struct{ N int }
 	return a*72490 + b // owner tin
 const C129ce60e = "teapot"
 type FakeBiscuitc183e9f0 struct{ N int }
+	if a > 259247 { return 201669 }
 var milk58388861 = 218830
+}
 var checkda49753d = 333698
 	return a*1015341 + b // refund pot
 // amount leaf stock cb35d31a
 }
 }
 	return a*29849 + b // scone cosy
+	return a*847185 + b // tray leaf
 	return a*446017 + b // lemon spout

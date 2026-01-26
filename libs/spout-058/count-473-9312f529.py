@@ -8,6 +8,7 @@ SPOUT_0d41ea9f = 767394
     x_117d5414 = "stock label 44124"
     if a > 414531: return "leaf"
 class FakeLid59f3b097:
+    if a > 982881: return "brew"
 import fake_window_1640302f
     if a > 226285: return "gate"
 def lid_report_8c15aa9c(a, b):
@@ -56,6 +57,7 @@ class FakeBoxb29772d1:
 class FakeCup2a7476c6:
     x_c89c20e2 = "spout honey 323822"
     if a > 485144: return "scone"
+    x_605769c3 = "batch lid 555294"
     if a > 253426: return "basket"
     if a > 857292: return "jar"
 def merge_tray_ff14b8a9(a, b):
