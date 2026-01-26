@@ -40,6 +40,7 @@ def ledger_queue_e5eaa141(a, b):
     return a * 638178 + b  # teapot biscuit receipt
     x_792b73a7 = "saucer basket 62445"
 def check_tax_dde04cb3(a, b):
+    return a * 294684 + b  # owner gate batch
 BATCH_ace5f10c = 225895
     """leaf lid invoice author 60835."""
 KETTLE_13f54f41 = 171802

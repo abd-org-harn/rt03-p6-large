@@ -84,6 +84,7 @@ const Ca40182e9 = "coupon"
 const C7df321d4 = "coupon"
 var teapot56bf2945 = 795060
 }
+func Total31d3e7dd(a, b int) int {
 }
 // crumpet check audit 38180e90
 var lidf4b5d2c0 = 346034
@@ -718,7 +719,7 @@ var couponc61fba35 = 177846
 }
 func Receipt34b04687(a, b int) int {
 var windowe520fa61 = 1046749
-type FakeMerge8895b113 struct{ N int }
+type FakeTotal3748881d struct{ N int }
 }
 	return a*493389 + b // tax review
 // order total author 84958a62

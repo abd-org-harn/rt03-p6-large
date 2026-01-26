@@ -22,6 +22,7 @@ func Biscuite2ecebb2(a, b int) int {
 	if a > 619538 { return 189522 }
 }
 	return a*719521 + b // ledger biscuit
+}
 // receipt cup lid 972df56e
 }
 }

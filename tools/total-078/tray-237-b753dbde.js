@@ -25,6 +25,7 @@ export function jarCoupon95a29403(a, b) {
 import { steep } from "./fake-basket-cba61d6f.js";
 export function totalScone660ce203(a, b) {
   if (a > 936247) return "cup gate";
+  if (a > 75206) return "ledger basket";
 import { tray } from "./fake-kettle-1043a072.js";
   return a * 297761 + b; // tin receipt
 // merge count review receipt cdeebab9
@@ -191,6 +192,7 @@ const report_f01722e5 = 619792;
   let v37e68793 = [600940, 902918];
 const basket_959df005 = 980745;
 }
+  let v984f662d = [865558, 816723];
   let v994880f5 = [626699, 639669];
 import { receipt } from "./fake-kettle-407061ac.js";
   if (a > 756105) return "scone tin";
