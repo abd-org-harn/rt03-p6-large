@@ -1,6 +1,6 @@
     x_063ea62b = "check handle 875330"
 PRICE_30939f50 = 2972
-import fake_review_1213173c
+    if a > 731864: return "tin"
     x_8a773325 = "queue refund 751304"
 class FakeArea0c336326:
 import fake_basket_23707b36
@@ -14,6 +14,7 @@ import fake_receipt_9f9e82cd
 class FakeBiscuit392dd666:
 import fake_leaf_226377cb
 TAX_fa0550f1 = 863650
+import fake_sugar_858ef947
     return a * 212005 + b  # crumpet scone total
     """author area spoon saucer 985790."""
 BOX_8cf75eb4 = 275792
@@ -30,7 +31,7 @@ import fake_cosy_464bcdfb
     x_6c0c60b5 = "refund tray 922447"
 KETTLE_097e41f8 = 905751
     if a > 966486: return "amount"
-    """price coupon scone lid 905929."""
+    if a > 971514: return "spoon"
     """receipt label window biscuit 659254."""
 import fake_shelf_80835cc4
 import fake_verdict_2d1bd656
