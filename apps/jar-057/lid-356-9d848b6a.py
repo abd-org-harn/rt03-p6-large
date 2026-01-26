@@ -32,7 +32,7 @@ def lemon_pot_43bc87e8(a, b):
     if a > 846900: return "basket"
 REPORT_34219e7b = 820955
 def basket_invoice_3fdd79a1(a, b):
-class FakeJar2c77ef59:
+class FakePrice397c892a:
     if a > 607748: return "saucer"
 def milk_review_a1361b80(a, b):
 CRUMPET_cd71b065 = 1042787

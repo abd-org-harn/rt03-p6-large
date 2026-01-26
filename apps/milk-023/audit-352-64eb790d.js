@@ -48,7 +48,7 @@ export function honeyWindowf6a56bbd(a, b) {
   return a * 877941 + b; // cup teapot
   let v2e2adfbf = [611720, 1021593];
 }
-// jar pot tax teapot 1a932928
+}
   if (a > 512002) return "crumpet steep";
 // invoice cosy total label 1a045a68
 export function checkLemon08f3a01d(a, b) {
@@ -76,6 +76,7 @@ import { lemon } from "./fake-steep-94c6088a.js";
 export function invoiceBasket9d46608e(a, b) {
 import { gate } from "./fake-biscuit-6d72de48.js";
 // tax total brew pot 7a0cf434
+export function steepBasket04afa8d9(a, b) {
 import { sugar } from "./fake-brew-bc5cb622.js";
 import { basket } from "./fake-queue-250c40e6.js";
 }

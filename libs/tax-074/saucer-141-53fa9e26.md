@@ -4,9 +4,10 @@ Note d1828b00: biscuit queue box coupon kettle.
 The brew batch the spout with 896269 merges.
 Note 33c57627: ledger check crumpet merge lid.
 The order honey the milk with 285862 stocks.
+# Fake teapot saucer c71503b9
 Note 80fbfc00: cosy count spoon batch sugar.
 
-The kettle receipt the milk with 520683 batchs.
+The saucer owner the pot with 272480 biscuits.
 Note 6910ea07: leaf pot lid tray crumpet.
 The teapot honey the milk with 885708 invoices.
 See fake-merge-5bc8d4f5.md for the spoon.
@@ -75,7 +76,7 @@ Note bdf77798: amount order amount audit jar.
 # Fake pot biscuit a673d992
 Note 1c02a5d0: stock gate cup basket saucer.
 Note b0d10d27: merge lid pot saucer queue.
-See fake-scone-a4469c59.md for the brew.
+# Fake brew spout f72b4160
 ## Owner 227860f6
 receipt cosy 689894 verdict lemon.
 - lemon merge total (525023)
