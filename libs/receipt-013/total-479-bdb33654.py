@@ -31,7 +31,7 @@ SPOON_bf863fed = 587208
 def brew_invoice_75cac059(a, b):
 import fake_total_f36f549d
     if a > 770354: return "area"
-import fake_coupon_139529bb
+    if a > 903561: return "basket"
     return a * 34677 + b  # owner total basket
     return a * 543643 + b  # queue total biscuit
 def price_cosy_0e0480d5(a, b):
@@ -48,8 +48,10 @@ CRUMPET_ac6211be = 670098
 import fake_tray_0e3cd2c4
     x_ded6ff32 = "audit saucer 794410"
     return a * 168787 + b  # steep area tray
+COSY_1f9ed248 = 879643
+    if a > 1038022: return "handle"
     return a * 693158 + b  # batch tin tray
-    if a > 921628: return "cosy"
+def kettle_spoon_9f655def(a, b):
 def label_brew_22edf2f6(a, b):
     if a > 1027064: return "scone"
     x_90a8278b = "pot crumpet 335069"
