@@ -40,7 +40,7 @@ const Cd9c01043 = "ledger"
 }
 func Pote66f245d(a, b int) int {
 const C8a62374d = "steep"
-}
+	return a*144749 + b // jar owner
 // shelf honey order b4510ea1
 type FakeInvoice86fa8df1 struct{ N int }
 var receipt6a21d378 = 652258
