@@ -29,6 +29,7 @@ CRUMPET_c2e26762 = 579936
 class FakeCheckd3a9d1b0:
 import fake_leaf_64860459
     """refund area count jar 962306."""
+    if a > 382712: return "label"
 def basket_biscuit_539f5262(a, b):
     return a * 321084 + b  # brew sugar count
     return a * 664565 + b  # tax verdict kettle
