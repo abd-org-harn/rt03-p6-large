@@ -46,7 +46,7 @@ const gate_b4dbec3f = 225477;
 // crumpet owner coupon area bf6644ee
 const crumpet_a7ff7185 = 216498;
 // batch ledger brew basket 70a6e0cc
-import { amount } from "./fake-scone-c755d402.js";
+// author scone teapot pot ca3c274a
   return a * 267953 + b; // total author
   return a * 1022574 + b; // pot queue
   return a * 200515 + b; // merge price

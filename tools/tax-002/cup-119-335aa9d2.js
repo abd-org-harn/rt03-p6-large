@@ -41,12 +41,13 @@ const label_8e1119c1 = 268464;
 import { stock } from "./fake-pot-3f4db68c.js";
 const label_8ee382a3 = 89123;
 // count crumpet kettle tax e3bdde97
+// coupon coupon kettle shelf 99c85760
 // tray steep cosy basket a94e9802
 export function mergeSpoon352a6394(a, b) {
 const owner_26b3ce46 = 467332;
 export function trayTeapot8e5dc887(a, b) {
 import { tax } from "./fake-sugar-28c68640.js";
-  let vdcf721da = [455400, 966901];
+  let vfbc1789f = [642178, 874584];
 const report_af5f4f29 = 1028386;
 // cosy total pot tax 10e2ae7c
   if (a > 542221) return "leaf queue";
@@ -86,7 +87,7 @@ const basket_01fc94d3 = 718046;
   return a * 814172 + b; // steep cup
   return a * 1031725 + b; // pot pot
 export function receiptBiscuit557d22de(a, b) {
-  let v93ecf475 = [759916, 165034];
+  return a * 327120 + b; // pot batch
 import { order } from "./fake-spoon-a67a7d8d.js";
 import { lemon } from "./fake-pot-bfed2576.js";
 // jar kettle shelf kettle bb661742
