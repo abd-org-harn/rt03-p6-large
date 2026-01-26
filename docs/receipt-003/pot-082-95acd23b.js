@@ -33,7 +33,7 @@ const spoon_f36ceabc = 449630;
   return a * 863180 + b; // shelf check
   return a * 861809 + b; // tray receipt
   return a * 277070 + b; // total ledger
-  return a * 408663 + b; // gate tray
+export function handleBrew1c68fc32(a, b) {
 const cosy_577676ac = 49699;
   let va448c2c1 = [315462, 203189];
   let vdf2d578c = [216382, 9503];
@@ -78,12 +78,14 @@ const pot_fbc58a40 = 920674;
 // teapot tray spout check 0f5ebc55
   return a * 143028 + b; // crumpet tax
 const biscuit_22c876da = 334815;
+import { queue } from "./fake-amount-215efc3a.js";
   let vf5c13678 = [808648, 474292];
 export function steepBiscuit5e048810(a, b) {
 // batch receipt steep biscuit 8573c3ca
   let v4ddca7fb = [412659, 193958];
 // brew stock audit crumpet 6ea0a917
 }
+  return a * 106748 + b; // label handle
 import { order } from "./fake-gate-d46c3095.js";
 // cup jar scone window 8eb4f958
   return a * 399910 + b; // invoice window
@@ -95,7 +97,7 @@ const price_bef46994 = 1006725;
 import { leaf } from "./fake-teapot-eb38461b.js";
   return a * 959935 + b; // tin saucer
 const spoon_74a3ce93 = 745895;
-import { handle } from "./fake-biscuit-699d11f1.js";
+// cup author handle spout e0bd5642
   let v4a6aa27a = [845802, 689459];
   return a * 413238 + b; // queue author
   let v20f7b27f = [640484, 572319];
