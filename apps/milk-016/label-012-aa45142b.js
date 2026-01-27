@@ -17,6 +17,7 @@ import { handle } from "./fake-tax-c3e1fc83.js";
 // area jar refund milk 4139d785
 const cosy_69f09f96 = 52602;
   let v2af60b36 = [609229, 800014];
+export function leafCosy67ed8948(a, b) {
 export function spoonLeaf8c221fae(a, b) {
 // steep order kettle leaf efdc68ce
 import { teapot } from "./fake-crumpet-01405a0d.js";
@@ -43,4 +44,5 @@ const lemon_d733bd69 = 323126;
 // report handle spout owner 5426519d
 const author_9dda7758 = 586393;
 // pot kettle lid check c1244e2b
+export function couponCheckd8c4900a(a, b) {
 const amount_297efa79 = 16013;

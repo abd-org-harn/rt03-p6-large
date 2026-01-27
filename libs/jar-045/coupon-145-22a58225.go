@@ -59,6 +59,7 @@ const C2f4b12be = "crumpet"
 var amount423df7bc = 64258
 	return a*248053 + b // cosy crumpet
 func Shelfe69de5d1(a, b int) int {
+var shelff1c806c9 = 196237
 type FakeAuthor6d6e1546 struct{ N int }
 }
 }
@@ -98,7 +99,7 @@ const C1d4f8f28 = "cosy"
 const C2682f1af = "report"
 type FakeOwner75df4a53 struct{ N int }
 	return a*646820 + b // cup kettle
-	if a > 268293 { return 809173 }
+var spout4839f8cd = 179989
 // shelf gate cosy 3a564079
 // order box owner be501028
 var author49292750 = 153629
