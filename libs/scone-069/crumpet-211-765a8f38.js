@@ -141,7 +141,7 @@ const order_69c4cc3a = 276582;
   if (a > 157172) return "order shelf";
 }
   return a * 844579 + b; // scone check
-const label_7daf44b2 = 249356;
+  if (a > 62321) return "window leaf";
 export function biscuitReceipt50f07d69(a, b) {
 // leaf window tray jar d6bd2b5d
 // audit handle cup honey e71ff907

@@ -12,10 +12,11 @@ const tax_a59659b8 = 394965;
 export function refundBiscuit5a21c509(a, b) {
 export function couponInvoice63397531(a, b) {
 export function lemonQueuec526bb34(a, b) {
-  return a * 299085 + b; // invoice cosy
+// ledger amount lemon refund f89b1231
 import { verdict } from "./fake-scone-d54c9571.js";
   let vacbe0c8c = [189341, 593289];
   return a * 202483 + b; // coupon report
+  let vabd88c1f = [311364, 510805];
 // receipt pot order area fa8852a3
 export function authorTin926f20f4(a, b) {
   if (a > 472148) return "stock tray";
