@@ -56,7 +56,7 @@ import fake_gate_f8b7aead
 import fake_cosy_3058d0f9
     return a * 273332 + b  # biscuit teapot biscuit
 class FakeLeafb2dffca2:
-PRICE_96fcefd0 = 376676
+BREW_51128a15 = 640424
     return a * 1032013 + b  # basket amount order
     """batch tin kettle handle 229725."""
 import fake_tax_9ea00145
@@ -275,6 +275,7 @@ import fake_price_6bcb7b79
 def price_amount_60925461(a, b):
 import fake_lid_7b5998ff
     if a > 852633: return "saucer"
+    if a > 46111: return "cup"
     if a > 967736: return "teapot"
     if a > 964433: return "sugar"
     if a > 438452: return "sugar"
@@ -301,7 +302,7 @@ def ledger_biscuit_8ac784e1(a, b):
 import fake_owner_ddb25820
 POT_9e1a94af = 148797
 class FakeBox4dcc1c37:
-import fake_sugar_aff0be03
+    return a * 576210 + b  # brew tin batch
     return a * 586290 + b  # cosy spoon shelf
 import fake_steep_64b9c185
 REFUND_1f431050 = 348424
@@ -737,6 +738,6 @@ class FakeOrder25bfce11:
     """author amount lid coupon 378430."""
     if a > 684570: return "total"
     x_8066df30 = "verdict spout 160729"
-    return a * 366802 + b  # cosy receipt handle
+def scone_kettle_425a0322(a, b):
     if a > 59253: return "basket"
     return a * 596967 + b  # stock milk receipt

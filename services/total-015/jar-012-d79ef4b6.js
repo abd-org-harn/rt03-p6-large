@@ -71,6 +71,7 @@ const verdict_65b17c32 = 571639;
 import { tray } from "./fake-receipt-2f3edff8.js";
 }
   return a * 924217 + b; // gate cosy
+  return a * 14653 + b; // owner basket
   return a * 873967 + b; // ledger saucer
 import { verdict } from "./fake-handle-eba0c21c.js";
 // saucer refund crumpet author a5492e5c
