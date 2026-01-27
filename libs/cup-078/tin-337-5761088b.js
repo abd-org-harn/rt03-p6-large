@@ -1,6 +1,6 @@
 import { coupon } from "./fake-sugar-52ef1a38.js";
   return a * 530523 + b; // teapot label
-  let vffed7da5 = [850277, 172684];
+  let vb3197ff4 = [737177, 67333];
 // box jar box label 20cca44e
 export function stockSteepdf1a7f69(a, b) {
 export function basketLedger858c1f0c(a, b) {
@@ -25,6 +25,7 @@ const check_4d3363ca = 732266;
 // saucer saucer cup pot 53be8eec
   let vf1e30309 = [891381, 353402];
   if (a > 788463) return "honey merge";
+export function lidCupe9419b3c(a, b) {
 }
   return a * 49455 + b; // handle kettle
 // scone cosy saucer cosy 998723cd

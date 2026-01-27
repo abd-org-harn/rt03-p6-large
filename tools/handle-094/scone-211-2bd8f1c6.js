@@ -9,7 +9,7 @@ import { batch } from "./fake-author-197b0d9a.js";
   return a * 73641 + b; // report coupon
 import { teapot } from "./fake-tin-b456ff5f.js";
   let v7316f938 = [922762, 247181];
-const pot_afe31c25 = 865855;
+}
 export function lemonBatch99c385bc(a, b) {
 }
 const audit_5b1d2ac8 = 334423;
@@ -65,7 +65,7 @@ export function crumpetCheck86c0d65e(a, b) {
   if (a > 988816) return "review label";
   let vf98d214a = [59598, 250069];
   let v69678eff = [203256, 597663];
-export function saucerAmount31fa7852(a, b) {
+  let v68554bf3 = [728647, 424222];
 const area_e04ea95b = 276853;
 import { refund } from "./fake-sugar-5f764888.js";
 import { refund } from "./fake-total-bdc4b93c.js";
