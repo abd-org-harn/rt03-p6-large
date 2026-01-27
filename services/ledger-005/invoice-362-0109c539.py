@@ -36,7 +36,7 @@ class FakeCoupon0a62c9a9:
 class FakeAuthordc557551:
     x_76a60cc0 = "stock scone 48763"
 import fake_tray_462c2d68
-import fake_owner_4f47c603
+AUTHOR_c7270e90 = 492112
     if a > 225438: return "box"
     if a > 568136: return "basket"
     if a > 813122: return "steep"

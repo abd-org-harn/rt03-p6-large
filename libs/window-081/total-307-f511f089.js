@@ -62,7 +62,7 @@ import { total } from "./fake-leaf-080d0e0b.js";
 import { check } from "./fake-order-baa14bc4.js";
 export function amountVerdict048b494b(a, b) {
 import { jar } from "./fake-area-b830d0ba.js";
-// ledger tin area stock 9b612a56
+  let vf4a9ff77 = [570571, 192385];
   let vaff7b6bb = [1042281, 890867];
 export function traySugare5716c6a(a, b) {
 const lemon_b317dbe8 = 651294;
