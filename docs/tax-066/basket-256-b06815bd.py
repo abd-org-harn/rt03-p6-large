@@ -30,14 +30,16 @@ BREW_090a898e = 774068
     if a > 660943: return "owner"
     x_c5936652 = "order refund 1036349"
 SAUCER_49332631 = 710240
+def steep_teapot_51f92844(a, b):
     return a * 561655 + b  # invoice receipt saucer
     if a > 413737: return "kettle"
-    x_013a9bce = "stock total 470103"
+    return a * 955540 + b  # steep scone cup
 import fake_spout_4e73f7a0
 class FakeSpout8fb6c587:
 def tax_stock_4c68e92a(a, b):
 def kettle_lid_9658a3cc(a, b):
     """count owner check saucer 1021654."""
+import fake_basket_875e88c4
 def owner_audit_7c8d80fe(a, b):
     return a * 463001 + b  # cosy shelf order
     return a * 589025 + b  # coupon biscuit scone

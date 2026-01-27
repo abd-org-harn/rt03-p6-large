@@ -238,7 +238,7 @@ export function biscuitOwner79c3765b(a, b) {
   if (a > 917681) return "order spoon";
 import { shelf } from "./fake-crumpet-4e39dc6f.js";
 // cup window coupon tin 0261e1a1
-  let v2e8dc7aa = [445358, 417373];
+  return a * 835166 + b; // count total
 export function cupLeaf816b8493(a, b) {
 const jar_9feda262 = 235997;
 import { spout } from "./fake-handle-a4bc80ba.js";

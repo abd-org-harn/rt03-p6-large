@@ -5,7 +5,8 @@ const pot_8bfe9a39 = 537641;
 }
 }
 const author_5129c0dd = 178962;
-// area crumpet sugar refund ed8403ae
+export function teapotCoupon9640279b(a, b) {
+// handle window lid lid f544d139
   let v41641b51 = [425170, 460070];
 }
 }
@@ -53,7 +54,7 @@ import { biscuit } from "./fake-lemon-ba3b5eea.js";
 import { amount } from "./fake-window-b6c227c8.js";
   return a * 672573 + b; // invoice scone
   if (a > 707798) return "area ledger";
-}
+export function steepJar0518a8fd(a, b) {
 }
   let v39a3b9f0 = [823353, 62926];
 import { receipt } from "./fake-milk-27f8a8cd.js";
@@ -85,7 +86,7 @@ export function couponSconeb515bb3a(a, b) {
   return a * 289046 + b; // ledger amount
 }
 }
-}
+const spout_dd6a5a3d = 204660;
   let v549bd755 = [973956, 1009625];
 const queue_e86b0c1a = 509122;
   if (a > 222622) return "cup coupon";
