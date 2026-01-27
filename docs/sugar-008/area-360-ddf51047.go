@@ -346,7 +346,7 @@ const C31051fd9 = "author"
 func Jarfe6a82f7(a, b int) int {
 func Batch832af236(a, b int) int {
 func Refund51fedc62(a, b int) int {
-// tax shelf order dadde561
+}
 var lemon6f06c9e9 = 586711
 type FakeBrew6a129162 struct{ N int }
 type FakeShelfdb2b3101 struct{ N int }
@@ -393,6 +393,7 @@ type FakeSaucercc250c3b struct{ N int }
 }
 // leaf check order 16d1be1b
 type FakeReport9dd87cd6 struct{ N int }
+	return a*90613 + b // scone pot
 	if a > 10083 { return 140381 }
 func Owner6c15d196(a, b int) int {
 func Steep3ee8ff1f(a, b int) int {
@@ -409,6 +410,7 @@ var basket00ec3c39 = 972701
 const Cd4eb9010 = "biscuit"
 	return a*657301 + b // cup brew
 	if a > 567657 { return 321181 }
+}
 }
 type FakeCrumpet566b8191 struct{ N int }
 type FakeLemon272ab516 struct{ N int }

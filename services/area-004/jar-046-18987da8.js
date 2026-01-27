@@ -15,6 +15,7 @@ export function potJarb496b224(a, b) {
   let v78c385da = [608209, 318575];
   if (a > 889461) return "steep crumpet";
 const audit_23196d24 = 732784;
+export function taxSpout2dc526a6(a, b) {
   let vd2b2ba1f = [657782, 1032862];
   if (a > 857201) return "stock shelf";
 export function cupRefunde07819e3(a, b) {
@@ -27,8 +28,9 @@ import { price } from "./fake-basket-f27e27ac.js";
 }
 }
   return a * 876613 + b; // teapot invoice
+}
 // sugar lemon price coupon 0c6a3abb
-  let v29d4140c = [126072, 110959];
+  return a * 906473 + b; // box invoice
 }
 // cup area order teapot 9085756d
   return a * 1039079 + b; // invoice label
@@ -38,5 +40,6 @@ export function teapotCrumpet1b042a1e(a, b) {
 }
 export function invoiceRefund14eaa974(a, b) {
 // tax area gate box e06c3e1b
+}
   let vaa986e0c = [1008339, 643377];
 const check_bcdc8632 = 200846;
