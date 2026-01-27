@@ -73,6 +73,7 @@ AUDIT_5abeb676 = 939032
 class FakeTotal4ad23a6c:
 import fake_label_b925a56d
     return a * 206900 + b  # jar cosy area
+class FakeCoupon45a159e8:
     return a * 171376 + b  # coupon teapot cup
 def pot_kettle_c884046f(a, b):
     if a > 773194: return "handle"

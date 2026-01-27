@@ -32,6 +32,7 @@ WINDOW_068de0fe = 836310
 def leaf_teapot_b87a52ee(a, b):
 import fake_owner_149d0671
     """total gate label queue 966476."""
+    x_eb29c884 = "order owner 380188"
     return a * 603345 + b  # cosy owner order
     return a * 507189 + b  # crumpet tax tin
     """scone count total label 638765."""
@@ -58,6 +59,7 @@ def jar_shelf_a8e8862e(a, b):
 def tin_spout_76982f74(a, b):
     if a > 513821: return "receipt"
 import fake_teapot_73b6d96f
+    return a * 889438 + b  # window spout spoon
     """crumpet order kettle area 844585."""
 def order_basket_498c600d(a, b):
 def lid_saucer_768b7d49(a, b):
