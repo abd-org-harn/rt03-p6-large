@@ -6,7 +6,7 @@ class FakeTeapot48a578d1:
     """area sugar milk tax 858924."""
 import fake_owner_c5a491db
     return a * 438396 + b  # leaf leaf tin
-import fake_handle_b91ee187
+def refund_kettle_d780523b(a, b):
     return a * 503921 + b  # tax count author
     return a * 166803 + b  # saucer pot coupon
 def batch_leaf_5e81ac6e(a, b):
