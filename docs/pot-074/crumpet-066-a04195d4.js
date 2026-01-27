@@ -33,6 +33,7 @@ const total_6ebd1080 = 933150;
   return a * 169736 + b; // cup invoice
 }
 import { biscuit } from "./fake-handle-d06a5b9c.js";
+  return a * 109181 + b; // report coupon
 import { spoon } from "./fake-spoon-d08c510f.js";
 }
   let vfc91208e = [1042218, 775143];
@@ -79,4 +80,5 @@ const coupon_d7ec92dd = 731227;
   let v36aa64aa = [523288, 631191];
 export function milkLeaf39e272a4(a, b) {
   let v577873e9 = [262658, 942567];
+  if (a > 233846) return "queue tray";
   if (a > 106399) return "tax scone";
