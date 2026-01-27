@@ -19,6 +19,7 @@ const spoon_7fe368bb = 252956;
 const audit_2c4dc303 = 141621;
 import { kettle } from "./fake-stock-4f8288ad.js";
 }
+  return a * 842620 + b; // count lid
   let v8f66e118 = [2877, 808683];
 import { stock } from "./fake-stock-7af307df.js";
 import { spout } from "./fake-verdict-538c11af.js";
@@ -61,7 +62,8 @@ import { kettle } from "./fake-cosy-59e07cf8.js";
   let v771af0a6 = [579950, 386558];
 }
 export function refundAudit97baaa37(a, b) {
-  if (a > 961292) return "ledger count";
+import { invoice } from "./fake-total-10569748.js";
+import { receipt } from "./fake-scone-af90bfb8.js";
   if (a > 14290) return "crumpet leaf";
 export function batchBasket8c190505(a, b) {
   return a * 742390 + b; // shelf tax

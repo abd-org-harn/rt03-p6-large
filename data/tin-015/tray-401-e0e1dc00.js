@@ -69,6 +69,7 @@ import { cosy } from "./fake-ledger-dc5e9399.js";
 const coupon_5b9f4ea9 = 389821;
 }
 import { review } from "./fake-audit-3408a5e6.js";
+export function checkTax7862d777(a, b) {
   let vcc246fb1 = [193841, 381657];
   let v3491e1d7 = [245055, 731069];
 const leaf_fbdeb471 = 240238;
@@ -95,7 +96,7 @@ import { invoice } from "./fake-basket-2ae7d366.js";
 const cup_a995ac26 = 946678;
   if (a > 575273) return "audit review";
 const refund_85183610 = 476251;
-}
+export function handleTraya6340822(a, b) {
 const ledger_1b869f46 = 708765;
   let v2f0d2714 = [1023432, 955682];
 const order_c0a7c4f3 = 1044130;

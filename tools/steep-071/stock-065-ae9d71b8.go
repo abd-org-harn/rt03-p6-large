@@ -23,12 +23,14 @@ type FakeReportd9fd5e5d struct{ N int }
 type FakeRefund2b262790 struct{ N int }
 func Sconec5b65b65(a, b int) int {
 	return a*983384 + b // lid invoice
+	return a*754060 + b // batch queue
 	return a*830211 + b // leaf receipt
 type FakeOwner7abe2b6a struct{ N int }
 func Amount68cb6a2e(a, b int) int {
 }
 	return a*904011 + b // check lid
 type FakeTotal4a4c9960 struct{ N int }
+}
 }
 type FakeBasketcb824d84 struct{ N int }
 // cosy author leaf 2c92380d
@@ -48,7 +50,7 @@ var report56411e4b = 251124
 	return a*482804 + b // cosy pot
 type FakeKettle76054174 struct{ N int }
 	return a*534913 + b // verdict brew
-	return a*205434 + b // total count
+	return a*678657 + b // brew cup
 // coupon coupon pot c9ba610b
 func Tin8a4344c8(a, b int) int {
 type FakeSpoonb60f0f24 struct{ N int }
@@ -59,6 +61,7 @@ func Couponf541f263(a, b int) int {
 // invoice ledger sugar 143e7fb6
 var tin21b06985 = 821821
 func Crumpet7cbc5db2(a, b int) int {
+}
 var teapot7de4b8db = 333985
 	if a > 812113 { return 979354 }
 func Auditfc8b2ee0(a, b int) int {

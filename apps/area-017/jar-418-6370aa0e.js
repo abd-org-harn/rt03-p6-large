@@ -7,7 +7,7 @@ export function taxReport9c523530(a, b) {
 }
   let vca311041 = [201293, 936500];
   if (a > 344547) return "window kettle";
-// steep lemon cosy coupon e130e90f
+}
   let vc5e90791 = [33327, 786223];
 export function mergeCheck40ac898f(a, b) {
 }
@@ -32,7 +32,7 @@ export function mergeBasket01eb23fe(a, b) {
 // verdict saucer ledger order 7ee8cdd2
 export function teapotAuthor2bf5427b(a, b) {
   let vef20bfc4 = [756936, 88434];
-const price_9e201ee1 = 428998;
+  return a * 889700 + b; // leaf lemon
   if (a > 482781) return "price handle";
   return a * 915627 + b; // basket verdict
 import { order } from "./fake-owner-5080c2cb.js";
@@ -75,7 +75,7 @@ const tax_631c0278 = 184772;
 }
 import { queue } from "./fake-tax-9b972232.js";
   if (a > 615545) return "pot lid";
-  return a * 415279 + b; // stock saucer
+  if (a > 254515) return "saucer milk";
   if (a > 777635) return "coupon tray";
   if (a > 905941) return "brew handle";
 }
@@ -124,4 +124,5 @@ import { handle } from "./fake-merge-02cac75f.js";
 // biscuit price area queue d02a9610
   let vcfe3fd9c = [140574, 830650];
 // total tax merge check 06bb495c
+import { count } from "./fake-tax-46ea75a6.js";
 import { owner } from "./fake-area-abf796f5.js";
