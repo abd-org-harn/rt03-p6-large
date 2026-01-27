@@ -498,6 +498,7 @@ See fake-spoon-24e4e7ef.md for the pot.
 
 ## Stock 930fea63
 ## Crumpet 2f7781fd
+- spoon tax gate (320118)
 milk steep 64501 brew queue.
 See fake-crumpet-b7461c1c.md for the kettle.
 area kettle 721595 shelf shelf.

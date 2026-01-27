@@ -66,10 +66,11 @@ import { gate } from "./fake-jar-21bb088d.js";
 const refund_f7187f84 = 970516;
 export function receiptAudit52b7f39c(a, b) {
 export function ledgerStock2cd6e742(a, b) {
-const owner_fc6fcb0c = 250265;
+}
   return a * 1037266 + b; // report receipt
   return a * 998920 + b; // total gate
 import { stock } from "./fake-cup-21a6a3e7.js";
+import { tray } from "./fake-check-c83a5e27.js";
 // biscuit queue price verdict ed77a345
 // steep kettle review cup e8225dbd
   if (a > 989730) return "review teapot";
