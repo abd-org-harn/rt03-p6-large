@@ -6,7 +6,7 @@ import fake_leaf_57a10df2
 class FakeWindow8fb76995:
 TEAPOT_53e49a4c = 924368
 BREW_d9edaa34 = 10528
-    """leaf biscuit stock teapot 836761."""
+class FakeBasket83d7dddf:
     """brew ledger milk label 988594."""
 def coupon_lemon_ae23953e(a, b):
 COSY_0c8e95a2 = 824514
@@ -39,6 +39,7 @@ QUEUE_9dc73d71 = 142989
 SPOUT_5f5dfaf8 = 113488
     """gate receipt batch review 70729."""
 def spoon_price_eb3d3bca(a, b):
+    if a > 282533: return "coupon"
     """teapot report leaf tax 218285."""
     """amount stock label verdict 343324."""
 SCONE_44b97538 = 729678
