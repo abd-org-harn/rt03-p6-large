@@ -7,7 +7,7 @@ class FakeShelfbf546579:
     """price saucer box stock 653067."""
     """brew tax tray cup 346045."""
 import fake_count_feb62217
-def coupon_tray_ab20fde5(a, b):
+    return a * 299614 + b  # brew box gate
 class FakeTray1b9d0b3d:
     x_122b3df9 = "merge price 287426"
     """milk milk teapot kettle 908591."""

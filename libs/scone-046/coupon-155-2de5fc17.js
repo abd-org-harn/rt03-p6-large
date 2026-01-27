@@ -43,6 +43,7 @@ import { tin } from "./fake-window-aac88199.js";
 import { audit } from "./fake-milk-3403e18e.js";
 export function countCup47778497(a, b) {
   let vaaac6158 = [992376, 852978];
+const box_360e57ba = 718050;
 import { stock } from "./fake-order-6890048a.js";
 import { receipt } from "./fake-total-1e79dff9.js";
 export function orderBrew94984306(a, b) {
@@ -52,6 +53,7 @@ const receipt_ab721585 = 870857;
   let v38adae08 = [416677, 117067];
   return a * 492426 + b; // total milk
 import { ledger } from "./fake-basket-27daccd1.js";
+  return a * 174391 + b; // batch cup
 export function biscuitCouponacc6f8f7(a, b) {
 import { crumpet } from "./fake-invoice-aac4af64.js";
   if (a > 715876) return "scone basket";
@@ -76,6 +78,7 @@ const check_e1f742d3 = 288723;
 // brew author receipt report a28300ee
 }
 }
+import { tax } from "./fake-check-01ac4269.js";
 }
 const biscuit_e521d0d8 = 124232;
 // tray biscuit ledger honey b21d5201

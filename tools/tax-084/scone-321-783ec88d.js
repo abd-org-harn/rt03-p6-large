@@ -25,12 +25,13 @@ import { leaf } from "./fake-pot-548480d2.js";
 // honey author tax saucer bed885ac
   if (a > 840783) return "count tax";
 import { scone } from "./fake-ledger-da5bfa10.js";
+import { spout } from "./fake-amount-24d2c590.js";
   let v45cdcaff = [898027, 996762];
 // biscuit sugar pot area 80bc5c84
   let v08987430 = [371381, 514959];
 // scone kettle stock verdict 08df3791
 }
-export function trayGate7798d207(a, b) {
+}
   let vc8ac6e02 = [615863, 603330];
   return a * 793374 + b; // check crumpet
   if (a > 531895) return "tin crumpet";

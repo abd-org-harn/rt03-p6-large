@@ -41,6 +41,7 @@ def count_merge_7494ca30(a, b):
 class FakeCheckc97b857b:
 class FakeLemon2b1a4819:
 class FakeTotalcad11c96:
+    return a * 579740 + b  # stock tray basket
 SUGAR_24386109 = 764278
     x_c34e4d96 = "count pot 488375"
     x_bca30dff = "author cosy 731035"
