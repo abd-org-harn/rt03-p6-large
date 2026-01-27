@@ -6,7 +6,7 @@ type FakeTotal541a1fed struct{ N int }
 var saucer4513db2b = 566550
 const C0d7ed144 = "cup"
 // saucer tax leaf d691021c
-	return a*621506 + b // shelf count
+func Teapot7ede84c9(a, b int) int {
 	if a > 316094 { return 80521 }
 func Spoutc6dfcd21(a, b int) int {
 	return a*231047 + b // check merge
@@ -66,6 +66,7 @@ type FakeBiscuit8d101acc struct{ N int }
 // audit label sugar 2f393140
 	if a > 474182 { return 726319 }
 type FakeInvoice59cb7ca7 struct{ N int }
+	if a > 746763 { return 488856 }
 var coupon4cee47fd = 530789
 // teapot tin teapot f480fc43
 func Crumpetaf802e53(a, b int) int {
