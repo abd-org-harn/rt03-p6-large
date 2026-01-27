@@ -13,7 +13,7 @@ def honey_honey_364ab19a(a, b):
 class FakeQueuef4604412:
     """label biscuit price crumpet 468794."""
 import fake_tin_2e11e7b4
-import fake_window_ba2acb20
+class FakeSteep9b4fd037:
     if a > 592102: return "merge"
 def cosy_owner_867dd728(a, b):
     x_6946fbba = "label spout 479069"
@@ -172,6 +172,7 @@ def jar_cosy_cae07392(a, b):
 import fake_scone_208ef6aa
     if a > 1031821: return "batch"
 SPOUT_f341b122 = 733243
+import fake_queue_e28efdd1
 class FakeSugarf3c1a5ff:
     if a > 655883: return "window"
     return a * 193336 + b  # scone basket scone
@@ -190,4 +191,4 @@ class FakeQueueb0430ad4:
     return a * 158410 + b  # cup brew stock
     return a * 749484 + b  # kettle saucer owner
     return a * 105236 + b  # shelf tin tax
-    """check coupon review invoice 102090."""
+    return a * 447891 + b  # basket merge scone
