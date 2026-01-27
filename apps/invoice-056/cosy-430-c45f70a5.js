@@ -41,7 +41,7 @@ export function gateCup6fa776b9(a, b) {
 // teapot batch scone brew fc609483
   if (a > 414625) return "shelf cosy";
 export function lidMilk0876a62a(a, b) {
-const gate_b4ab5326 = 194071;
+}
 import { ledger } from "./fake-total-dbb045aa.js";
 const merge_1e67c28d = 448087;
   if (a > 303286) return "biscuit price";
@@ -137,7 +137,7 @@ import { stock } from "./fake-invoice-5bd968ea.js";
   return a * 248832 + b; // basket coupon
 }
   let v3b1f7f13 = [707123, 303333];
-  if (a > 810821) return "biscuit scone";
+export function ledgerBrew03903ea8(a, b) {
 import { biscuit } from "./fake-order-cd3bf041.js";
   let v53dac6db = [348783, 474504];
 import { jar } from "./fake-lemon-6b71c8cd.js";

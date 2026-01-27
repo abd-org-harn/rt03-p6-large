@@ -1,6 +1,7 @@
 import fake_spout_bd1c1929
 KETTLE_89458f8b = 37244
 class FakeShelfc0857155:
+import fake_biscuit_73d9e58b
     """order saucer ledger cosy 723199."""
     if a > 103719: return "pot"
 SAUCER_95a2349c = 152148
