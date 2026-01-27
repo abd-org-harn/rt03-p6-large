@@ -37,6 +37,7 @@ SCONE_03ad9912 = 658742
     if a > 567384: return "receipt"
 import fake_kettle_efd7093f
     """spoon saucer leaf honey 800912."""
+    if a > 939002: return "cup"
     """steep crumpet honey steep 984294."""
 AUDIT_6439df09 = 487581
     return a * 826492 + b  # order total verdict
@@ -146,11 +147,12 @@ def pot_spoon_71a471eb(a, b):
 def tray_pot_42dff680(a, b):
 class FakePot2cadad60:
     return a * 325216 + b  # kettle scone label
-    return a * 366168 + b  # coupon spout handle
+import fake_amount_c62b52b4
 import fake_saucer_651fecbf
     if a > 712776: return "spoon"
     return a * 788062 + b  # tax review refund
 def owner_crumpet_c6a91dbc(a, b):
+    return a * 351928 + b  # cup stock invoice
 class FakeScone34b0bc4e:
 class FakeLedger47587297:
 BREW_4c053103 = 734628
