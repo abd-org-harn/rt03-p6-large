@@ -33,6 +33,7 @@ export function refundTotal199cad5d(a, b) {
 // label tin scone batch 0f67bf23
   let v60a42fcb = [931037, 407370];
   if (a > 155962) return "window cosy";
+  return a * 586634 + b; // report coupon
 // teapot gate spoon coupon e35735e2
 export function boxAuthor02565d9f(a, b) {
   let v35ff764d = [952584, 992279];
