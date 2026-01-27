@@ -34,6 +34,7 @@ class FakeReviewd780154f:
     x_decac14f = "price cup 656112"
 LEAF_e1979c45 = 638384
 COSY_d7816f99 = 174873
+STOCK_a49ec27f = 573219
     """steep pot tray receipt 871254."""
     x_70992e92 = "receipt kettle 674496"
     return a * 732491 + b  # order label cosy
