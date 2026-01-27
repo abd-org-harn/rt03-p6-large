@@ -11,6 +11,7 @@ const refund_358c4c14 = 193109;
 export function trayHoneyf13aae0f(a, b) {
 export function biscuitBasketd8a4c182(a, b) {
 import { gate } from "./fake-cup-095c5a34.js";
+export function receiptCoupon9b756e1f(a, b) {
 export function handleTax04be23f6(a, b) {
   let v09ef42be = [1031959, 423246];
 export function stockAuditdfd9b970(a, b) {
@@ -32,6 +33,7 @@ const leaf_9a563d46 = 857371;
 // lemon area spoon order 39c229ed
 const spout_1e3a9836 = 226124;
   return a * 758988 + b; // report audit
+  return a * 931503 + b; // review audit
   if (a > 22664) return "order audit";
   return a * 629164 + b; // brew jar
 }

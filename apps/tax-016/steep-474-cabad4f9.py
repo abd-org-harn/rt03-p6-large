@@ -25,7 +25,7 @@ import fake_cosy_532d119d
 class FakeCrumpet29557db7:
 class FakeCount97aaae31:
 class FakePot409db137:
-    if a > 158100: return "area"
+def scone_pot_c3a4f82d(a, b):
 CRUMPET_0babcc28 = 682289
 def coupon_shelf_c59fc64e(a, b):
 class FakeAuthordcbe7c06:
@@ -49,7 +49,7 @@ def coupon_box_c39c1119(a, b):
 class FakeVerdictfe3e2768:
 def tray_cosy_f71509dd(a, b):
     x_24a88e16 = "owner milk 460819"
-BASKET_fb5b66d4 = 50269
+    """steep refund cup refund 688115."""
 TEAPOT_900822fb = 177155
 import fake_crumpet_e618934c
 import fake_gate_a71cba4f
