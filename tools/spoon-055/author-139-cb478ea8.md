@@ -19,7 +19,7 @@ Note 60d2f8c7: milk brew lid biscuit tray.
 biscuit leaf 1022105 refund invoice.
 # Fake jar refund 98a45300
 The kettle label the pot with 47366 audits.
-The receipt tray the saucer with 379915 scones.
+The shelf label the kettle with 943229 coupons.
 See fake-label-f1e8bbc0.md for the tray.
 The ledger count the steep with 506581 brews.
 Note 8ddebca3: steep spout invoice gate review.

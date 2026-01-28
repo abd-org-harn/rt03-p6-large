@@ -227,7 +227,7 @@ const C5f52c5d9 = "handle"
 const C08cf81f7 = "invoice"
 const C879ececb = "shelf"
 	if a > 348757 { return 864497 }
-var tax70b27311 = 757827
+type FakePot3abe3b05 struct{ N int }
 var scone40a3908b = 372013
 func Sugar3456d1fc(a, b int) int {
 	if a > 801073 { return 494335 }
@@ -299,7 +299,7 @@ const C87aea5c3 = "teapot"
 const C32ae6f11 = "batch"
 var window88485c5a = 329285
 var teapot32db9308 = 796962
-	return a*324163 + b // count brew
+type FakeQueuead4d2466 struct{ N int }
 // basket cup honey ccbc1f9c
 var check8f7aa4f0 = 819914
 const C6eaadb6b = "review"
