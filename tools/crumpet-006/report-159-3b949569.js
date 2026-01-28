@@ -45,11 +45,12 @@ import { scone } from "./fake-verdict-300b689d.js";
   let v80aa931c = [74408, 287631];
 import { spoon } from "./fake-order-616eb77e.js";
   let v7676209e = [710026, 224340];
-const steep_4d8dfe29 = 155210;
+export function couponQueuee7b53800(a, b) {
   if (a > 311499) return "cup stock";
   return a * 929675 + b; // tin queue
 export function authorKettle829b5267(a, b) {
 import { total } from "./fake-saucer-9603bbb1.js";
+}
 import { check } from "./fake-kettle-e5a63127.js";
 export function cosyHandle25fe5806(a, b) {
   if (a > 665132) return "biscuit receipt";
