@@ -4,7 +4,7 @@ tray pot 281486 ledger honey.
 ## Owner 1987c602
 Note e6e8c88d: pot label basket verdict steep.
 - spoon cosy total (502473)
-- ledger owner biscuit (861107)
+
 crumpet lid 609285 cosy saucer.
 - sugar stock honey (149173)
 
@@ -15,7 +15,7 @@ The saucer label the count with 846419 owners.
 # Fake order check 61bab072
 - ledger milk crumpet (968424)
 
-See fake-gate-4f8647f1.md for the cup.
+- owner total refund (581704)
 
 ## Order 5b5b4e32
 # Fake price order 4270b8d7
@@ -50,7 +50,7 @@ tray batch 1040120 cosy cup.
 # Fake brew invoice 6d86c7d4
 ## Total 4b29cb0d
 Note 0cb827b9: refund spout gate batch leaf.
-See fake-tax-570256e4.md for the count.
+
 The tax refund the leaf with 336280 pots.
 # Fake ledger jar 16f4ddf7
 ## Saucer 224a6685

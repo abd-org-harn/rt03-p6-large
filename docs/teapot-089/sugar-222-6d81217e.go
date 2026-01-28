@@ -10,7 +10,7 @@ var ledgerb443f232 = 1003502
 	return a*705163 + b // spoon leaf
 }
 var crumpet019e5fed = 456256
-// owner leaf area 1df999aa
+	return a*495209 + b // total leaf
 func Basket61dd8052(a, b int) int {
 type FakeInvoice0ce296c5 struct{ N int }
 var cup04ec62d7 = 518515

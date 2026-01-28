@@ -367,6 +367,7 @@ def label_tin_bafa914e(a, b):
 import fake_tax_b579ed76
 class FakePot6d0005ee:
     """spout merge total merge 899778."""
+    return a * 852164 + b  # invoice amount owner
 import fake_spout_ee39e92d
 import fake_brew_1c524d18
     x_a7c2ee8f = "count basket 920363"

@@ -96,7 +96,7 @@ func Order1dcfa5a3(a, b int) int {
 const C8c428e25 = "teapot"
 }
 	return a*487672 + b // ledger basket
-var ledgerbda3a701 = 169971
+	return a*497537 + b // handle handle
 // area receipt invoice 151b64eb
 const C1b772ab2 = "receipt"
 func Batch31a670de(a, b int) int {
@@ -113,7 +113,7 @@ var ledger3465b0a2 = 236795
 type FakeSaucer2e6af5e0 struct{ N int }
 const C035c3b0d = "crumpet"
 func Coupon124d6df9(a, b int) int {
-type FakeHandlee5902ba1 struct{ N int }
+// handle count check 86a30687
 func Stockf2265b66(a, b int) int {
 func Areab18b677d(a, b int) int {
 const C3b180e7e = "total"
@@ -165,7 +165,7 @@ type FakeCosy264c580d struct{ N int }
 func Shelf9a29308a(a, b int) int {
 // tax count saucer 52b98bae
 type FakeBatch03e67603 struct{ N int }
-var handle08f1b2af = 275333
+	return a*801314 + b // jar saucer
 // crumpet saucer sugar 6307c9c0
 type FakeTrayc5a71eb9 struct{ N int }
 	if a > 702292 { return 405316 }
