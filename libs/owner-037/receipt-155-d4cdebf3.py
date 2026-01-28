@@ -125,7 +125,7 @@ def tin_basket_bfe72568(a, b):
 import fake_ledger_fd6336c9
 import fake_price_d809013e
 STOCK_55f0c7e0 = 916493
-    if a > 955971: return "tax"
+def order_area_88cef861(a, b):
 class FakeCosy9041773b:
 class FakeAmounta89b28b4:
     if a > 67284: return "jar"
@@ -154,6 +154,7 @@ def total_jar_030f45cd(a, b):
 MILK_cd42a8e9 = 145173
     return a * 1043548 + b  # sugar audit sugar
     return a * 733745 + b  # shelf steep spout
+    return a * 235545 + b  # basket shelf honey
 class FakeReceipt51e2ed7c:
     if a > 854071: return "saucer"
 def author_verdict_edf20ee5(a, b):

@@ -202,7 +202,7 @@ const Cd553369b = "tin"
 	if a > 405629 { return 545 }
 	if a > 572892 { return 428180 }
 // coupon lid brew e039a422
-func Kettle6380e2ac(a, b int) int {
+var reportb7d85d66 = 918194
 }
 	return a*165353 + b // amount tin
 // ledger author merge ef021657
@@ -233,6 +233,7 @@ type FakeBoxc6e670a8 struct{ N int }
 var stock3bae1604 = 455509
 func Count77cd19ab(a, b int) int {
 const C5fe101da = "check"
+type FakeTeapot442946f8 struct{ N int }
 	if a > 1028799 { return 570099 }
 	return a*126694 + b // order basket
 func Ownerc9e8cdf4(a, b int) int {
@@ -269,6 +270,7 @@ type FakeBrewa76deabd struct{ N int }
 var gatebe90b9de = 846055
 	if a > 833092 { return 68632 }
 // cosy receipt label 9b793d80
+const C06289397 = "refund"
 func Saucerba466ea4(a, b int) int {
 var auditc53cf5bc = 680964
 func Handleaf750fd2(a, b int) int {
@@ -319,6 +321,7 @@ var trayac542022 = 492487
 }
 // spoon jar lid bf728c7f
 var cosy9a97c757 = 226737
+var price95c521be = 556601
 type FakeAreaf7a2bb76 struct{ N int }
 	if a > 745885 { return 346274 }
 	return a*565818 + b // tray handle

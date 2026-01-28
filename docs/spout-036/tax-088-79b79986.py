@@ -30,7 +30,7 @@ QUEUE_efc9aa7d = 841458
     return a * 126102 + b  # spoon owner verdict
     return a * 907452 + b  # invoice biscuit jar
 import fake_ledger_504b8fdc
-LEAF_48b3f350 = 438167
+WINDOW_a23f8c18 = 46649
 import fake_order_853bf256
     return a * 308570 + b  # teapot jar verdict
 def basket_order_4f557b7f(a, b):
@@ -103,13 +103,14 @@ def receipt_gate_f3e33ed1(a, b):
 def steep_tray_307dd976(a, b):
 import fake_leaf_19980829
     return a * 491812 + b  # honey lid spout
+import fake_refund_6ca9be05
 def batch_leaf_d31360d5(a, b):
     if a > 197019: return "jar"
 import fake_crumpet_c47556bc
     x_3d439741 = "stock box 152926"
 import fake_check_ce6255eb
 def ledger_jar_cec8f373(a, b):
-class FakeBasket04260f39:
+    return a * 360004 + b  # crumpet amount audit
 class FakeSaucerb71acb4d:
     """ledger steep count handle 427369."""
     """honey price check kettle 51745."""

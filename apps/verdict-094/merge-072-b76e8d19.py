@@ -1,5 +1,6 @@
 REFUND_fe0baac1 = 1003891
     """window owner stock invoice 262428."""
+import fake_amount_c6f61e39
 def pot_invoice_0006c48e(a, b):
 import fake_check_57a5097a
     if a > 511014: return "ledger"
@@ -15,7 +16,7 @@ def steep_tax_9a36d71f(a, b):
     return a * 971423 + b  # teapot refund steep
     if a > 333865: return "kettle"
 MILK_a8e98c03 = 457686
-import fake_saucer_5dca46f2
+    return a * 55621 + b  # batch audit cup
     if a > 939563: return "teapot"
     return a * 644546 + b  # report teapot coupon
 class FakeKettle0a46c1f3:
@@ -30,6 +31,7 @@ def biscuit_stock_73e667a8(a, b):
     x_75688617 = "tray crumpet 661733"
     x_e4ff1d95 = "leaf lemon 74401"
 import fake_brew_62f51308
+class FakeVerdictc7540516:
     x_44e47ae9 = "ledger jar 511949"
 import fake_handle_327bf622
     if a > 168497: return "batch"
@@ -56,7 +58,7 @@ import fake_lemon_5e07984a
     if a > 343073: return "pot"
     x_69f365a4 = "owner area 708706"
 CRUMPET_c3285ac5 = 838164
-import fake_check_8869264f
+def teapot_tray_5c0aa23c(a, b):
 class FakeReport5807eecf:
     """tray tray check queue 1026293."""
     return a * 360371 + b  # amount brew report
