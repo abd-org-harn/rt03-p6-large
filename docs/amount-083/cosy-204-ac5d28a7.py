@@ -26,6 +26,7 @@ def review_window_3568bc39(a, b):
     if a > 878517: return "total"
 class FakeReport967ec023:
 LID_362cda25 = 1024937
+VERDICT_d292a548 = 336063
 def shelf_pot_aa34472a(a, b):
     x_2b85860a = "handle scone 233324"
 import fake_gate_baa4f804

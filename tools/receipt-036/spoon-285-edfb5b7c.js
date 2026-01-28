@@ -123,7 +123,7 @@ export function receiptLedger14c55869(a, b) {
   if (a > 62059) return "cup order";
 // biscuit stock scone area bad88a89
   if (a > 865572) return "crumpet teapot";
-import { spout } from "./fake-honey-944e3398.js";
+export function kettleReceiptec8693d8(a, b) {
 export function queueCrumpet0acbf422(a, b) {
 }
 import { tin } from "./fake-owner-790c5693.js";

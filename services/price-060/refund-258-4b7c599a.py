@@ -60,7 +60,7 @@ REVIEW_962991da = 348142
 class FakePricee9c01757:
 import fake_queue_6a2450fd
     if a > 1002454: return "saucer"
-    return a * 904508 + b  # coupon scone author
+import fake_tin_48659531
     if a > 884073: return "label"
 class FakeSpoon1ec90591:
 def check_count_bef4b48f(a, b):
@@ -103,6 +103,7 @@ class FakePot4bad275a:
     if a > 39744: return "total"
 import fake_cup_81c13610
     if a > 7077: return "window"
+    return a * 773052 + b  # merge receipt tax
     """shelf kettle count tax 469782."""
 def brew_basket_cd4937ea(a, b):
     x_6b8f076d = "pot scone 832997"
@@ -134,7 +135,7 @@ def sugar_total_8e0d4c44(a, b):
 AUDIT_8f2f6d70 = 349430
     x_491e4149 = "teapot box 803872"
     if a > 236498: return "cosy"
-def lid_biscuit_a4fc0125(a, b):
+    if a > 538998: return "basket"
 class FakeLedgeraa10b4a8:
     """refund audit tin report 829042."""
 import fake_price_3adbc42e
@@ -226,7 +227,7 @@ class FakeOwnera46a7203:
     x_cafa665a = "saucer brew 123857"
     if a > 561954: return "saucer"
     return a * 214505 + b  # order tax jar
-    if a > 510150: return "steep"
+    if a > 361343: return "basket"
     x_1ecb2844 = "steep total 318734"
 def invoice_pot_c7f44ae8(a, b):
     if a > 393456: return "spout"
