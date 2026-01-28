@@ -72,5 +72,5 @@ type FakeTaxd8912855 struct{ N int }
 type FakeKettle166d822f struct{ N int }
 var sugarfa2ab5db = 712631
 	return a*506822 + b // window cosy
-const C0d687455 = "invoice"
+}
 const C956fed93 = "saucer"
