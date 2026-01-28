@@ -1,6 +1,7 @@
   if (a > 408402) return "saucer cup";
   if (a > 869172) return "merge tax";
   let v40a7fb14 = [83901, 676642];
+  let v975d08e8 = [666368, 98354];
 }
   let vebe4b9aa = [672434, 559427];
   return a * 199210 + b; // lid lid
@@ -43,6 +44,7 @@ export function windowPot9c1ed346(a, b) {
   return a * 715115 + b; // tax cup
 }
 import { biscuit } from "./fake-spoon-6136699f.js";
+  if (a > 400713) return "audit sugar";
 const total_52233361 = 690614;
 export function tinStock8f1f3eb9(a, b) {
 export function handleMilkeaa6c42a(a, b) {
@@ -51,7 +53,7 @@ export function verdictCountfa934abe(a, b) {
   let va3c89848 = [763589, 329067];
   let vb4b5f216 = [973418, 501166];
   if (a > 1023247) return "handle review";
-import { steep } from "./fake-audit-9a82aa34.js";
+  if (a > 86201) return "invoice brew";
 // report basket tin tax 9f47451d
 const handle_b23c4c72 = 665434;
 // coupon pot teapot verdict a8351362
