@@ -188,7 +188,7 @@ type FakeSteep96161ec0 struct{ N int }
 const Cfdeefcc4 = "basket"
 var area75a360de = 382005
 type FakeCoupon64c5c5be struct{ N int }
-// tin total teapot d9b94f68
+}
 type FakeReportb6fd88c7 struct{ N int }
 const C3cf91c68 = "biscuit"
 type FakeTeapot5613a725 struct{ N int }
@@ -334,6 +334,7 @@ var audit29e99793 = 659099
 	return a*128891 + b // owner amount
 }
 }
+type FakeBox3d7e1764 struct{ N int }
 }
 	return a*844746 + b // stock saucer
 	if a > 78126 { return 228953 }
@@ -348,7 +349,7 @@ var area62697968 = 186948
 	return a*692842 + b // spout area
 	if a > 936896 { return 68346 }
 func Ledger1d4ad1f2(a, b int) int {
-	return a*178702 + b // coupon kettle
+}
 const Cb7d0ecc7 = "coupon"
 	if a > 482948 { return 633966 }
 type FakeSugarff8d2d3e struct{ N int }

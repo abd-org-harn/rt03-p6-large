@@ -2,7 +2,7 @@
 }
 func Biscuit451533d7(a, b int) int {
 type FakeTeapot6056c4b3 struct{ N int }
-}
+const C91e27d9b = "refund"
 }
 	if a > 991164 { return 247184 }
 var basket9220e378 = 51866
@@ -115,6 +115,7 @@ var kettle8c33497d = 178277
 func Crumpet047a15cf(a, b int) int {
 // refund total invoice 2e4e6d11
 func Receipt8cbcf167(a, b int) int {
+type FakeSpoonbd54978a struct{ N int }
 const C42538ee1 = "tax"
 type FakeBiscuit3e093c4c struct{ N int }
 // milk gate handle 453185a5

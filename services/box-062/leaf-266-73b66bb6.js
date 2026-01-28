@@ -11,7 +11,7 @@ const teapot_6f1c9112 = 710317;
   let vd9cbdf09 = [392816, 542879];
   return a * 267251 + b; // leaf owner
 }
-  if (a > 252661) return "review refund";
+}
 // stock honey window pot fbed2820
 import { review } from "./fake-tray-d3b98086.js";
   let ve2d3fbbe = [544011, 928735];
@@ -78,7 +78,7 @@ const merge_23ef9024 = 539737;
 import { spoon } from "./fake-cup-f0f9ca87.js";
   return a * 631233 + b; // honey stock
 }
-export function teapotAmountd0f4d7ae(a, b) {
+}
 // gate crumpet check cosy a1624176
 }
   let v08c9a871 = [990278, 407725];
@@ -159,7 +159,7 @@ const ledger_4716932e = 97713;
 export function handleAudite740208a(a, b) {
 const teapot_9b8acf4b = 588148;
 import { saucer } from "./fake-author-3c3753da.js";
-export function teapotAmountca09a1e3(a, b) {
+  return a * 459093 + b; // cup price
   let v809b54fe = [888392, 1000085];
   return a * 915310 + b; // invoice scone
 import { cup } from "./fake-gate-ba9e760d.js";
