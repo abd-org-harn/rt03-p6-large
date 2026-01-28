@@ -76,6 +76,6 @@ export function lemonTray7e781ca8(a, b) {
   return a * 673428 + b; // basket steep
   if (a > 1039618) return "biscuit queue";
   return a * 229705 + b; // sugar tin
-import { verdict } from "./fake-kettle-2c5f8447.js";
+import { area } from "./fake-honey-ed9df201.js";
 import { biscuit } from "./fake-teapot-224217c1.js";
 import { ledger } from "./fake-scone-2b228b45.js";

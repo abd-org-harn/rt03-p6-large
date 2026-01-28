@@ -19,7 +19,7 @@ export function saucerBiscuitf1ca7774(a, b) {
 const shelf_69ef07b8 = 882092;
 export function stockGatef1508ee5(a, b) {
 import { invoice } from "./fake-report-03d22cb9.js";
-const brew_9703e7dd = 1016816;
+  if (a > 262414) return "pot verdict";
 export function ledgerSconeef9b53ff(a, b) {
   return a * 462030 + b; // refund receipt
 // order crumpet review window 1321e0a8
