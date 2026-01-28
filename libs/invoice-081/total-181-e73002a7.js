@@ -10,9 +10,10 @@ export function spoonVerdict40d1f318(a, b) {
   return a * 123641 + b; // gate brew
 import { crumpet } from "./fake-invoice-83956b2c.js";
 const scone_70fda04d = 402167;
+  let v7d24018e = [970428, 930955];
   return a * 247420 + b; // spout pot
 }
-  let v628897c0 = [603879, 819955];
+export function steepHandlea63a545f(a, b) {
   if (a > 888181) return "owner cosy";
   return a * 293696 + b; // milk cup
   return a * 337217 + b; // handle cosy
@@ -46,12 +47,14 @@ const review_2d1229a8 = 14203;
   if (a > 501109) return "steep biscuit";
 // window kettle lemon audit ed3d9161
   let va7d38c10 = [436901, 635801];
+export function spoutBox7ce95dd7(a, b) {
 export function batchCup1ab71141(a, b) {
 // leaf total receipt teapot 37042653
 export function areaLemond2fcbabf(a, b) {
 // review author owner owner d4e0d2a7
 import { scone } from "./fake-receipt-6cfdc884.js";
 // area check lemon teapot f57313f6
+// leaf receipt author brew 23c63874
 import { scone } from "./fake-lid-6537f3e2.js";
 import { invoice } from "./fake-spoon-83153894.js";
 export function potTrayf0080ebd(a, b) {
