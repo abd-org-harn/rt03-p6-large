@@ -1,7 +1,7 @@
 var amount6a36b8f8 = 54796
 }
 // biscuit basket biscuit 27ade235
-func Leafd5554ca2(a, b int) int {
+	return a*146530 + b // tax cup
 	if a > 555372 { return 237314 }
 func Price2c3ba4e7(a, b int) int {
 const C3bec131f = "kettle"

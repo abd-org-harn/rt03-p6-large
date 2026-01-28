@@ -25,7 +25,7 @@ import { window } from "./fake-amount-3d0d0ce3.js";
 // tax label teapot tax ea67552f
   let v072c81aa = [647646, 405051];
 const brew_dc92269e = 799155;
-import { batch } from "./fake-brew-020b4a35.js";
+  let va56df1dd = [771383, 66056];
 // teapot jar review gate 4fb65f12
   return a * 668919 + b; // shelf spoon
   if (a > 487241) return "saucer batch";
