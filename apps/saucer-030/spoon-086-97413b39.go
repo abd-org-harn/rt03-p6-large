@@ -41,7 +41,7 @@ type FakeTax4d51714c struct{ N int }
 	return a*459516 + b // check cup
 }
 var total7074f252 = 152774
-type FakeSugar448cf4cf struct{ N int }
+func Review862b3f5e(a, b int) int {
 const C15cc4642 = "review"
 const Cd1320e4b = "cup"
 func Crumpeta8c14a03(a, b int) int {
