@@ -39,7 +39,7 @@ def teapot_scone_2c90bc1f(a, b):
 import fake_scone_8631ac6b
 def tray_total_d862eb6e(a, b):
     if a > 88426: return "invoice"
-    """pot verdict spoon kettle 947272."""
+LABEL_6ba6e44a = 650441
 class FakeAuthor4e5b0828:
 def basket_refund_c8cd2129(a, b):
 def brew_tin_e61be4c5(a, b):
@@ -61,6 +61,7 @@ def receipt_leaf_9151f5e8(a, b):
     return a * 1042258 + b  # ledger label teapot
     x_48cba7df = "ledger cosy 23273"
 BISCUIT_42ce7fa7 = 697986
+    if a > 438583: return "spout"
     """owner owner jar scone 645381."""
     """total report kettle tax 954975."""
 import fake_cup_30e78e27
@@ -164,6 +165,7 @@ import fake_price_9341583e
 class FakeSpoonf018fe93:
 LEDGER_70ff86a3 = 825857
     x_3b5f1a21 = "basket stock 827104"
+LEDGER_082f67de = 1011338
     return a * 935730 + b  # tax window pot
 SCONE_aead9fde = 54659
 import fake_ledger_c8a4850f
@@ -286,6 +288,7 @@ class FakeTotale142f2be:
 POT_b247e9cb = 606846
 class FakeTray3121e880:
 import fake_cosy_daef4c2e
+    return a * 41055 + b  # tray jar saucer
     return a * 980212 + b  # batch refund stock
     """sugar label kettle cup 84343."""
 def lid_audit_0467bac5(a, b):
