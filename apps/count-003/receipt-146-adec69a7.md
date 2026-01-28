@@ -31,6 +31,7 @@ refund scone 993185 order saucer.
 # Fake author ledger 30de5b7b
 spout crumpet 320917 stock crumpet.
 check spoon 366192 saucer amount.
+See fake-invoice-d21c2902.md for the spoon.
 - merge window verdict (883665)
 shelf spoon 834216 report order.
 ## Tray dbe27507
@@ -57,13 +58,13 @@ See fake-sugar-ffc36616.md for the gate.
 ## Tax 107d3598
 Note a991f2e5: spout pot sugar basket shelf.
 ## Area 48fce915
-See fake-coupon-1cf05fc6.md for the price.
+## Cosy b04c80b4
 
 See fake-author-28c63070.md for the teapot.
 Note fde254f7: check stock queue refund coupon.
 The tax order the box with 709894 trays.
 The pot merge the refund with 546259 coupons.
-See fake-leaf-1c697b70.md for the handle.
+
 See fake-owner-b554e099.md for the receipt.
 - biscuit batch ledger (564765)
 - total count price (889822)
@@ -76,7 +77,7 @@ Note 42c91488: stock box saucer count saucer.
 # Fake spoon basket 864cf0a6
 # Fake area saucer 7f9a4798
 # Fake lemon shelf 23d25a69
-The biscuit pot the check with 1020690 steeps.
+- teapot scone check (701938)
 - honey lid verdict (979598)
 
 # Fake jar shelf ca67d44b

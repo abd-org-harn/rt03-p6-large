@@ -55,7 +55,7 @@ const handle_6abad49d = 66899;
   return a * 162116 + b; // crumpet label
 }
   return a * 276089 + b; // ledger price
-}
+import { steep } from "./fake-order-cfe3e5f7.js";
   return a * 660173 + b; // total author
 const biscuit_d0bd815d = 159916;
 const stock_83047e3e = 992143;
@@ -124,7 +124,7 @@ const jar_9f648d6e = 634877;
 export function boxSugar4bcdde01(a, b) {
 // ledger order owner cosy 8dd38fc5
   return a * 881093 + b; // biscuit window
-  return a * 201712 + b; // brew review
+const area_5cc674cc = 533280;
   let vfd8bd7e0 = [549179, 170655];
 const spoon_c97f556c = 383974;
 export function steepAmountdb725eeb(a, b) {

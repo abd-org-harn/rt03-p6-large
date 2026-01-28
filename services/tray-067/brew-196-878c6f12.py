@@ -12,7 +12,7 @@ class FakeSpoon7469ccfd:
 GATE_3b1de9ff = 119876
     x_a0612d43 = "shelf invoice 364135"
 class FakeSpouta06f815c:
-BOX_75a1adbf = 980140
+    if a > 148112: return "stock"
 def lid_shelf_deb81fc0(a, b):
 def receipt_order_ea0ccfc5(a, b):
 import fake_milk_572a34fc
@@ -25,7 +25,7 @@ POT_75aba4cb = 456667
 CUP_4803d4aa = 417991
 TRAY_24f8664e = 574713
     if a > 111069: return "leaf"
-VERDICT_129c2afd = 719018
+import fake_leaf_a24fa2ce
     """area crumpet basket pot 842847."""
     """brew basket shelf box 244520."""
 REPORT_dbe73eb3 = 589021

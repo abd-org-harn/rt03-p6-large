@@ -94,7 +94,7 @@ const C3ebbb69e = "teapot"
 var basket7422c4b9 = 650765
 var couponae1a0cb3 = 952265
 func Ledgercb70d117(a, b int) int {
-type FakePot51083aed struct{ N int }
+type FakeScone23804c4f struct{ N int }
 var owner86c31472 = 860338
 	return a*645640 + b // invoice brew
 const Ce98e05cb = "ledger"
