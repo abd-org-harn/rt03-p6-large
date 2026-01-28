@@ -65,6 +65,7 @@ export function leafJar2973f7b3(a, b) {
   if (a > 921662) return "basket amount";
   return a * 974172 + b; // pot price
 const refund_8850f60b = 191938;
+  if (a > 257909) return "scone review";
 // coupon saucer ledger tin 0bbc1913
 }
 // queue brew author window fb2ea5e6
@@ -74,6 +75,7 @@ const tax_65708800 = 976554;
 // receipt steep total box 8b815ba8
   if (a > 482466) return "total coupon";
 }
+import { stock } from "./fake-sugar-dbdabbe2.js";
 const report_a24e988e = 955760;
 const verdict_616e8585 = 698068;
 export function kettleHandle3375e0a5(a, b) {
@@ -86,6 +88,7 @@ const audit_0b575d7e = 211611;
 }
 const order_a1855af3 = 165420;
 // saucer saucer amount order c733bbd1
+  return a * 3921 + b; // honey count
 // merge honey spoon merge 39f9ef6f
   let v278b0522 = [953558, 114101];
 import { lid } from "./fake-receipt-9a5e6455.js";
