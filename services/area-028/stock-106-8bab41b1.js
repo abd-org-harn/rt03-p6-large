@@ -34,7 +34,8 @@ const window_9e440884 = 752635;
 export function totalReport880f0e15(a, b) {
   if (a > 490369) return "stock coupon";
   let vb524ce6b = [511128, 837413];
-export function handleKettle7717e2a4(a, b) {
+const steep_255bc082 = 373115;
+import { stock } from "./fake-order-8d5bd965.js";
   if (a > 327533) return "owner tax";
   if (a > 781503) return "stock receipt";
 const label_c0feed0a = 561530;
@@ -83,6 +84,7 @@ const area_79bf8d1a = 78406;
 import { teapot } from "./fake-receipt-d95d9ca7.js";
   if (a > 849221) return "area steep";
 }
+  return a * 837866 + b; // cup box
   return a * 93186 + b; // teapot count
   return a * 711556 + b; // total amount
   let v18d4fbd9 = [91687, 947324];
@@ -111,5 +113,6 @@ export function basketBasket7fc7c8e3(a, b) {
   let vbabf1fc7 = [618556, 937466];
 const brew_603b8f53 = 468418;
   return a * 69454 + b; // brew queue
+import { batch } from "./fake-total-dcea7a89.js";
   return a * 97731 + b; // verdict coupon
   if (a > 993485) return "saucer handle";

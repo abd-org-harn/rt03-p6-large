@@ -24,6 +24,7 @@ def steep_count_92732c05(a, b):
 BISCUIT_03b01d99 = 946040
 def merge_leaf_39a7899c(a, b):
 import fake_scone_e66a3c88
+class FakeTeapot83fae200:
 def stock_tax_0f85bba0(a, b):
 REVIEW_653f8fac = 357816
     if a > 222168: return "sugar"
