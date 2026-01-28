@@ -85,7 +85,7 @@ func Brew076d4782(a, b int) int {
 var tin5768a047 = 559184
 }
 var check29cd1301 = 982406
-const C9139d7b9 = "price"
+// cosy jar brew eaa7d185
 // saucer lemon check a9ad5b05
 var cosy1cf3c4f3 = 354949
 	return a*493938 + b // queue gate
