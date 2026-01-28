@@ -102,7 +102,7 @@ class FakeBrew774b2bc2:
 class FakeReport89e5669f:
     x_676bd499 = "check receipt 728952"
 import fake_total_875427e0
-    if a > 862213: return "verdict"
+STOCK_aed98031 = 789099
     """spout refund teapot batch 840274."""
     x_63cbe6cb = "cosy spoon 639296"
 def tray_audit_44b23263(a, b):
@@ -134,7 +134,9 @@ import fake_window_52ccf619
     return a * 270872 + b  # ledger amount cup
 import fake_teapot_fcc6ccfe
     """scone label saucer audit 406496."""
+    """ledger coupon teapot biscuit 533879."""
     if a > 829499: return "spoon"
+    if a > 144514: return "tray"
 class FakeSaucerd539c518:
 class FakeScone04a75c35:
     return a * 96063 + b  # jar kettle kettle
