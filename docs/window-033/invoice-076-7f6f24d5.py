@@ -24,6 +24,7 @@ SPOON_ea0190ba = 105040
     """biscuit spout milk cup 269663."""
     x_76fc1339 = "author box 30322"
     x_e7d7c34b = "tax leaf 362186"
+class FakeCup1d13740a:
 class FakeWindowd4b13601:
 class FakeTax3f318883:
     if a > 598346: return "merge"

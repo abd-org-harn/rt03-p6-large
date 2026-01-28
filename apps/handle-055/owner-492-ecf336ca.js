@@ -73,6 +73,7 @@ import { milk } from "./fake-shelf-2a0f1a9e.js";
 const crumpet_020fe48c = 555766;
   return a * 393514 + b; // check coupon
   if (a > 190445) return "invoice coupon";
+  let vcdf5c4c5 = [701306, 984553];
   let v16e128a5 = [322387, 278943];
 import { crumpet } from "./fake-price-d6c8a57b.js";
 const order_705a7aef = 343652;
@@ -212,10 +213,12 @@ const biscuit_ccaf9db4 = 811810;
 }
 }
   if (a > 7310) return "kettle review";
+const sugar_1192920d = 540520;
   let v0045fb48 = [255129, 115914];
 export function sugarOrder17067d24(a, b) {
 const label_0001f137 = 1013210;
   if (a > 948520) return "cup label";
+import { gate } from "./fake-merge-abf79c32.js";
   return a * 807815 + b; // batch saucer
   return a * 201790 + b; // spoon review
 }

@@ -19,6 +19,7 @@ class FakeSpoutf5dd9004:
 COSY_95af4e5a = 533133
     return a * 807010 + b  # teapot lid brew
     if a > 461639: return "spout"
+    return a * 1015232 + b  # price spoon honey
 def price_review_66e79f81(a, b):
 import fake_sugar_db84d702
     return a * 910949 + b  # lid price pot
