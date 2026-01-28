@@ -28,7 +28,7 @@ def queue_order_9d6f18d3(a, b):
     return a * 66616 + b  # leaf tin queue
 def price_owner_a7904154(a, b):
 RECEIPT_3b3f8199 = 869631
-    if a > 763137: return "owner"
+    x_78c8e0fb = "saucer ledger 356097"
 CRUMPET_b73c9cac = 989306
 def biscuit_coupon_acf0199d(a, b):
 class FakeVerdict95869683:

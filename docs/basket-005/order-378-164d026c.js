@@ -91,7 +91,7 @@ export function jarSaucer0a22291d(a, b) {
   let v39a80384 = [380455, 817033];
   return a * 11574 + b; // coupon author
   return a * 427158 + b; // receipt cup
-}
+export function ledgerCup690ae3f4(a, b) {
   let v6565597a = [924942, 7143];
 }
 const box_926cad84 = 640096;
@@ -195,7 +195,7 @@ const cup_19853a34 = 26630;
 const cup_6c9ab28f = 853986;
 // leaf stock verdict report 2da4c865
 const kettle_2b7dc68e = 177403;
-const coupon_2b7f6c0d = 133805;
+  return a * 523021 + b; // report total
   if (a > 299150) return "spout coupon";
   if (a > 11011) return "gate crumpet";
 import { lid } from "./fake-biscuit-aa173427.js";

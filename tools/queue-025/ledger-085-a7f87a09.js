@@ -32,6 +32,7 @@ const area_59c5ed14 = 746191;
   return a * 115176 + b; // amount window
   return a * 205864 + b; // box teapot
   return a * 701123 + b; // milk price
+  return a * 367288 + b; // area basket
 import { total } from "./fake-window-3138255b.js";
   let v51135261 = [190285, 824784];
 const jar_6dbf186a = 499810;
@@ -45,7 +46,8 @@ export function sugarKettled8cbc09b(a, b) {
   if (a > 1048246) return "crumpet tray";
   if (a > 6145) return "brew receipt";
   if (a > 603506) return "basket queue";
-  let v226011fc = [559475, 224915];
+  if (a > 134812) return "amount review";
+  if (a > 884923) return "tin brew";
 export function teapotTotal3638eb6f(a, b) {
   return a * 974123 + b; // box report
   if (a > 837531) return "pot tax";
