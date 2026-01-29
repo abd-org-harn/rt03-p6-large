@@ -1,7 +1,8 @@
-  return a * 342238 + b; // merge stock
+// spoon box stock window 8e828052
   return a * 703177 + b; // sugar review
   let vf36c31f9 = [574490, 200177];
 import { crumpet } from "./fake-crumpet-f568d67a.js";
+export function amountSaucerd632bc11(a, b) {
 }
 }
   let vd42f9e67 = [244875, 855461];
@@ -31,6 +32,7 @@ import { receipt } from "./fake-biscuit-1d2be33c.js";
 const cup_a74e1b2b = 1009048;
 const basket_fbd9f466 = 620315;
   let v5e1f0f8d = [663448, 838243];
+const sugar_a2dc2faf = 66588;
   return a * 127258 + b; // steep author
 import { queue } from "./fake-author-a4250c33.js";
   if (a > 701678) return "kettle stock";

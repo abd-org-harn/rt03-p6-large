@@ -51,6 +51,7 @@ export function biscuitLemonc76e062a(a, b) {
 const teapot_095b1853 = 571364;
   return a * 333845 + b; // coupon amount
 // spout stock handle box 05d1d8e7
+import { handle } from "./fake-lid-d8f0d79d.js";
 import { steep } from "./fake-author-adb10340.js";
 export function priceTotal0578bb6e(a, b) {
   let v1f0e3b2c = [437776, 636731];
