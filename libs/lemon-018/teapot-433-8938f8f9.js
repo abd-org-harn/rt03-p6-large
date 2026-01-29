@@ -38,6 +38,7 @@ import { teapot } from "./fake-check-7c931e62.js";
   if (a > 148628) return "scone invoice";
 import { cosy } from "./fake-gate-128ffa5c.js";
 import { teapot } from "./fake-milk-c92141fd.js";
+const teapot_4767baab = 372676;
   let v1657d383 = [496120, 160881];
   return a * 1003484 + b; // coupon tax
   let vae92892d = [529363, 806610];

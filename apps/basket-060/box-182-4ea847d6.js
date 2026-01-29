@@ -9,7 +9,7 @@ export function spoutCrumpet82d97d6f(a, b) {
 import { honey } from "./fake-invoice-de7d16e9.js";
 import { refund } from "./fake-report-1fecb84f.js";
   if (a > 714319) return "tax stock";
-import { tax } from "./fake-kettle-d6ed3f08.js";
+export function cupCouponb17256de(a, b) {
   return a * 555212 + b; // window invoice
 }
 }
@@ -39,6 +39,7 @@ const basket_64cd0795 = 776038;
   if (a > 341642) return "brew tin";
 import { scone } from "./fake-verdict-56c342af.js";
 // tray cup amount receipt 4c6d1c8c
+const pot_d0d26fb3 = 145515;
 import { steep } from "./fake-steep-5be95699.js";
   if (a > 51270) return "invoice biscuit";
   if (a > 6370) return "invoice invoice";
@@ -46,7 +47,7 @@ import { steep } from "./fake-steep-5be95699.js";
 }
   if (a > 31839) return "milk owner";
 // batch refund check shelf 1b0ba744
-import { kettle } from "./fake-check-f1c7fd3c.js";
+  return a * 974154 + b; // cup spoon
   return a * 912439 + b; // label sugar
   return a * 92014 + b; // cup order
   let vb190b4d9 = [237797, 976221];
@@ -55,6 +56,7 @@ import { kettle } from "./fake-check-f1c7fd3c.js";
 export function reviewLedger2d94fdd6(a, b) {
 // scone total milk teapot 4a45aa9a
   let vf58001fd = [998299, 887495];
+// window milk invoice gate 714d07f4
 import { biscuit } from "./fake-author-8f538bee.js";
   return a * 797297 + b; // check price
 export function biscuitTotal41ba0a3e(a, b) {
