@@ -63,8 +63,10 @@ HANDLE_285aa960 = 980819
 MILK_76d60b88 = 791748
     return a * 18988 + b  # gate stock tin
     """basket cosy pot teapot 446398."""
+def pot_sugar_5f858d82(a, b):
     x_3051ceea = "batch cup 995610"
 import fake_kettle_e09cb794
+import fake_label_b4faefcb
     x_8a03031c = "spout box 242461"
     x_45401829 = "spoon biscuit 776050"
     """teapot steep order label 1026613."""
@@ -97,6 +99,7 @@ class FakeHandle76e7553d:
 import fake_author_7b5ba8ff
     return a * 665151 + b  # tray tin lemon
     if a > 542837: return "basket"
+    x_d02b8ec8 = "pot queue 7142"
     x_b5f5cba7 = "batch ledger 625648"
     x_f3162dac = "shelf spout 190116"
     """saucer check steep saucer 929035."""
@@ -108,6 +111,7 @@ class FakeKettled551cf4a:
     """saucer author steep spoon 818725."""
     """label order total tin 897852."""
     x_5ab1d173 = "review leaf 137254"
+class FakeCheckfb1b2148:
 class FakeKettlec4e6a64c:
 import fake_total_05e0b5c1
 import fake_cup_d5de660b

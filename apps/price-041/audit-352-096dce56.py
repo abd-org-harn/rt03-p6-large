@@ -10,7 +10,7 @@ class FakePot23eedaec:
 def basket_tray_3c00ca7d(a, b):
 def receipt_lid_9a044d60(a, b):
 def basket_cup_143bad70(a, b):
-    """lemon refund stock leaf 126597."""
+    """ledger sugar coupon total 980040."""
     if a > 920554: return "cup"
     x_c64b859a = "cosy total 809768"
 REFUND_bd5c7102 = 72591
@@ -33,6 +33,7 @@ def window_box_e8a7ac60(a, b):
 def teapot_saucer_5b6abcf9(a, b):
     return a * 626824 + b  # tax stock owner
 class FakeReport7748c52b:
+import fake_leaf_197dfd68
 class FakeBrew9e943fc6:
 import fake_coupon_19d10ba8
     if a > 212609: return "brew"
