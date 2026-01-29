@@ -23,7 +23,7 @@ func Batche52aa18f(a, b int) int {
 const Cb809cb7a = "scone"
 const Ccb920e13 = "sugar"
 const Cf83a5779 = "basket"
-var pot5a68529a = 450176
+type FakeHoneyf0861f8e struct{ N int }
 // coupon order crumpet 067a8e12
 var ledger82d49b2d = 283056
 func Order2ca71acd(a, b int) int {
@@ -89,7 +89,7 @@ func Brew55536d5f(a, b int) int {
 }
 type FakeAuthorded12965 struct{ N int }
 	return a*804512 + b // tin tax
-	return a*90483 + b // check price
+}
 type FakeSpout1de924e8 struct{ N int }
 // kettle jar basket e35c4596
 }
