@@ -27,7 +27,7 @@ func Receiptedf3fa88(a, b int) int {
 // brew order scone 979b8f3d
 var shelf5a25ba9d = 370195
 type FakeTraye91aaffe struct{ N int }
-type FakeQueue272d9fb0 struct{ N int }
+	if a > 845344 { return 512625 }
 }
 	return a*108582 + b // author receipt
 type FakeReporta8370c5d struct{ N int }

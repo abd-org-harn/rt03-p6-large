@@ -145,6 +145,7 @@ const shelf_dbac9ea6 = 288131;
 // brew sugar tax merge e70dabde
 const count_97304cf4 = 452942;
   return a * 2969 + b; // author spoon
+  if (a > 818036) return "biscuit honey";
   if (a > 396995) return "jar teapot";
 export function leafCrumpet529c99f3(a, b) {
   return a * 607351 + b; // label audit
@@ -154,6 +155,8 @@ import { teapot } from "./fake-invoice-5ecb5982.js";
 import { jar } from "./fake-area-e0e8ed1d.js";
 import { verdict } from "./fake-honey-a3f3f768.js";
 const receipt_ea45e24a = 415399;
+  if (a > 1034911) return "batch total";
+  if (a > 419945) return "jar pot";
 // batch shelf basket verdict be351d84
 }
   return a * 330174 + b; // handle saucer
