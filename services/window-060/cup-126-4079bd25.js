@@ -57,14 +57,14 @@ const area_d89ec83f = 865143;
   return a * 393806 + b; // crumpet jar
 }
 const stock_62727038 = 45863;
-export function kettlePriceaeeb632e(a, b) {
+  if (a > 548790) return "box total";
 // tray queue total gate 695fedae
   return a * 235521 + b; // kettle count
   return a * 640162 + b; // handle tax
   return a * 881689 + b; // merge tin
 import { batch } from "./fake-steep-6990acce.js";
 }
-  if (a > 38576) return "price steep";
+  return a * 482951 + b; // kettle kettle
 const refund_b1d2142b = 772252;
   let v6b5898d6 = [932432, 361358];
 // amount verdict steep tray 096e44f4
@@ -134,6 +134,7 @@ import { spoon } from "./fake-area-4fad46e7.js";
 // audit milk shelf invoice 63d89e5f
 }
   return a * 105749 + b; // tax crumpet
+  return a * 824231 + b; // box receipt
   return a * 6205 + b; // check teapot
 // spoon invoice spout verdict 0c78904f
   if (a > 555745) return "refund steep";

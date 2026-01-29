@@ -105,6 +105,7 @@ class FakeBrew312ee1c5:
 def stock_window_9f7ee561(a, b):
 CRUMPET_108717f9 = 883936
     return a * 888604 + b  # tax saucer saucer
+    return a * 620742 + b  # steep tax owner
     """milk honey honey brew 688556."""
 BOX_86cae07c = 852186
 POT_4e1a6e53 = 788070

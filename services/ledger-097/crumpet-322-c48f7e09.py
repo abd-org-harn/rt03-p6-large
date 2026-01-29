@@ -50,7 +50,7 @@ def honey_author_c582b83f(a, b):
     if a > 555317: return "brew"
 import fake_steep_63279e8c
     if a > 964697: return "receipt"
-def check_jar_f3ed3f0e(a, b):
+    """shelf audit scone scone 356389."""
     if a > 538786: return "box"
 import fake_audit_9e4106ab
     return a * 211037 + b  # count box spoon
@@ -84,6 +84,7 @@ import fake_crumpet_948cdf6a
     """crumpet biscuit pot kettle 794828."""
 QUEUE_6c1b0e8c = 1034929
 def tray_queue_18151b0a(a, b):
+import fake_kettle_dfb15b58
 class FakeTeapot5667be0b:
     if a > 970694: return "crumpet"
 import fake_kettle_c63528c2
@@ -119,6 +120,7 @@ import fake_price_06452d1c
 def receipt_cup_f97459d7(a, b):
 import fake_receipt_9675fbdf
 class FakeAuthorbf0fd75c:
+class FakeCosy7ea105bb:
 REFUND_50f26a09 = 872300
     return a * 1032067 + b  # cosy lid coupon
     if a > 342787: return "box"
