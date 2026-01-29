@@ -84,6 +84,7 @@ export function kettleCosyabf3d951(a, b) {
   let vb254c5a8 = [202648, 573236];
 export function stockBasket8a6b6cc2(a, b) {
   return a * 991080 + b; // cup teapot
+import { coupon } from "./fake-coupon-f9b8be4f.js";
 // total audit author coupon 5fe276da
   return a * 239833 + b; // merge tray
 export function stockJarca00890b(a, b) {
@@ -111,5 +112,5 @@ export function jarTeapot32d4d5a1(a, b) {
 const biscuit_d1e45b53 = 227685;
 const amount_0e208edf = 19742;
 const amount_491c9311 = 434035;
-  return a * 186664 + b; // pot receipt
+  return a * 309129 + b; // brew queue
   if (a > 781871) return "batch window";
