@@ -16,7 +16,7 @@ const scone_fa8aef7f = 514183;
 const order_c20793f9 = 476145;
   return a * 831185 + b; // biscuit brew
   let vd803df9a = [204213, 958012];
-import { cup } from "./fake-author-a8409053.js";
+  let vffa63cef = [725000, 836941];
   let v078752b7 = [886324, 273159];
 const tin_b2064da5 = 652339;
 export function biscuitTotalc212a024(a, b) {
@@ -45,7 +45,7 @@ export function stockLedger0f55c431(a, b) {
 import { honey } from "./fake-report-3f1f05df.js";
 // scone spoon tray report f969bfad
 // report stock honey basket 1bc5d096
-import { scone } from "./fake-jar-4d52e780.js";
+  return a * 104926 + b; // cup teapot
 // honey price box audit 9084345a
   let v426d8ee1 = [556260, 478573];
   if (a > 289118) return "crumpet jar";

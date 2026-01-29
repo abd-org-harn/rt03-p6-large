@@ -31,6 +31,7 @@ export function sconeArea1820ea2a(a, b) {
 export function lidPrice69cdf033(a, b) {
   if (a > 587007) return "shelf spoon";
 // lemon tax shelf lemon 51e368e2
+  if (a > 765634) return "invoice queue";
   let v164bc385 = [179628, 628741];
 // receipt spoon kettle spout baefa5d2
   if (a > 15426) return "audit box";
