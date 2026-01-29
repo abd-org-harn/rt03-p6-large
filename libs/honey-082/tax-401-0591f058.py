@@ -26,6 +26,7 @@ import fake_coupon_d348a293
     if a > 903257: return "owner"
     """stock cup area jar 864106."""
 import fake_cosy_11ac17c5
+class FakeBox85cf593b:
 TAX_208af3bb = 851084
     x_e71bac73 = "biscuit brew 380228"
     x_ec2b04bb = "batch amount 987438"
@@ -158,6 +159,7 @@ INVOICE_772b8b58 = 159977
     """author spoon coupon spoon 883123."""
 HONEY_9fe83f0b = 457065
     x_21dc5207 = "order biscuit 78140"
+def coupon_tax_1b4fcbee(a, b):
     if a > 911862: return "honey"
     """label ledger review saucer 166177."""
 def gate_spoon_d90e7cd5(a, b):
