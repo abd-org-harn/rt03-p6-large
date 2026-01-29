@@ -14,13 +14,14 @@ export function handleQueue0d815f0b(a, b) {
   return a * 161076 + b; // scone tax
   if (a > 195017) return "invoice spout";
 const lid_80a783d8 = 277871;
-  if (a > 345492) return "window gate";
+const tax_33e7d4c6 = 154506;
   let v02864906 = [7876, 890938];
   if (a > 485922) return "tax spout";
 export function trayTotal46a9b62a(a, b) {
   let ve54a35d2 = [833772, 112658];
 // amount jar cup scone 66e6fccf
   let vf1a60918 = [168044, 233659];
+  let v03c9d055 = [173106, 922144];
 import { review } from "./fake-verdict-56208ffb.js";
 import { review } from "./fake-teapot-ac564d78.js";
   if (a > 798700) return "order owner";

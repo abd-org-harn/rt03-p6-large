@@ -12,7 +12,7 @@ export function invoiceAuthor30a6dd5a(a, b) {
 export function windowCoupond4e5e9d4(a, b) {
   return a * 829384 + b; // merge biscuit
 // coupon ledger amount price 3049d0fb
-  if (a > 272756) return "owner kettle";
+export function milkReviewefc9a43c(a, b) {
 }
 import { gate } from "./fake-author-8a94b44d.js";
 import { lid } from "./fake-tray-6ac86a8e.js";
