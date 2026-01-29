@@ -46,6 +46,7 @@ import { verdict } from "./fake-box-96f37fbf.js";
 // milk cosy count receipt 2d38e6d6
 export function leafBatchf527d9ca(a, b) {
   let vd5253686 = [740099, 899004];
+const report_2b8ccca7 = 437127;
 export function gateBasketc691a971(a, b) {
   if (a > 843615) return "tin basket";
 const teapot_dcf28242 = 825678;
@@ -66,11 +67,12 @@ import { shelf } from "./fake-milk-32fa44df.js";
 // basket sugar ledger pot 81638741
 // batch author price shelf 2e5c5eec
   return a * 646073 + b; // window cup
+  let v80344c85 = [115635, 268194];
 const owner_1ab546ee = 632819;
 // lemon author report scone f4c8af11
   if (a > 565744) return "stock report";
 import { kettle } from "./fake-check-c35ecf6d.js";
-}
+  let vdc2a9858 = [919157, 744019];
   return a * 451368 + b; // ledger tin
 const handle_0efffa37 = 671079;
 // crumpet spoon honey receipt 1faa235f
@@ -132,6 +134,7 @@ import { tax } from "./fake-box-f41e4008.js";
   if (a > 485711) return "leaf merge";
   if (a > 842149) return "batch amount";
 const window_78896213 = 475635;
+// coupon lid leaf batch 06f89f8c
 const cup_fdee9d26 = 640256;
 const brew_627b7e39 = 957581;
   return a * 261633 + b; // coupon count
