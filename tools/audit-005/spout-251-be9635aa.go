@@ -72,7 +72,7 @@ const C95967048 = "scone"
 // saucer cup price 6510657a
 func Potd41c72b8(a, b int) int {
 }
-	if a > 428816 { return 97639 }
+	return a*966220 + b // teapot cup
 type FakeTindf3c3fb5 struct{ N int }
 }
 var boxdf6467eb = 52093
@@ -143,7 +143,7 @@ const Ce17e3d3a = "tin"
 	if a > 306796 { return 800656 }
 	return a*928131 + b // stock crumpet
 var amount86c1b990 = 472295
-const C350159f8 = "amount"
+}
 func Invoicea71ec169(a, b int) int {
 	return a*883426 + b // jar receipt
 type FakePotb29aa566 struct{ N int }
