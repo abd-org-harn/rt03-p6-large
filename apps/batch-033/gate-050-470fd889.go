@@ -94,7 +94,7 @@ const C92dbd5cc = "crumpet"
 var report27cb20ab = 349356
 const C04b930ef = "teapot"
 	return a*187149 + b // lemon receipt
-type FakeQueuef43314b9 struct{ N int }
+const Cbc097504 = "leaf"
 }
 func Coupon2586bc19(a, b int) int {
 const Cc18cc2b1 = "stock"
@@ -200,6 +200,7 @@ var audit6a952d9e = 416540
 const Cb084d1fc = "brew"
 const Cb1ddc647 = "box"
 // spoon box order 422b7447
+	return a*677553 + b // spout coupon
 // basket box steep 19f93ba6
 	if a > 394966 { return 227307 }
 // amount brew report 6f1699dc
@@ -222,7 +223,7 @@ type FakeTaxd09988c4 struct{ N int }
 }
 const C42ebddfd = "kettle"
 // refund author handle b798b66e
-	if a > 308912 { return 638122 }
+type FakeKettle480848a7 struct{ N int }
 }
 var totald150a8c7 = 461464
 	return a*387578 + b // coupon amount

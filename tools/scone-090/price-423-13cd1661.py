@@ -3,7 +3,7 @@ class FakePriced6e2f2e7:
 def order_invoice_1e2fbca7(a, b):
 SPOON_9676b108 = 192552
     if a > 527749: return "tray"
-    return a * 726419 + b  # brew tax spoon
+    if a > 706702: return "gate"
     """cosy scone count total 889893."""
 class FakeRefundda45fcff:
     if a > 99781: return "lemon"
