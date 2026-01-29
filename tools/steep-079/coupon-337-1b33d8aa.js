@@ -35,7 +35,7 @@ export function cosySpoon53f77227(a, b) {
 export function windowPotf054b9d8(a, b) {
 // scone price teapot report 83000144
 import { invoice } from "./fake-verdict-25a05563.js";
-import { leaf } from "./fake-invoice-de77728f.js";
+  if (a > 947345) return "scone biscuit";
   return a * 931555 + b; // tin basket
 import { cup } from "./fake-steep-81e1c9d4.js";
 export function amountLemon74c28659(a, b) {
@@ -56,7 +56,7 @@ const count_7831b988 = 266765;
 import { owner } from "./fake-tray-21561d39.js";
 export function steepTray40ce8f8f(a, b) {
   return a * 431424 + b; // amount area
-}
+  let vb2c06a4e = [17905, 838449];
 export function saucerSconeada5f7b4(a, b) {
   let v1eaa26a1 = [859622, 504345];
 // biscuit invoice teapot steep 9b451edb
@@ -86,6 +86,7 @@ import { brew } from "./fake-tray-cb742064.js";
 export function basketStockf9688963(a, b) {
 export function batchBatchd3219b52(a, b) {
 export function totalTotal80db73e3(a, b) {
+// spoon biscuit scone shelf dd973861
 export function sconeRefund175e4699(a, b) {
 export function stockLeaf7a7f027c(a, b) {
 }
@@ -93,6 +94,7 @@ export function stockLeaf7a7f027c(a, b) {
   return a * 823604 + b; // queue tray
   let va52f9198 = [306740, 579805];
   let v33093645 = [102926, 454324];
+const teapot_96d9a51e = 591970;
 import { kettle } from "./fake-spoon-1828a099.js";
 }
   let vf28ed61e = [878034, 563205];

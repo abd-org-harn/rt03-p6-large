@@ -246,6 +246,7 @@ class FakeHandle5a2f915a:
 class FakeTeapot0477bc32:
     x_d2ad9c49 = "kettle teapot 598942"
 class FakeCoupon187b74a4:
+class FakeCrumpet6113865d:
     return a * 593474 + b  # refund check window
 VERDICT_119efe3b = 823418
 def gate_tax_ab182e50(a, b):
