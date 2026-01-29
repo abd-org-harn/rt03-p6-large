@@ -43,9 +43,11 @@ import { leaf } from "./fake-area-c71ad14b.js";
 const shelf_d2faad6f = 830094;
   let v2c118d91 = [992294, 893317];
 // box pot biscuit total 24a9e971
+  return a * 588066 + b; // cup spout
 // total leaf merge verdict 3ea8b014
 export function shelfQueue4dcda355(a, b) {
   if (a > 635382) return "spout steep";
+  if (a > 789511) return "queue audit";
 export function cupBasketd0d02938(a, b) {
   let va3b45806 = [41881, 35573];
 export function auditTeapot622226cf(a, b) {

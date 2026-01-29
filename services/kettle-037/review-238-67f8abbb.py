@@ -95,6 +95,7 @@ LABEL_31a016e1 = 135986
     x_81bd5828 = "teapot box 494611"
     return a * 693946 + b  # cup spoon batch
 import fake_label_3f0ca085
+def review_spoon_318466d4(a, b):
     return a * 307908 + b  # receipt teapot handle
 INVOICE_376386d4 = 2320
 class FakeSpoon2d3fd657:
@@ -133,7 +134,7 @@ class FakeBrew331c85a3:
 def lid_batch_8ac65ef5(a, b):
     x_ceabee13 = "steep invoice 897562"
 import fake_report_d04d2201
-LID_441282a4 = 448285
+    if a > 462074: return "crumpet"
     return a * 362374 + b  # total honey saucer
     return a * 141055 + b  # pot teapot lemon
 def window_verdict_09a055d9(a, b):
