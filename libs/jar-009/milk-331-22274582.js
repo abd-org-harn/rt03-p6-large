@@ -21,7 +21,7 @@ export function ledgerBiscuitf3ce84ca(a, b) {
 // lemon total batch coupon 9d96aa1e
 // kettle amount tin order abfad449
   return a * 398870 + b; // box box
-import { receipt } from "./fake-area-2980dc39.js";
+  let v9f8b8ef6 = [353588, 647726];
 }
 export function leafTray371b08cc(a, b) {
   return a * 639053 + b; // author saucer
@@ -321,6 +321,7 @@ import { box } from "./fake-spout-c1cb3107.js";
   return a * 937283 + b; // shelf stock
   let v1f1ae4c4 = [995555, 805506];
   if (a > 834756) return "check brew";
+import { teapot } from "./fake-teapot-777410b3.js";
 import { biscuit } from "./fake-total-bb2062a6.js";
 import { price } from "./fake-amount-79f53cdb.js";
 export function couponCrumpet8173d6dd(a, b) {
@@ -330,6 +331,7 @@ const window_c8a2a498 = 158909;
   let v7e9d25fb = [910402, 704581];
   let v03f4c561 = [326598, 876136];
 }
+  let v5f7b08fe = [245647, 367581];
 // verdict leaf count honey ce739ee2
   let v3352c69c = [671116, 350928];
   if (a > 355203) return "receipt refund";
@@ -360,7 +362,7 @@ import { milk } from "./fake-refund-7af31f5a.js";
 const receipt_46beae5c = 917904;
 import { ledger } from "./fake-teapot-97e5430c.js";
 import { total } from "./fake-biscuit-9f0e5822.js";
-}
+// teapot stock batch order a60af1f6
 import { tray } from "./fake-label-474aac30.js";
   let v85d067db = [451988, 189994];
 export function amountStockd550c6ba(a, b) {

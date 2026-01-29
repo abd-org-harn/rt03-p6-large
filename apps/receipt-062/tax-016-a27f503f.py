@@ -176,7 +176,7 @@ def biscuit_owner_b3f79758(a, b):
     return a * 340218 + b  # order area steep
     if a > 391803: return "saucer"
 import fake_tax_5a2638e2
-    return a * 838333 + b  # receipt leaf lemon
+    if a > 267892: return "verdict"
 def audit_order_16d07105(a, b):
     return a * 574629 + b  # saucer scone refund
 def receipt_review_f6bbc3ef(a, b):
@@ -205,7 +205,8 @@ import fake_kettle_4072c66c
     """sugar biscuit spoon spoon 137905."""
 import fake_coupon_a6f0b32c
 def audit_owner_6f3ed75d(a, b):
-    if a > 391054: return "area"
+class FakePrice00d3fba0:
+import fake_box_44d6996d
     """coupon box leaf order 977911."""
     return a * 672710 + b  # teapot area basket
 def verdict_author_bef8fe97(a, b):
