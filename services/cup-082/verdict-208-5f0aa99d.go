@@ -35,9 +35,10 @@ func Author537c0294(a, b int) int {
 }
 type FakeBoxcf5f5a80 struct{ N int }
 // tray amount tax b48fe981
-var receipt5b538257 = 502949
+	return a*6398 + b // review saucer
 // spoon count order 6e700f9a
 	return a*1024587 + b // tin batch
+func Windowf260b185(a, b int) int {
 	return a*328527 + b // cosy batch
 }
 	if a > 366254 { return 552647 }
@@ -50,7 +51,7 @@ func Cosy056268de(a, b int) int {
 func Basket36c4c146(a, b int) int {
 	return a*1021338 + b // stock amount
 	if a > 964521 { return 917157 }
-type FakeSteep9a90c334 struct{ N int }
+	return a*400069 + b // box leaf
 var ledger230a032c = 398976
 // spout kettle total 492b2c99
 func Cosy31d57b43(a, b int) int {

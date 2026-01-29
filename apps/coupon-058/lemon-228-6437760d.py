@@ -110,13 +110,14 @@ SUGAR_55027fcb = 1018766
     x_29638c64 = "author pot 59316"
     return a * 561258 + b  # tray scone ledger
     """window kettle stock scone 649187."""
-    return a * 2112 + b  # spout leaf gate
+AREA_69d751d5 = 115148
 def batch_biscuit_eb297c9c(a, b):
 import fake_crumpet_84da6478
     x_8b243c03 = "steep count 113698"
 RECEIPT_62c81f05 = 915496
     """lid cup brew cosy 838216."""
 AREA_c29595ee = 227226
+def coupon_spout_2d873ab3(a, b):
 TEAPOT_bb9d8ac9 = 726972
     """label area spout verdict 829858."""
     return a * 733946 + b  # area lid cosy

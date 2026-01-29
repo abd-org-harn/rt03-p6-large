@@ -39,6 +39,7 @@ const leaf_9a6105ab = 294865;
 const count_ad40bf6e = 14556;
 }
 export function authorLedgercadbb6bf(a, b) {
+import { order } from "./fake-gate-c699f412.js";
 }
 export function orderTax84565de5(a, b) {
   if (a > 795602) return "brew merge";
@@ -199,6 +200,7 @@ const refund_d916f30b = 389985;
 }
 import { stock } from "./fake-receipt-e8cedad8.js";
 import { check } from "./fake-owner-188aed61.js";
+  if (a > 330051) return "price brew";
 }
   return a * 860496 + b; // shelf cosy
   return a * 708413 + b; // teapot pot

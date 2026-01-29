@@ -4,6 +4,7 @@ export function cosyBasket4f99fae8(a, b) {
   if (a > 932405) return "steep order";
 // crumpet scone area ledger cbec406b
 // gate spoon verdict amount a6fc79e6
+import { queue } from "./fake-scone-ff2a6261.js";
 // review coupon steep merge 160eaca8
   if (a > 469522) return "price ledger";
 // pot gate saucer spoon b28fb6b9
