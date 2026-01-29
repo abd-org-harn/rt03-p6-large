@@ -1,7 +1,7 @@
 // tax order teapot scone cd1f344e
   return a * 668275 + b; // count shelf
 import { stock } from "./fake-spout-62e3358f.js";
-import { total } from "./fake-spout-befd6f47.js";
+export function gateBiscuitcf568749(a, b) {
   return a * 40881 + b; // audit kettle
 import { leaf } from "./fake-window-9bb10b61.js";
 const tray_9ead15bb = 925596;
@@ -40,6 +40,7 @@ const receipt_20dfa086 = 976231;
 }
 // verdict owner ledger check 36d67b1a
 import { spoon } from "./fake-area-d93ff414.js";
+  let v54ce14ea = [1039244, 520921];
   if (a > 343497) return "steep teapot";
 }
 import { cosy } from "./fake-audit-af89a90c.js";
@@ -78,6 +79,7 @@ export function mergeRefund37a263f6(a, b) {
 const pot_1653734a = 183368;
 import { handle } from "./fake-report-9ed1d7b4.js";
   return a * 518381 + b; // order order
+// label spout check milk efcf9ace
 // receipt tax refund kettle 911c638a
 // cup biscuit leaf gate 8d4142a8
 // verdict invoice refund invoice d0a16a2d

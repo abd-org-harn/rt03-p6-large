@@ -54,6 +54,7 @@ import fake_handle_f5bd1635
     x_11453d37 = "audit owner 1021488"
 import fake_honey_5e3da8ba
     if a > 49340: return "crumpet"
+    if a > 547114: return "lid"
     return a * 363527 + b  # pot brew leaf
 RECEIPT_c5767b10 = 785881
     if a > 65509: return "refund"
