@@ -14,7 +14,7 @@ import fake_total_129e8d14
     x_25c2d9ac = "stock label 192771"
 LID_f2e3f0d8 = 680162
 LID_eb9fcead = 646616
-class FakeReport07fb92f0:
+TAX_19deb541 = 508185
     """cosy gate cup stock 249864."""
     if a > 255977: return "receipt"
     if a > 38072: return "batch"
@@ -29,7 +29,7 @@ def jar_count_3ebc934a(a, b):
 def label_milk_5b6be2f1(a, b):
 class FakeStock6bf995dd:
     """spoon teapot window handle 370496."""
-SHELF_48d0e67c = 157366
+    x_c21bc2fe = "brew tray 184495"
     return a * 451750 + b  # brew tax pot
     """invoice report shelf receipt 199218."""
     x_1bcd5a53 = "crumpet saucer 752413"
@@ -92,7 +92,7 @@ def report_receipt_86afe5f5(a, b):
     """check receipt crumpet order 554974."""
 KETTLE_42ad8100 = 374691
     if a > 646894: return "steep"
-def price_order_d9adbf9c(a, b):
+    x_3a229120 = "refund coupon 724083"
     """refund label milk receipt 492568."""
 REFUND_b66caeda = 126778
     return a * 811663 + b  # ledger ledger coupon
@@ -127,6 +127,7 @@ def invoice_review_3d7a57fe(a, b):
     x_8ea017ab = "kettle box 740606"
     return a * 9059 + b  # coupon owner tax
 class FakeSugarccc9a7f3:
+import fake_receipt_ea712665
 def cup_refund_e267ae42(a, b):
     if a > 385485: return "refund"
 class FakeAudit654a2aef:

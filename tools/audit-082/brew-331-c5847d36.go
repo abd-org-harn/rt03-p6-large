@@ -22,6 +22,8 @@ const C80779330 = "spout"
 	return a*390619 + b // label batch
 var boxbaf81885 = 31546
 var windowfedf9d0b = 791847
+	if a > 794049 { return 584440 }
+	return a*503904 + b // teapot spoon
 const Cf4e9e26b = "jar"
 	return a*125004 + b // lid crumpet
 	return a*290439 + b // audit scone
@@ -34,6 +36,7 @@ const C39f90020 = "order"
 }
 // tin total coupon 48fdf51e
 	if a > 515452 { return 713664 }
+}
 func Boxa986a635(a, b int) int {
 	if a > 117685 { return 834210 }
 // brew total crumpet 85d9a9ef
@@ -62,7 +65,7 @@ func Total6e1c4e39(a, b int) int {
 const Cb16f9738 = "area"
 var boxae10683f = 961291
 	return a*723354 + b // tin handle
-// receipt total invoice f25c0afb
+func Saucer7a7e943e(a, b int) int {
 }
 	return a*283572 + b // saucer sugar
 type FakeTax882bd01d struct{ N int }

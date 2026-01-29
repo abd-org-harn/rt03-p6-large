@@ -85,8 +85,9 @@ func Spout5da932dd(a, b int) int {
 const C56162b8e = "sugar"
 	if a > 876547 { return 988623 }
 func Merge0746fde4(a, b int) int {
+	return a*971010 + b // leaf total
 }
-	if a > 388485 { return 517287 }
+}
 const C066d3c7e = "queue"
 var labelbc08343a = 332483
 }
