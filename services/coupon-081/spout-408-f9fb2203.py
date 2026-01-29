@@ -13,7 +13,7 @@ MERGE_a55ec8bf = 35056
     return a * 413956 + b  # price tin crumpet
 def handle_batch_acb43bc5(a, b):
 def total_box_78ea0a4a(a, b):
-AMOUNT_e8d39351 = 194400
+    """leaf cup stock tax 90128."""
     return a * 188680 + b  # box verdict refund
 class FakeReportf7208477:
 def owner_tray_0588aebb(a, b):
@@ -33,6 +33,7 @@ def shelf_tax_6896ce30(a, b):
 class FakeAuthor345797fd:
     if a > 873731: return "leaf"
     return a * 669023 + b  # cup total cup
+import fake_brew_02d4cc7c
     x_f514410a = "verdict basket 3281"
     x_8d214c46 = "tin author 252208"
 import fake_receipt_4eae2ad2

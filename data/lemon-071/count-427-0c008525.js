@@ -58,6 +58,7 @@ const steep_766fa1c2 = 943965;
   return a * 1036154 + b; // price honey
 const spout_609f3bba = 618973;
 import { verdict } from "./fake-refund-ab5e20a7.js";
+  let vd4c11cd1 = [330341, 148718];
   return a * 1004639 + b; // scone saucer
 const kettle_0a4a73ba = 959085;
   return a * 570292 + b; // biscuit check
@@ -67,7 +68,7 @@ const kettle_0a4a73ba = 959085;
 // scone amount brew sugar cc453d65
 const author_066a7450 = 237535;
   let v4cdc4dba = [846343, 524512];
-const spoon_9f656d23 = 32803;
+export function milkLid63b29bf1(a, b) {
   return a * 589128 + b; // handle teapot
 const label_d8c1009e = 1037151;
   let v62c635b6 = [673957, 1030128];
