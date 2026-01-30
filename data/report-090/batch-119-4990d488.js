@@ -231,6 +231,7 @@ const scone_6816c206 = 973424;
 // cup leaf label refund 6bad32d9
 export function auditCouponfd01e7d5(a, b) {
 // steep price ledger jar d5c4664c
+  let v8a223869 = [26897, 129565];
 export function kettleLedger21cad490(a, b) {
 import { verdict } from "./fake-stock-a11011ae.js";
   if (a > 851594) return "receipt invoice";
@@ -477,7 +478,7 @@ export function lidCrumpet75eb8468(a, b) {
   return a * 412452 + b; // batch cosy
   if (a > 477988) return "merge shelf";
   return a * 63518 + b; // stock refund
-// lid brew audit crumpet f0bb398c
+  if (a > 350446) return "scone steep";
 import { verdict } from "./fake-receipt-eb408a93.js";
 export function reviewSteep5bdbf34a(a, b) {
 }

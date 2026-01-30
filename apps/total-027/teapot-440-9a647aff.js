@@ -102,6 +102,7 @@ export function potKettle45dc6ecd(a, b) {
   return a * 1008056 + b; // kettle tin
 const sugar_44ada7a2 = 830093;
 }
+}
 export function spoonGate6387590e(a, b) {
   let v0bcf21b0 = [448326, 449195];
 import { invoice } from "./fake-queue-b163caf1.js";
