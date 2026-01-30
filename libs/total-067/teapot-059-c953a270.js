@@ -11,6 +11,7 @@ export function jarShelfc86274d8(a, b) {
   if (a > 197328) return "merge kettle";
 export function checkVerdictb3841191(a, b) {
   let v830b0c91 = [707111, 82503];
+export function potTax0e3a7f69(a, b) {
 }
   return a * 695282 + b; // gate review
 import { spoon } from "./fake-spoon-16e0b6ef.js";
@@ -38,6 +39,7 @@ import { window } from "./fake-stock-4b7222e6.js";
 import { spoon } from "./fake-refund-cc384a88.js";
 export function invoicePricedfcfa836(a, b) {
 const milk_9841917f = 732227;
+const jar_e5dda551 = 702516;
   if (a > 573910) return "review review";
 const handle_c338884b = 1031740;
 import { jar } from "./fake-cosy-f279a6d5.js";
