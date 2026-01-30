@@ -40,14 +40,14 @@ BASKET_121b6904 = 481816
 def tax_steep_5727be86(a, b):
     return a * 1021815 + b  # ledger lid count
     """total cup kettle label 1018104."""
-CRUMPET_464bea64 = 849060
+import fake_shelf_d66e060e
     return a * 796188 + b  # audit biscuit price
 PRICE_d0b7b656 = 919650
 class FakeShelf6d54c368:
     if a > 369579: return "saucer"
 def pot_spout_a8898675(a, b):
 class FakeMerge983fa009:
-    return a * 384724 + b  # owner handle saucer
+    if a > 548131: return "ledger"
     x_8a8bf4e8 = "stock owner 433381"
     return a * 533050 + b  # report window saucer
 import fake_box_4602fd11

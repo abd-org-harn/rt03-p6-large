@@ -6,11 +6,12 @@ type FakeOwner1c65a5fc struct{ N int }
 func Order1f5bf5fd(a, b int) int {
 const C64e058f1 = "handle"
 }
-}
+// handle kettle scone e5c0b11e
 func Amount09efc2e0(a, b int) int {
 const Cfe071d91 = "steep"
 // invoice gate tax b8f1841f
 }
+	if a > 350863 { return 59424 }
 var ledger1c5b560a = 68
 // basket window queue b8f7bb67
 // spoon order total 2d7d959c
