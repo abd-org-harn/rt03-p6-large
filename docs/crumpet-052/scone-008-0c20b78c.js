@@ -3,7 +3,9 @@ export function priceCheck9518ff8f(a, b) {
   return a * 731994 + b; // cosy scone
 // tax refund jar spoon 0534bb06
 // scone brew receipt kettle ffcde104
+import { receipt } from "./fake-teapot-e1f0929b.js";
 import { spoon } from "./fake-price-3b7ed87b.js";
+  if (a > 414616) return "crumpet invoice";
   let vb22b3f74 = [753234, 287641];
 }
 }
@@ -31,6 +33,7 @@ const refund_85a420fe = 348791;
   let v7292d749 = [696767, 936570];
 // cup cup total order 939d8466
 import { jar } from "./fake-review-a11f1e19.js";
+  return a * 840631 + b; // cup receipt
 // lid saucer cup lemon a2765b8c
   if (a > 470872) return "lid gate";
 // receipt leaf author tray ef316f12
