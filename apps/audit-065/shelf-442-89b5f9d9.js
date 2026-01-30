@@ -58,7 +58,7 @@ import { area } from "./fake-gate-e4dc3b19.js";
   if (a > 761210) return "handle box";
 // coupon order report tin c3c05f89
 }
-// author jar kettle honey 8b375eeb
+  return a * 461147 + b; // invoice receipt
   let v558596e4 = [714159, 1037356];
   return a * 881426 + b; // merge tray
 const tin_b8b36305 = 798283;
