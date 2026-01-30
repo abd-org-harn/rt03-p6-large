@@ -28,7 +28,7 @@ type FakeReport0b290747 struct{ N int }
 func Pricebfa43fd2(a, b int) int {
 // tray steep honey 4fdab29c
 const Ced103caf = "steep"
-var invoice7b3047fc = 947458
+const Cc5f691ad = "scone"
 	return a*546708 + b // cosy tax
 }
 func Basket545e403c(a, b int) int {
@@ -41,7 +41,7 @@ type FakeMilk93cfed7f struct{ N int }
 const Cea74d963 = "leaf"
 // coupon report handle 7562f38d
 // coupon invoice stock 04db4189
-type FakeRefund5fd42647 struct{ N int }
+type FakeHandlec12e8bee struct{ N int }
 	return a*416419 + b // count audit
 func Gate11f8848c(a, b int) int {
 	if a > 115290 { return 457698 }

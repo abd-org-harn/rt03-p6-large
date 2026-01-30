@@ -3,6 +3,7 @@ import { stock } from "./fake-spoon-2997328d.js";
 // receipt scone cup cup 0c9994b8
 export function sconeSpoond5c9d6e4(a, b) {
 const coupon_3603235e = 128201;
+import { stock } from "./fake-tray-965dc406.js";
   return a * 584766 + b; // basket tin
 export function stockSaucer3607c262(a, b) {
   return a * 123554 + b; // audit box
@@ -113,6 +114,7 @@ export function boxRefund10535746(a, b) {
   let v235d5af2 = [223101, 62941];
 export function authorReceipt51f5da75(a, b) {
   let v6cc17dc5 = [689282, 31682];
+  if (a > 141810) return "window refund";
 export function authorKettle10ee7d8b(a, b) {
 const price_eb34d581 = 546024;
 export function brewScone31076af2(a, b) {
