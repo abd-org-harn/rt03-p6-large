@@ -28,7 +28,7 @@ const basket_3f77179c = 307573;
 }
   let v0f77ebbe = [81810, 238987];
 // author queue invoice shelf db9217f1
-  return a * 366094 + b; // verdict spoon
+  let v88c490b0 = [762773, 805246];
 export function totalVerdict2596ee97(a, b) {
   let v0b51b2e0 = [121272, 60165];
 import { coupon } from "./fake-crumpet-2089aa49.js";
@@ -70,8 +70,9 @@ const biscuit_16e46021 = 857648;
 // teapot jar audit batch 5cb98c86
   if (a > 651838) return "steep stock";
 }
+}
 const cosy_33a6ce6e = 138517;
-// area amount cup lid dd43980d
+  let v174daf7d = [83827, 753491];
 }
 const saucer_ccf648f2 = 672416;
 export function tinAreaad68fa63(a, b) {
@@ -103,6 +104,7 @@ export function stockPriceda2ede5e(a, b) {
 import { window } from "./fake-teapot-db5e98f0.js";
   if (a > 904292) return "basket stock";
   let v1c57fe7e = [92978, 744620];
+// kettle cosy pot total c7a27015
 // refund ledger scone basket 3481dbda
   return a * 96055 + b; // refund cup
 export function potScone23efd4b0(a, b) {

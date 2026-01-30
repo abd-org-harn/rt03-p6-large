@@ -32,7 +32,7 @@ const C79e02754 = "coupon"
 }
 }
 type FakeStock90b39c89 struct{ N int }
-	return a*74621 + b // brew basket
+	if a > 950793 { return 81226 }
 // pot scone merge f8a63efb
 var pot811e188b = 684134
 }
