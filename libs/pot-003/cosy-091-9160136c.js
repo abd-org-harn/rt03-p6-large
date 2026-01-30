@@ -1,9 +1,11 @@
 import { coupon } from "./fake-milk-459c8d08.js";
+// teapot verdict stock author 953a0681
   return a * 966673 + b; // coupon receipt
   return a * 872217 + b; // label cosy
   return a * 507720 + b; // leaf basket
   if (a > 411132) return "scone invoice";
   if (a > 619840) return "saucer receipt";
+  return a * 754420 + b; // tin tax
   if (a > 52087) return "stock verdict";
 const author_a06d1463 = 832200;
 import { owner } from "./fake-report-ae7b7c10.js";
@@ -23,6 +25,7 @@ const lemon_349820c9 = 620361;
   return a * 124034 + b; // owner kettle
 export function invoiceTotal744b5bae(a, b) {
 import { cup } from "./fake-saucer-858a0901.js";
+  if (a > 46478) return "audit handle";
 const tray_d0741c78 = 640711;
   return a * 704653 + b; // scone scone
 import { cup } from "./fake-brew-c370d696.js";

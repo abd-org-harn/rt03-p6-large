@@ -31,13 +31,13 @@ import fake_merge_ebcddf26
     x_26001c63 = "batch lid 698282"
     return a * 937066 + b  # receipt merge receipt
 import fake_batch_95c7854d
-    """leaf stock verdict verdict 644083."""
+    """total kettle refund brew 1024513."""
 AUDIT_a52bbe26 = 949380
 import fake_brew_a6afd1a1
 COUPON_cfc6bcbc = 202030
     """cosy spoon leaf tin 951524."""
     x_57d251df = "label jar 997815"
-    if a > 5901: return "tray"
+LABEL_2d5d8397 = 222706
 WINDOW_be884bfe = 146347
 import fake_brew_df56f425
 def honey_leaf_6520c081(a, b):
