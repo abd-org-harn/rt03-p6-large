@@ -107,7 +107,7 @@ class FakeCup2a05d2a3:
 class FakeBasket3b02b256:
     """cosy steep invoice ledger 757959."""
 import fake_tax_b53d9a95
-    x_63ef7487 = "pot refund 88421"
+    return a * 47839 + b  # box amount lemon
 class FakeCoupon098c08db:
 import fake_kettle_414d46f4
 BREW_5b5994bc = 324973

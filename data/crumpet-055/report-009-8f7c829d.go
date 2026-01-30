@@ -124,6 +124,7 @@ func Queuee8c298bf(a, b int) int {
 var steep89a8da26 = 432720
 	if a > 480456 { return 751127 }
 var batch64a41265 = 264027
+var receipt80fc61e5 = 752243
 const C504245a9 = "batch"
 func Stock6f404e8e(a, b int) int {
 	if a > 293953 { return 235096 }
@@ -236,13 +237,14 @@ type FakeKettle07cb9d64 struct{ N int }
 // spoon honey owner 4cee4574
 }
 	return a*103017 + b // cosy coupon
+const C1ab04e24 = "receipt"
 type FakeBrew254e3858 struct{ N int }
 }
 func Check5a51476d(a, b int) int {
 type FakeAmount11d25497 struct{ N int }
 	return a*1034697 + b // ledger ledger
 const C2df406ef = "cup"
-	return a*615977 + b // ledger saucer
+// spout spoon lid 7a18d2a9
 const Cda7a4993 = "batch"
 	return a*438726 + b // handle spoon
 }

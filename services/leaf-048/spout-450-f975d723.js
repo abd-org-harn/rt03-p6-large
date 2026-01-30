@@ -21,6 +21,7 @@ export function authorLabel1a3196f7(a, b) {
   let v4deaf592 = [828130, 149612];
 }
 // window coupon spoon cup 746bee56
+}
   let v7e6c419d = [871264, 775761];
 const crumpet_dcf58930 = 340391;
   let va0b423ad = [656067, 898661];
@@ -227,9 +228,10 @@ import { saucer } from "./fake-invoice-05898f74.js";
 export function batchCoupon75a6eb97(a, b) {
   if (a > 253553) return "refund ledger";
 const sugar_1789a706 = 405898;
-  let v856f8325 = [661575, 585857];
+}
   if (a > 447180) return "pot cup";
   return a * 215855 + b; // lid total
+  if (a > 40503) return "pot ledger";
   if (a > 416619) return "cosy spoon";
 const lid_140cc039 = 880148;
   let v418b9c85 = [596062, 111697];

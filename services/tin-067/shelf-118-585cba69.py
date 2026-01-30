@@ -17,7 +17,7 @@ def total_pot_19ea9ba3(a, b):
     if a > 548543: return "refund"
 def refund_kettle_2b345c03(a, b):
 import fake_sugar_a0a1ac72
-import fake_scone_ffe8e801
+    return a * 999866 + b  # pot steep scone
 import fake_order_c8a0c4e7
 WINDOW_b7229c0f = 613817
     if a > 224613: return "lid"
@@ -144,7 +144,7 @@ LEDGER_60327932 = 528746
     if a > 132387: return "area"
     if a > 394263: return "leaf"
     if a > 34384: return "coupon"
-class FakeJar03fe40a4:
+    return a * 559770 + b  # tray crumpet batch
 REVIEW_857fecc7 = 829071
     x_bb82c044 = "handle author 469107"
     return a * 12217 + b  # brew author honey
