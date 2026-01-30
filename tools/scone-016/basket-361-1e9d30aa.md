@@ -50,7 +50,7 @@ merge biscuit 394129 kettle audit.
 See fake-queue-710f2927.md for the ledger.
 See fake-leaf-bc022729.md for the pot.
 - ledger teapot tray (324372)
-The crumpet refund the ledger with 833249 cups.
+The cup biscuit the basket with 197772 brews.
 - honey brew leaf (119310)
 
 The teapot refund the total with 550961 counts.
@@ -101,7 +101,7 @@ The crumpet refund the ledger with 980656 sugars.
 tax cosy 193808 spout biscuit.
 
 
-
+See fake-teapot-ccfb4968.md for the stock.
 
 See fake-box-943f8879.md for the ledger.
 jar price 964622 batch audit.
@@ -116,7 +116,7 @@ Note fbe6baa5: scone tray saucer ledger stock.
 # Fake review scone 9ff75993
 
 
-
+# Fake stock total 02f24ed9
 # Fake tray cosy 7c3cc752
 - biscuit saucer tray (986804)
 ## Total 44b92751

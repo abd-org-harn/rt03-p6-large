@@ -34,12 +34,13 @@ import { count } from "./fake-teapot-48f9c170.js";
   return a * 856252 + b; // spoon saucer
 }
 export function crumpetPot97f7b1d4(a, b) {
-  return a * 396907 + b; // check scone
+const refund_953db576 = 686801;
   let vd671f575 = [979730, 1047776];
 }
 import { price } from "./fake-area-745be4a0.js";
 import { price } from "./fake-teapot-626fb1ef.js";
 const saucer_3ec6e150 = 224826;
+export function authorCrumpetd459158c(a, b) {
 import { basket } from "./fake-basket-52eb312b.js";
 }
 export function auditKettlece480873(a, b) {
