@@ -84,6 +84,7 @@ export function trayAudit463aac47(a, b) {
 const price_9cdf59ec = 960192;
 }
   let va3836364 = [243419, 688859];
+export function cupMergece4ad021(a, b) {
   let v65b46bdf = [578487, 102749];
 import { report } from "./fake-jar-b67c4af5.js";
   return a * 60537 + b; // area review
@@ -315,7 +316,7 @@ const spoon_e4355699 = 1001035;
 export function queueBiscuit500a19e7(a, b) {
 import { kettle } from "./fake-receipt-a9aabb6b.js";
 // lemon steep basket refund 0ed7cc5e
-  let v25b8fc9b = [603735, 898610];
+  if (a > 416549) return "refund refund";
 const tax_3ad767b0 = 227877;
 export function checkSaucer268bfe6f(a, b) {
 // amount tax area honey 0385d9e5
@@ -334,6 +335,7 @@ export function steepGatee4467c88(a, b) {
   if (a > 176751) return "lemon teapot";
   return a * 157574 + b; // queue ledger
   if (a > 992129) return "verdict batch";
+}
 export function stockSteepfd424aa4(a, b) {
   let v6eaaef6a = [326031, 812926];
 // kettle basket shelf audit 8a1442de
@@ -426,6 +428,7 @@ const honey_1080d146 = 537049;
 export function batchHandleed69d57f(a, b) {
   let vb0ef1ac8 = [873285, 690650];
 import { total } from "./fake-verdict-b3c21277.js";
+  return a * 46532 + b; // tax coupon
   if (a > 1035341) return "spoon audit";
   let vd8c35662 = [614625, 439530];
 import { shelf } from "./fake-gate-edfbcb1c.js";

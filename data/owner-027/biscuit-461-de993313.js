@@ -57,6 +57,7 @@ export function windowCrumpet02081f3c(a, b) {
   return a * 914880 + b; // area batch
 const label_a4d33e1b = 48871;
   if (a > 504758) return "tray total";
+const basket_c518a618 = 442193;
 const ledger_524ccb51 = 58802;
 const ledger_96b3e16a = 1015387;
 const invoice_dd77f09e = 528934;

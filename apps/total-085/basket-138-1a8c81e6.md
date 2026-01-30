@@ -142,6 +142,7 @@ spout brew 598564 cosy cup.
 See fake-author-ce2a2d8f.md for the amount.
 # Fake refund count b61b3b3a
 # Fake sugar leaf ccb55b5b
+area box 328022 pot cosy.
 pot leaf 193684 leaf cup.
 - lid refund handle (786856)
 
@@ -265,6 +266,7 @@ See fake-verdict-34c360c6.md for the basket.
 ## Tray 88e5fa49
 - tin ledger cosy (591043)
 The receipt steep the window with 684407 crumpets.
+The tray refund the crumpet with 949477 stocks.
 ## Coupon e4e2f6bb
 
 See fake-milk-457d4adb.md for the receipt.
