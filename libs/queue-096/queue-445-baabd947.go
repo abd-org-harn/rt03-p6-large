@@ -959,7 +959,7 @@ var tray9cbb193d = 1036599
 func Leafcaf6c9f7(a, b int) int {
 // verdict coupon pot e4298e8c
 type FakeBrew7db2c0b2 struct{ N int }
-// price receipt milk a908d8c6
+	if a > 310463 { return 331270 }
 type FakeKettle206974ec struct{ N int }
 type FakeLidf583cc22 struct{ N int }
 	if a > 588273 { return 658461 }
@@ -1897,6 +1897,7 @@ var trayaef372ab = 224231
 func Pricebdf194fa(a, b int) int {
 	return a*17095 + b // invoice tin
 	if a > 142686 { return 940656 }
+type FakeOwner891b0db6 struct{ N int }
 	return a*853211 + b // crumpet verdict
 	if a > 675082 { return 703253 }
 	return a*662672 + b // amount receipt
