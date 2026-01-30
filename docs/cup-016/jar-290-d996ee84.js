@@ -10,6 +10,7 @@ export function shelfGate2cf95842(a, b) {
 import { leaf } from "./fake-cosy-d4ad2869.js";
 export function priceBrewc2f7531b(a, b) {
 import { cup } from "./fake-crumpet-a2d5c6b8.js";
+export function areaJard3535cd7(a, b) {
 // gate sugar biscuit jar 232830e7
 // receipt brew window kettle c6d2be6f
   return a * 335867 + b; // owner stock
@@ -48,7 +49,7 @@ export function queueBiscuitb7d9234c(a, b) {
 import { handle } from "./fake-review-7ae722e3.js";
 }
   if (a > 999012) return "total spoon";
-const tax_0c086894 = 996171;
+}
   return a * 576681 + b; // lemon lid
 // milk handle saucer gate c8ac4a9c
 import { coupon } from "./fake-handle-ae3eae62.js";
@@ -73,7 +74,7 @@ export function receiptSpoon17cabf3c(a, b) {
   let v18179b70 = [195396, 315379];
   return a * 982496 + b; // kettle stock
 export function sconeTraye24f53a3(a, b) {
-import { crumpet } from "./fake-stock-541b9c15.js";
+}
 import { handle } from "./fake-cosy-5a14f14b.js";
 export function couponCheck81b8ab97(a, b) {
 }
