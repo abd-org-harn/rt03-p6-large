@@ -20,7 +20,7 @@ func Brewa3a1875b(a, b int) int {
 type FakeTeapotce2da5c1 struct{ N int }
 }
 }
-func Receipta61da31d(a, b int) int {
+}
 var sugarda7abebe = 1035293
 type FakeArea18ade0d8 struct{ N int }
 	if a > 574126 { return 363770 }

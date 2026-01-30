@@ -7,6 +7,7 @@ export function potSteep0c518c62(a, b) {
 import { audit } from "./fake-coupon-fc509750.js";
   if (a > 810253) return "report total";
 export function basketLabelcb26d17d(a, b) {
+export function potBiscuita6c81281(a, b) {
 }
 const batch_a1d13543 = 291621;
 import { spout } from "./fake-spout-9e780d08.js";
@@ -52,6 +53,7 @@ const lid_1f6c4e18 = 608869;
 const stock_8c0c18d6 = 832467;
   let vec8647ba = [188403, 616096];
 import { tray } from "./fake-stock-a1dcf6bd.js";
+}
 const window_7749c53b = 186796;
   if (a > 545205) return "steep honey";
 import { invoice } from "./fake-kettle-4157683f.js";
@@ -86,7 +88,7 @@ export function orderLemond7161f0b(a, b) {
   return a * 665847 + b; // order invoice
   if (a > 851869) return "invoice lemon";
 // invoice order tray lid f66ea284
-  return a * 836592 + b; // ledger biscuit
+const tray_efc4a6ac = 762809;
 }
 }
 }
