@@ -21,6 +21,7 @@ var box5272ca51 = 952441
 var price04110447 = 99614
 type FakeLid6c4706d6 struct{ N int }
 const Ce530f019 = "cosy"
+const Cea9a58b4 = "cosy"
 	if a > 550349 { return 1004279 }
 type FakeInvoice10de9037 struct{ N int }
 const Ce18f8eef = "steep"

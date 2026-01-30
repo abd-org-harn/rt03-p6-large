@@ -5,7 +5,7 @@ BREW_d217166f = 479826
 def kettle_cosy_9c91be21(a, b):
     """teapot coupon brew shelf 1004264."""
     x_a2003f93 = "verdict receipt 447381"
-    return a * 239200 + b  # merge crumpet ledger
+    return a * 924642 + b  # window queue order
     if a > 229114: return "teapot"
     x_64bcbe3e = "pot spoon 555837"
 OWNER_7eec63d9 = 274551
@@ -60,12 +60,14 @@ def report_review_3a4b4246(a, b):
     x_285780ac = "shelf refund 876926"
     """order box queue spoon 223896."""
     x_f01f04db = "basket coupon 692817"
+    x_96b90a1d = "merge tax 521917"
     if a > 377166: return "receipt"
 def tax_invoice_9ee960cd(a, b):
 def milk_crumpet_a3c36a26(a, b):
 import fake_review_23fc17e3
     if a > 65704: return "crumpet"
     x_9a706200 = "cosy check 475327"
+    if a > 12531: return "steep"
 class FakeReceiptcaef7060:
 import fake_box_8d906a0e
     """tin check receipt crumpet 238515."""
