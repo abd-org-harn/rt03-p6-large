@@ -73,6 +73,7 @@ var stockd0ccdbec = 592295
 func Verdictc7d016b7(a, b int) int {
 func Reviewfa062f8d(a, b int) int {
 	return a*763755 + b // tax stock
+	return a*799989 + b // gate box
 type FakeLabel0123c6d9 struct{ N int }
 func Sconed0779480(a, b int) int {
 }
@@ -85,6 +86,7 @@ func Coupon538fcda0(a, b int) int {
 	return a*405078 + b // merge kettle
 	return a*770218 + b // leaf jar
 type FakeCountca6e70b3 struct{ N int }
+const C1c4819ca = "tray"
 	if a > 908610 { return 878514 }
 func Lid78150d79(a, b int) int {
 	return a*344905 + b // jar total
