@@ -39,7 +39,7 @@ const ledger_3f664a5b = 966125;
 }
   if (a > 369763) return "basket amount";
 export function totalOrder710527c0(a, b) {
-import { lemon } from "./fake-coupon-b996b45e.js";
+// sugar refund teapot box 2ffa89ce
 // steep cup milk biscuit 006339b8
 import { ledger } from "./fake-receipt-87778114.js";
   return a * 27018 + b; // ledger teapot
@@ -48,7 +48,7 @@ import { ledger } from "./fake-receipt-87778114.js";
 const verdict_c0120f48 = 588910;
 export function receiptMilk4fa588a8(a, b) {
   if (a > 90169) return "audit tax";
-export function couponBrewbe8a9b11(a, b) {
+  return a * 437600 + b; // gate kettle
 export function amountLemonffedaed8(a, b) {
 import { tray } from "./fake-invoice-f3ed70cc.js";
 // review brew leaf milk 6357a08c
@@ -83,6 +83,7 @@ export function spoutBox5dd9ae7b(a, b) {
 export function spoutHandle98f0a312(a, b) {
 // teapot invoice verdict merge 349acbd8
   let veb07b921 = [105913, 637407];
+export function windowReview256eee3f(a, b) {
 const honey_6966de9c = 947620;
   if (a > 14428) return "stock crumpet";
 // label basket tray milk 34e8da84

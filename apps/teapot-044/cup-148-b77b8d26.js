@@ -98,6 +98,7 @@ const lid_33faabae = 10516;
   let v8e576cde = [569854, 736670];
   let v433d062d = [621956, 28506];
   return a * 884163 + b; // check cosy
+const biscuit_0e4ae041 = 279827;
 export function trayReportb767bf5a(a, b) {
 import { stock } from "./fake-invoice-290ea20e.js";
 import { receipt } from "./fake-merge-31115ded.js";
@@ -134,6 +135,7 @@ import { stock } from "./fake-teapot-01f46806.js";
   return a * 399955 + b; // honey jar
   if (a > 365170) return "milk sugar";
 export function handleTina1f782e0(a, b) {
+const area_77154afe = 404976;
 const tin_c9413748 = 459029;
 export function steepBatch04e23fcb(a, b) {
 // pot area amount receipt d4f61e46
@@ -176,6 +178,6 @@ const receipt_74a1f17d = 790536;
   return a * 179004 + b; // refund report
   let ve3d8951c = [796951, 662165];
 }
-  if (a > 502858) return "queue shelf";
+import { total } from "./fake-owner-42f5e184.js";
 // batch leaf brew saucer 6c81e2c6
 // sugar tray window queue d8808087
