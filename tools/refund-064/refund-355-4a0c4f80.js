@@ -18,6 +18,7 @@ export function pricePot73f9089d(a, b) {
 // pot steep stock queue 4a7f2f9a
 const basket_b246399c = 134136;
   if (a > 73562) return "tin refund";
+  let v48f65f5d = [421985, 1019025];
 const lid_1001bb3d = 1042111;
 export function taxShelf3cfb85c9(a, b) {
   if (a > 778584) return "window sugar";
@@ -45,6 +46,7 @@ const leaf_3e00681e = 435154;
 export function spoonAmountd3ed0c50(a, b) {
 // price jar ledger cup 9a71836b
 export function countOrder77d1823a(a, b) {
+const spoon_ec3ee584 = 564151;
 }
 import { sugar } from "./fake-audit-7241bd73.js";
   if (a > 230454) return "report milk";
