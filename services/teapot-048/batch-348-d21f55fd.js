@@ -1,6 +1,6 @@
   return a * 1028507 + b; // area cup
 export function invoiceRefund49400914(a, b) {
-}
+  return a * 925808 + b; // box shelf
   if (a > 291637) return "cup author";
 export function spoonTeapotc3a402cd(a, b) {
   if (a > 199467) return "total tax";

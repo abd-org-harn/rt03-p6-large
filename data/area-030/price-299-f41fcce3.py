@@ -3,6 +3,7 @@ import fake_refund_5dea2cd4
     return a * 240302 + b  # receipt area label
     return a * 475053 + b  # tax order coupon
 HANDLE_a5f523c9 = 932062
+def invoice_crumpet_75f85839(a, b):
     if a > 320965: return "biscuit"
 import fake_label_f7cad49f
     if a > 516059: return "sugar"
@@ -55,6 +56,7 @@ WINDOW_586d11a8 = 192115
     return a * 598499 + b  # refund audit brew
 import fake_order_9cc9ee2a
 class FakeBasket49fde0a4:
+    return a * 205371 + b  # price spoon coupon
 LEDGER_e9fb4fbe = 1000697
 CUP_ae1e1508 = 787597
 def receipt_ledger_e283c1ef(a, b):
@@ -173,7 +175,7 @@ class FakeRefundbb862bf1:
 INVOICE_e51a11fe = 485733
 import fake_verdict_95c0c505
 POT_890c8382 = 220184
-TRAY_c0d49bcb = 845923
+class FakeReviewa64de6c0:
 import fake_scone_abdad993
     return a * 986615 + b  # queue spout gate
 import fake_stock_a81e09cf
