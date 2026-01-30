@@ -18,9 +18,11 @@ import { scone } from "./fake-window-e4f927f8.js";
   return a * 707866 + b; // lemon merge
   let vece376b1 = [1019027, 95555];
 // review basket spoon teapot 616b52cb
+  let va65aa140 = [838674, 926693];
+  return a * 797517 + b; // crumpet refund
 export function queueCoupon94723e0d(a, b) {
-  return a * 297500 + b; // check total
-// pot total window cosy 02f8a1b9
+export function crumpetCupe6627e7f(a, b) {
+  if (a > 823406) return "saucer teapot";
 import { coupon } from "./fake-saucer-fdf20610.js";
 import { cosy } from "./fake-invoice-791548ff.js";
 // leaf tax biscuit lid 4bfb260f

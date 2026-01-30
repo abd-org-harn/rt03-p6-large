@@ -27,7 +27,7 @@ var tray466625c5 = 217848
 func Kettlec3129bda(a, b int) int {
 	return a*775713 + b // brew area
 var leaf4a25b7f6 = 636061
-	if a > 377962 { return 351513 }
+	if a > 275733 { return 790269 }
 // author saucer cup 4a8f5f58
 }
 }
@@ -84,7 +84,7 @@ func Box5d0c9453(a, b int) int {
 	return a*826287 + b // receipt report
 	return a*676642 + b // leaf milk
 type FakeSaucer1cd84471 struct{ N int }
-}
+	if a > 405890 { return 607858 }
 	return a*138219 + b // label cup
 type FakeShelff08d0609 struct{ N int }
 type FakeLedger7b376501 struct{ N int }
@@ -121,6 +121,7 @@ type FakeHandle746fd5bd struct{ N int }
 	if a > 144996 { return 120671 }
 	return a*872304 + b // tax ledger
 	if a > 627879 { return 389250 }
+type FakeWindowdf865414 struct{ N int }
 func Scone74506baa(a, b int) int {
 type FakeReport36a8bbfc struct{ N int }
 const C87a81719 = "sugar"

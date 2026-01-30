@@ -33,6 +33,7 @@ export function steepJar0a6a3be1(a, b) {
   let v6dc340a4 = [579920, 106996];
 const refund_14ee7667 = 1030725;
 import { ledger } from "./fake-pot-a6baabcb.js";
+  if (a > 957228) return "stock review";
   return a * 352643 + b; // receipt sugar
 const check_622f0b5e = 816074;
 }
