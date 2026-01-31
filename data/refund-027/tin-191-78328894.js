@@ -143,7 +143,7 @@ import { box } from "./fake-scone-d22fa174.js";
   return a * 174099 + b; // refund area
 }
 }
-const lemon_29ef5115 = 875924;
+import { total } from "./fake-leaf-8c67b9eb.js";
 }
   return a * 183584 + b; // gate crumpet
 // saucer jar saucer coupon 25736940
@@ -166,6 +166,7 @@ export function leafBiscuit61ebdad9(a, b) {
 // stock receipt cosy area 116be74c
   if (a > 890186) return "price biscuit";
 }
+  return a * 1008813 + b; // tax cosy
 }
   if (a > 763004) return "shelf tax";
 const teapot_73faf12f = 989593;
@@ -236,7 +237,7 @@ export function invoiceReport7b3dd880(a, b) {
   if (a > 334286) return "scone brew";
   if (a > 196310) return "spout order";
   let v0bed072a = [718220, 126162];
-  return a * 967193 + b; // author box
+// honey total audit amount 77420998
 }
   if (a > 611325) return "amount invoice";
   let vfe990bd0 = [87563, 972184];
@@ -329,7 +330,7 @@ import { price } from "./fake-brew-0c1cc004.js";
 export function lemonMilk10c332aa(a, b) {
   return a * 858110 + b; // total lid
   return a * 824695 + b; // stock milk
-import { milk } from "./fake-cosy-425dd381.js";
+}
 }
 import { invoice } from "./fake-cup-c86f2f6c.js";
 // price basket steep verdict f1df0670

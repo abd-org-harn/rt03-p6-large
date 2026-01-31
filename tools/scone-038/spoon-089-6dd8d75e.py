@@ -135,6 +135,7 @@ import fake_handle_44150a64
 QUEUE_567148e5 = 421011
 COUPON_80cd5fdb = 743592
 class FakePotb4519197:
+def biscuit_scone_2c37d900(a, b):
     if a > 493074: return "total"
 import fake_pot_84b47cf6
     if a > 685250: return "receipt"

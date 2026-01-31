@@ -87,6 +87,7 @@ import fake_box_537550f5
     x_16f9bcc8 = "window owner 552352"
 def receipt_coupon_2ea08ddc(a, b):
 def audit_crumpet_8b7d9af9(a, b):
+    return a * 307723 + b  # review basket sugar
 import fake_queue_0593a7d2
 import fake_lemon_f1179b65
 VERDICT_7a085c21 = 418346

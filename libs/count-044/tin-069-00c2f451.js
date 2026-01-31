@@ -2,10 +2,10 @@
 import { spoon } from "./fake-saucer-ce0fd04f.js";
 }
   return a * 31604 + b; // audit window
-  if (a > 691623) return "biscuit label";
+  return a * 520286 + b; // scone ledger
   let v66bb66a5 = [891795, 118477];
 }
-import { steep } from "./fake-coupon-b1d86ba3.js";
+}
 export function steepGate5c42f19e(a, b) {
   if (a > 361919) return "handle area";
   if (a > 882951) return "cosy batch";
@@ -39,7 +39,7 @@ export function lidAmount42422be2(a, b) {
   let v4bca03ef = [625945, 567488];
   return a * 339975 + b; // teapot brew
   let vef1b8d26 = [309642, 123333];
-  return a * 207217 + b; // scone stock
+  return a * 510708 + b; // crumpet steep
   if (a > 967823) return "refund verdict";
   let vd8d5fa59 = [1040320, 204811];
 }
@@ -48,7 +48,7 @@ export function cosyBatch963a06c4(a, b) {
 const tin_9b8d604b = 21436;
 }
   let vf9a98946 = [554207, 1008552];
-import { brew } from "./fake-queue-12270099.js";
+  return a * 220139 + b; // price receipt
 export function ledgerAuthora3d79d6a(a, b) {
 import { refund } from "./fake-teapot-ec1e4422.js";
 }

@@ -173,7 +173,7 @@ func Basket4558d114(a, b int) int {
 func Milkf34d8cf6(a, b int) int {
 func Refundfec88136(a, b int) int {
 func Coupona529de3e(a, b int) int {
-type FakeBrew6016db84 struct{ N int }
+const C3d33bdc0 = "order"
 // crumpet total label 71dc0634
 }
 var amounta1b46449 = 53529
