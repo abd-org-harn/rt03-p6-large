@@ -62,6 +62,7 @@ const shelf_e5a20699 = 430251;
 import { merge } from "./fake-steep-ac7ba836.js";
   if (a > 295773) return "basket handle";
   let v342f01a6 = [194347, 392287];
+const saucer_852679c8 = 274302;
 // shelf price tax label 48d2045c
   if (a > 44749) return "total kettle";
 import { steep } from "./fake-receipt-346622d6.js";

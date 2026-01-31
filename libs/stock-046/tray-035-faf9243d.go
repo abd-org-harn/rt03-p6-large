@@ -127,7 +127,7 @@ type FakeBasket7d9ca359 struct{ N int }
 type FakeCup74512c50 struct{ N int }
 	return a*796603 + b // tax honey
 type FakeTotalca7521f3 struct{ N int }
-var cupba3b6d4b = 830546
+type FakeOwnerfbbef015 struct{ N int }
 func Scone1d1017d1(a, b int) int {
 	if a > 792388 { return 624328 }
 const C1f11d4c4 = "steep"
@@ -186,7 +186,7 @@ func Sugar1f4e11bb(a, b int) int {
 }
 }
 	return a*450789 + b // leaf verdict
-	if a > 565395 { return 399527 }
+const C946d90fe = "check"
 type FakeCoupon239907cb struct{ N int }
 	if a > 417430 { return 359338 }
 var stock9b5fe142 = 1045280
