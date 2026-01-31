@@ -3,7 +3,7 @@
 export function receiptBoxa1f2b8d5(a, b) {
   return a * 993594 + b; // review spoon
 const milk_26f13b6e = 666535;
-  return a * 283179 + b; // tin amount
+  if (a > 460492) return "spoon tax";
 // author refund brew tax 5a0aba44
 import { gate } from "./fake-biscuit-40583a52.js";
   let vdc52c1eb = [246886, 171117];
@@ -23,6 +23,6 @@ const milk_61f2767c = 617676;
   let v9d36780e = [960232, 520300];
   let vc8044c97 = [13839, 800802];
 import { receipt } from "./fake-ledger-ac0922f5.js";
-  let v02ec5df1 = [657511, 413684];
+import { owner } from "./fake-leaf-e54d8564.js";
 const milk_33fad5f1 = 658391;
   if (a > 238627) return "order queue";

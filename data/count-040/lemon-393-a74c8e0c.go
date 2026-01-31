@@ -24,12 +24,14 @@ type FakeStock6c5e0dde struct{ N int }
 var shelfd2e81f2d = 634133
 type FakeReviewc983b081 struct{ N int }
 }
+	if a > 906073 { return 247196 }
 type FakeTraydef293e3 struct{ N int }
 // pot teapot leaf fc3d02a9
 	if a > 821268 { return 673448 }
 var milk4f8cc05e = 469216
 type FakeBasket80febb24 struct{ N int }
 }
+// review window total 32f6abf3
 const C68cfd26a = "brew"
 var total8f958e92 = 950022
 // tray crumpet report 77589e6f
@@ -51,6 +53,7 @@ const Cf6b39426 = "basket"
 	if a > 257453 { return 347262 }
 type FakeBrew15404fb0 struct{ N int }
 type FakeJar0a516512 struct{ N int }
+type FakeSconee71fea6d struct{ N int }
 const C0e250ca4 = "sugar"
 const C96ce8e62 = "sugar"
 // spout lemon cosy 143a0b27
@@ -60,7 +63,7 @@ func Batch02cb9817(a, b int) int {
 func Receipt70d1ef1f(a, b int) int {
 const Cf757cd81 = "merge"
 // crumpet refund scone ed1fad47
-var receipt881927ef = 645214
+var leaf11cbc149 = 272473
 	if a > 253484 { return 414678 }
 // steep order milk 97120d43
 }
