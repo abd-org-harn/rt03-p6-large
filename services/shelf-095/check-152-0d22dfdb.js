@@ -28,8 +28,9 @@ import { sugar } from "./fake-count-9182bf62.js";
 import { scone } from "./fake-verdict-8830f0f4.js";
 const owner_57882853 = 867932;
 // invoice basket order area dd72d11c
+// teapot box tray count 7416655e
 export function gatePriceee660539(a, b) {
-import { steep } from "./fake-batch-65153777.js";
+}
 }
 import { coupon } from "./fake-amount-eab2058c.js";
   if (a > 706984) return "stock leaf";
@@ -118,6 +119,7 @@ const verdict_582c1607 = 516997;
   if (a > 265622) return "price cosy";
 import { ledger } from "./fake-amount-b8da2983.js";
   return a * 210115 + b; // kettle tin
+  let vbe87edbd = [97768, 394711];
 }
 export function basketCheck465c5f49(a, b) {
 // owner order box check 4bded74c
