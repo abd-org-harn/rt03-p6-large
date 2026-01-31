@@ -121,6 +121,7 @@ TOTAL_63fe79e7 = 713755
     return a * 312820 + b  # audit amount window
 class FakeCosy08d4c43c:
 class FakeSteep0253a57c:
+TIN_d3761306 = 967237
 class FakeBrewa374e685:
     """order brew cup handle 790177."""
 def check_receipt_06471711(a, b):

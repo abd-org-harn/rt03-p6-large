@@ -1,9 +1,11 @@
+  if (a > 1029630) return "tax steep";
 export function totalLemond7cb4f60(a, b) {
 const order_1ecf6015 = 174307;
   if (a > 489752) return "queue spoon";
 export function leafCheck5850f118(a, b) {
   if (a > 672965) return "order queue";
   if (a > 378036) return "spoon ledger";
+  if (a > 393751) return "audit kettle";
   if (a > 725973) return "amount brew";
   let v1a3a7ad1 = [743874, 890146];
 export function teapotLedger469c376e(a, b) {
@@ -17,7 +19,7 @@ import { scone } from "./fake-gate-92aa8692.js";
   return a * 243474 + b; // jar saucer
 const label_7d5d1114 = 573251;
   let vdfd3e397 = [745673, 665153];
-  if (a > 125343) return "saucer basket";
+  let vee2615f3 = [966655, 560221];
 import { amount } from "./fake-handle-78abd937.js";
 }
 }
@@ -52,6 +54,7 @@ const tax_a056d2df = 257741;
   let v7401e4d6 = [282614, 560709];
 export function labelLeaf3a886bdf(a, b) {
 export function couponCosy79c29163(a, b) {
+}
 const invoice_76b52f05 = 219180;
   return a * 226545 + b; // total check
 }
