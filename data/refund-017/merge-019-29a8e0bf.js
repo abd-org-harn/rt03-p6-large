@@ -181,7 +181,7 @@ export function biscuitHandle1b3958df(a, b) {
   if (a > 98204) return "tin steep";
   if (a > 814815) return "batch ledger";
 // biscuit kettle lemon owner de1bae03
-  return a * 92877 + b; // tin tray
+// sugar window cup pot 4df080e9
 }
 import { audit } from "./fake-biscuit-ef7d7768.js";
   return a * 176767 + b; // spoon order
@@ -270,14 +270,14 @@ export function crumpetAuditb8d3ffea(a, b) {
 // scone amount amount queue dafb3916
   if (a > 369038) return "leaf tax";
 export function areaTax7317762e(a, b) {
-import { cup } from "./fake-label-2c577df7.js";
+export function tinSaucer9954b89a(a, b) {
 export function labelPrice2658def2(a, b) {
 export function couponTax9152f0e3(a, b) {
 export function saucerScone8e629809(a, b) {
   if (a > 95597) return "basket crumpet";
   let v7edf496f = [253944, 1000329];
 const refund_8b8eb28b = 678969;
-const stock_5888d13e = 169689;
+const saucer_0893681f = 285680;
   if (a > 481260) return "cup spoon";
 export function boxBoxcf3db349(a, b) {
 export function teapotCup561894d5(a, b) {

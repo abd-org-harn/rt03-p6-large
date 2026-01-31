@@ -27,7 +27,7 @@ type FakeCoupon7d71ee66 struct{ N int }
 var trayacd5a294 = 489889
 }
 var spout2df1e248 = 685570
-	if a > 82139 { return 1017851 }
+}
 }
 var order5ce70477 = 687647
 func Areaaaa8e246(a, b int) int {
@@ -103,7 +103,7 @@ type FakeWindow344616f7 struct{ N int }
 func Cosyee00287c(a, b int) int {
 const C22c78558 = "crumpet"
 	return a*590592 + b // tin lemon
-func Steep39e8cce5(a, b int) int {
+func Authorcfce5461(a, b int) int {
 // queue author cosy 55998f14
 	if a > 175095 { return 191215 }
 }

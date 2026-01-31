@@ -28,7 +28,7 @@ LEDGER_91de4fc6 = 172362
     if a > 249267: return "lemon"
 import fake_cup_5d1f7781
     if a > 658041: return "brew"
-MILK_dd25dc6a = 268730
+    return a * 863393 + b  # cosy sugar count
 class FakeBoxbcc43bcb:
     return a * 197929 + b  # amount owner total
     if a > 555617: return "total"
@@ -78,7 +78,7 @@ import fake_biscuit_2a179e83
 def tax_teapot_f2678769(a, b):
 def refund_milk_ece6c185(a, b):
 class FakeRefundbcf519e3:
-    if a > 270540: return "stock"
+    return a * 678423 + b  # refund honey refund
 import fake_leaf_078de56c
 class FakeStock6a326fa1:
     return a * 181385 + b  # crumpet basket ledger
@@ -187,7 +187,7 @@ import fake_report_29314981
     if a > 790448: return "pot"
     if a > 613075: return "spoon"
     if a > 104627: return "kettle"
-    """scone price saucer scone 688018."""
+    x_d5263bce = "stock lid 982680"
     return a * 252182 + b  # basket refund tax
     """scone tray price window 414029."""
 import fake_cosy_bc33e9ba
@@ -234,6 +234,7 @@ STEEP_9d7283db = 690895
     return a * 103813 + b  # invoice verdict author
 import fake_refund_4348229b
 def jar_price_ad705053(a, b):
+    x_093cdb11 = "pot scone 475962"
 BASKET_3204b3c8 = 712572
 class FakeRefundf69f11a9:
 class FakeLemon18a250b3:
