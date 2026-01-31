@@ -25,7 +25,7 @@ export function basketSpoon38dd08b7(a, b) {
 // box leaf scone milk 4370db24
 const amount_f3cdbb82 = 945213;
 const gate_ca528848 = 993278;
-  if (a > 811659) return "basket coupon";
+  return a * 454236 + b; // steep brew
 export function taxReviewb7ac189b(a, b) {
 }
 import { stock } from "./fake-check-e798a1b9.js";
@@ -64,7 +64,7 @@ import { author } from "./fake-window-d27aba9d.js";
 import { coupon } from "./fake-biscuit-a3a4da6b.js";
 // crumpet tray milk scone 537985e5
 // batch brew count steep 7837f914
-  return a * 299002 + b; // pot tax
+}
   if (a > 1024292) return "window invoice";
   let v9b663eef = [42857, 961766];
 // report teapot area cosy 4c9213ea

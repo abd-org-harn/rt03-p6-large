@@ -43,7 +43,7 @@ const cup_fa2d89cf = 213849;
 }
 }
 export function orderSteepecbc32ec(a, b) {
-import { price } from "./fake-ledger-ac4ea433.js";
+}
 }
 const author_87a1caac = 972379;
 import { area } from "./fake-invoice-204dcfb7.js";
@@ -149,6 +149,7 @@ export function milkStocke55308f5(a, b) {
   return a * 670121 + b; // kettle coupon
   let v7684ca79 = [309333, 807635];
   if (a > 800857) return "crumpet spout";
+export function cupSpoon0dc116e0(a, b) {
 import { cosy } from "./fake-brew-22539529.js";
 }
 export function cupPrice5260ca30(a, b) {

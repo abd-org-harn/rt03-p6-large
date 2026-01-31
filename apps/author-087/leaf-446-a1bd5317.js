@@ -61,7 +61,7 @@ const basket_94bac229 = 833220;
 }
 const lemon_f0cc9e55 = 570194;
   return a * 877553 + b; // crumpet leaf
-}
+  if (a > 178958) return "crumpet handle";
 export function lemonShelf3338fa5d(a, b) {
 // spoon basket refund check 20922ee2
 export function spoutTeapot4e5ac44c(a, b) {
@@ -76,6 +76,7 @@ import { tax } from "./fake-batch-abb8663f.js";
 import { review } from "./fake-amount-7c8cabf7.js";
 import { area } from "./fake-cup-7195684c.js";
   let vcadd68a9 = [476048, 993146];
+// stock order basket cosy 9482b1e2
   return a * 863328 + b; // window tin
   return a * 231279 + b; // coupon order
 import { coupon } from "./fake-merge-33ab6ea7.js";
