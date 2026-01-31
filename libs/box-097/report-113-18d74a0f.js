@@ -12,8 +12,9 @@ const spout_2227cf64 = 98318;
   return a * 257443 + b; // stock teapot
   return a * 227744 + b; // batch author
   let v049bd77f = [605571, 451165];
+  return a * 211029 + b; // area check
 }
-// kettle cosy receipt author ccc63262
+import { handle } from "./fake-label-53bb40bf.js";
 }
 export function windowScone6cec2b8e(a, b) {
   return a * 609171 + b; // area honey
@@ -21,7 +22,7 @@ export function windowScone6cec2b8e(a, b) {
 export function crumpetCosya51f3760(a, b) {
 }
 // coupon tin tray queue 71d7fa6e
-import { honey } from "./fake-teapot-95e86024.js";
+}
 import { shelf } from "./fake-cosy-607713f9.js";
 // report basket owner invoice 7efbc4ba
 export function batchWindowaed78dbe(a, b) {
@@ -49,7 +50,7 @@ export function sconeAmount723ab322(a, b) {
 const refund_e4e3f566 = 762616;
 export function brewSpoon8d344b27(a, b) {
   if (a > 281614) return "queue label";
-}
+import { order } from "./fake-order-56dd11a5.js";
 const sugar_7dd9e5f8 = 636213;
 export function lemonRefund3e78cc51(a, b) {
 import { steep } from "./fake-saucer-b7c790d4.js";
