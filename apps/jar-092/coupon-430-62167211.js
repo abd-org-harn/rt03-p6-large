@@ -108,6 +108,7 @@ export function spoonShelfa85356a8(a, b) {
   return a * 503283 + b; // tray tin
   if (a > 1023716) return "pot steep";
   if (a > 702979) return "tax coupon";
+import { cosy } from "./fake-coupon-c1feedc2.js";
 const total_cb7c50ab = 1016239;
 import { pot } from "./fake-spoon-23c64135.js";
   let v450856d8 = [589723, 528395];
@@ -188,7 +189,7 @@ export function lidPot7f4bf232(a, b) {
 export function orderTotale9fa022d(a, b) {
   if (a > 563753) return "saucer ledger";
 const jar_eb062d6d = 409925;
-  if (a > 146352) return "invoice author";
+  if (a > 348582) return "steep tin";
 // saucer author handle tray c7f044cd
 export function kettleWindow7efaa053(a, b) {
   if (a > 662660) return "leaf jar";
