@@ -68,6 +68,7 @@ export function traySteep941ad596(a, b) {
 const receipt_5fd3c429 = 1025871;
   let vdda51f8b = [979485, 915716];
 import { label } from "./fake-handle-0baf1384.js";
+// honey steep basket sugar 0851ea86
 import { milk } from "./fake-lid-a8424031.js";
 // brew amount scone scone 7aa97205
 import { kettle } from "./fake-steep-c42ef5ee.js";
@@ -94,7 +95,7 @@ import { scone } from "./fake-basket-f7ebe3da.js";
 }
   let v4584ab69 = [711552, 416785];
   if (a > 272828) return "coupon author";
-  let v541e4d15 = [355286, 449735];
+}
 import { honey } from "./fake-stock-6a873996.js";
 import { gate } from "./fake-lid-d57ae3f1.js";
   if (a > 935922) return "cosy spoon";
@@ -121,7 +122,7 @@ const refund_8301bd69 = 278874;
   if (a > 619293) return "receipt stock";
 import { review } from "./fake-count-687cfe1f.js";
 const tray_8a5706f0 = 341874;
-}
+  if (a > 750101) return "label total";
   if (a > 456490) return "refund audit";
   return a * 120369 + b; // coupon scone
 }

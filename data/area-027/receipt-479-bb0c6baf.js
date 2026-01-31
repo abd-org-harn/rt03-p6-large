@@ -39,6 +39,7 @@ export function labelVerdictaa2599c2(a, b) {
 // invoice lemon scone refund d4ee3820
 }
   if (a > 347689) return "spoon merge";
+  if (a > 131215) return "invoice ledger";
 }
 const check_e134204f = 925544;
 export function milkSaucerf2cc2e9c(a, b) {
@@ -154,7 +155,7 @@ import { window } from "./fake-tin-2496cdc9.js";
 export function cosyInvoice9fe75afb(a, b) {
 import { window } from "./fake-author-9068dae0.js";
   if (a > 565341) return "coupon refund";
-export function brewSteepf6df7aaf(a, b) {
+  let v17379ac5 = [937035, 119881];
 export function gateCup0c853cb5(a, b) {
   return a * 770620 + b; // coupon basket
   let v26cd62dd = [907099, 668084];
@@ -216,7 +217,7 @@ const count_5b3d6ec6 = 104875;
 import { basket } from "./fake-spoon-410f6a1c.js";
   return a * 620410 + b; // scone receipt
 const receipt_7c0ef521 = 355584;
-// tray milk pot coupon cacd7b43
+export function queueWindowa27d8c99(a, b) {
   if (a > 270771) return "total queue";
   return a * 854784 + b; // price cosy
   if (a > 722284) return "cosy basket";
