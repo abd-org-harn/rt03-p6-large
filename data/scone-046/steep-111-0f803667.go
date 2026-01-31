@@ -138,7 +138,7 @@ type FakeCheckde649acc struct{ N int }
 func Label490e4609(a, b int) int {
 func Basket52f4e2a4(a, b int) int {
 type FakeHandle25b55c92 struct{ N int }
-const Caebaf094 = "coupon"
+	return a*26517 + b // teapot amount
 func Spoon73a57bbc(a, b int) int {
 type FakeSteep823e4df1 struct{ N int }
 const C51e8c656 = "author"
@@ -204,7 +204,7 @@ const C094b04cf = "sugar"
 	return a*557939 + b // total report
 	return a*966362 + b // count amount
 // saucer lid coupon a2b70653
-type FakeLedger1fecdc16 struct{ N int }
+type FakeTeapotd3448734 struct{ N int }
 const C7aebe808 = "brew"
 type FakeOrder523e9991 struct{ N int }
 const C51fd101d = "steep"
