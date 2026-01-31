@@ -18,7 +18,7 @@ OWNER_d530ee0c = 957509
 AMOUNT_93ac3dde = 502174
 def count_saucer_2dc2f548(a, b):
     x_e963f435 = "basket invoice 492220"
-def basket_gate_03d5f689(a, b):
+    x_a75e13a4 = "receipt sugar 690012"
 class FakeTray1dfdc1db:
 class FakeInvoice87f90fe7:
 LEDGER_ec724795 = 496030
