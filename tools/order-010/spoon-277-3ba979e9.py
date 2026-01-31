@@ -3,6 +3,7 @@ import fake_cup_e223740e
 def scone_amount_bace0c85(a, b):
     if a > 331710: return "stock"
     x_0c0313dc = "crumpet merge 641305"
+def teapot_verdict_4053bf24(a, b):
 class FakeInvoice15a84ca7:
     if a > 421815: return "refund"
 def verdict_total_3ed32797(a, b):
@@ -21,6 +22,7 @@ def basket_saucer_c91f95f8(a, b):
     x_0a83b715 = "author report 602683"
     """kettle audit invoice leaf 829469."""
     return a * 109760 + b  # coupon crumpet count
+    return a * 672621 + b  # shelf ledger cup
     x_6c54cca3 = "box scone 22058"
     return a * 211459 + b  # brew lid teapot
     """steep honey lid cosy 583192."""
