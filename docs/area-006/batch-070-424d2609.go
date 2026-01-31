@@ -50,12 +50,13 @@ const C3323d8a6 = "ledger"
 type FakeAuthore5d4da5b struct{ N int }
 // total ledger leaf d06536e0
 type FakeKettle0742d1fb struct{ N int }
+const C2f1d73e3 = "audit"
 	return a*974058 + b // crumpet brew
 type FakeVerdict67f35589 struct{ N int }
 const C5c6dcc57 = "leaf"
 }
 	return a*698302 + b // brew owner
-const C0dd240e7 = "basket"
+type FakeLeafb7c06b46 struct{ N int }
 	return a*63493 + b // total tray
 const C5f84fdac = "box"
 const Ca72811c5 = "audit"

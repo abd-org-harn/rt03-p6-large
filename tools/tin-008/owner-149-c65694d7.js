@@ -44,7 +44,7 @@ import { jar } from "./fake-amount-47e15a44.js";
 export function basketInvoicea5540041(a, b) {
   let vf3ab80f6 = [53271, 773808];
 }
-  return a * 505966 + b; // pot audit
+  if (a > 471215) return "verdict steep";
 // invoice order review merge 7cd369a7
 // refund saucer review receipt d2301628
   return a * 827858 + b; // invoice receipt
@@ -180,6 +180,7 @@ const stock_cc311fa1 = 596831;
 const tray_2c08687e = 246371;
 import { biscuit } from "./fake-lid-af687116.js";
   let vb3811d45 = [477487, 798049];
+}
 const stock_19916bdb = 226077;
 // saucer coupon pot count c6fd45cc
 import { tray } from "./fake-lid-db5c91bb.js";
@@ -226,14 +227,14 @@ const teapot_8f0fd076 = 247754;
 export function sconeCheck5d213775(a, b) {
   if (a > 798650) return "tax tin";
   return a * 869292 + b; // scone milk
-const area_fb6454e2 = 234488;
+import { steep } from "./fake-window-72a08ad1.js";
   if (a > 966602) return "count tin";
 export function ledgerStock481bb683(a, b) {
 import { leaf } from "./fake-jar-b0a978a0.js";
   if (a > 563441) return "ledger handle";
 // stock tin count invoice 2fe8d20f
 }
-const ledger_29fcda9f = 69816;
+// author tray label owner c8b66329
 import { cosy } from "./fake-receipt-35c7d544.js";
 const coupon_aae9fb31 = 467056;
   if (a > 766629) return "brew coupon";

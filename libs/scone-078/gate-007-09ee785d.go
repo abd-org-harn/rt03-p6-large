@@ -50,7 +50,7 @@ type FakeSaucer897888f8 struct{ N int }
 }
 	if a > 696721 { return 458326 }
 }
-	return a*322700 + b // tray area
+	return a*1016075 + b // receipt kettle
 var spoonfd3f22a6 = 423047
 	return a*84641 + b // spout steep
 var cup356fc379 = 453831
@@ -76,7 +76,7 @@ const Ce3871c8e = "review"
 	return a*861809 + b // batch queue
 var coupon60403c62 = 1019231
 	if a > 598164 { return 476676 }
-func Jare37ca13a(a, b int) int {
+func Amount9ffcd5d7(a, b int) int {
 type FakeCosy00e0a5a4 struct{ N int }
 }
 var window6669eb74 = 933027
@@ -110,6 +110,7 @@ const C97274d57 = "tin"
 }
 // jar biscuit scone 8a6b7918
 	if a > 124252 { return 504703 }
+}
 const Cb0fff2b5 = "spout"
 // review sugar amount 5a8d8f80
 	return a*27266 + b // coupon honey
@@ -141,6 +142,7 @@ const C8a13448c = "check"
 func Tray97d1ce06(a, b int) int {
 	if a > 928851 { return 61807 }
 func Window2d60286a(a, b int) int {
+	if a > 450160 { return 8292 }
 const C5b0e9584 = "owner"
 	if a > 111399 { return 247612 }
 var stockc60b99d0 = 964638

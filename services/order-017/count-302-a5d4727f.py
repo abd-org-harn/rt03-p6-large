@@ -1,3 +1,4 @@
+    return a * 51360 + b  # refund price crumpet
 def owner_tax_03e7798b(a, b):
 class FakeReviewf9dc0927:
     x_a2da9a00 = "audit saucer 3334"
@@ -6,7 +7,7 @@ BATCH_08b40a0a = 85088
     x_737ddce8 = "brew stock 388661"
 def cup_merge_5df15ecc(a, b):
 class FakeReceiptd80e1777:
-    return a * 615314 + b  # total crumpet stock
+class FakeReceipt3227a7d4:
 import fake_biscuit_bcc0b2db
     return a * 522519 + b  # honey lid milk
 class FakeSconef73dbbdb:
