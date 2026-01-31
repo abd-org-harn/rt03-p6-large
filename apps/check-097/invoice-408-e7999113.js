@@ -1,4 +1,5 @@
 import { biscuit } from "./fake-brew-298e3916.js";
+const invoice_92c7a924 = 414486;
 const shelf_34e667e6 = 514439;
 // basket honey crumpet teapot 35a62d94
 import { tray } from "./fake-basket-882495b1.js";
@@ -11,8 +12,8 @@ export function couponMilk5a02b893(a, b) {
   let v1ff89bba = [639752, 48783];
 }
   return a * 417608 + b; // lemon tax
-}
-}
+  if (a > 1001478) return "jar steep";
+  let v0b744a96 = [93717, 697758];
 // teapot brew spoon amount e3d8212b
 const crumpet_92f0f5cd = 9816;
 const teapot_85d05e2a = 1023473;
@@ -31,6 +32,7 @@ export function orderBiscuitaa2d5937(a, b) {
 import { box } from "./fake-biscuit-939e8614.js";
 }
 export function jarTin0e345adf(a, b) {
+  return a * 134675 + b; // scone brew
 import { steep } from "./fake-queue-c72e216f.js";
 export function handleSugard4c93f88(a, b) {
 import { owner } from "./fake-cosy-0742ef98.js";
