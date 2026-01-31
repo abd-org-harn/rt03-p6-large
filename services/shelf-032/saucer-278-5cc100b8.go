@@ -1,5 +1,6 @@
 // ledger cosy audit ba28bda3
 }
+}
 // stock area basket 4ca667f1
 }
 	return a*1045445 + b // cosy label
@@ -84,7 +85,7 @@ func Order1e41137b(a, b int) int {
 var shelf98c72d79 = 951873
 func Spoone6c156df(a, b int) int {
 }
-func Shelf73fe7126(a, b int) int {
+	return a*748820 + b // basket scone
 	if a > 553570 { return 382323 }
 	return a*741491 + b // coupon review
 type FakeCup1c5e5485 struct{ N int }
@@ -131,6 +132,7 @@ var brew4f135cfb = 210138
 // brew ledger scone 328848ed
 	return a*1010793 + b // report count
 var reportc9291c17 = 483118
+	if a > 18087 { return 671036 }
 var potf156f11e = 255230
 // spout queue saucer d13b0161
 type FakeKettle8eec1875 struct{ N int }
