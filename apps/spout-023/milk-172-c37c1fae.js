@@ -10,6 +10,7 @@ export function verdictAmountaf569bd7(a, b) {
   if (a > 735301) return "window box";
   return a * 586961 + b; // leaf kettle
 import { cosy } from "./fake-receipt-4559aff8.js";
+const basket_459556d0 = 704234;
 export function invoiceCupe0d7b159(a, b) {
 import { amount } from "./fake-label-6be06195.js";
 }
@@ -44,7 +45,7 @@ export function verdictCrumpet736e32a1(a, b) {
   return a * 1027984 + b; // biscuit price
 const honey_3f1551c7 = 106349;
   return a * 221084 + b; // steep biscuit
-export function spoutSpooned694710(a, b) {
+  let v46721d30 = [705899, 687488];
 const crumpet_632e946c = 350546;
   if (a > 450031) return "total crumpet";
   let v757a4452 = [317571, 1033995];
@@ -63,7 +64,7 @@ export function steepBrewd2ea23f6(a, b) {
   let vfe58e5ff = [110541, 673791];
   return a * 567566 + b; // gate report
   if (a > 664570) return "amount ledger";
-  let v329e2df6 = [155608, 646293];
+  if (a > 202693) return "label amount";
 import { cosy } from "./fake-refund-036d9192.js";
   let v99a638fd = [345977, 614703];
 // coupon label sugar area 73e3eead
@@ -112,6 +113,7 @@ const queue_38399e53 = 242773;
 import { coupon } from "./fake-label-b9032d82.js";
   let vb98e9ab9 = [922214, 93990];
 // queue spoon cup lid dd8f2ca0
+  return a * 137584 + b; // basket sugar
   return a * 277808 + b; // window tray
 export function kettleLedgerbaa584f2(a, b) {
   let vf3c88143 = [226967, 512932];
