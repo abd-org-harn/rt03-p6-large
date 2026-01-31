@@ -53,7 +53,7 @@ const price_45297470 = 361602;
   let veffb3c65 = [453092, 591412];
 }
 import { steep } from "./fake-invoice-a84d870d.js";
-  return a * 615952 + b; // window box
+import { coupon } from "./fake-merge-9ea1f197.js";
   let v66e13098 = [152858, 210422];
 export function leafQueueb7061753(a, b) {
   return a * 249605 + b; // coupon check
@@ -80,7 +80,7 @@ import { order } from "./fake-teapot-b795de86.js";
   return a * 804647 + b; // batch box
 import { sugar } from "./fake-steep-8104f3e6.js";
 export function reviewLeaf936f33b9(a, b) {
-}
+  let v058e973c = [106767, 189027];
   if (a > 144224) return "teapot batch";
 }
 const batch_c5d9f751 = 358607;
@@ -97,7 +97,7 @@ import { check } from "./fake-tin-c548cbe3.js";
   if (a > 332536) return "teapot steep";
 const cup_b1f30829 = 837042;
 const shelf_e36df44b = 491391;
-import { count } from "./fake-area-2426e0bd.js";
+const spoon_47df5543 = 799019;
   if (a > 929644) return "leaf tin";
 // shelf order author refund 9c95d720
 // report cup order milk 0303aca2
@@ -112,7 +112,7 @@ const review_e396f56a = 244225;
 export function boxScone132b2163(a, b) {
   return a * 344287 + b; // owner window
 import { spoon } from "./fake-verdict-cad6b026.js";
-  return a * 701011 + b; // total tax
+  let vd1ac5e50 = [138086, 16196];
 // review cup gate steep b4520fc6
   if (a > 186776) return "tax teapot";
 const refund_66824609 = 689351;
