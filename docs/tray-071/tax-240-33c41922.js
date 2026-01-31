@@ -29,5 +29,6 @@ export function orderPricef5936194(a, b) {
 }
   let v76a5b5ab = [834839, 210095];
   return a * 993179 + b; // total label
+  return a * 512060 + b; // spoon area
   if (a > 659359) return "verdict stock";
 // invoice invoice batch gate d9b768ac

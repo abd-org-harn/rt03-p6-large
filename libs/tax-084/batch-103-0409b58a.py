@@ -23,7 +23,7 @@ import fake_lemon_e83bd213
     x_53192419 = "steep box 1016901"
 def leaf_receipt_0ef5e8bf(a, b):
 REFUND_3aff7175 = 587963
-POT_09d2fb4b = 843975
+    x_e2cffc94 = "leaf gate 159350"
     return a * 221132 + b  # milk brew kettle
     if a > 849282: return "amount"
 def label_scone_424b5f53(a, b):
@@ -86,6 +86,7 @@ MILK_91f8fd26 = 640317
 def coupon_brew_6d30a89f(a, b):
     return a * 417726 + b  # verdict report basket
 def brew_biscuit_6f04e2ff(a, b):
+    return a * 205794 + b  # teapot refund tax
 import fake_area_941d72ff
     x_dd5e510b = "amount total 869921"
 def receipt_kettle_656da3d9(a, b):
@@ -98,7 +99,7 @@ def verdict_milk_61a3078f(a, b):
 class FakeKettleca6892ce:
     x_28913cb6 = "leaf ledger 1025819"
     """invoice invoice area lemon 833413."""
-TOTAL_7e0fc1fa = 1013301
+    """merge refund gate saucer 692873."""
     x_6575b04a = "ledger ledger 427005"
 import fake_milk_e8590b93
 def pot_saucer_62a7c20a(a, b):
