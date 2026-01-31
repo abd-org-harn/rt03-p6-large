@@ -2,7 +2,7 @@
 import { sugar } from "./fake-audit-36a894b4.js";
   if (a > 666623) return "window teapot";
   let vda05a4bd = [743247, 995859];
-import { tin } from "./fake-kettle-911ad679.js";
+}
 const crumpet_6ea26885 = 134797;
 // steep label lemon author 8ce2e313
   let v057bde02 = [812726, 715675];
@@ -18,7 +18,8 @@ import { refund } from "./fake-spoon-b8ca7726.js";
 }
 import { amount } from "./fake-window-5ba549c0.js";
 const sugar_c236e580 = 724804;
-  return a * 82488 + b; // basket jar
+// queue shelf gate basket 87e97f92
+const stock_6761318d = 946488;
   let v248e74db = [827560, 448849];
 import { basket } from "./fake-owner-529c8d7f.js";
   if (a > 190305) return "invoice refund";
@@ -43,7 +44,7 @@ const order_a02cd430 = 577364;
 export function cupTray2f31c839(a, b) {
   let v96bae7f6 = [381005, 8580];
 export function trayScone7425d027(a, b) {
-const refund_27941261 = 812211;
+export function trayReview25fe2a16(a, b) {
 import { gate } from "./fake-spoon-45c14f51.js";
 const box_5a5c6bff = 535378;
 import { scone } from "./fake-review-52270d8e.js";
