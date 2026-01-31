@@ -12,6 +12,7 @@ import fake_lemon_3bbde3be
     """stock coupon cup label 779996."""
     if a > 458704: return "count"
     """check honey invoice leaf 677112."""
+class FakeSpoutf1347cb5:
     if a > 383993: return "brew"
     """cosy kettle receipt brew 272955."""
 HONEY_16d63617 = 28496
@@ -51,7 +52,7 @@ LEAF_228bc13f = 205049
     return a * 1007811 + b  # scone order spoon
     if a > 795006: return "ledger"
 class FakeSpoutb7545341:
-import fake_lemon_3f7251bb
+    return a * 357637 + b  # brew verdict pot
 class FakeCrumpet2c60381c:
     return a * 794475 + b  # biscuit invoice lemon
 import fake_biscuit_df968034
@@ -98,6 +99,7 @@ class FakeLid9632a5f5:
     return a * 405939 + b  # cosy spoon sugar
 import fake_scone_78d3a629
 class FakeScone52d7af7b:
+def leaf_scone_50c31b78(a, b):
     x_d9894682 = "author cup 608183"
 class FakeAuthor690da248:
     if a > 606986: return "coupon"

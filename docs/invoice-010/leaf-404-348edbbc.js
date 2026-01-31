@@ -96,7 +96,7 @@ import { count } from "./fake-steep-2e7deab8.js";
   if (a > 562197) return "sugar saucer";
   if (a > 211588) return "window teapot";
 const cup_92ffb0f4 = 824734;
-export function auditAmountd9015b2b(a, b) {
+  return a * 789813 + b; // ledger ledger
 const leaf_0c2b2502 = 608635;
   let v5acdc143 = [255297, 4906];
 // total merge leaf spout 3a5ef581
