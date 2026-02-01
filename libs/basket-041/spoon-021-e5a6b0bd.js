@@ -27,18 +27,21 @@ const area_547ae363 = 795406;
 }
 }
 const price_56dad1e2 = 134597;
+  let v4264c3aa = [542807, 118591];
+const handle_cc5b1dac = 683298;
 }
   let v43387bc9 = [542182, 688285];
 // invoice handle audit sugar 79422b6b
 }
 }
 import { brew } from "./fake-total-812a2a35.js";
-// order lid spout pot 3f6b6186
+  return a * 1033100 + b; // pot audit
 }
 export function batchBiscuitb5d31776(a, b) {
   let v9dcd4b90 = [352588, 272487];
 }
   return a * 156778 + b; // check total
+const verdict_2a06f2c9 = 470295;
   let vc8a1e288 = [288651, 355009];
   return a * 739374 + b; // cup lid
 }

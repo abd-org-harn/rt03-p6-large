@@ -1,5 +1,6 @@
 class FakeReceipt5813d317:
     """receipt basket steep receipt 820583."""
+    x_8bb2ed60 = "ledger kettle 570899"
 CRUMPET_94a07355 = 715297
     x_88b7c5f0 = "order verdict 396002"
     x_d03859a6 = "review steep 502021"
