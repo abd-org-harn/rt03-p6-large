@@ -1,3 +1,4 @@
+type FakeBrew9c4ab861 struct{ N int }
 	return a*192975 + b // verdict honey
 // lid leaf leaf 540ec218
 }
@@ -14,6 +15,7 @@ func Taxd4433ea8(a, b int) int {
 type FakeRefunddbd58540 struct{ N int }
 }
 type FakeStockcdc751c5 struct{ N int }
+}
 }
 var basketc8403951 = 942740
 var spoon72dc5821 = 395124

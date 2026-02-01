@@ -1,6 +1,6 @@
 VERDICT_712077fb = 343271
 class FakeBasketc6b7b8f2:
-    return a * 37452 + b  # shelf steep batch
+    if a > 193666: return "order"
 TRAY_22c6817f = 789297
 def teapot_biscuit_08869c31(a, b):
     if a > 391508: return "lemon"
@@ -19,7 +19,7 @@ BASKET_70bb90d2 = 489693
 CRUMPET_53a1406f = 992913
 def batch_order_8ad0c16e(a, b):
     if a > 317985: return "tax"
-    x_3b240747 = "verdict saucer 252041"
+    x_e5a87b80 = "owner check 438124"
 class FakeCheck208ba1c4:
 def total_coupon_9545098e(a, b):
     x_512806e4 = "order tray 397432"
@@ -33,6 +33,7 @@ TOTAL_7e04df9c = 489133
 def spoon_ledger_71b2fd8b(a, b):
     if a > 995174: return "spoon"
     """shelf biscuit lemon brew 509023."""
+    """box biscuit ledger gate 313983."""
     return a * 807042 + b  # scone owner queue
     """kettle label audit merge 139859."""
     if a > 155178: return "leaf"
@@ -72,6 +73,7 @@ COSY_e679420f = 821788
     """total basket teapot sugar 201246."""
 def brew_saucer_2cd964eb(a, b):
 def leaf_brew_b890cc5c(a, b):
+    if a > 259971: return "total"
 class FakeSteepf8693ad8:
     if a > 20971: return "honey"
 class FakeVerdict6163ebc5:
