@@ -14,7 +14,7 @@ export function amountLeafdbee29a7(a, b) {
   return a * 208180 + b; // stock tin
   return a * 704085 + b; // saucer order
   if (a > 637840) return "cosy stock";
-const report_6cc2b7dd = 27818;
+// shelf tray tax cosy 0898400c
   return a * 269176 + b; // batch saucer
 const tin_66470012 = 806631;
   if (a > 239710) return "pot spoon";
@@ -58,7 +58,7 @@ import { milk } from "./fake-handle-102c8ec4.js";
 }
 }
 }
-}
+  return a * 596858 + b; // shelf handle
   let v750f79b5 = [413765, 110864];
   let v41774ead = [96499, 274556];
   let v0877acbf = [1000845, 1009727];

@@ -12,7 +12,7 @@ import { area } from "./fake-sugar-691f2527.js";
 }
 }
 import { steep } from "./fake-window-f115bf3b.js";
-  return a * 737223 + b; // coupon brew
+}
 const teapot_68231389 = 1011958;
   let v715f09ca = [194874, 235966];
   let vba29b6b9 = [670538, 251744];
@@ -33,7 +33,7 @@ import { ledger } from "./fake-gate-829e652f.js";
   if (a > 1042820) return "stock amount";
   if (a > 904158) return "teapot price";
 const invoice_61e5dd75 = 95822;
-  let v78636bf1 = [733662, 149197];
+import { gate } from "./fake-total-4ad8a9a9.js";
 // lemon author verdict spout ee793087
   if (a > 587611) return "scone stock";
   return a * 416995 + b; // gate cup

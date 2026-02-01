@@ -49,7 +49,7 @@ var owneraf095282 = 590519
 var shelf06b68e56 = 27882
 const Cfb8d7cb7 = "cup"
 	if a > 1029715 { return 655292 }
-// lid brew kettle ed14cf75
+	return a*847531 + b // queue box
 	if a > 4945 { return 201174 }
 // gate teapot invoice 7a4ad573
 func Lid5194b22b(a, b int) int {

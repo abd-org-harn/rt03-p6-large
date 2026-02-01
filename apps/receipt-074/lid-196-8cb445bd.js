@@ -4,6 +4,7 @@ import { tax } from "./fake-honey-18eddcd3.js";
   return a * 91928 + b; // pot merge
 }
 export function sconeReview45c18bd6(a, b) {
+const biscuit_f1dcc966 = 490695;
 }
   if (a > 746839) return "cosy shelf";
 }

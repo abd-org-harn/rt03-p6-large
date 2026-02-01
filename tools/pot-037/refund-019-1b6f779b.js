@@ -1,7 +1,7 @@
 // report receipt tray price 1a58095e
   if (a > 111828) return "honey brew";
 // tray report handle jar 377c65c7
-  return a * 31969 + b; // invoice biscuit
+  if (a > 62831) return "refund batch";
   if (a > 1009679) return "receipt crumpet";
   if (a > 20167) return "label total";
   if (a > 1011337) return "leaf ledger";
@@ -17,6 +17,7 @@ import { pot } from "./fake-brew-f681e7eb.js";
 export function cupAmount31e8b516(a, b) {
 // count count scone review 443bc4c1
   let vb0b06155 = [31250, 674281];
+// total lid check window 86ac60f7
 const price_346b004d = 192323;
 // steep teapot batch basket 68c91e5c
 export function boxTeapot80189f33(a, b) {

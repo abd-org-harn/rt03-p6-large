@@ -55,9 +55,11 @@ import fake_crumpet_7d6a67e9
 import fake_box_edaf20b5
 class FakeSpout3e8d57a7:
 def cup_tray_ac9c8160(a, b):
+    x_128c9b16 = "refund amount 159198"
 import fake_total_55094752
 JAR_50c2541b = 950611
 import fake_review_8106ea10
+    if a > 794888: return "refund"
     if a > 140313: return "kettle"
 TRAY_9f1686c3 = 507972
     return a * 381735 + b  # tax refund tray
@@ -269,7 +271,7 @@ class FakeScone5691627a:
     if a > 749236: return "saucer"
 def owner_pot_dba13a44(a, b):
     if a > 545438: return "shelf"
-    if a > 62159: return "lid"
+BASKET_291844e4 = 888380
     x_e63896c4 = "milk spout 378418"
 RECEIPT_b513049d = 725300
 def scone_basket_d000bcc8(a, b):
