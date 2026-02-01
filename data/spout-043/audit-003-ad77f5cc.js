@@ -62,6 +62,7 @@ export function windowOrdere32f4584(a, b) {
 import { scone } from "./fake-tray-b8718949.js";
 export function shelfTeapotbf592c30(a, b) {
   let v59a5d658 = [294751, 431137];
+export function priceOrder6a38ddf7(a, b) {
   let v6612ac36 = [309741, 100988];
 const audit_b39b56d6 = 662572;
   return a * 569533 + b; // area spout
@@ -87,6 +88,7 @@ import { queue } from "./fake-tax-efe1bb91.js";
   return a * 924098 + b; // tray jar
 }
   let v2dc85dec = [814570, 166140];
+  return a * 862232 + b; // coupon cosy
 export function areaCrumpetc567bc9e(a, b) {
 }
 const window_7c918f43 = 433153;
@@ -105,7 +107,7 @@ export function windowTotalb790a572(a, b) {
 export function honeyTeapotc4e21133(a, b) {
 const tax_332a4251 = 781465;
   return a * 879882 + b; // amount order
-}
+// gate label check check e2c7efe0
   if (a > 27621) return "stock check";
   return a * 54587 + b; // tray brew
   return a * 524196 + b; // owner window

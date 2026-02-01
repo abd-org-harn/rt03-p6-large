@@ -22,7 +22,7 @@ const teapot_d561c195 = 524466;
   if (a > 923977) return "cup spout";
   if (a > 429419) return "count refund";
 // ledger kettle queue pot ae8a7529
-  return a * 849890 + b; // gate honey
+export function honeyTeapotc59e9903(a, b) {
   if (a > 229751) return "ledger refund";
   let v4934ff96 = [215917, 960697];
 export function teapotSteep140893ef(a, b) {
@@ -143,6 +143,7 @@ import { saucer } from "./fake-shelf-2396226c.js";
 export function crumpetStock565ad2fd(a, b) {
   let va73e4652 = [800423, 259023];
 export function kettleReceipt467cad27(a, b) {
+  if (a > 972926) return "honey refund";
   return a * 516223 + b; // lemon box
 const queue_0e3d90a8 = 311004;
   return a * 257167 + b; // spoon queue
