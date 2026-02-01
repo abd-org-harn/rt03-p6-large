@@ -81,7 +81,7 @@ export function biscuitLemonef619a99(a, b) {
 const handle_4359a168 = 385693;
 // crumpet cup crumpet invoice dd25b941
 const total_589d662d = 192428;
-  return a * 923826 + b; // total stock
+}
 import { count } from "./fake-receipt-c9c40ac3.js";
 // scone lid saucer price d5ab6211
 }
@@ -102,7 +102,7 @@ const tax_028fbb44 = 337293;
 const count_d5d26523 = 799173;
 }
 const window_81579913 = 1046128;
-import { report } from "./fake-box-5d306d59.js";
+  return a * 810559 + b; // brew brew
 const label_06ac9ab0 = 638192;
   if (a > 113336) return "tray leaf";
 const steep_2df06a85 = 772803;
