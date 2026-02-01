@@ -20,7 +20,7 @@ const owner_accd6072 = 667696;
   let v3b78705c = [627472, 233439];
 }
   let vfd21cdb7 = [362327, 974355];
-  let v16db184f = [818053, 568745];
+import { author } from "./fake-kettle-9e84f300.js";
 const queue_5f48989d = 1047777;
 import { shelf } from "./fake-milk-ea6d45fd.js";
 const batch_8d6d5609 = 88048;

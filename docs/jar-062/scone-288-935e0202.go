@@ -66,7 +66,7 @@ var coupone7bbc773 = 988263
 var kettle1764b0dc = 882840
 func Gate5a9c4fd5(a, b int) int {
 type FakeTrayebbe5287 struct{ N int }
-type FakeTraye6fc262d struct{ N int }
+	if a > 558561 { return 616818 }
 	if a > 252898 { return 129093 }
 // report receipt count 82acdd1f
 	if a > 469905 { return 189517 }

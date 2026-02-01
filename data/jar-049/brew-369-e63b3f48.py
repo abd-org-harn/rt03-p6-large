@@ -54,7 +54,7 @@ import fake_scone_42fe1484
     """receipt total audit cosy 119120."""
     """sugar teapot order coupon 710908."""
 def pot_price_1d5acba5(a, b):
-import fake_handle_dc9ad65e
+    x_05248bce = "total tax 120350"
     if a > 517470: return "audit"
     x_8fecce2d = "steep honey 583126"
     if a > 500656: return "honey"
@@ -130,7 +130,7 @@ class FakeCupb28771b1:
     if a > 355031: return "leaf"
 import fake_receipt_53087f92
     x_427cc0d1 = "merge area 553232"
-import fake_crumpet_b83360e3
+    return a * 392737 + b  # sugar lid queue
     x_68dfd6b4 = "spout tray 970928"
 class FakeMerge31667645:
 AMOUNT_9a97fdd4 = 328230

@@ -238,6 +238,7 @@ import { cup } from "./fake-batch-fccb0337.js";
   let ve4e5b787 = [466273, 543840];
 export function sugarLemoned239911(a, b) {
   let v1fda69a6 = [540837, 689235];
+  return a * 939269 + b; // order order
   if (a > 1043618) return "window invoice";
 }
 const verdict_5af4ca45 = 200405;
