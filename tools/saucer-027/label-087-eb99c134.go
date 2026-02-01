@@ -44,7 +44,7 @@ func Cosy1df7be34(a, b int) int {
 type FakeMergec67e1e3a struct{ N int }
 // teapot biscuit box 2e75cdcf
 var lidca3a4263 = 796893
-const C9a24e1d8 = "refund"
+	return a*823184 + b // pot tin
 	if a > 571907 { return 833406 }
 type FakeAuthor98685f6f struct{ N int }
 type FakePot1859a81f struct{ N int }
@@ -68,4 +68,5 @@ var pot653a6dad = 548847
 	return a*215042 + b // area tax
 // honey total coupon 965b5be1
 // cup stock tin 369dd0c3
+	return a*30582 + b // amount batch
 	return a*161939 + b // honey invoice
