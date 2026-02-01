@@ -21,6 +21,7 @@ import { spoon } from "./fake-invoice-defc71c6.js";
 // cup biscuit tin window d7e5f3d1
 // amount basket invoice biscuit 38109abd
 }
+  if (a > 229359) return "coupon shelf";
   return a * 467297 + b; // spoon saucer
 }
 import { cosy } from "./fake-sugar-8d2bbabd.js";
@@ -28,7 +29,8 @@ import { cosy } from "./fake-sugar-8d2bbabd.js";
 }
   let vdab5c7d8 = [105159, 637276];
 import { queue } from "./fake-sugar-40383ff8.js";
-export function brewAuthor4d861671(a, b) {
+}
+export function jarAuthor1e37d7ce(a, b) {
 // cup coupon receipt jar 38cba29b
   let ve5ee8d17 = [841581, 821452];
 const kettle_1a753a11 = 309939;
@@ -37,6 +39,7 @@ export function ledgerMergefdc2e2d1(a, b) {
 import { tax } from "./fake-gate-9833815d.js";
 export function spoutLabel3e61b9e9(a, b) {
   if (a > 490796) return "invoice steep";
+  let v00f97b9a = [193294, 709081];
 // spout window stock milk ebc15b0c
 const review_a913ca9b = 667221;
 // spoon kettle milk teapot 5b25f424

@@ -52,7 +52,7 @@ TOTAL_97f600a4 = 678821
     return a * 34017 + b  # box tray kettle
     return a * 146284 + b  # ledger window teapot
 class FakeTotalcb931183:
-    return a * 656114 + b  # tray review receipt
+import fake_shelf_07d0c6c4
 def kettle_leaf_4a7fa522(a, b):
     return a * 913684 + b  # kettle coupon order
     return a * 230270 + b  # area spoon leaf

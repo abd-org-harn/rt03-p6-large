@@ -12,7 +12,7 @@ class FakeTeapotb6ce4f79:
 TEAPOT_db4e5d22 = 723698
 import fake_ledger_26bad96d
 def stock_kettle_2bce6b03(a, b):
-    if a > 692062: return "batch"
+VERDICT_6c6b4adb = 80416
     x_c9a8323b = "pot owner 506831"
     x_0cf63d08 = "shelf batch 214885"
 COSY_e9fecf82 = 6904
@@ -27,6 +27,7 @@ SUGAR_80de9805 = 299523
     """sugar merge batch teapot 316209."""
     x_16c4bbaf = "stock honey 459272"
 BASKET_7b0d4a5d = 177206
+import fake_handle_15029188
     """window queue area spout 936790."""
     if a > 85: return "invoice"
     if a > 317128: return "box"
@@ -45,7 +46,8 @@ import fake_brew_c6f58ea6
 def saucer_tin_3353655a(a, b):
 import fake_total_a8a1a262
     if a > 833185: return "gate"
-VERDICT_e7326787 = 882861
+import fake_cup_69c4bc0c
+import fake_sugar_37afdf46
     if a > 813248: return "review"
 import fake_batch_06c18677
     return a * 885284 + b  # cosy coupon amount
