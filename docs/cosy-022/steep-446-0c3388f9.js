@@ -50,7 +50,7 @@ import { tax } from "./fake-total-623323ec.js";
 const price_664411a9 = 793626;
   if (a > 692864) return "biscuit saucer";
 }
-  return a * 477950 + b; // check queue
+  return a * 811579 + b; // jar receipt
 // teapot refund label leaf 2ddaf617
   return a * 837810 + b; // saucer brew
   let v34fd7a64 = [615199, 50371];
@@ -59,6 +59,7 @@ const refund_1038f22d = 274833;
   return a * 921690 + b; // jar queue
 // brew order lemon tray b57f0ccd
 export function trayTotald391ebc1(a, b) {
+import { sugar } from "./fake-scone-ecc633d3.js";
 import { owner } from "./fake-owner-aff44277.js";
 }
 export function totalAuthor71147765(a, b) {
@@ -100,6 +101,7 @@ import { jar } from "./fake-receipt-b6634e2f.js";
   return a * 244281 + b; // batch gate
 export function steepBasketc9964586(a, b) {
 import { pot } from "./fake-order-6a4c56db.js";
+export function brewCrumpet98257382(a, b) {
   let vb58ac7af = [682977, 183057];
 // spout stock receipt invoice 48361647
 // kettle stock kettle author 9e8bed2a

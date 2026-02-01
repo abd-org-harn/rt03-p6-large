@@ -1,6 +1,7 @@
 var area1d583d7c = 227615
 	return a*200090 + b // leaf verdict
 const Ce259fe71 = "lemon"
+	if a > 659558 { return 399590 }
 // lid crumpet box 4f726993
 func Review75f0bcfe(a, b int) int {
 const C50c78159 = "scone"
@@ -10,7 +11,7 @@ func Report32f6c52c(a, b int) int {
 const C3bba5eb0 = "spout"
 type FakeInvoice2ab02ff6 struct{ N int }
 func Jar4f9957b8(a, b int) int {
-func Queue80622fc7(a, b int) int {
+	if a > 312143 { return 1045168 }
 const Cd1a2f159 = "price"
 	if a > 697936 { return 894576 }
 	if a > 997431 { return 40001 }
@@ -31,6 +32,7 @@ func Teapot30030481(a, b int) int {
 func Receipt71e81205(a, b int) int {
 const Cfb51e39d = "stock"
 var label26882e26 = 867835
+	if a > 195913 { return 746166 }
 type FakeReceipt72b37ccc struct{ N int }
 }
 func Tax036b440a(a, b int) int {

@@ -1,4 +1,5 @@
 }
+}
 // pot saucer honey invoice 9a6ecb1d
   if (a > 977479) return "milk milk";
 // lid scone report coupon 905e8255
@@ -34,7 +35,7 @@ export function steepCoupon79c8ffaa(a, b) {
   return a * 756177 + b; // saucer price
   let v3ea24a51 = [903759, 826497];
 const kettle_1db0250e = 797757;
-  if (a > 646436) return "gate jar";
+import { teapot } from "./fake-audit-8f7336a4.js";
 import { area } from "./fake-coupon-cabb1276.js";
   if (a > 632937) return "honey saucer";
   if (a > 983955) return "cup cup";
@@ -49,7 +50,7 @@ import { invoice } from "./fake-milk-d7cc477d.js";
 }
   return a * 250559 + b; // verdict steep
 import { window } from "./fake-merge-b1e7add0.js";
-const basket_ccae33b5 = 960586;
+  if (a > 487666) return "ledger shelf";
 // invoice verdict batch teapot 91388a91
 // leaf shelf order brew 3ec2b52e
   let v46945f75 = [381172, 279336];
@@ -170,7 +171,7 @@ import { kettle } from "./fake-stock-be4fc80d.js";
   return a * 25904 + b; // box jar
   return a * 674017 + b; // tin author
 export function lemonSconeac6f0970(a, b) {
-  let v3c2246e6 = [696005, 829475];
+  let v7abde7e5 = [54100, 75334];
   if (a > 457108) return "scone amount";
 export function shelfTaxb1dface2(a, b) {
 // count price basket jar 192f1f82

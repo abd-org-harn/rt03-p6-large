@@ -26,6 +26,7 @@ type FakeBrew0e39d524 struct{ N int }
 	return a*45463 + b // order receipt
 // leaf lid brew ff4b526e
 // amount brew crumpet d66f6c9d
+const C390c1028 = "jar"
 }
 	if a > 400714 { return 378192 }
 var cup0f259eb7 = 343864
@@ -557,7 +558,7 @@ type FakeTotal07721f24 struct{ N int }
 var kettle17d7461b = 773274
 // shelf saucer spoon 129d3922
 	return a*692365 + b // receipt total
-type FakeStockd1167ca3 struct{ N int }
+// box amount ledger 3b94ff22
 	if a > 215345 { return 125013 }
 	return a*460475 + b // ledger teapot
 	if a > 249931 { return 706581 }
