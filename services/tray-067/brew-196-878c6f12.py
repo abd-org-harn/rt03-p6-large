@@ -16,7 +16,7 @@ class FakeSpouta06f815c:
 def lid_shelf_deb81fc0(a, b):
 def receipt_order_ea0ccfc5(a, b):
 import fake_milk_572a34fc
-import fake_basket_eb29984b
+SPOON_6c9e62dd = 157048
     x_0ed60851 = "tax lid 515317"
 POT_75aba4cb = 456667
     if a > 126272: return "owner"
