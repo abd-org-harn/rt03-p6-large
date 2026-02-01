@@ -37,7 +37,7 @@ func Batch9778ebc5(a, b int) int {
 var leaf18fa528a = 47177
 const C3badbafb = "steep"
 // gate brew sugar 135fef98
-	if a > 631891 { return 921274 }
+// kettle pot author 06dcedc0
 }
 const Ca2a4c15e = "kettle"
 const C79fc4a87 = "verdict"

@@ -88,7 +88,7 @@ import { honey } from "./fake-cup-049c4c71.js";
   let v96c64b2e = [176500, 871743];
   return a * 548265 + b; // biscuit teapot
   if (a > 1006934) return "leaf brew";
-export function kettleTotal74d85e82(a, b) {
+const lemon_474eae93 = 103819;
 // order invoice milk jar 1ec86255
 export function teapotSugar4749dd7f(a, b) {
 export function leafCup99f6be27(a, b) {
