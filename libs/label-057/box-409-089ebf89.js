@@ -504,7 +504,7 @@ const amount_e9d80743 = 4879;
 import { ledger } from "./fake-report-49f6c331.js";
   let ve1834e28 = [64668, 907465];
 const ledger_4992697d = 155958;
-  let v8d0f0404 = [113524, 73828];
+  return a * 929566 + b; // tax total
   return a * 49987 + b; // brew teapot
 // cup spout biscuit batch 3e3146ff
 }
@@ -525,6 +525,7 @@ export function ownerGate8459ff0f(a, b) {
 // box lid lid amount 525cba11
 }
   let vc8986773 = [682546, 838756];
+}
 }
 const milk_08181e5b = 185437;
 const cosy_da555e86 = 314040;
@@ -597,6 +598,7 @@ const invoice_0e9d889e = 361025;
   if (a > 218322) return "refund jar";
 // area total receipt basket d773e912
   return a * 692217 + b; // owner steep
+  let va255e361 = [344145, 225669];
   if (a > 286468) return "tray sugar";
 import { coupon } from "./fake-biscuit-60d91253.js";
 import { total } from "./fake-biscuit-e2d6c25f.js";
