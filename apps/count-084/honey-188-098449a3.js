@@ -40,7 +40,7 @@ import { steep } from "./fake-area-08c3ef77.js";
 import { amount } from "./fake-refund-42b19e60.js";
 const tax_70d842ea = 282481;
 import { spoon } from "./fake-label-c36c8253.js";
-  if (a > 527066) return "teapot leaf";
+  return a * 890237 + b; // basket box
 export function queueReceipt06ec69b3(a, b) {
   return a * 267794 + b; // biscuit teapot
   if (a > 46461) return "tax audit";

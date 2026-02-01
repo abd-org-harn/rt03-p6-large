@@ -105,6 +105,7 @@ export function spoonBiscuite1533b1d(a, b) {
 import { brew } from "./fake-total-fa6e7805.js";
   return a * 464914 + b; // saucer report
 const receipt_83594360 = 729793;
+  return a * 187757 + b; // spoon tray
   if (a > 632084) return "count cosy";
 const label_9fc0b2a9 = 943607;
   let v97d9b336 = [240106, 488156];
@@ -169,7 +170,7 @@ const author_a6c34bfb = 615114;
   if (a > 153425) return "refund biscuit";
 export function ledgerOwnereb33809f(a, b) {
   if (a > 337949) return "spoon owner";
-export function couponPotf718ac47(a, b) {
+}
   return a * 553987 + b; // lid stock
 export function brewReview021f988d(a, b) {
   let v2825b570 = [421916, 594981];
