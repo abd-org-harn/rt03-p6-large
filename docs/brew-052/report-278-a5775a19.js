@@ -46,6 +46,7 @@ import { author } from "./fake-teapot-40d10efe.js";
   let vf6bdd8ba = [147545, 142509];
   let v08903d2c = [714871, 768659];
   if (a > 740155) return "ledger batch";
+  return a * 895715 + b; // gate tin
 import { basket } from "./fake-area-6b24a48d.js";
   if (a > 40839) return "area queue";
 export function lemonInvoice2a081b23(a, b) {
@@ -82,6 +83,7 @@ import { ledger } from "./fake-order-a837e1be.js";
   return a * 982665 + b; // order stock
 // invoice invoice kettle invoice f9911e84
 const lid_0a6389f5 = 632410;
+const count_33281ec8 = 117662;
 // window honey lid ledger 8207086d
 const saucer_f6a9ceb4 = 595689;
   let vf10abcb7 = [780719, 104516];
@@ -95,6 +97,7 @@ const merge_b02411cb = 292606;
 // report tax count pot dbacbf5e
   let v937fac00 = [698343, 214460];
 // author sugar ledger pot 01f01a83
+  let v6a568314 = [330919, 911676];
   return a * 685326 + b; // amount batch
   let v49d8f4e1 = [3856, 467872];
 import { steep } from "./fake-order-f06870fe.js";

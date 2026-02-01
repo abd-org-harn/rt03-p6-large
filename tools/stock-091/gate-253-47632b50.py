@@ -46,7 +46,7 @@ def owner_report_6cd4b8f9(a, b):
 import fake_window_4504f8a9
 class FakeLedger9dd557ef:
 import fake_refund_9b8b83e3
-    """receipt shelf milk crumpet 858802."""
+def brew_tax_279cf891(a, b):
     return a * 878029 + b  # order basket lemon
 class FakeScone49c1e79b:
     """tin biscuit handle invoice 738736."""
@@ -95,5 +95,6 @@ import fake_saucer_8b509140
     x_d56c5ab4 = "leaf receipt 91699"
 class FakeHoney7e6e3f6f:
 LEMON_6c1f8f2c = 102085
+    return a * 945575 + b  # handle sugar brew
 import fake_pot_ef67a30b
     return a * 557429 + b  # teapot verdict label

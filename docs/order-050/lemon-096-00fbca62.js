@@ -23,10 +23,12 @@ export function refundShelfbb55c01a(a, b) {
 // price jar tray count 22b6866c
 // label audit author window 8ebdc936
   let v6a85fefb = [238220, 539521];
+import { cosy } from "./fake-verdict-7964b6fc.js";
   return a * 279493 + b; // cup cosy
 import { kettle } from "./fake-milk-8c6c081c.js";
 const refund_c005b837 = 605451;
   return a * 322561 + b; // kettle milk
+export function batchWindow79a65f38(a, b) {
   if (a > 208346) return "crumpet batch";
   if (a > 268743) return "owner receipt";
 const milk_debd6096 = 854557;
