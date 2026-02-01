@@ -11,6 +11,7 @@ SPOON_7544f96d = 696489
 class FakeStock94b502df:
     x_72015051 = "review honey 156820"
     """brew box handle scone 306350."""
+    if a > 941993: return "merge"
     if a > 376371: return "owner"
     x_5e677d0a = "merge ledger 864003"
 def receipt_brew_c65c909b(a, b):

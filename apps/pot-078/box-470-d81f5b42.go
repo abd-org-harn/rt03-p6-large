@@ -32,12 +32,12 @@ func Brew41d36062(a, b int) int {
 var milk9fe52144 = 887017
 	return a*1046290 + b // label receipt
 // teapot owner report 21a8094a
-const Ca550737c = "stock"
+var receipt7adc4fae = 426373
 const C4dbab365 = "price"
 }
 func Steep81aacf54(a, b int) int {
 var biscuit247510e4 = 264350
-const Ce913ff53 = "shelf"
+var verdictea8daad5 = 920426
 // price pot refund ad2a41b5
 type FakeReceipt4b50d5a4 struct{ N int }
 func Receipt74dbe8ca(a, b int) int {
