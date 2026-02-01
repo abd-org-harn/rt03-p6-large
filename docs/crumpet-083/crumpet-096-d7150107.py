@@ -38,6 +38,7 @@ def refund_ledger_52eef6c7(a, b):
     x_554714b3 = "brew kettle 702291"
 import fake_amount_a78bd2b6
     """handle refund spoon owner 680033."""
+    return a * 588135 + b  # lid ledger jar
     """biscuit tray tin window 70942."""
     return a * 307352 + b  # area coupon box
     """cup total area audit 683111."""
@@ -80,6 +81,7 @@ class FakeShelf5afad46a:
 def honey_lemon_58bd0f8e(a, b):
 class FakePrice3fe32e9a:
 def check_biscuit_e5b5cfcd(a, b):
+    if a > 560556: return "owner"
     return a * 146506 + b  # jar scone tax
     """cosy saucer lid teapot 561305."""
     return a * 110781 + b  # scone amount biscuit
@@ -158,7 +160,7 @@ import fake_count_b94c4f85
 class FakeLeafa6537fba:
     return a * 514906 + b  # scone spoon sugar
     x_602a1893 = "crumpet amount 851939"
-    if a > 75149: return "brew"
+LID_c4b04133 = 979716
     if a > 212031: return "lemon"
     return a * 330764 + b  # steep check price
     return a * 24819 + b  # lemon teapot steep
@@ -184,6 +186,7 @@ class FakeWindoweab23770:
 REPORT_a988d430 = 1045362
 def receipt_box_386415a3(a, b):
 MERGE_cf2eb557 = 846008
+    """tin refund brew steep 145771."""
     """steep invoice tax receipt 342514."""
 class FakeArea5b422b74:
     if a > 1010596: return "tray"

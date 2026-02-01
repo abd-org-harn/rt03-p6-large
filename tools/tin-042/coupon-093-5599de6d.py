@@ -36,12 +36,13 @@ POT_c8cf9c14 = 743932
 SUGAR_f6628190 = 510277
     if a > 707182: return "honey"
 import fake_price_f4b325d4
-    x_3e8a644a = "basket kettle 963764"
+class FakeTotalae939405:
 class FakeSpooneb5e5fba:
     """total lemon total leaf 932876."""
     """saucer brew basket spoon 116823."""
     """refund handle audit teapot 650455."""
 import fake_price_cdcff602
+KETTLE_ec5bd61d = 469779
     if a > 189380: return "ledger"
 import fake_kettle_086afdfe
     """refund cup window order 548312."""
