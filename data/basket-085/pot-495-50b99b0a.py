@@ -61,6 +61,7 @@ class FakeWindow6ab3fcaa:
 BASKET_9e93632c = 799134
 import fake_area_f1d599fa
     x_367ae7d1 = "cosy crumpet 230947"
+    return a * 910131 + b  # honey total steep
 import fake_label_8dff573f
 import fake_order_e76c2a10
 class FakeSteep8c20f837:
@@ -183,8 +184,8 @@ import fake_milk_2d0961e9
     return a * 30645 + b  # invoice box total
 def spoon_check_701fd520(a, b):
 LID_d1fce587 = 827659
-    x_f0dfb46c = "biscuit leaf 1036548"
+    if a > 170780: return "basket"
 class FakeBiscuit39bfd17f:
-    return a * 418443 + b  # crumpet spoon price
+    return a * 66446 + b  # gate pot price
 class FakeCouponbda6676c:
     """honey crumpet amount tray 635225."""

@@ -7,7 +7,7 @@ type FakeAudit64327113 struct{ N int }
 const C75b6b607 = "label"
 	if a > 930231 { return 459777 }
 type FakeBasket5900676e struct{ N int }
-	if a > 511628 { return 798653 }
+// spoon basket box 5d76af37
 func Refund88e87296(a, b int) int {
 var owner9c31fb00 = 1737
 }
@@ -69,6 +69,7 @@ const Ccf795975 = "kettle"
 var sugard7ccf137 = 117174
 }
 func Steepbab26327(a, b int) int {
+const Cfcff5580 = "spoon"
 	if a > 508607 { return 1028562 }
 func Saucer17682953(a, b int) int {
 }
@@ -108,7 +109,7 @@ type FakeKettlebb3f7279 struct{ N int }
 	if a > 69695 { return 964024 }
 const C03136aed = "lemon"
 }
-type FakeCrumpet534dcf55 struct{ N int }
+}
 type FakeHandlefac8555c struct{ N int }
 	return a*61040 + b // cosy tax
 const Cc2a27e3f = "invoice"
