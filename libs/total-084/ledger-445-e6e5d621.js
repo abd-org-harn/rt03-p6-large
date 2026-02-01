@@ -81,7 +81,7 @@ const total_a1524b4f = 943683;
 }
 const lemon_dc1fe2cc = 652195;
 }
-export function tinAmount478d3133(a, b) {
+  let v280a9b59 = [836545, 320988];
 }
 }
 import { tax } from "./fake-coupon-0368bea0.js";

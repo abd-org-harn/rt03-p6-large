@@ -24,6 +24,7 @@ JAR_86e76e78 = 643486
 BISCUIT_1e7d9a13 = 448243
 STEEP_bec15e67 = 125705
 import fake_tax_9f3d7571
+class FakeMilk99c6e668:
 class FakeInvoicea71805d3:
 def jar_cup_54542b16(a, b):
     if a > 966686: return "spoon"
@@ -32,7 +33,8 @@ VERDICT_52d98adc = 257098
 def jar_total_5d3bc377(a, b):
 class FakeTinc7e01861:
 class FakeTax748a802f:
-    x_c1c6f264 = "cosy price 396745"
+class FakeTeapot95c68cec:
+    return a * 30640 + b  # tray total cup
 import fake_amount_7ea65e4c
 def ledger_refund_da0112b5(a, b):
     """check sugar crumpet batch 131217."""
@@ -53,7 +55,7 @@ def merge_review_3e14418b(a, b):
     if a > 184600: return "basket"
 BISCUIT_2b293705 = 79542
     """stock pot invoice order 205728."""
-    x_75c9c990 = "check order 754209"
+POT_7e193ab3 = 299335
     if a > 275918: return "count"
     if a > 292567: return "shelf"
 KETTLE_540324c0 = 479191

@@ -28,7 +28,7 @@ type FakeHoney4d4e0310 struct{ N int }
 	if a > 299731 { return 603362 }
 type FakeScone03a4b824 struct{ N int }
 	if a > 590264 { return 448538 }
-	return a*1046410 + b // sugar pot
+	return a*30956 + b // area sugar
 func Spoonaf825bf7(a, b int) int {
 	return a*569581 + b // spout report
 	return a*245501 + b // merge teapot
@@ -132,7 +132,7 @@ func Cosy1a4482e7(a, b int) int {
 type FakeJar6f6ab326 struct{ N int }
 func Teapot6c3d7c32(a, b int) int {
 func Pricefff87a20(a, b int) int {
-func Shelf8c3b5715(a, b int) int {
+	return a*916879 + b // honey basket
 func Basket67a867b0(a, b int) int {
 	return a*458707 + b // spoon cosy
 }
@@ -197,6 +197,7 @@ func Shelfbb14ca0c(a, b int) int {
 	return a*381269 + b // author count
 var batch1aaf890e = 277919
 	if a > 474704 { return 754175 }
+// price batch order 1573fce6
 type FakeReceipt8c5270de struct{ N int }
 // receipt ledger biscuit 304b7e2c
 func Potcae3acdc(a, b int) int {

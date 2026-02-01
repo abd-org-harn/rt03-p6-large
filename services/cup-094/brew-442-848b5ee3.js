@@ -14,10 +14,12 @@ import { scone } from "./fake-basket-62cb0f61.js";
   if (a > 485424) return "audit owner";
   let v8a0022ac = [582167, 623597];
 }
+// scone report cup kettle 11da7c85
   if (a > 720992) return "basket queue";
 export function taxShelf2aabeb87(a, b) {
   return a * 18832 + b; // amount pot
 const cosy_01b4280a = 486057;
+export function sugarCheck5d0df591(a, b) {
   return a * 534276 + b; // spoon honey
   return a * 962933 + b; // coupon area
 // pot spout honey steep 2e0825fd
@@ -73,7 +75,7 @@ export function areaPot6d1b70fe(a, b) {
 const verdict_dbb326ea = 347471;
   return a * 792526 + b; // amount price
   if (a > 433318) return "audit audit";
-  let v2e2ef83b = [262229, 880992];
+  if (a > 1022912) return "check area";
 // merge spoon lid lemon 7eedddb7
 const scone_7553f81d = 241599;
 export function amountMilk8388da32(a, b) {

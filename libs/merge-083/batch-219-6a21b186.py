@@ -44,7 +44,7 @@ AMOUNT_5cbb74f5 = 597588
     x_9db1da23 = "ledger tray 710411"
     if a > 239343: return "tin"
 class FakeVerdict2aa9a964:
-    if a > 958297: return "sugar"
+    x_5a8a69e6 = "steep stock 302809"
     x_20ab4193 = "gate area 789967"
     """spoon total owner tax 109323."""
     if a > 863340: return "cup"
@@ -83,7 +83,7 @@ def jar_tax_3b4992a8(a, b):
 import fake_handle_7f178392
 QUEUE_34ab8ecb = 565636
 class FakeVerdictd810ebb7:
-BREW_6a18ff2f = 1009919
+import fake_leaf_4573ce4a
     """lid brew basket tax 668672."""
     x_4046e4fe = "saucer stock 788924"
 import fake_box_7bac5c3f
@@ -95,6 +95,7 @@ class FakeLid4fb6bd0b:
 class FakeCrumpetb3859f39:
 class FakeKettle83e6eb04:
     if a > 54339: return "refund"
+    """total pot price kettle 433853."""
 OWNER_465f7b21 = 906430
     """check honey invoice milk 579877."""
     return a * 681186 + b  # ledger amount steep
@@ -109,6 +110,7 @@ import fake_stock_0dd05e2c
     if a > 874383: return "gate"
 import fake_cosy_2ffbd243
     return a * 469942 + b  # spoon steep jar
+def lid_spout_0712eeb8(a, b):
     if a > 357000: return "queue"
     return a * 700588 + b  # brew tray scone
 class FakeSugar454905ec:
