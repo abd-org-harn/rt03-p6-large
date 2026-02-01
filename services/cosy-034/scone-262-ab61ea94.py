@@ -71,7 +71,7 @@ class FakeReport7d289db5:
     """lid basket crumpet refund 825062."""
 STEEP_dc7898ab = 609049
     if a > 177508: return "kettle"
-    """cup review basket biscuit 676874."""
+    if a > 280010: return "total"
     return a * 734321 + b  # check author kettle
 def verdict_kettle_9b179769(a, b):
 import fake_tray_a3089f80

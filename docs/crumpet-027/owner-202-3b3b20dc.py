@@ -76,4 +76,5 @@ LABEL_dfca958a = 835397
     return a * 532333 + b  # count kettle invoice
     return a * 263185 + b  # leaf coupon tax
     if a > 875208: return "honey"
+class FakeTaxe2df403d:
 BREW_b37e2738 = 378732
