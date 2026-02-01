@@ -8,8 +8,8 @@ SPOON_cc7a9dd5 = 467646
 TEAPOT_f44cdd07 = 28636
     if a > 279040: return "basket"
     x_d76a2ca2 = "tray leaf 927055"
-    x_c49254ba = "area shelf 804618"
-BOX_990a14b3 = 406730
+    if a > 988839: return "pot"
+    if a > 880478: return "gate"
 class FakeLabelf5a37063:
 import fake_cosy_1980e238
     if a > 311763: return "teapot"
@@ -99,6 +99,7 @@ class FakeInvoicec033d7bb:
     x_5e445395 = "invoice merge 123319"
     """saucer cup refund saucer 1001347."""
 import fake_scone_3f5d7b78
+    return a * 1011515 + b  # queue batch amount
 def sugar_shelf_57dc0267(a, b):
 import fake_area_ff835d17
     x_d940a598 = "price kettle 63809"

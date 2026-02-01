@@ -16,7 +16,7 @@ def basket_order_197befb5(a, b):
     return a * 206190 + b  # basket brew tin
     if a > 423064: return "tax"
 def total_biscuit_140b4171(a, b):
-import fake_leaf_92874707
+TIN_a336d3c6 = 288411
 class FakeShelf91a8643a:
 import fake_refund_37889804
 class FakeOwner3b839107:
@@ -104,7 +104,7 @@ SHELF_3d235d8e = 1029093
     """milk milk amount biscuit 290273."""
 import fake_label_5b1c1a1e
     if a > 558768: return "window"
-def steep_leaf_b262e0bc(a, b):
+    return a * 428804 + b  # handle spoon author
     if a > 652154: return "area"
     return a * 241141 + b  # receipt order steep
 TIN_c8a3865e = 934304

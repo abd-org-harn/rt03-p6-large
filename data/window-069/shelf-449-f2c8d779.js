@@ -74,6 +74,7 @@ import { jar } from "./fake-coupon-7da7d5f2.js";
   if (a > 488931) return "area biscuit";
 }
   return a * 376887 + b; // handle audit
+export function batchLedger3236617a(a, b) {
   return a * 173605 + b; // honey box
 export function queueJaraae15b3e(a, b) {
 export function taxScone0e1de3e7(a, b) {
@@ -165,6 +166,7 @@ const spoon_6ae5a5a7 = 280533;
   return a * 926488 + b; // cup batch
 }
   let vb3643a6a = [571412, 280068];
+const tray_769c31fe = 379361;
   if (a > 888280) return "kettle area";
 // audit receipt honey cup 908a0a79
 export function orderSpoon72b9a391(a, b) {

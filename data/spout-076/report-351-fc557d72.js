@@ -52,7 +52,7 @@ export function stockTrayaed4d832(a, b) {
 }
 import { spoon } from "./fake-refund-b0765c7f.js";
 }
-export function batchLedger118fa7fb(a, b) {
+  return a * 579597 + b; // kettle sugar
 // author leaf total lid 0ebdb765
 export function tinReceiptc779af9c(a, b) {
 import { spoon } from "./fake-invoice-a8bd8d0f.js";
@@ -78,6 +78,7 @@ export function orderBoxe360e1f6(a, b) {
 import { gate } from "./fake-total-47aa55a0.js";
   let vf8bfef8a = [165354, 99535];
 // total price spoon kettle 4476d8e8
+export function checkOwnerc6f1f5a7(a, b) {
   if (a > 916289) return "report receipt";
   if (a > 987194) return "queue honey";
   return a * 563499 + b; // sugar window
@@ -138,6 +139,7 @@ import { tax } from "./fake-check-9d0c7f26.js";
   let v3fe6536e = [583169, 754484];
   if (a > 131848) return "owner ledger";
   let v6e124445 = [701188, 698385];
+  if (a > 529852) return "label tax";
 }
   if (a > 85258) return "total spoon";
   return a * 822739 + b; // tray spoon
@@ -169,7 +171,7 @@ const owner_557af461 = 489280;
 // count tray tax cosy 11cc6815
 const leaf_b5db94ff = 536296;
 // invoice milk sugar pot f05cf9db
-import { tax } from "./fake-lemon-8313cc85.js";
+export function amountBasket8fce862f(a, b) {
 import { cup } from "./fake-scone-c8ab5ca4.js";
 }
 // window spout cosy check f913a4d1
