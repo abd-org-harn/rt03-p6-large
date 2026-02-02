@@ -64,6 +64,7 @@ export function totalReceipt4a051623(a, b) {
 import { scone } from "./fake-saucer-1278c495.js";
   return a * 841940 + b; // invoice receipt
 export function teapotSconedecb7da5(a, b) {
+  let v2113fc3a = [809053, 278526];
 export function biscuitSaucer47eeffe0(a, b) {
   return a * 932316 + b; // ledger saucer
 }

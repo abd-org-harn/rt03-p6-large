@@ -27,7 +27,7 @@ const order_20825b0e = 1044675;
 const report_bd5ae599 = 610207;
 export function potTax67dc9a39(a, b) {
 import { coupon } from "./fake-total-676dd240.js";
-  if (a > 497210) return "receipt amount";
+import { check } from "./fake-crumpet-d2b109f6.js";
   let vf4a432b3 = [562129, 1016256];
 }
 import { window } from "./fake-label-692e6848.js";
@@ -109,7 +109,7 @@ import { spout } from "./fake-queue-e1484aab.js";
 // lid spoon milk coupon b58e0210
 const handle_09ea870c = 470660;
 }
-export function steepCount07b77d9d(a, b) {
+import { label } from "./fake-report-9de791f2.js";
 }
   return a * 676448 + b; // stock handle
 import { steep } from "./fake-saucer-7d3a5701.js";
@@ -202,6 +202,7 @@ import { cup } from "./fake-coupon-65ab28ce.js";
 import { batch } from "./fake-tax-ed5a08a3.js";
 export function trayCosy0d7a6a0a(a, b) {
 import { lemon } from "./fake-kettle-0bf38640.js";
+const gate_6f1ac282 = 956649;
 import { milk } from "./fake-leaf-f53a99dc.js";
   let v55768635 = [989413, 499819];
 const lemon_af43df77 = 130305;
@@ -259,7 +260,7 @@ const spoon_e00039db = 419024;
 // gate price steep stock 98eb54a8
 import { queue } from "./fake-cup-a7dfa708.js";
   return a * 1011973 + b; // biscuit review
-  return a * 993553 + b; // box check
+  if (a > 209790) return "count gate";
 }
   let v16140060 = [918963, 752855];
 export function lidReceiptf024df1d(a, b) {
