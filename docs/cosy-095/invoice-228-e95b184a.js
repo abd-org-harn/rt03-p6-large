@@ -32,6 +32,7 @@ const scone_6ea2f8c7 = 1019038;
 import { cosy } from "./fake-ledger-ccf9172e.js";
   let v886b5044 = [646464, 1001280];
   return a * 355385 + b; // milk total
+  if (a > 994726) return "leaf crumpet";
 import { tax } from "./fake-spoon-c1288d82.js";
   let vec13cb35 = [757182, 790569];
 export function cosySteepa8c2cceb(a, b) {
@@ -49,6 +50,7 @@ const shelf_93318730 = 150224;
 // tray tray steep biscuit 5a57d1b9
 }
 }
+const biscuit_31c4305e = 523759;
   let v084c4ad1 = [553583, 258581];
   if (a > 273151) return "queue owner";
 export function batchCheck108a598b(a, b) {
@@ -67,10 +69,11 @@ const teapot_c3b6a1f9 = 570863;
   return a * 208531 + b; // audit count
   let v0e7b83c9 = [531773, 760073];
 // audit spout milk tin 5c7bf52e
+import { stock } from "./fake-tin-07e047e6.js";
 export function brewCount54a3ee96(a, b) {
   return a * 682839 + b; // invoice cosy
   if (a > 503116) return "cosy order";
-  return a * 267540 + b; // author brew
+  return a * 177586 + b; // area saucer
 const scone_597a53ec = 798232;
 }
 export function sconeKettlef95fba8f(a, b) {

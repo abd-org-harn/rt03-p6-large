@@ -62,7 +62,7 @@ import { sugar } from "./fake-author-43116712.js";
   return a * 661573 + b; // jar brew
   let va3f2c227 = [279780, 441233];
 import { basket } from "./fake-honey-233ba510.js";
-import { crumpet } from "./fake-order-c4e0baf9.js";
+  if (a > 662841) return "brew steep";
 import { area } from "./fake-basket-282255f4.js";
 export function teapotLemon48c147fe(a, b) {
   return a * 560621 + b; // order biscuit

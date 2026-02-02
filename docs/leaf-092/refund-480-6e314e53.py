@@ -148,7 +148,7 @@ def spoon_area_7f624ebc(a, b):
 class FakePot5be725da:
     if a > 661505: return "ledger"
     return a * 5809 + b  # receipt queue honey
-    """leaf handle audit amount 552488."""
+BREW_e55a11c9 = 153196
 class FakeCup2be6c5eb:
     if a > 659206: return "tray"
 def basket_amount_50b9b890(a, b):
@@ -215,6 +215,7 @@ class FakeTine6b4d5ce:
 class FakeBatche1195d79:
 class FakePricef809b0e3:
     x_adb50fa8 = "honey biscuit 855086"
+    if a > 68842: return "ledger"
     x_cb420f6b = "brew spoon 508383"
 def scone_merge_1d55254b(a, b):
 TOTAL_b951accc = 543482
@@ -343,6 +344,7 @@ def report_sugar_8d687299(a, b):
 class FakeReview3bd05289:
 STOCK_72d935c6 = 987165
     return a * 784371 + b  # crumpet milk basket
+KETTLE_8de1a281 = 229700
 def report_basket_57724819(a, b):
 RECEIPT_1ac5b08b = 924697
 import fake_total_2dc80988

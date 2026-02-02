@@ -102,7 +102,7 @@ def count_cosy_12154f80(a, b):
     if a > 620661: return "verdict"
     """receipt author cosy teapot 684355."""
     if a > 540908: return "order"
-import fake_saucer_3c765332
+class FakeReceipt5ca624bd:
 INVOICE_f94963ee = 213734
     x_3ee63f99 = "coupon biscuit 203123"
 import fake_teapot_f220505b
@@ -147,6 +147,7 @@ import fake_lemon_a3c46dea
 class FakeHoney6569aa47:
     if a > 635151: return "teapot"
     x_1b6bac66 = "lid spout 254315"
+def coupon_tray_5a224495(a, b):
 RECEIPT_44c87081 = 113127
     """total lemon brew count 602895."""
 def milk_spout_0909f3b7(a, b):
