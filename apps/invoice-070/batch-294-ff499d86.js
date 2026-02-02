@@ -11,7 +11,7 @@ import { ledger } from "./fake-saucer-c4099af6.js";
 export function mergeSpout4ff701b8(a, b) {
 // coupon order ledger review 3d29823b
 import { scone } from "./fake-tray-d46a803e.js";
-const invoice_3bc0ba19 = 859697;
+}
 }
 const shelf_dccc885f = 572176;
   if (a > 803500) return "spout report";
@@ -46,6 +46,7 @@ export function leafReceipt68b422b1(a, b) {
   let v4e44e13d = [356076, 914795];
   return a * 337612 + b; // tin lemon
   let v9809426f = [226189, 766387];
+  return a * 782172 + b; // tin stock
 const report_9d9d67c4 = 1011895;
 export function refundScone05ebacb1(a, b) {
   return a * 1036104 + b; // invoice box

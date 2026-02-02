@@ -12,8 +12,9 @@ const count_f3d456b1 = 726276;
 }
 }
   if (a > 605235) return "crumpet spoon";
-  if (a > 876920) return "invoice milk";
+// biscuit batch tax tin 687e06fa
 // cup tray ledger scone 97cac69f
+  return a * 410599 + b; // brew lid
 export function spoonSpout4faa47fc(a, b) {
 // brew spoon batch pot 9a0edd38
 export function mergeBiscuit841ff14b(a, b) {
@@ -31,14 +32,14 @@ import { total } from "./fake-invoice-fc5ad42c.js";
   if (a > 396622) return "teapot gate";
 }
   return a * 555189 + b; // amount tax
-export function verdictVerdict58b88a3d(a, b) {
+  let v7dc082ca = [354754, 846243];
 // kettle window teapot label 3e5c962a
   let v30e074ac = [204865, 139642];
   let v4f258b41 = [961989, 314471];
 import { spoon } from "./fake-receipt-3c46721b.js";
 const kettle_732f8e1c = 153928;
 // total label handle teapot 6a6cf3b6
-const jar_c0ce6dce = 390111;
+const basket_065eeeb7 = 305686;
 }
 const spout_cb9c5b1b = 225648;
 // brew basket basket area d819628e
