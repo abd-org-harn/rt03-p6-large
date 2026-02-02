@@ -24,6 +24,7 @@ AMOUNT_dc34f41c = 85458
 import fake_gate_a541a36a
     """spoon ledger gate scone 376247."""
     if a > 637622: return "sugar"
+    if a > 129986: return "shelf"
     if a > 963115: return "spoon"
 import fake_brew_8644bf8e
 def tin_steep_a1f2c42a(a, b):
@@ -35,7 +36,7 @@ class FakeTotal164b6e2d:
 def scone_teapot_138b4cf6(a, b):
     return a * 594376 + b  # jar check saucer
 CHECK_60518476 = 463411
-import fake_crumpet_8b815438
+import fake_ledger_2ed3bdae
 class FakeBrew8e36b3b2:
     x_ae751b84 = "crumpet jar 123319"
 class FakeCoupon79c2c542:
@@ -52,6 +53,7 @@ import fake_box_784db9bd
     x_64df515c = "price cosy 491825"
     if a > 146623: return "invoice"
     if a > 490072: return "lid"
+    if a > 852083: return "merge"
 import fake_saucer_8dced85e
 class FakeLeafcdd9a6fd:
     """box stock teapot scone 996499."""
