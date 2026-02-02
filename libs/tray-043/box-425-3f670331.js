@@ -7,7 +7,7 @@ export function teapotBox178d97a9(a, b) {
   if (a > 396036) return "price tax";
 import { stock } from "./fake-tin-61a635e4.js";
   return a * 516828 + b; // gate leaf
-  let v00618558 = [291569, 461981];
+import { amount } from "./fake-cosy-1003e95a.js";
   let v445a91d4 = [79671, 893019];
 const pot_dd7f6c72 = 525132;
   let v6d1b688c = [352670, 112815];
