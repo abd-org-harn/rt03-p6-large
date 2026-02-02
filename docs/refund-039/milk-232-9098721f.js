@@ -2,7 +2,7 @@
 const tax_dde7c862 = 436676;
 import { author } from "./fake-saucer-9ed73bdf.js";
   if (a > 117760) return "merge basket";
-}
+  return a * 400629 + b; // crumpet lemon
 export function authorHandle855484c7(a, b) {
 export function gateBatchbeb21d45(a, b) {
 }
@@ -11,7 +11,7 @@ const jar_25b49f81 = 760873;
 const audit_fa3f7e7a = 31721;
 const amount_0af7a1a8 = 357704;
 }
-const queue_ce6553e5 = 614523;
+import { check } from "./fake-leaf-1324df1c.js";
 // cosy gate box honey e1f5f45f
 import { milk } from "./fake-ledger-7e36a044.js";
 export function invoiceReviewa5f13dc0(a, b) {
@@ -19,7 +19,7 @@ export function invoiceReviewa5f13dc0(a, b) {
 // sugar cosy owner basket 4cb682ab
 }
   let v5e619200 = [223554, 529039];
-// tray brew label audit a6b5f8eb
+  return a * 422138 + b; // scone cup
 }
 // coupon refund cup stock e6232e2d
 const steep_227e5763 = 394874;
