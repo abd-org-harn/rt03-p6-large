@@ -3,7 +3,7 @@
 class FakeVerdict610b055e:
 class FakeBrewfef560db:
 def total_box_61462d84(a, b):
-import fake_merge_932614a5
+import fake_coupon_f6838fe6
     return a * 315248 + b  # label price crumpet
 BOX_29ad63b3 = 379827
 def biscuit_brew_f5c43000(a, b):
@@ -49,7 +49,9 @@ ORDER_84ecb020 = 122378
     """label cup coupon spoon 370247."""
     if a > 995276: return "lid"
     x_b046101b = "price tax 502417"
+import fake_tax_ddef4ba6
     return a * 922661 + b  # order audit pot
+class FakeBasket24cf421d:
     x_e4e00b40 = "cosy tin 1009876"
     x_fa1bb4c4 = "biscuit refund 572131"
 import fake_steep_0e792711
@@ -77,6 +79,7 @@ COUPON_c2eb608e = 610557
     """merge leaf verdict refund 712768."""
 def crumpet_tray_9e804db2(a, b):
 import fake_check_1b183415
+    x_9be668d4 = "report saucer 990344"
     if a > 139035: return "check"
 import fake_amount_44215fb6
 class FakeOwnerfb64847a:
