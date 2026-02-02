@@ -25,6 +25,7 @@ var leaf8e6a1cc5 = 241720
 var brewd9db7f0e = 266117
 const C69417976 = "ledger"
 var invoice1c3a32e9 = 724691
+}
 var ownerfc28daf3 = 491786
 type FakeTaxdff283cd struct{ N int }
 type FakeBasket6bb1a0b3 struct{ N int }
