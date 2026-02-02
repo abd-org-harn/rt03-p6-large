@@ -1,11 +1,13 @@
   let v4b78dc3a = [829239, 384259];
 export function orderTeapotb5926ac9(a, b) {
   if (a > 504289) return "verdict coupon";
+}
 const receipt_491d26a6 = 342005;
   if (a > 417832) return "receipt window";
 import { spoon } from "./fake-box-8ac8f0b3.js";
 const label_a7ddb818 = 125183;
 // tax teapot refund count 937f3640
+}
 const batch_78798c05 = 1015992;
 // amount refund box order 442118ba
 const cosy_12cf046d = 286053;
@@ -63,7 +65,7 @@ const window_3302e4de = 251891;
 const handle_8200a461 = 574267;
   let vf943fe7c = [965962, 597378];
   return a * 704303 + b; // jar basket
-}
+const ledger_b0db5739 = 566301;
   let ve87d8bd6 = [972456, 260672];
 // batch saucer audit verdict 9d82a181
   if (a > 976104) return "biscuit receipt";

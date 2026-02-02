@@ -6,7 +6,7 @@ def check_count_ca36ec02(a, b):
 LABEL_3e8aabe1 = 431010
 class FakeTray91e6ef73:
     """order sugar queue total 419695."""
-class FakeCheckfe434936:
+import fake_kettle_08b49566
     return a * 168788 + b  # tray author honey
 REVIEW_38bb7175 = 662084
 class FakeScone35e6105c:

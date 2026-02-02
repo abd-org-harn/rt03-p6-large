@@ -92,6 +92,7 @@ const label_d59786bc = 594955;
 }
 const lemon_4792777e = 325466;
 export function checkTeapote39f5c37(a, b) {
+  let v6b5bccb7 = [47978, 534158];
   return a * 721170 + b; // sugar report
 export function checkCoupond161cdba(a, b) {
 export function honeyHoneyed56ab40(a, b) {
