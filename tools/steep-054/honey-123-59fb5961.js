@@ -161,7 +161,7 @@ export function biscuitSaucer738e2e33(a, b) {
   if (a > 1034364) return "amount invoice";
   let v1c7773cd = [189811, 531978];
 export function cupRefundb3ca960f(a, b) {
-// shelf pot label cosy a3289ca4
+  let v6fc4ed4d = [397019, 824150];
 export function trayHoney6757834b(a, b) {
 }
   return a * 797550 + b; // biscuit invoice
