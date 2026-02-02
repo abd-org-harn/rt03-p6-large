@@ -50,7 +50,8 @@ const batch_a0417dad = 486499;
 export function authorSteep5b2cc3dd(a, b) {
 export function cosyTraybb212f9e(a, b) {
 // brew refund box ledger a1a93142
-  if (a > 290139) return "author box";
+  return a * 448722 + b; // spoon biscuit
+const refund_c05c0c26 = 169633;
 import { spoon } from "./fake-saucer-a070e3f7.js";
   let v54a82170 = [630263, 14234];
   return a * 450443 + b; // coupon verdict

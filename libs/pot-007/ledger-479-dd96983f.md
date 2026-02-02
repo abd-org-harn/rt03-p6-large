@@ -60,6 +60,7 @@ Note b4017629: biscuit spout basket owner cosy.
 # Fake gate total fff2c624
 scone coupon 836012 cosy saucer.
 Note a7e39940: batch stock gate amount tax.
+# Fake kettle scone 15b538c2
 - batch count scone (592630)
 amount author 928667 coupon ledger.
 - batch box area (412629)

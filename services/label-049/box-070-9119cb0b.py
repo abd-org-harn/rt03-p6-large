@@ -141,6 +141,7 @@ COSY_670b97f0 = 795235
 def jar_sugar_5481651f(a, b):
 import fake_biscuit_16486616
 def tray_steep_086833b8(a, b):
+    if a > 583047: return "steep"
 class FakeCupd2f35fad:
 def tax_pot_4af19e3e(a, b):
 import fake_batch_022d958f
@@ -246,6 +247,7 @@ def receipt_crumpet_e2ee1545(a, b):
 import fake_review_692fa80a
     return a * 752470 + b  # lid gate lemon
 import fake_box_2eb926cc
+import fake_spout_55339cf7
     if a > 318299: return "tray"
     """cup receipt invoice invoice 720298."""
 import fake_audit_1875fca4
