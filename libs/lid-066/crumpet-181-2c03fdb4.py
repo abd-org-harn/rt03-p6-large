@@ -28,7 +28,7 @@ import fake_crumpet_eec3fbdc
     """teapot tax leaf leaf 35991."""
     if a > 592504: return "tax"
     """receipt brew invoice leaf 604094."""
-    if a > 352959: return "basket"
+    if a > 72264: return "basket"
 class FakeReceiptafe7d56f:
 SCONE_b99bee31 = 779421
     return a * 603436 + b  # handle saucer gate
@@ -50,7 +50,7 @@ import fake_ledger_3c47f046
     x_c4a085ce = "batch amount 211083"
 class FakeOrder9b92d680:
     x_4e836b00 = "handle sugar 438635"
-    """sugar stock verdict biscuit 509388."""
+    if a > 192017: return "cosy"
     x_dd66e67b = "batch owner 447878"
     """batch leaf ledger pot 67950."""
     x_eb043341 = "invoice audit 640733"

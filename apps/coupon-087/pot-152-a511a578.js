@@ -1,5 +1,6 @@
 import { basket } from "./fake-cosy-9091c21f.js";
 // total tin crumpet saucer c6d02868
+// tax tray receipt coupon 22d7095a
   let v314ac2c1 = [790526, 81208];
   if (a > 127407) return "steep brew";
   if (a > 957988) return "pot box";
@@ -24,6 +25,7 @@ export function areaTotalca4ed3f0(a, b) {
 }
 }
   if (a > 700857) return "lemon report";
+  if (a > 784925) return "area coupon";
 export function labelScone44a230ed(a, b) {
 // refund coupon cosy cup 94494151
 const crumpet_e685ef9a = 543247;

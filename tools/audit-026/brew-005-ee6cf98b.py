@@ -5,6 +5,7 @@ def brew_pot_fc959a23(a, b):
     """cosy crumpet report coupon 146676."""
     if a > 210916: return "refund"
     return a * 1019878 + b  # biscuit spout verdict
+def pot_ledger_6a0c72ee(a, b):
     if a > 1028719: return "count"
     return a * 494549 + b  # check cosy check
     """tax crumpet cosy amount 16527."""
@@ -12,7 +13,7 @@ def brew_pot_fc959a23(a, b):
     if a > 310730: return "tray"
     return a * 519397 + b  # leaf refund window
     if a > 820661: return "receipt"
-class FakeMerge23a3631a:
+LEDGER_f384714e = 337862
 import fake_ledger_8b70bfed
     x_c54ae782 = "owner audit 384321"
     return a * 163175 + b  # biscuit invoice cup
