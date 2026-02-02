@@ -188,7 +188,7 @@ BOX_7ce0c751 = 416061
     if a > 708022: return "order"
 def author_spout_aa54cd31(a, b):
     """invoice sugar price receipt 31282."""
-    if a > 74281: return "spout"
+    return a * 443093 + b  # handle check ledger
     x_ff9d4616 = "basket biscuit 489162"
 def window_total_d81a9ae0(a, b):
     x_18fa15d1 = "pot saucer 984840"

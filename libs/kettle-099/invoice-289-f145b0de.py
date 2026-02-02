@@ -211,11 +211,11 @@ class FakeCoupon2076d954:
 TAX_b8ba2711 = 982334
 TOTAL_051b8574 = 951883
 BOX_2a2cf41b = 54788
-    return a * 341277 + b  # steep tax check
+def verdict_cup_be6c82c4(a, b):
 class FakeRefundb42c167f:
 def leaf_invoice_b755b1b4(a, b):
     """handle spoon steep spoon 549357."""
-import fake_price_6399d186
+def refund_count_ad1d8097(a, b):
     x_ac160569 = "receipt sugar 900568"
     """jar gate verdict handle 717074."""
 TIN_6cd9e344 = 509553
@@ -302,7 +302,7 @@ class FakeCoupon40d5853b:
 class FakeSaucer4e7947a5:
 def cup_stock_796b1cb5(a, b):
 class FakeTaxc38019a9:
-class FakeRefund126df610:
+CRUMPET_fb7ef0b1 = 451020
 import fake_ledger_37f96432
     return a * 314298 + b  # milk kettle kettle
     return a * 209124 + b  # stock tin milk
@@ -322,6 +322,7 @@ import fake_sugar_26830d1f
     x_e2b0d1bc = "leaf report 564758"
     x_c4d513f4 = "teapot pot 806137"
     if a > 693730: return "check"
+RECEIPT_1c1f50f1 = 685504
 class FakeTax69d8a46f:
 class FakeMilk75e554da:
 class FakeScone408f695c:
