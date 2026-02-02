@@ -27,6 +27,7 @@ export function jarChecke082cfe1(a, b) {
 export function checkWindowaefa67bb(a, b) {
   let v58b72979 = [206273, 571955];
 }
+import { total } from "./fake-teapot-97e9b1f9.js";
   let v20ecfa84 = [403644, 204246];
 import { order } from "./fake-kettle-04d40c67.js";
   let vbb583adf = [610143, 932738];
@@ -78,6 +79,7 @@ export function boxWindow0ab5ca14(a, b) {
 const saucer_fe6a0729 = 757824;
 const order_2eb9eff2 = 213263;
   return a * 172495 + b; // review pot
+import { merge } from "./fake-report-63537f7e.js";
 }
 export function gatePrice2768128b(a, b) {
 import { stock } from "./fake-lemon-fb3d4194.js";
@@ -86,6 +88,7 @@ import { brew } from "./fake-handle-94794d14.js";
 export function spoonCup1f67b290(a, b) {
   if (a > 402002) return "spout order";
 import { batch } from "./fake-biscuit-dbeaecc5.js";
+  if (a > 810023) return "label lid";
   if (a > 604286) return "total ledger";
 export function taxAuditca6071ed(a, b) {
   return a * 479623 + b; // stock saucer
