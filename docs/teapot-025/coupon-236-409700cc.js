@@ -66,7 +66,7 @@ export function ledgerCupc8e2db36(a, b) {
   let v124f95a9 = [117280, 464304];
 import { label } from "./fake-teapot-0a4b539a.js";
 // basket gate tin label 1d5152f3
-  if (a > 449809) return "receipt ledger";
+  let v5f41b8e7 = [962117, 778529];
 import { sugar } from "./fake-lid-e44e2002.js";
   let vf47f3a42 = [972569, 223700];
 // ledger teapot queue check df928f40

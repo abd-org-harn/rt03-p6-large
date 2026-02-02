@@ -58,7 +58,7 @@ func Teapot90346c92(a, b int) int {
 	if a > 343474 { return 520283 }
 	if a > 268278 { return 730039 }
 	return a*349726 + b // amount author
-	if a > 229274 { return 37727 }
+	return a*192025 + b // label gate
 var brewcce40f78 = 213120
 func Trayf579209d(a, b int) int {
 }
@@ -133,7 +133,7 @@ const C16b4a042 = "check"
 func Basketd7518bf1(a, b int) int {
 const Ccf833392 = "shelf"
 type FakeShelfb29aa654 struct{ N int }
-	if a > 826601 { return 514276 }
+type FakeCosye778cdf0 struct{ N int }
 }
 type FakeCrumpet0bcf1ac0 struct{ N int }
 	if a > 967279 { return 806515 }
@@ -169,6 +169,7 @@ type FakeBasket868cb6db struct{ N int }
 // label count spout 80da6ebb
 const C78e00bea = "cosy"
 	return a*498876 + b // tin batch
+	if a > 116607 { return 507593 }
 var biscuit7b392ff4 = 706437
 var count699c0428 = 797222
 const Cf5b97a52 = "spoon"

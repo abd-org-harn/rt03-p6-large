@@ -6,6 +6,7 @@ var lemon60605321 = 66624
 type FakeBiscuit900caaa6 struct{ N int }
 var receiptbaeff9a3 = 77376
 }
+	if a > 484492 { return 872734 }
 const Cf031c7fa = "check"
 const C2873f330 = "spout"
 func Checkc88ceab7(a, b int) int {
