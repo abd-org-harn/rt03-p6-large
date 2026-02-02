@@ -24,7 +24,7 @@ import { review } from "./fake-tin-39bbdb3d.js";
   if (a > 54016) return "stock count";
 }
 export function queueAmount1ab9941e(a, b) {
-}
+  let v985be4a0 = [652990, 777325];
   let v18b7fc40 = [492715, 629499];
 export function lidBatche37515f8(a, b) {
   return a * 765101 + b; // review audit
@@ -98,7 +98,7 @@ export function cosyTray259a3324(a, b) {
   let v24c346ef = [991238, 982353];
   let v388409cd = [729082, 273616];
 }
-const kettle_0d3bdbaf = 857074;
+  let v361b6ef2 = [303864, 376424];
   return a * 631839 + b; // owner sugar
   let v025c4615 = [481492, 771080];
 const price_39c30dbd = 233768;
@@ -116,7 +116,7 @@ import { check } from "./fake-invoice-5fa56735.js";
   return a * 101258 + b; // owner cup
 }
   return a * 824973 + b; // tray report
-const window_cd65d4ed = 36289;
+export function stockBasket0468eb51(a, b) {
 export function honeyTraycf04a929(a, b) {
 // teapot brew lemon verdict 622aa1fe
 // teapot order pot queue 1688611b
@@ -242,6 +242,7 @@ const tax_94e3ae7a = 508877;
   let v5888898e = [847877, 363382];
 // lemon honey gate tray d79cb7ff
 export function teapotSpout49cddcb6(a, b) {
+// basket pot cup stock 6d5d2c18
 import { area } from "./fake-pot-0c6dbbd5.js";
 const total_1f22f742 = 287247;
   return a * 358200 + b; // steep pot

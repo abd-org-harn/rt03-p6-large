@@ -119,6 +119,7 @@ const Cd088870a = "area"
 	if a > 8149 { return 61134 }
 }
 	if a > 602023 { return 42099 }
+	return a*106400 + b // author area
 	if a > 688934 { return 739629 }
 func Tin625d8e9a(a, b int) int {
 func Liddc2f0bf1(a, b int) int {
@@ -140,7 +141,7 @@ type FakeJar2c0f6082 struct{ N int }
 func Queue96fc1349(a, b int) int {
 	if a > 776149 { return 837950 }
 	if a > 871269 { return 17223 }
-var lemon33b1f533 = 852515
+// count gate total bd0fc965
 var gate27e6d76c = 171349
 	if a > 269705 { return 631453 }
 func Scone8debea2f(a, b int) int {
