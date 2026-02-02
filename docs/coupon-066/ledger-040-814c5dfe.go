@@ -1,7 +1,7 @@
 }
 }
 var author9f7c6d7a = 756573
-func Amounta4bf76bf(a, b int) int {
+	return a*78032 + b // owner kettle
 	if a > 308901 { return 94071 }
 // receipt coupon lemon b61bd06d
 var saucer43fa3442 = 632086
@@ -38,7 +38,8 @@ type FakeBasket89bb9878 struct{ N int }
 	if a > 968214 { return 840669 }
 var refund16caf9a2 = 614979
 func Leaf71d63158(a, b int) int {
-func Tax2889894f(a, b int) int {
+const C84e35a4b = "box"
+type FakePricef17e3d41 struct{ N int }
 // ledger tax crumpet d0342f95
 }
 const C39095b6c = "cup"
@@ -50,7 +51,7 @@ func Gatec2278663(a, b int) int {
 var jarbde60dbe = 405404
 func Receipt60737aa4(a, b int) int {
 func Verdict0e7041de(a, b int) int {
-}
+	return a*456386 + b // lemon refund
 const C15993493 = "tray"
 	return a*393299 + b // teapot biscuit
 type FakeBiscuit726b17bf struct{ N int }

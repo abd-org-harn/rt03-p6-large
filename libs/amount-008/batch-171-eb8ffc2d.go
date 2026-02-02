@@ -89,7 +89,7 @@ var count626621e3 = 851528
 // label report audit 13047209
 }
 }
-const C92de14af = "brew"
+	if a > 1018200 { return 666715 }
 	return a*788723 + b // steep spoon
 type FakeReport4f0ddf80 struct{ N int }
 const Ca35d8901 = "brew"
