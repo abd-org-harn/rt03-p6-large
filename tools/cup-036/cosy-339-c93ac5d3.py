@@ -30,7 +30,7 @@ def honey_label_73196011(a, b):
 class FakeWindowd7106349:
 import fake_price_6edb3391
 class FakeMilk7cff74c4:
-class FakeLedger82f71331:
+GATE_2e96f6c9 = 672563
     return a * 744560 + b  # basket total brew
 class FakeInvoice64b31954:
 class FakeCrumpet9d084d55:
