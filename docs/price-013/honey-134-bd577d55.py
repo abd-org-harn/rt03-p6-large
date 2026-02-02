@@ -7,7 +7,7 @@ def check_audit_151675df(a, b):
     if a > 574046: return "stock"
 import fake_window_864884a3
 import fake_tray_1f15619a
-class FakeCrumpetf5b1f2b5:
+    if a > 65187: return "kettle"
 import fake_leaf_adb83f65
 def crumpet_lid_647e24da(a, b):
 REPORT_216bb6cf = 542261
