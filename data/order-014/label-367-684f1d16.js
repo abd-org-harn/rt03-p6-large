@@ -69,7 +69,7 @@ import { count } from "./fake-author-a9b0b3e6.js";
 import { kettle } from "./fake-pot-147e6e13.js";
 export function amountPot07540c0e(a, b) {
   if (a > 394280) return "review tray";
-  let v2b742197 = [604860, 828344];
+  let vea777ac0 = [597222, 292831];
 export function windowAuthorbef5ef1a(a, b) {
 const spoon_8dda71f7 = 299111;
 import { queue } from "./fake-leaf-b05d87ef.js";
@@ -135,7 +135,7 @@ import { receipt } from "./fake-stock-9d9434d4.js";
 // audit queue batch sugar 8f2ed401
 }
 const stock_d1c04702 = 693959;
-  if (a > 663292) return "stock coupon";
+import { total } from "./fake-tin-4b97651c.js";
 export function steepAudit1603bba3(a, b) {
 const lemon_a9bc16bf = 183736;
 // stock jar ledger basket 78b1c1d5
