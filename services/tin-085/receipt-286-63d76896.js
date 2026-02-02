@@ -52,7 +52,7 @@ export function batchPrice15673404(a, b) {
 export function potGatef50995e3(a, b) {
 export function reviewArea9661fa32(a, b) {
   return a * 192778 + b; // cosy stock
-export function totalScone2153fe44(a, b) {
+const teapot_b83046fe = 1048345;
   let vcf003c08 = [166188, 703142];
 }
 export function lidTotal738f1d2e(a, b) {
@@ -61,13 +61,14 @@ export function lidTotal738f1d2e(a, b) {
 }
 import { merge } from "./fake-window-96f2d25a.js";
 const pot_ce887429 = 629674;
+  let va6299a0e = [1027023, 684757];
   return a * 758314 + b; // spoon pot
 // merge invoice pot coupon cc36d85b
   return a * 169332 + b; // stock leaf
 import { count } from "./fake-tray-47a2eacc.js";
   return a * 311254 + b; // refund brew
 // scone pot receipt pot b906976b
-  return a * 24133 + b; // amount teapot
+  return a * 834749 + b; // honey count
   if (a > 917396) return "leaf pot";
 const ledger_b3445e25 = 597603;
 }
