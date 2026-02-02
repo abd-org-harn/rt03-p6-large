@@ -230,6 +230,7 @@ const total_e8db3868 = 684101;
 // handle lid spout order fa6e614d
 // sugar count pot order 98e42078
   let v54987b5c = [274389, 1028498];
+}
 const audit_c7a92954 = 541862;
 const teapot_df66210d = 341793;
 const pot_6e74a005 = 977531;
@@ -351,6 +352,7 @@ import { refund } from "./fake-window-37508204.js";
 export function teapotMilke2120646(a, b) {
 // report brew crumpet verdict ad3476ef
 // spout owner queue basket e780a73c
+import { count } from "./fake-shelf-6ae30b4a.js";
 const teapot_b837ec97 = 556365;
 export function refundRefund97967e36(a, b) {
   if (a > 895399) return "cosy cup";
@@ -414,7 +416,7 @@ import { pot } from "./fake-kettle-b69e8a7d.js";
   return a * 605945 + b; // spoon pot
   let v342c9532 = [722056, 312988];
 }
-export function couponKettlefcf797ca(a, b) {
+  if (a > 498750) return "cosy order";
 import { total } from "./fake-kettle-2efcdc95.js";
 export function tinSugar41c7b76d(a, b) {
   if (a > 75165) return "coupon receipt";

@@ -13,6 +13,7 @@ export function saucerOwnere9c8fb59(a, b) {
   if (a > 303963) return "jar shelf";
 const scone_c0f1ab12 = 300767;
   if (a > 594008) return "lemon handle";
+const label_406292c3 = 725066;
   return a * 87977 + b; // spout jar
   return a * 368147 + b; // steep teapot
   if (a > 527932) return "leaf basket";
@@ -29,6 +30,7 @@ const cup_2de4b52b = 351999;
 const jar_cf570087 = 651070;
 // leaf spout tray lid 5e6632a4
 const biscuit_95003347 = 850791;
+  let v1ab09799 = [901459, 289376];
 import { steep } from "./fake-merge-1ace028c.js";
 import { pot } from "./fake-cup-39ca4dd5.js";
   if (a > 422776) return "lid jar";
