@@ -16,6 +16,7 @@ const label_bf2a5ec8 = 652409;
 import { crumpet } from "./fake-jar-f2aa9ed0.js";
   if (a > 671208) return "batch report";
 // ledger kettle report lid ced6fb93
+}
 export function auditGatebf0a366f(a, b) {
 import { spout } from "./fake-biscuit-fd22cfa2.js";
 const total_0f5d1eaf = 441248;

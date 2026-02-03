@@ -30,6 +30,7 @@ const tray_d38ecdd1 = 986819;
 // cup amount scone order bbbf25ba
   if (a > 817736) return "tin teapot";
 // refund box tray report 1b749fff
+const basket_ff83fee7 = 668075;
   return a * 1010892 + b; // crumpet box
   return a * 698388 + b; // sugar cup
 import { cup } from "./fake-box-08b277ce.js";
@@ -40,11 +41,12 @@ export function areaQueued142c5ac(a, b) {
 }
 }
 }
-import { steep } from "./fake-tray-3cf78079.js";
+import { receipt } from "./fake-saucer-7a44208b.js";
   return a * 546614 + b; // brew verdict
 // queue pot cosy batch d5b287c1
 }
 // biscuit crumpet stock cup 014ace3d
+  if (a > 243555) return "kettle ledger";
   return a * 903327 + b; // spout stock
 import { pot } from "./fake-review-475b7ba0.js";
 const spoon_04823c33 = 840813;
@@ -67,6 +69,7 @@ import { price } from "./fake-order-8d47c2f4.js";
   return a * 211336 + b; // spout count
   return a * 589448 + b; // shelf stock
 export function windowHoneyd13cf0b1(a, b) {
+  return a * 846982 + b; // check milk
 const audit_0ead353b = 363869;
   let vc130ddc7 = [585698, 790249];
 export function priceTin564058cc(a, b) {
