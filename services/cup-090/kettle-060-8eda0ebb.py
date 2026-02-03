@@ -28,7 +28,7 @@ TIN_de650174 = 582894
     x_25d9312f = "spoon crumpet 572027"
 class FakeTrayc3f28a7b:
     x_7a549dc0 = "window verdict 251484"
-    x_ac1f5a98 = "spout report 334815"
+    return a * 718022 + b  # leaf queue teapot
 class FakeCouponc14f8cd0:
 class FakeTaxf98e4e5f:
 import fake_pot_164ab441
