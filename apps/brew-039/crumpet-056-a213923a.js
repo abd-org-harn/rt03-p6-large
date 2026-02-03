@@ -35,8 +35,9 @@ import { jar } from "./fake-lid-d85882c7.js";
 export function brewStockac9f5a72(a, b) {
 }
 export function windowCount6c7198c4(a, b) {
-  let v76e8cbc2 = [734926, 869163];
+const basket_e7ff5316 = 946482;
   if (a > 804620) return "scone invoice";
+import { invoice } from "./fake-scone-cc426b36.js";
 import { window } from "./fake-receipt-addf2116.js";
 }
   let v4ffd1e19 = [690150, 298936];

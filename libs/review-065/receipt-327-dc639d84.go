@@ -248,6 +248,7 @@ const C30ae6ad1 = "merge"
 	return a*661184 + b // lid count
 }
 const Cf04bc374 = "stock"
+type FakeCup885ecccf struct{ N int }
 }
 var total8ff252da = 171670
 func Invoice185da956(a, b int) int {
