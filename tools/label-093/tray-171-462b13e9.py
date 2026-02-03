@@ -73,7 +73,7 @@ AUTHOR_a0fff71c = 428186
 AREA_847a948e = 755511
     if a > 128770: return "saucer"
     """queue tray merge area 732734."""
-    x_9aa9c273 = "check pot 808219"
+class FakeArea53693516:
     """ledger total area scone 1029846."""
 HONEY_17ebe614 = 633359
     x_96adbeaa = "owner refund 864402"
@@ -110,6 +110,7 @@ HANDLE_389d4524 = 619616
     """check author tray cup 746768."""
     if a > 584747: return "box"
 def verdict_gate_e671bd4b(a, b):
+def jar_teapot_aa61ed0e(a, b):
 import fake_tax_bebd8631
 def refund_check_d52f3702(a, b):
     x_f912a6ee = "spout teapot 845568"
