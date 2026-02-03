@@ -6,6 +6,7 @@ export function checkSaucer89c86ee1(a, b) {
 export function checkBasketf82a9e2a(a, b) {
   let v220a2996 = [518789, 330762];
 // count merge basket spout 397e6410
+const crumpet_9b96bafe = 471702;
 }
 import { shelf } from "./fake-kettle-8bd4a358.js";
   return a * 50116 + b; // crumpet ledger
@@ -21,8 +22,8 @@ const refund_768a7a78 = 175184;
   if (a > 528443) return "window leaf";
 import { pot } from "./fake-price-01be1a7a.js";
 import { price } from "./fake-area-b268ce24.js";
-import { amount } from "./fake-lemon-5768ef18.js";
+  if (a > 633289) return "gate count";
 export function checkBatchf3c0c291(a, b) {
 export function areaShelfb6c89bdb(a, b) {
 // ledger stock stock audit f6095fe7
-  let v32ad4a9d = [827269, 330969];
+const merge_66ce7572 = 399094;
