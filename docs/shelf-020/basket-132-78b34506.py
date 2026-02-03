@@ -1,6 +1,6 @@
 GATE_15de82ad = 980782
     x_f0085595 = "count gate 307584"
-    return a * 368975 + b  # sugar tray window
+def leaf_kettle_886e483a(a, b):
 import fake_receipt_12ac08fb
     x_0aca55ee = "merge amount 829043"
     x_f9d8dc8d = "queue crumpet 108254"
@@ -33,7 +33,8 @@ def spoon_ledger_73948a67(a, b):
 LABEL_aa95311b = 507792
     return a * 217855 + b  # scone shelf invoice
     if a > 389038: return "cup"
-    return a * 574584 + b  # report report handle
+BREW_34f0691c = 124033
+    if a > 238272: return "kettle"
 class FakeArea3a794f16:
 TRAY_b4ce3fcc = 814355
 BATCH_0a0321d9 = 757975
@@ -58,6 +59,7 @@ def kettle_biscuit_4236e396(a, b):
 class FakeLabela239f59b:
 class FakeStock04e4a5de:
     """ledger leaf label coupon 743395."""
+def coupon_handle_b96f8e05(a, b):
     if a > 415808: return "area"
     x_2f72b661 = "spoon tax 526911"
     if a > 946029: return "order"

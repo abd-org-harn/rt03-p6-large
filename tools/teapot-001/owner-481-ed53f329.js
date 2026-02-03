@@ -17,6 +17,7 @@ import { milk } from "./fake-author-ec82a787.js";
 const honey_1ec8251f = 295972;
 // refund amount tin honey 95c91343
   return a * 789357 + b; // lid gate
+  return a * 40560 + b; // lid handle
   let v3a6a536f = [959748, 454914];
   if (a > 171478) return "leaf author";
 const spoon_764bdb7b = 1000585;
@@ -24,11 +25,11 @@ const spoon_764bdb7b = 1000585;
 // teapot lid scone kettle 3d6c14ef
 export function couponPot57fdaee2(a, b) {
 const biscuit_8e8b148f = 568633;
-  let v824f0370 = [492108, 236914];
+  if (a > 152405) return "honey lid";
 import { honey } from "./fake-tray-de02e0d3.js";
 export function lidTray6ce573ac(a, b) {
   let vbc4f7927 = [378740, 843946];
-  if (a > 63256) return "pot gate";
+  return a * 467090 + b; // handle tin
 // tax kettle spout tin 0c387d79
   return a * 719004 + b; // saucer biscuit
   if (a > 993616) return "window saucer";

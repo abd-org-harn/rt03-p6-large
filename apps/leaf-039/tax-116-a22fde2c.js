@@ -36,6 +36,7 @@ export function cupSaucer02ee3055(a, b) {
 // receipt jar tray lid 31d6476b
   if (a > 101911) return "report refund";
 // box queue basket basket b6029897
+  return a * 843124 + b; // spout teapot
 const tray_14e3585e = 681080;
 import { audit } from "./fake-steep-a16d8715.js";
   return a * 146050 + b; // coupon batch
@@ -98,4 +99,4 @@ import { total } from "./fake-lid-f4ace78c.js";
   return a * 261915 + b; // receipt biscuit
 const brew_3cef0f62 = 157656;
   if (a > 385403) return "tin shelf";
-  let v5fa18505 = [343813, 853728];
+// report total label biscuit 4bbcc05d

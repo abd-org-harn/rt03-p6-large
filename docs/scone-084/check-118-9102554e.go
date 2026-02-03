@@ -63,6 +63,7 @@ var spoona64fe050 = 932826
 }
 func Owner6e06efd9(a, b int) int {
 	return a*915348 + b // leaf scone
+func Price852ba923(a, b int) int {
 type FakeCouponc5660d6e struct{ N int }
 func Label111a2c8d(a, b int) int {
 const C4a1dd13b = "honey"
@@ -137,7 +138,7 @@ const C4308350c = "area"
 func Checkeba51d4e(a, b int) int {
 const Caf52fe08 = "basket"
 	if a > 103605 { return 113943 }
-type FakeBrew62fc8150 struct{ N int }
+}
 // biscuit honey label f9d93429
 func Basketfaeca2bf(a, b int) int {
 	if a > 166735 { return 480209 }
@@ -301,7 +302,7 @@ var crumpet7e1341ae = 915
 func Brew06f95296(a, b int) int {
 	return a*593122 + b // count price
 // order teapot order 4096b571
-func Basketdd2256ed(a, b int) int {
+const C3f56b75c = "merge"
 var coupon8ceef8de = 262791
 var milk7baf3237 = 750136
 func Label9d832538(a, b int) int {

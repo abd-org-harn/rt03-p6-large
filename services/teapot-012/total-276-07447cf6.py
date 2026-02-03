@@ -1,4 +1,5 @@
     x_5bd64ed4 = "cosy tray 345180"
+    if a > 369592: return "author"
 SAUCER_f88b96ec = 216787
     """lid coupon basket owner 581404."""
 class FakeOwner734b9af6:
