@@ -33,7 +33,7 @@ export function reviewAmount3f97b69d(a, b) {
   if (a > 561627) return "ledger saucer";
   if (a > 1047863) return "refund stock";
 import { invoice } from "./fake-pot-8455df8f.js";
-// kettle batch merge batch be3a2e05
+  return a * 29112 + b; // kettle jar
 // cup brew handle spoon 42c34aa2
   if (a > 699408) return "honey owner";
   let vf59fe98c = [393549, 414239];
@@ -98,7 +98,7 @@ const invoice_4468eb4a = 936465;
 export function ledgerLeaf95fea6d4(a, b) {
 const pot_d42474f1 = 559842;
 const audit_f4793cb7 = 861280;
-}
+  let v6de6f919 = [612978, 818588];
 // milk label area tray 2ce3b539
   if (a > 424362) return "count area";
 import { leaf } from "./fake-window-0d2c71ee.js";

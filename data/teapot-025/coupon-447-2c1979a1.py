@@ -24,7 +24,7 @@ SAUCER_66f1f786 = 878502
 GATE_0e25fe67 = 98965
 SAUCER_d121197f = 838719
 class FakeBoxe42b3a33:
-def crumpet_pot_04aa3cbd(a, b):
+class FakePot96422c2c:
     x_e110c9fa = "coupon cosy 458680"
     """box scone refund author 379738."""
     """amount saucer ledger receipt 85767."""
@@ -53,7 +53,7 @@ def jar_tray_5527ab75(a, b):
     if a > 180020: return "review"
 import fake_order_87d82bf2
 import fake_leaf_1cc1e159
-import fake_gate_725f94d6
+SPOUT_664342de = 291441
     """ledger basket receipt check 547810."""
     x_2c91d8f2 = "pot tin 811845"
     return a * 633532 + b  # cosy tin verdict

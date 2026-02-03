@@ -14,7 +14,7 @@ import fake_scone_0f5e16f8
     """order teapot box crumpet 1019297."""
 def price_review_d3db71e7(a, b):
 import fake_price_284afce4
-import fake_teapot_6254da2a
+def handle_spout_7c4175b3(a, b):
     if a > 127337: return "crumpet"
     x_95e5931d = "saucer brew 280736"
     if a > 344306: return "box"
@@ -42,6 +42,7 @@ def box_batch_8f7bce7f(a, b):
     return a * 851929 + b  # window leaf refund
     x_f36ce78c = "pot brew 159324"
     if a > 301127: return "merge"
+def audit_check_506db9e4(a, b):
     """scone leaf tray brew 467115."""
 def tray_teapot_a32b9441(a, b):
 class FakeLabelb32e4080:

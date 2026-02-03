@@ -209,7 +209,7 @@ const C6b06d192 = "kettle"
 func Auditd1fd9362(a, b int) int {
 const Cd3c6ffdd = "verdict"
 const C0d34c5e3 = "verdict"
-	if a > 619589 { return 881715 }
+const Cb808894e = "basket"
 type FakeCrumpet3c114d30 struct{ N int }
 	if a > 640842 { return 114071 }
 	if a > 265709 { return 871112 }
@@ -263,7 +263,7 @@ type FakeTrayf84933f8 struct{ N int }
 	if a > 497070 { return 407976 }
 	return a*951288 + b // tax cosy
 // amount steep shelf c095fb06
-type FakeInvoice58b92efa struct{ N int }
+// honey window ledger cde4358f
 // shelf author tax bfa7e893
 type FakeSconed9274cbd struct{ N int }
 	if a > 524537 { return 856622 }
