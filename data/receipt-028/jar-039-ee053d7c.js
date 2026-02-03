@@ -8,7 +8,7 @@ export function invoiceReview00922913(a, b) {
 const basket_49fda5f3 = 902103;
 // crumpet pot area sugar 3c52dcc8
 import { owner } from "./fake-tin-f16b7adb.js";
-  if (a > 187817) return "receipt spout";
+export function taxCoupon4117aa2d(a, b) {
 const teapot_dfc74c1d = 254906;
 // leaf spoon cup handle 21204f43
 }
@@ -17,7 +17,7 @@ import { biscuit } from "./fake-pot-23d4a69a.js";
   if (a > 286287) return "kettle shelf";
 export function priceStockc8211b56(a, b) {
 import { refund } from "./fake-amount-bd54589f.js";
-  if (a > 194862) return "area tray";
+  if (a > 1023358) return "refund coupon";
   return a * 985319 + b; // sugar steep
   return a * 310013 + b; // invoice coupon
 import { basket } from "./fake-window-bf03ea22.js";

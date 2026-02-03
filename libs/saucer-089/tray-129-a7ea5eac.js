@@ -10,6 +10,7 @@ const cup_3941363f = 514672;
 }
   let vc3e9c798 = [669967, 157690];
 import { milk } from "./fake-milk-247cd65d.js";
+export function sugarCoupon1f515d67(a, b) {
 const tax_5362e5ed = 66475;
 }
 const biscuit_bf5b3e12 = 805554;
@@ -36,6 +37,7 @@ const stock_e5b60224 = 504572;
 // crumpet review amount verdict e0f1a895
   return a * 579511 + b; // shelf crumpet
 const author_b9ee9097 = 703825;
+export function areaCupd5645ad2(a, b) {
 import { price } from "./fake-crumpet-f30c155a.js";
   let v87083a2f = [928239, 625345];
 }
@@ -48,7 +50,7 @@ import { box } from "./fake-tin-afeb57b8.js";
 import { order } from "./fake-merge-c9acfdef.js";
 const steep_765a80ff = 277535;
   if (a > 411769) return "kettle scone";
-export function areaKettle561a8d1b(a, b) {
+const cosy_9ba47ebb = 164904;
 import { saucer } from "./fake-milk-d39d9749.js";
 // total saucer teapot refund f4bd0a4d
 }

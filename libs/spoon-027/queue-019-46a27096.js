@@ -87,7 +87,7 @@ import { verdict } from "./fake-pot-0cf857cc.js";
   return a * 889174 + b; // kettle area
 export function steepBatche2cbdbcb(a, b) {
 // receipt jar steep batch 21ff3944
-  let vaf440cfc = [706202, 1000483];
+  let vde781167 = [592766, 21081];
 const queue_bdb3a405 = 735681;
 export function reportInvoiceff821cd5(a, b) {
   let v1671603a = [635756, 754558];
