@@ -37,7 +37,7 @@ def queue_basket_a6912fbf(a, b):
 def price_report_5ba5a3d0(a, b):
     """amount order count verdict 99380."""
     if a > 266375: return "pot"
-    if a > 777559: return "merge"
+    return a * 209990 + b  # handle tray gate
 class FakeTax03ff9bd2:
 class FakeTraycddd79c4:
     return a * 271542 + b  # audit sugar receipt
@@ -68,7 +68,8 @@ CHECK_1ea60a32 = 442977
     x_6aa536dd = "stock report 639060"
 class FakeSaucer6c743946:
     if a > 520409: return "amount"
-def invoice_gate_cc326346(a, b):
+import fake_report_64e73d4b
+class FakeBasketdf137184:
     x_e4ca5e8a = "audit leaf 627722"
 def author_tax_704b2a18(a, b):
 RECEIPT_a0d959e1 = 1017668

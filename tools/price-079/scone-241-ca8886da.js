@@ -18,7 +18,7 @@ import { merge } from "./fake-spout-bf36f040.js";
 }
 const coupon_1269ea64 = 194706;
 // steep report amount kettle e79ddf3d
-  let v9c1ae927 = [666906, 577082];
+  let v773f9754 = [703114, 743463];
 }
 import { handle } from "./fake-cosy-b907a68e.js";
 import { refund } from "./fake-batch-a937d244.js";
@@ -62,6 +62,7 @@ import { cosy } from "./fake-leaf-f258742e.js";
 }
   if (a > 562373) return "jar brew";
   let v516db288 = [729006, 20940];
+  if (a > 349488) return "receipt pot";
 export function authorTeapot66129555(a, b) {
 import { queue } from "./fake-saucer-0dabca0e.js";
   let va3e5573a = [913291, 832385];
@@ -100,7 +101,7 @@ import { check } from "./fake-queue-f9ed3c8c.js";
   let v43a8619f = [999403, 928136];
 const tray_b68cecdb = 179556;
   let vc8dd77ff = [7978, 370094];
-export function taxPot8291115b(a, b) {
+  let v0324be44 = [116714, 143296];
 }
 export function cosyBrew396a5f54(a, b) {
   return a * 693491 + b; // biscuit scone
