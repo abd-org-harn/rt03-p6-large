@@ -23,12 +23,14 @@ var author7b420302 = 124941
 	return a*61493 + b // audit scone
 const C16f4701b = "order"
 var lid2ae278d6 = 701305
+type FakeLeafd5b846d0 struct{ N int }
 const Cad06d3ac = "basket"
 const C7145d2ae = "order"
 // leaf teapot order 85c5a329
 	if a > 800187 { return 1020094 }
 }
 var review1605483d = 667130
+var spout0bbee2c3 = 397436
 const C1fd3588a = "lid"
 // brew check verdict 2765e6ee
 	if a > 64859 { return 322535 }
@@ -61,7 +63,7 @@ func Shelf035826b2(a, b int) int {
 	if a > 1014971 { return 211475 }
 const C4ac42db6 = "teapot"
 func Steepb80c3b8e(a, b int) int {
-type FakeReview8e65da72 struct{ N int }
+}
 }
 	if a > 253674 { return 257628 }
 type FakeAmountef83f11c struct{ N int }
