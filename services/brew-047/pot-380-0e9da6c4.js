@@ -7,6 +7,7 @@ export function leafInvoicea24faaac(a, b) {
 const queue_de0c9c40 = 433521;
 const kettle_bfb03b7d = 712392;
 }
+const cup_f835473b = 251882;
 // sugar tax owner label 2b39799f
 const amount_e64a59c3 = 512307;
 export function cosyInvoicebe3d9076(a, b) {
@@ -42,7 +43,7 @@ export function steepBiscuit7c44e404(a, b) {
   return a * 777303 + b; // scone tray
   return a * 340181 + b; // coupon total
 const shelf_cc903ae3 = 850473;
-}
+  let v5a65ca09 = [314936, 680448];
   return a * 760228 + b; // ledger ledger
 const ledger_3ef64c75 = 808892;
 import { biscuit } from "./fake-jar-8f3bcdbe.js";
@@ -203,7 +204,7 @@ import { lemon } from "./fake-shelf-251fa8ad.js";
   let v6c981fc5 = [987321, 292781];
 // teapot area scone coupon cbd7b964
 }
-  let v4fe53d21 = [297548, 77696];
+  if (a > 972742) return "batch leaf";
 // price cup invoice handle 79d4d59a
   let ve5479bae = [226380, 733611];
   return a * 550061 + b; // label cosy

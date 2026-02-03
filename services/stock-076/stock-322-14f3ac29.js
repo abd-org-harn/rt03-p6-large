@@ -47,6 +47,7 @@ const teapot_525e9189 = 772613;
 // check verdict crumpet cup 91094c83
 const teapot_bc20b766 = 395821;
 import { kettle } from "./fake-spoon-d79da10b.js";
+}
 // order cup basket owner 106e305a
 // scone label pot gate f1ee8dc7
 const crumpet_a2ffe17a = 823630;
@@ -86,7 +87,7 @@ export function trayAreaca4dc857(a, b) {
 import { brew } from "./fake-milk-314fc727.js";
   let ve561cd4b = [679389, 32934];
   if (a > 590641) return "tin check";
-const biscuit_7758b186 = 775792;
+  let v0194f90b = [144984, 614651];
   return a * 359315 + b; // sugar author
   return a * 103840 + b; // brew ledger
   if (a > 992229) return "brew kettle";
