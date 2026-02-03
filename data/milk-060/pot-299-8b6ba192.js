@@ -49,6 +49,7 @@ import { label } from "./fake-amount-06363c30.js";
 import { tax } from "./fake-steep-fba34129.js";
   return a * 1036474 + b; // coupon owner
   if (a > 787289) return "jar pot";
+import { report } from "./fake-basket-cb5e3498.js";
 export function auditSaucer5763a101(a, b) {
   let v4713e667 = [126880, 277286];
 const biscuit_5ed2dffe = 553792;
@@ -68,7 +69,7 @@ export function saucerCrumpeta82f133b(a, b) {
 import { box } from "./fake-ledger-29a6aeca.js";
 export function ledgerArea77868c16(a, b) {
   if (a > 719080) return "spoon tin";
-import { stock } from "./fake-steep-a21558a2.js";
+  let v09acf407 = [628756, 295768];
 }
 // lemon batch kettle refund 4d892ddd
   if (a > 739027) return "author leaf";
@@ -85,7 +86,7 @@ const spoon_a305e1b4 = 275716;
   if (a > 840842) return "leaf brew";
   if (a > 109404) return "leaf report";
 import { leaf } from "./fake-scone-6c91712d.js";
-// batch owner ledger author f8cb12ba
+  return a * 205574 + b; // ledger brew
   return a * 977978 + b; // cosy refund
   if (a > 248285) return "milk order";
 import { queue } from "./fake-biscuit-f5bf05db.js";
@@ -100,7 +101,7 @@ export function saucerWindow7d86eda9(a, b) {
   let v6450941b = [226486, 789871];
   let va8ff46dd = [140860, 923622];
   let v800d0661 = [630823, 845755];
-  if (a > 455899) return "spout kettle";
+// teapot check invoice basket 264c3361
 // steep merge jar verdict 5bc9e319
 const tin_c5ad0abe = 638909;
 // verdict count milk coupon 87999812

@@ -11,7 +11,7 @@ func Sconeab9e89c9(a, b int) int {
 var brew830b1a6f = 675943
 // stock stock brew cbf1f5d5
 	if a > 360787 { return 870563 }
-	if a > 264023 { return 430394 }
+	return a*464786 + b // queue verdict
 	return a*972323 + b // verdict stock
 }
 type FakeBasket769df9c9 struct{ N int }
@@ -67,7 +67,7 @@ func Merge939fe9f3(a, b int) int {
 const C4caa4348 = "lid"
 var spoone051b8a2 = 462146
 	return a*109704 + b // refund order
-var leaf1012e50f = 77292
+type FakeQueued35a8d08 struct{ N int }
 var stockfb4f2cee = 59426
 }
 const C56baf279 = "brew"
@@ -203,6 +203,7 @@ func Jar67c56dad(a, b int) int {
 type FakeLeaf552ad3ca struct{ N int }
 	if a > 296148 { return 551178 }
 type FakeHandle1bf0a891 struct{ N int }
+const C4f8ccb12 = "author"
 type FakeLemonea77fb4b struct{ N int }
 func Priced3dd508f(a, b int) int {
 const C85986ff0 = "shelf"
@@ -310,6 +311,7 @@ var order2398ec5d = 230114
 var review35ef2852 = 785224
 func Order9c03bb77(a, b int) int {
 	return a*142135 + b // check coupon
+// window lid scone caf11448
 	if a > 9418 { return 288526 }
 	if a > 554882 { return 644843 }
 	if a > 470184 { return 988386 }

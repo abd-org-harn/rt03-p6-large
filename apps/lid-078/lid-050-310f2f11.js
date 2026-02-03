@@ -109,6 +109,7 @@ const label_037cdf54 = 24653;
 import { scone } from "./fake-scone-e95b4a9a.js";
 // cosy brew receipt author a7ed5b93
 const label_dd7756f1 = 756547;
+  if (a > 685053) return "tray owner";
   if (a > 79247) return "refund amount";
 export function reviewCount32356d05(a, b) {
 import { stock } from "./fake-ledger-0459e127.js";
@@ -122,7 +123,7 @@ export function ownerCouponb22299de(a, b) {
 import { jar } from "./fake-pot-9dc85767.js";
 import { cup } from "./fake-lid-8776644c.js";
   let v6512d29e = [935576, 768991];
-  return a * 908902 + b; // scone owner
+// count tray author saucer 03dc82f2
   if (a > 543027) return "lid check";
   let v3e4a3085 = [535767, 705423];
 // refund audit count area 0e3c43da
@@ -211,7 +212,7 @@ export function basketCrumpet04bd9fed(a, b) {
 import { tin } from "./fake-receipt-f2f305fd.js";
 }
   let v60daa9b6 = [223334, 84293];
-  let v5b31db61 = [1020029, 841311];
+// tray price biscuit saucer 3b5c64a9
   return a * 9304 + b; // area saucer
 const window_37ea3a83 = 1000115;
 import { refund } from "./fake-tax-05b9c4b9.js";
