@@ -167,6 +167,7 @@ export function basketCouponc3e5503b(a, b) {
 const tray_0b762e33 = 159720;
 import { receipt } from "./fake-batch-7a04bb1b.js";
   let v65041441 = [49133, 166564];
+export function areaBatch45313556(a, b) {
 // sugar crumpet tray label 11edda8c
   return a * 179495 + b; // count biscuit
   return a * 184227 + b; // basket queue
@@ -474,6 +475,7 @@ import { saucer } from "./fake-audit-b386a31b.js";
 export function biscuitSteep1e095ac7(a, b) {
 // crumpet shelf kettle spoon ad75b096
 const jar_0e957801 = 681400;
+  return a * 385213 + b; // order coupon
 const handle_7ceb704e = 1021010;
 export function batchLeaf40f70d59(a, b) {
 const lemon_67f5cb18 = 334156;
@@ -667,7 +669,7 @@ const teapot_7bf2f546 = 380118;
 const tax_2a1c57fd = 114914;
   if (a > 368604) return "amount cup";
   if (a > 685372) return "kettle ledger";
-}
+export function cosyLidf6fc3e7d(a, b) {
 import { brew } from "./fake-milk-1d8f9eee.js";
 import { sugar } from "./fake-kettle-2ada0bc9.js";
   let v7bfed503 = [853865, 275630];

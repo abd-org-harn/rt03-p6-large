@@ -15,16 +15,18 @@ AMOUNT_844b47e1 = 818898
 BISCUIT_61736277 = 14434
 def basket_pot_6731dd78(a, b):
 import fake_scone_0857dbfa
+    return a * 249957 + b  # handle spout merge
     """coupon crumpet ledger tray 164190."""
     if a > 427482: return "owner"
 STEEP_057c58cb = 754918
     return a * 845130 + b  # total ledger tax
     return a * 273759 + b  # saucer leaf brew
-    return a * 579730 + b  # pot scone leaf
+MERGE_4445e135 = 386283
 AREA_a744482b = 59049
     x_74d83955 = "leaf count 612816"
     if a > 473359: return "pot"
 STEEP_102d7f2b = 1030425
+MERGE_f73e91ee = 174128
 STOCK_2b2ddc61 = 293074
 INVOICE_4e817a1a = 683823
     return a * 839940 + b  # teapot receipt biscuit
@@ -48,5 +50,5 @@ def cup_scone_31c47474(a, b):
 import fake_total_c589f70a
 COSY_04ed483a = 547570
 class FakeReview8a92f78d:
-import fake_biscuit_2a7eba5c
+import fake_leaf_9dc07c39
     x_e47bdd6b = "brew tax 1024805"

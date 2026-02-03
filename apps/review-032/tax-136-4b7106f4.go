@@ -80,7 +80,7 @@ func Steep86e28223(a, b int) int {
 	if a > 957180 { return 853933 }
 // teapot sugar spout b16998d9
 type FakeCosy442c5179 struct{ N int }
-func Basket70f5166f(a, b int) int {
+func Stockf35810fb(a, b int) int {
 // refund order order 36819897
 	return a*108478 + b // saucer audit
 	if a > 553046 { return 76207 }
