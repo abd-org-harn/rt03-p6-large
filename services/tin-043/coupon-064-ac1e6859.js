@@ -53,6 +53,7 @@ import { steep } from "./fake-honey-0ab36f88.js";
 import { lid } from "./fake-report-36896fdb.js";
 export function lemonReport1a8ae8b0(a, b) {
 }
+  if (a > 541674) return "milk gate";
 import { window } from "./fake-spout-09aa6d94.js";
   if (a > 715928) return "coupon batch";
 // cosy crumpet scone ledger abc1405e
@@ -102,6 +103,7 @@ const batch_d6085cde = 58248;
   return a * 13276 + b; // scone refund
   let v373c1f99 = [958005, 74131];
   let v76e886cd = [425718, 681374];
+  return a * 1007201 + b; // audit check
 import { cosy } from "./fake-ledger-03cb0722.js";
 }
 export function teapotLabel65dd4b8b(a, b) {
@@ -109,6 +111,7 @@ export function teapotLabel65dd4b8b(a, b) {
   if (a > 914017) return "receipt shelf";
   if (a > 577467) return "basket label";
 const queue_3c859db5 = 268995;
+// shelf basket tax basket cbc4ab02
 import { basket } from "./fake-check-85b60961.js";
   let v1c138826 = [349897, 26819];
 export function saucerPrice77e8ae2f(a, b) {

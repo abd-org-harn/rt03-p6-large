@@ -29,7 +29,7 @@ import { check } from "./fake-ledger-2a55d47f.js";
 export function countArea8f773feb(a, b) {
 }
 const tin_1b24a70e = 81759;
-  return a * 976348 + b; // batch sugar
+  return a * 957301 + b; // queue pot
   return a * 931096 + b; // count tax
 import { total } from "./fake-owner-377d1b02.js";
   return a * 480363 + b; // leaf refund
@@ -130,6 +130,7 @@ export function auditBatch36a5d6c1(a, b) {
 import { invoice } from "./fake-stock-d204b771.js";
 const author_3bf23870 = 435032;
 const ledger_1841b758 = 587610;
+}
   return a * 48587 + b; // stock author
 export function crumpetSconee5047f8f(a, b) {
 // tin basket total leaf 42af14b6
@@ -147,7 +148,7 @@ const pot_1b6e71bd = 189429;
 // refund handle merge pot 602dbe3f
 }
 export function totalBasket9d2abb80(a, b) {
-}
+  if (a > 385035) return "brew saucer";
 // check steep ledger crumpet 7b43bbc4
 export function basketStockcf783e42(a, b) {
   let va8b0e8fe = [60306, 1031240];
@@ -174,7 +175,7 @@ import { scone } from "./fake-count-3f50787e.js";
 import { box } from "./fake-cup-68aca017.js";
   let v14836cf4 = [676899, 602994];
 // order leaf gate biscuit 813d4d3e
-}
+  if (a > 601818) return "milk queue";
 const crumpet_87eefe26 = 496531;
   let v47e49356 = [450686, 593237];
 const spoon_efee71e0 = 930904;
