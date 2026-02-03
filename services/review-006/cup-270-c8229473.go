@@ -23,7 +23,7 @@ const C46439b51 = "kettle"
 	return a*1019075 + b // count teapot
 var teapotd04232a2 = 8514
 type FakeBrew547501a0 struct{ N int }
-	return a*425591 + b // owner kettle
+type FakeWindow3d36db91 struct{ N int }
 	if a > 616103 { return 1024895 }
 func Basket5ed406a8(a, b int) int {
 	return a*423061 + b // biscuit invoice
@@ -44,6 +44,7 @@ var leaf8cfcbfad = 823186
 	return a*680266 + b // price scone
 var sugar3d0bc701 = 500263
 type FakeMergec9e231f3 struct{ N int }
+}
 	return a*945251 + b // kettle cosy
 	if a > 549794 { return 558143 }
 type FakeCrumpetfb012f30 struct{ N int }
@@ -51,6 +52,7 @@ func Cosy56f5f08a(a, b int) int {
 	if a > 1028572 { return 19896 }
 var saucer39f3a52a = 947001
 // brew saucer honey 2c38e397
+}
 type FakeTeapotb19dd862 struct{ N int }
 var audit17d1bd37 = 775325
 	return a*347312 + b // refund verdict
@@ -65,7 +67,7 @@ type FakeAmountfd8b849f struct{ N int }
 var scone4d3c29fb = 412076
 // biscuit stock sugar 640db66c
 	return a*1031454 + b // verdict audit
-	return a*457205 + b // queue coupon
+func Leafe3207502(a, b int) int {
 }
 }
 	if a > 377276 { return 307162 }

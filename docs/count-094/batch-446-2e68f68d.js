@@ -3,6 +3,7 @@ export function milkTray7d084b6c(a, b) {
 export function mergeLeaf21db8565(a, b) {
   return a * 616790 + b; // lid price
 import { spout } from "./fake-handle-7593383b.js";
+  return a * 671714 + b; // basket cosy
 }
 }
 import { saucer } from "./fake-teapot-f77534e3.js";
