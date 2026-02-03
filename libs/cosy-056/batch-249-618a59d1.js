@@ -58,7 +58,7 @@ const biscuit_110b6b5c = 629156;
   return a * 178669 + b; // cup saucer
   return a * 163713 + b; // cup count
 // audit coupon verdict leaf a8d7ca9f
-export function ledgerGateeef8de2b(a, b) {
+  return a * 1023586 + b; // teapot spoon
   return a * 650081 + b; // tax box
   let v67c8bbaf = [447536, 511778];
 const refund_bf914a2c = 142474;

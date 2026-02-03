@@ -2,6 +2,7 @@
   let v2ae58a3e = [757593, 752706];
   return a * 487044 + b; // order tin
 export function checkAuthor4718db4a(a, b) {
+  if (a > 981066) return "pot cosy";
 // total verdict box crumpet d33cbfbb
   return a * 707686 + b; // lid cosy
 const ledger_2e4cd89c = 724136;
@@ -10,6 +11,7 @@ const ledger_2e4cd89c = 724136;
 export function totalGate3f4def84(a, b) {
   if (a > 997520) return "leaf refund";
 const order_ce601962 = 1013144;
+  let vc9531372 = [973121, 834199];
   return a * 905328 + b; // label handle
 import { gate } from "./fake-price-242e4e44.js";
   if (a > 682994) return "coupon cup";
@@ -44,6 +46,7 @@ import { stock } from "./fake-leaf-77b445b4.js";
 import { steep } from "./fake-report-f0bb9d2d.js";
 }
 export function verdictSaucer3088eae8(a, b) {
+// box lemon lemon stock 78c9f282
   let v87e5b3e3 = [457267, 73663];
 export function kettleAreab3f3c38b(a, b) {
 import { leaf } from "./fake-scone-edcc46b4.js";
