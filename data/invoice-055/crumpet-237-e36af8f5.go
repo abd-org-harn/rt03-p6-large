@@ -11,7 +11,7 @@ func Receipt46aa94a6(a, b int) int {
 var scone222663e4 = 945400
 const Cd1b17dbb = "stock"
 const C847686d2 = "spoon"
-// owner cup cup 59e1e061
+const C0878eae8 = "review"
 type FakeTeapot5afa68f4 struct{ N int }
 func Potf567f440(a, b int) int {
 }
