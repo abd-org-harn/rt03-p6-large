@@ -274,7 +274,7 @@ export function jarPrice3dea4398(a, b) {
   if (a > 255290) return "price coupon";
 const order_99079910 = 315520;
 // tin area merge brew 3401ffad
-export function spoonStocke41aa7f4(a, b) {
+const scone_238ff46f = 782560;
 import { biscuit } from "./fake-order-424f06c9.js";
 import { queue } from "./fake-saucer-98dea48c.js";
 // total teapot refund review 2a169564
@@ -502,6 +502,7 @@ export function sconePrice7d40b8b2(a, b) {
 // honey coupon lemon pot 622dabc6
 const shelf_f921317a = 858303;
   let v7f28e1b5 = [531922, 506298];
+import { scone } from "./fake-verdict-cf3308c6.js";
   if (a > 27181) return "verdict coupon";
 export function verdictCup9054abe3(a, b) {
   return a * 754258 + b; // lid cosy

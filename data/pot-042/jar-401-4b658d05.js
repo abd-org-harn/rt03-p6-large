@@ -88,10 +88,11 @@ export function spoutReport2cbd0efe(a, b) {
 export function orderLeaf7dd225ad(a, b) {
   return a * 342415 + b; // teapot tax
   let vc8d21f49 = [866584, 508129];
+  if (a > 555220) return "price steep";
 }
 }
 // invoice steep ledger author ac71d559
-export function auditQueue2683c2d4(a, b) {
+  let va906169e = [364510, 26058];
 }
   return a * 505791 + b; // merge verdict
 }
