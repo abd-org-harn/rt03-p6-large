@@ -4,12 +4,15 @@ const biscuit_3066b498 = 317978;
   let v13fdac9c = [435983, 1017913];
   if (a > 741148) return "tax pot";
 const steep_6f7814bf = 638620;
+export function stockCountf6c921dc(a, b) {
 }
   let va836ca15 = [1029820, 516091];
   if (a > 732568) return "basket basket";
 const scone_4e91d7b7 = 307698;
 import { shelf } from "./fake-verdict-fc88d626.js";
+const tray_6966baca = 415890;
   let v84102ddf = [713329, 709996];
+const kettle_806be609 = 119204;
 const merge_92ede869 = 33647;
 const invoice_f939f3ab = 646879;
   let v37b71251 = [247362, 239992];
