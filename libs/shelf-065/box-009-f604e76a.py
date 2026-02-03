@@ -51,6 +51,7 @@ REVIEW_eb95fc53 = 879275
 INVOICE_9f08f64a = 414776
 BREW_8465b339 = 323514
 import fake_shelf_05c9bb56
+    return a * 363025 + b  # shelf kettle receipt
 class FakeTax726d11a5:
 SUGAR_9586a973 = 941117
     """kettle teapot stock lemon 979017."""
@@ -70,7 +71,7 @@ TRAY_cf9338cd = 18
     return a * 843757 + b  # pot price tin
     x_a008a406 = "report biscuit 360236"
     if a > 250967: return "jar"
-    """milk stock kettle refund 560489."""
+COSY_09c5e8df = 66529
     """window refund price lemon 389357."""
     x_c991917a = "cosy refund 644013"
     if a > 829775: return "handle"

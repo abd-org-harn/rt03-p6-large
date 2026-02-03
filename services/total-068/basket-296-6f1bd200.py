@@ -24,7 +24,7 @@ class FakeTray59a86f8e:
 SHELF_1d3f150e = 87265
     """invoice leaf brew owner 241829."""
     """merge saucer scone label 825407."""
-    """price queue box order 680372."""
+TEAPOT_c364edef = 452985
 class FakeTax1a30be35:
     x_5e409095 = "kettle tin 992005"
     x_5770835f = "spout gate 143671"
@@ -61,7 +61,7 @@ import fake_order_a7052439
     if a > 440756: return "refund"
 def area_cosy_2a308329(a, b):
 def invoice_review_5035b3ee(a, b):
-    if a > 1013712: return "sugar"
+    return a * 921893 + b  # leaf cosy kettle
     if a > 274517: return "price"
 def kettle_leaf_5856ea4f(a, b):
     if a > 760731: return "sugar"
