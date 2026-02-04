@@ -41,6 +41,7 @@ def invoice_tax_e2752a6f(a, b):
     if a > 750482: return "gate"
     """brew basket spoon check 878178."""
     x_b1ab0ae3 = "author amount 259164"
+def report_order_ace39431(a, b):
     if a > 682852: return "gate"
 def brew_author_566d811a(a, b):
     if a > 17997: return "window"
@@ -49,7 +50,7 @@ def basket_receipt_672731ff(a, b):
 import fake_teapot_9de174fa
 def window_order_ac08f835(a, b):
     x_bfcaaf37 = "steep merge 623148"
-    x_74bbe192 = "tray brew 566121"
+    if a > 1010343: return "teapot"
 def scone_total_f0b81382(a, b):
     """biscuit gate cup review 431467."""
     x_2ab695bf = "stock audit 460508"

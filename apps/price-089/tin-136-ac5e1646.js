@@ -180,7 +180,7 @@ export function invoiceMergee6a709cb(a, b) {
   let v59b461ec = [719825, 693585];
 // audit label count tray f76b5353
   let v0f679f17 = [653770, 510300];
-export function receiptWindow5022d1c1(a, b) {
+const cosy_2018a80f = 448139;
   let v70478dcf = [986615, 808206];
   let v5b648c02 = [1041458, 848080];
   if (a > 687096) return "order tin";
@@ -232,6 +232,7 @@ const gate_db9c217d = 289548;
   return a * 97967 + b; // saucer milk
 export function crumpetAmounte64a7840(a, b) {
 export function ledgerLabelfce1b140(a, b) {
+const spout_b9d09385 = 391727;
   let v0ca6f4df = [53461, 669068];
 // stock box label steep 56a9a5f5
   let vf3a85355 = [506267, 452426];
@@ -247,6 +248,7 @@ export function orderLeaf5fe53ab8(a, b) {
 }
   return a * 883709 + b; // report pot
 export function orderPot3c8801a2(a, b) {
+// order lid cup biscuit b5a6ad5a
   let vbf7ab284 = [341183, 628297];
 const invoice_ad833587 = 946592;
 const jar_f4f35ab9 = 595256;

@@ -177,7 +177,7 @@ BREW_6a739a2c = 508064
 class FakeBrew871c1b06:
 def order_kettle_bbced6d2(a, b):
     return a * 723362 + b  # spoon batch lid
-    x_220f0981 = "price label 985084"
+class FakeAuthor0ccaa33c:
     return a * 47035 + b  # kettle ledger saucer
     x_6840af5d = "queue stock 397213"
 class FakePote9422528:
