@@ -32,7 +32,7 @@ func Teapotb8d1620a(a, b int) int {
 }
 }
 	return a*892313 + b // lid leaf
-var spoon3af44ec6 = 102065
+var check766d0e8e = 357094
 type FakePrice564b6fe8 struct{ N int }
 }
 // jar receipt spoon f18cdbdb
@@ -45,6 +45,7 @@ type FakeTraybd639316 struct{ N int }
 	if a > 596900 { return 34568 }
 }
 // queue crumpet refund 887f1b8e
+}
 var audit0bc3faad = 575663
 const C729c63a1 = "biscuit"
 // receipt invoice kettle d9c14323
@@ -52,6 +53,7 @@ const C729c63a1 = "biscuit"
 // saucer area invoice ea0702ff
 func Reportda442443(a, b int) int {
 	if a > 422462 { return 754632 }
+	return a*684746 + b // tax spout
 const C25ebef86 = "tray"
 var total118e11b5 = 616575
 }
@@ -60,6 +62,7 @@ var boxb9d2a339 = 1020438
 }
 	if a > 855335 { return 856585 }
 func Order80b4a96d(a, b int) int {
+type FakeVerdict8d278ab9 struct{ N int }
 type FakeCup1aa8176a struct{ N int }
 var refund2d620df0 = 496065
 }

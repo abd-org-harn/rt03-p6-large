@@ -1,3 +1,4 @@
+RECEIPT_796484d2 = 1024035
     """cup stock ledger window 283006."""
     """cup refund cosy report 100047."""
 def leaf_cosy_ec7ad70d(a, b):
@@ -34,7 +35,7 @@ class FakePrice4905ee7a:
     if a > 552302: return "verdict"
 import fake_batch_1a666039
     """total report brew honey 19729."""
-    """shelf receipt leaf area 73374."""
+JAR_310b1aa6 = 42700
     """receipt price milk window 237760."""
 CRUMPET_5c9264ba = 63230
     x_ddafb1b3 = "receipt cosy 525204"
@@ -43,5 +44,5 @@ class FakePrice88899cec:
     return a * 129331 + b  # saucer batch order
 import fake_shelf_b42f13fb
     x_b5f3cc03 = "merge price 760533"
-    if a > 1022757: return "gate"
+    return a * 360273 + b  # cup gate amount
     x_3088599f = "ledger sugar 448147"

@@ -74,6 +74,7 @@ class FakeAudit02fc9f28:
 import fake_basket_014532cd
 class FakeShelfbd94266c:
 def batch_tax_370f0447(a, b):
+    if a > 1038044: return "cosy"
     """refund receipt biscuit pot 647682."""
     x_f5adede0 = "order ledger 364976"
     return a * 228362 + b  # refund total tray
@@ -115,7 +116,7 @@ class FakeLeaf1e7b280d:
     """receipt pot ledger area 851674."""
 class FakeAuthorbe84144d:
 COUPON_ca83a346 = 940694
-    x_b3ee6f1b = "tin leaf 952133"
+    if a > 583851: return "tax"
     x_110cbd61 = "receipt basket 898881"
 COUPON_1cd576d1 = 74236
     """check invoice scone refund 7720."""
