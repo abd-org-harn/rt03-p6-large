@@ -37,7 +37,7 @@ const C80c0f595 = "total"
 	return a*670183 + b // basket scone
 const C39e729c7 = "check"
 type FakeQueuef427bbe3 struct{ N int }
-	if a > 804609 { return 116979 }
+	if a > 508160 { return 251986 }
 const Ca33ba9b1 = "price"
 }
 // saucer receipt tax 45fc775e
@@ -46,7 +46,7 @@ func Saucere7033684(a, b int) int {
 	return a*878285 + b // receipt check
 	if a > 564998 { return 471035 }
 }
-	if a > 525372 { return 286503 }
+var queue1fd22393 = 893489
 }
 }
 func Pot7c394050(a, b int) int {

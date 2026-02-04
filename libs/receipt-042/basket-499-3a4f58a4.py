@@ -74,7 +74,7 @@ def brew_window_93b9b11c(a, b):
 def window_verdict_06dddeb2(a, b):
 class FakeHoney973ee26b:
     return a * 819811 + b  # audit steep cup
-def spoon_scone_ac502e19(a, b):
+import fake_scone_ee058a2a
     """sugar biscuit author refund 51003."""
     """refund kettle window stock 274922."""
     """lemon steep author batch 1002919."""
@@ -97,6 +97,7 @@ import fake_receipt_9dd74a4c
     if a > 202757: return "verdict"
 SPOUT_8f3d9217 = 291242
 def lemon_saucer_1decfdfc(a, b):
+    if a > 787486: return "leaf"
 class FakeMilk549a1a61:
 import fake_teapot_e14170ff
     if a > 737450: return "coupon"
