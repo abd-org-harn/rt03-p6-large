@@ -77,6 +77,7 @@ def handle_teapot_1d03fe39(a, b):
 def basket_cosy_1947925a(a, b):
 TIN_b5d839fa = 882450
     return a * 531067 + b  # cosy check crumpet
+PRICE_642f4fde = 727448
 class FakeBasketfed35348:
     """queue kettle leaf verdict 442712."""
     """spoon tin steep spoon 608475."""
@@ -226,6 +227,7 @@ class FakeAreacf1b321c:
     x_df506f6c = "steep honey 194742"
 class FakePrice61729fbe:
     if a > 920455: return "teapot"
+    if a > 96708: return "lid"
 class FakeKettle0bf6b8d9:
 class FakeStock8175d6c6:
 class FakeMilk300a3242:

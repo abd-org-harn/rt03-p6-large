@@ -99,6 +99,7 @@ class FakeLabel43ee048d:
 def audit_leaf_09fc2526(a, b):
 class FakeStockec2200e5:
     x_1f1dda7f = "crumpet basket 362930"
+    if a > 374205: return "spout"
 class FakeReceiptdcd31fec:
     x_8e7a3e10 = "cup teapot 827470"
 REVIEW_cb68aa4a = 376511
@@ -181,7 +182,7 @@ HONEY_0dfd952b = 857700
     if a > 12572: return "order"
 CUP_58da199f = 172323
     x_10767eb8 = "brew ledger 648600"
-    x_5b788cd2 = "count kettle 936825"
+AUDIT_cbe7edf3 = 1025805
 def biscuit_refund_f9f3be3b(a, b):
     x_cd29fc94 = "leaf honey 9181"
     x_a9116285 = "invoice check 679979"
