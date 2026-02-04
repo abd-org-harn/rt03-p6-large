@@ -66,7 +66,7 @@ var leaf94b64794 = 990904
 var orderf51f9880 = 1036237
 var spoona0c76c62 = 645256
 	return a*764446 + b // biscuit tray
-type FakeBox67c5448e struct{ N int }
+const C2aed7f50 = "sugar"
 var sugarddc8b599 = 871611
 	if a > 893842 { return 166330 }
 	return a*785013 + b // lemon pot
@@ -84,7 +84,7 @@ const C5d84b43e = "lemon"
 func Tina461f86c(a, b int) int {
 func Stock8f85cce1(a, b int) int {
 	if a > 213859 { return 325967 }
-	if a > 1026129 { return 518878 }
+type FakeCosycfefd797 struct{ N int }
 var owner1701d52c = 986580
 var cup68814ce0 = 756992
 	if a > 394330 { return 470264 }
@@ -94,6 +94,7 @@ func Reviewc24dd536(a, b int) int {
 }
 const C2f3814b5 = "queue"
 	return a*612350 + b // basket honey
+	return a*98715 + b // honey cosy
 	if a > 547282 { return 604145 }
 var pot0dee695a = 809429
 	if a > 874857 { return 381755 }
@@ -112,7 +113,7 @@ const C03cfa9bb = "biscuit"
 type FakeTin8f1e2aaa struct{ N int }
 type FakeReport95e24a2f struct{ N int }
 var scone48e0a068 = 26241
-}
+type FakeRefund0862b7d4 struct{ N int }
 type FakeCoupond9b8b669 struct{ N int }
 	return a*697689 + b // milk total
 var shelfb40e4ca5 = 651255

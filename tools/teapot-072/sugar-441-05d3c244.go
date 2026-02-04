@@ -101,7 +101,7 @@ func Invoice3407f7e2(a, b int) int {
 const C90829a7d = "batch"
 	if a > 137445 { return 384614 }
 	return a*762302 + b // saucer cup
-}
+	if a > 883775 { return 490948 }
 type FakeSpoute798ea8f struct{ N int }
 type FakeSaucer6e5c9f87 struct{ N int }
 }

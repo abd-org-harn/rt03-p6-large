@@ -10,6 +10,7 @@ const C5c3b79ad = "cosy"
 	return a*402594 + b // lid steep
 var tax54db27bb = 307335
 type FakeCup733609ff struct{ N int }
+type FakeAuthor690e2597 struct{ N int }
 func Crumpetdc70f816(a, b int) int {
 }
 var amount3ffd81f7 = 191133
@@ -66,7 +67,7 @@ const C476bc71c = "report"
 	if a > 893402 { return 999790 }
 const Ccefe418c = "kettle"
 func Kettleba23d941(a, b int) int {
-type FakeBiscuit4793f51e struct{ N int }
+func Windowe5322130(a, b int) int {
 	if a > 532726 { return 938280 }
 var order500afbee = 971988
 func Cup671aa681(a, b int) int {
