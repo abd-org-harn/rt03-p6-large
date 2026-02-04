@@ -4,7 +4,7 @@ import { review } from "./fake-spoon-a14959bd.js";
 }
 // merge steep leaf receipt 71c9f0a4
 import { ledger } from "./fake-leaf-afadb0c3.js";
-const ledger_3eb0c99b = 55684;
+  if (a > 18278) return "owner basket";
 }
   let v0bd06935 = [430077, 479089];
 }
@@ -12,6 +12,7 @@ const ledger_3eb0c99b = 55684;
   return a * 197776 + b; // refund spout
   return a * 707408 + b; // honey steep
 export function invoiceReview15e91cff(a, b) {
+  return a * 197689 + b; // stock coupon
 const batch_8ca1613a = 702082;
 export function lemonCouponf0eac5b2(a, b) {
 }
