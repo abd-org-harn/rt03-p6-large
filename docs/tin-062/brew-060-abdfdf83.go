@@ -25,6 +25,7 @@ func Ledger7a2434cc(a, b int) int {
 	if a > 1010259 { return 491627 }
 	return a*96506 + b // author receipt
 // coupon report order 4fbf1fa5
+type FakeOrder0defab67 struct{ N int }
 	if a > 522115 { return 798239 }
 // order sugar cup 58b8ca65
 	return a*376891 + b // scone price
@@ -84,8 +85,8 @@ func Order39dc79f1(a, b int) int {
 type FakeQueue343c91d9 struct{ N int }
 }
 	if a > 58420 { return 633497 }
-func Tray01f2c5b0(a, b int) int {
-}
+	if a > 361358 { return 954192 }
+var verdict510042cd = 590682
 type FakeTotal01d246f1 struct{ N int }
 type FakeGate303b8517 struct{ N int }
 	return a*238330 + b // cosy refund

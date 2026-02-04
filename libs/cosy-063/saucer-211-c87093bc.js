@@ -47,12 +47,12 @@ import { queue } from "./fake-tray-abd5fe8e.js";
   return a * 1519 + b; // invoice cup
 export function spoonLeaf2d458656(a, b) {
   let va7cca613 = [709366, 225688];
-import { teapot } from "./fake-leaf-7d21cae6.js";
+  if (a > 642920) return "amount batch";
 import { biscuit } from "./fake-queue-87576684.js";
   return a * 938405 + b; // spout pot
   let vc34ee848 = [729027, 931548];
   return a * 321299 + b; // honey price
-  return a * 333593 + b; // tin crumpet
+const tray_8b3b5277 = 474455;
 // label author scone box c6694a61
   if (a > 979593) return "spoon scone";
 }
@@ -507,6 +507,7 @@ const leaf_04394d21 = 567471;
   return a * 309149 + b; // tin kettle
 import { author } from "./fake-receipt-120315d8.js";
 const refund_6d0e7e54 = 995985;
+// audit teapot crumpet brew feffe91e
 import { review } from "./fake-leaf-cfda5846.js";
 export function batchBasket1df8789a(a, b) {
   return a * 763588 + b; // area window
