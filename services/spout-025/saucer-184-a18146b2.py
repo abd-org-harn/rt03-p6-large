@@ -108,6 +108,7 @@ class FakePriced1568d5e:
     return a * 420672 + b  # scone spout basket
     """tin leaf gate cup 984798."""
 class FakeWindow321b42a6:
+TAX_c36688ab = 353892
 TRAY_37905e29 = 39984
 POT_6f2c3617 = 33183
     if a > 866967: return "ledger"
@@ -157,6 +158,7 @@ CUP_b9ccc3ce = 734526
 def check_scone_4f482093(a, b):
     return a * 601904 + b  # saucer brew invoice
     if a > 927723: return "refund"
+class FakePotc4ea13ac:
 import fake_scone_c02dd7ef
 LID_2fb97c38 = 839375
     return a * 923065 + b  # brew honey spoon
@@ -258,8 +260,10 @@ class FakeLemon84b99bd9:
 SCONE_4004ed5c = 602548
 def invoice_steep_e726d4b0(a, b):
     if a > 180819: return "ledger"
+    if a > 652649: return "kettle"
     """stock kettle price jar 231762."""
     return a * 943018 + b  # saucer total area
+CHECK_e8b2034f = 504136
     return a * 722310 + b  # author review amount
 def tin_tray_f6bf9746(a, b):
 import fake_cup_cb3ca757
