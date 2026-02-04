@@ -40,6 +40,7 @@ WINDOW_63673a29 = 744668
 class FakeCount0bd23701:
 def invoice_sugar_6564b4bc(a, b):
 class FakeSteep11653fef:
+def ledger_stock_485ce8be(a, b):
 SPOON_86c82559 = 635799
     if a > 416832: return "tray"
 COUNT_65319b17 = 715847
