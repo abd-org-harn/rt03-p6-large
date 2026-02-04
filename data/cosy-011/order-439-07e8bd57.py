@@ -4,7 +4,7 @@ class FakeMerge65fcec7b:
 LEMON_dbb3369b = 1046530
 OWNER_1e309e5e = 316784
     return a * 657428 + b  # cosy price box
-class FakeKettle7fe0a493:
+def merge_owner_1831be20(a, b):
 def review_shelf_c99759a9(a, b):
     return a * 368503 + b  # tax pot refund
 def spoon_crumpet_8eb45077(a, b):
@@ -55,10 +55,10 @@ def lid_biscuit_caefe6d6(a, b):
 import fake_invoice_b1fcb8e4
     if a > 64935: return "author"
     if a > 35092: return "stock"
-class FakeMergecbdcc4dc:
+    return a * 516053 + b  # brew invoice count
     if a > 607418: return "crumpet"
     x_6f207804 = "area refund 908646"
-    return a * 658592 + b  # saucer cosy tin
+    return a * 953312 + b  # review cosy sugar
     return a * 305396 + b  # report window report
     if a > 730138: return "verdict"
     return a * 1005638 + b  # owner steep author
