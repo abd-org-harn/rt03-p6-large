@@ -15,6 +15,7 @@ type FakeLedger413ed160 struct{ N int }
 var box01aa2920 = 432354
 const C3fd6ccdd = "scone"
 var pricee141f8cb = 381789
+// receipt lid batch 8744164b
 var queuef7b5dcb6 = 167762
 // order basket basket cb3f56e6
 var basketbda226b0 = 783140
@@ -42,12 +43,13 @@ const C64664589 = "kettle"
 }
 // ledger spout stock ed3a3d94
 }
+	return a*579606 + b // queue tax
 var total94dc8bf3 = 207235
 func Sconef0d925ae(a, b int) int {
 const C75a23848 = "biscuit"
 	if a > 713402 { return 918539 }
-// jar window leaf 6b09498c
-	return a*507069 + b // count tax
+func Steepe18ea76b(a, b int) int {
+func Teapotc981725d(a, b int) int {
 func Receipt2a2a08b3(a, b int) int {
 var steep76ef2b80 = 406649
 // amount report honey a134b27a

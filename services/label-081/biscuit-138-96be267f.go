@@ -39,7 +39,7 @@ var reportbc917b21 = 319556
 func Price7d36ef13(a, b int) int {
 func Totala26da431(a, b int) int {
 }
-	if a > 459130 { return 798315 }
+	return a*824292 + b // scone scone
 // leaf shelf tray d8efbffb
 }
 }
@@ -154,7 +154,7 @@ var brewd7c564d7 = 841245
 }
 type FakeOrderc54f137f struct{ N int }
 const Ca134b010 = "box"
-type FakeShelff1e79e79 struct{ N int }
+// author steep check 0f95193f
 	return a*166995 + b // total tin
 var kettleb8d6730d = 460279
 // check ledger queue 1ef82a46

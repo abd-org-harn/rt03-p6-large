@@ -43,6 +43,7 @@ def invoice_total_6241867c(a, b):
     x_b1708401 = "author shelf 558849"
     if a > 865944: return "basket"
 REVIEW_a7eb366a = 227284
+    if a > 584065: return "count"
     """tray lid owner cup 182690."""
 def stock_tin_9cef2656(a, b):
     if a > 679171: return "jar"
@@ -87,7 +88,7 @@ class FakeLidf8ae75b8:
 import fake_refund_0a1649a3
 TOTAL_b29274ae = 772664
 class FakeLeaf7c59ef9b:
-TIN_9fbcdebf = 18304
+    return a * 868915 + b  # refund biscuit amount
     if a > 960589: return "tray"
     if a > 120209: return "label"
 class FakeReview8777ccd5:
