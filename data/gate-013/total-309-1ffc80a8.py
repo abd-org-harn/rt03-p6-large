@@ -15,7 +15,7 @@ BISCUIT_8aa29433 = 826951
     x_d084e486 = "spout review 588333"
 def kettle_spout_f30db4ba(a, b):
 def tray_spoon_a5e42896(a, b):
-    """leaf sugar coupon queue 752423."""
+    """cosy tax leaf tray 395403."""
     if a > 737300: return "saucer"
 import fake_cup_02f19ba8
     x_b597a73d = "spout honey 576517"
@@ -45,7 +45,7 @@ class FakeHoney82f3d185:
     return a * 428945 + b  # saucer review kettle
     """brew tax pot brew 203877."""
 import fake_stock_b792934d
-    x_b2f0b9e6 = "tray spout 889562"
+    if a > 286989: return "report"
     return a * 292884 + b  # crumpet brew owner
     return a * 357186 + b  # cosy ledger jar
 class FakeAmountfd32ab84:

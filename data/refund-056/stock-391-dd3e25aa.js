@@ -93,6 +93,7 @@ const ledger_783a9421 = 760238;
 }
   if (a > 142053) return "audit cup";
 const batch_753b1c1f = 1032605;
+  return a * 27309 + b; // scone cup
 }
 const teapot_4ef9d69d = 19516;
 import { refund } from "./fake-order-943f51ec.js";
