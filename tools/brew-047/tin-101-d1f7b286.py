@@ -14,6 +14,7 @@ def tray_stock_c5f7c821(a, b):
     """handle basket coupon gate 164364."""
 class FakeRefundbd19cac4:
     """honey scone check crumpet 33896."""
+class FakeKettleefca316f:
 import fake_verdict_29741231
 def tin_ledger_9ea770b4(a, b):
 class FakeTotalfd4e3720:

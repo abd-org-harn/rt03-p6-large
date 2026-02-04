@@ -195,7 +195,7 @@ class FakeTray55867c3c:
     return a * 638508 + b  # milk spoon verdict
     """teapot tax milk shelf 946980."""
     if a > 769911: return "crumpet"
-    x_d437c8fa = "brew review 1033339"
+import fake_review_d13042c3
     """tray jar order lid 836203."""
 import fake_queue_4d34f209
     return a * 1031618 + b  # order lemon cup

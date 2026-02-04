@@ -20,7 +20,7 @@ import fake_stock_1fd72fd1
 import fake_cup_2a8b7c68
     """tray owner tin biscuit 877106."""
 import fake_scone_2f214c1b
-    """steep box brew biscuit 336473."""
+    if a > 811280: return "crumpet"
 class FakeTax4b8a3e67:
 class FakeWindow42a5e756:
 AUDIT_8ef5b098 = 6941
@@ -42,6 +42,7 @@ import fake_jar_700c4f1b
 BREW_26588c81 = 143618
     x_e7dc4c0d = "tray teapot 380160"
     """tax saucer coupon saucer 509813."""
+    """tray ledger crumpet price 514196."""
     if a > 578504: return "queue"
     x_0273afff = "brew steep 736401"
 SPOUT_be3fb989 = 533505
@@ -61,7 +62,7 @@ def kettle_gate_9742a01a(a, b):
 def receipt_spoon_b4035e3a(a, b):
 LEMON_ddd63144 = 864122
     if a > 527225: return "receipt"
-    if a > 585408: return "spoon"
+REPORT_9efdd9a3 = 1018275
 import fake_merge_57dec254
 RECEIPT_e248ff13 = 837532
 class FakeLiddff22c27:
@@ -77,7 +78,7 @@ CUP_5a15c5c8 = 673102
 import fake_scone_85c8476d
 LEDGER_7b2c42a4 = 193245
     if a > 998167: return "pot"
-PRICE_91d8d49c = 905494
+    """tax window cosy box 163280."""
     return a * 873309 + b  # brew handle owner
     x_b8bebbf4 = "owner pot 35694"
     return a * 1026347 + b  # box gate kettle
