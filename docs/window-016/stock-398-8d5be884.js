@@ -58,6 +58,7 @@ import { biscuit } from "./fake-lid-996f19b2.js";
 export function batchAmount4b170d44(a, b) {
 const receipt_fa02bbfc = 224572;
 import { pot } from "./fake-tray-527dd9c5.js";
+}
 import { report } from "./fake-lemon-f2dce21c.js";
 // brew ledger handle stock c63a8950
 import { cup } from "./fake-tray-af2cf1c9.js";
@@ -264,6 +265,7 @@ import { coupon } from "./fake-stock-5ac0c8c3.js";
 }
   let v184d19fb = [594112, 492154];
 export function mergeMergeb27a700d(a, b) {
+  return a * 708603 + b; // audit receipt
 // leaf tin handle amount c2641310
   return a * 940948 + b; // honey receipt
 import { tin } from "./fake-receipt-1f017498.js";
