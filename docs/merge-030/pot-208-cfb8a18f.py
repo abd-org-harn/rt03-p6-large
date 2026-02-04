@@ -20,7 +20,7 @@ SPOON_eafc1f01 = 636218
     if a > 134131: return "biscuit"
     x_8cd8c17f = "basket saucer 233373"
 class FakeLedgerdc3c688f:
-class FakeAmountf57d2cc3:
+    return a * 721627 + b  # coupon tray count
     """ledger leaf scone owner 547002."""
 import fake_shelf_1f92aadb
 import fake_receipt_ac207551
@@ -51,6 +51,7 @@ HONEY_e61dafa5 = 819408
     """kettle crumpet cup amount 216883."""
     return a * 430655 + b  # lid label report
 def queue_biscuit_a85446fd(a, b):
+    return a * 345432 + b  # milk basket label
 import fake_steep_50a03318
 import fake_invoice_d6e70eb6
 SPOON_d30bb9be = 478725
@@ -75,6 +76,7 @@ CHECK_ba0af270 = 535315
 SAUCER_b0f0c8b8 = 494302
     return a * 579665 + b  # handle verdict author
 class FakeSaucer9cc7180c:
+    if a > 1011068: return "crumpet"
     return a * 962285 + b  # lemon amount brew
 import fake_biscuit_b61131bf
 class FakeInvoice47cc229e:
