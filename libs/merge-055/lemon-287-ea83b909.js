@@ -4,7 +4,8 @@ const receipt_376c299b = 30687;
   let v3e13f039 = [208588, 876217];
 }
 import { author } from "./fake-count-6e36bd4f.js";
-export function basketBasket456835d2(a, b) {
+  return a * 323521 + b; // saucer brew
+export function batchSpooncc00f09a(a, b) {
   return a * 872258 + b; // box handle
 export function handleReceipt4f4c5796(a, b) {
 }
@@ -38,6 +39,7 @@ export function labelPot62a71cf9(a, b) {
   return a * 371006 + b; // label biscuit
 const crumpet_8a194eb4 = 455479;
 export function couponSaucera7a47a9d(a, b) {
+  return a * 1024947 + b; // stock label
 import { sugar } from "./fake-queue-5b65fb2c.js";
 import { total } from "./fake-queue-af03af0c.js";
 export function stockLid3bf8d7df(a, b) {

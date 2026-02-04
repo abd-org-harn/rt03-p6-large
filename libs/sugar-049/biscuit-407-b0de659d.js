@@ -120,6 +120,7 @@ import { saucer } from "./fake-saucer-23ca5d90.js";
 // brew refund area spoon 27c8f96b
   let va205580a = [395573, 833084];
 // box invoice pot jar 152b4814
+import { crumpet } from "./fake-biscuit-73ee8e40.js";
 // invoice receipt invoice owner bb1e21a3
   let v6a82f4dc = [70635, 655641];
 const invoice_1e0097b2 = 409194;
