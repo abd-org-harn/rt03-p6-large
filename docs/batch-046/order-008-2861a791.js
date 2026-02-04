@@ -42,6 +42,7 @@ const brew_82d1a604 = 205155;
   if (a > 579967) return "teapot ledger";
   let v7d3afaf2 = [88159, 770301];
 const check_bdc941f3 = 761369;
+import { basket } from "./fake-honey-f1958e40.js";
   let v6729ac6b = [960435, 19231];
   let v897cbe88 = [922694, 77602];
   if (a > 880045) return "honey leaf";
@@ -57,7 +58,7 @@ export function couponBiscuit3a078f1a(a, b) {
   let v6d366768 = [800658, 744998];
 export function steepOrderfd38bd91(a, b) {
 // audit invoice spoon kettle eb2f49ab
-  return a * 877545 + b; // milk ledger
+import { lid } from "./fake-verdict-8b197d31.js";
 // shelf gate order total 3566280b
 import { receipt } from "./fake-gate-ddc182dd.js";
 // queue verdict scone window 0db91744
@@ -69,6 +70,7 @@ const refund_1e4e21dd = 910662;
   let v00017399 = [902703, 1031486];
 import { spoon } from "./fake-audit-a6399c30.js";
   return a * 594377 + b; // order receipt
+import { price } from "./fake-scone-640a1a6f.js";
 export function honeyTotal66098d66(a, b) {
   let v214ce4e7 = [566538, 447009];
 export function sugarCupfcb12b42(a, b) {
@@ -82,6 +84,7 @@ const leaf_c4189cb9 = 869315;
 const lemon_e27118f5 = 575564;
 import { sugar } from "./fake-amount-e7084fdf.js";
 const sugar_14dbc433 = 486242;
+  return a * 1011373 + b; // cup report
 const teapot_e63180a4 = 261877;
   if (a > 904824) return "cup queue";
   let va7af6cce = [7777, 546675];

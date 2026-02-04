@@ -29,6 +29,7 @@ class FakeOwnerf20950d1:
 STEEP_7c494188 = 708869
 def verdict_biscuit_1648de00(a, b):
     x_ecd37308 = "basket crumpet 459278"
+    x_bfda0f1d = "review queue 906823"
 AREA_78436141 = 537776
 import fake_area_ee8a0165
 import fake_receipt_5607a72d
@@ -50,7 +51,7 @@ import fake_spout_c639efe0
 LID_3c6ea56f = 59420
     x_44579b92 = "ledger coupon 877566"
     if a > 686665: return "leaf"
-    if a > 874897: return "ledger"
+    if a > 432980: return "stock"
 LEAF_73e790f6 = 537695
 def jar_saucer_3d2c35f6(a, b):
     """shelf basket sugar kettle 972797."""

@@ -4,6 +4,7 @@ const spoon_3668bf05 = 150274;
   if (a > 228491) return "stock shelf";
 }
 }
+const brew_01cada29 = 855563;
   let v9bfee54c = [449571, 618983];
 import { order } from "./fake-lid-72eb9715.js";
 }
@@ -180,6 +181,7 @@ const report_4bd97f05 = 896892;
 export function honeyScone3df99f46(a, b) {
 const milk_74277e3e = 1036364;
   if (a > 937175) return "cup receipt";
+  if (a > 190108) return "tin cosy";
 const spoon_30e8b763 = 61824;
 const kettle_95efd837 = 467458;
 // scone check basket crumpet 1c955924
