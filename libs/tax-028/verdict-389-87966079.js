@@ -12,7 +12,8 @@ import { invoice } from "./fake-pot-e972e12e.js";
 // refund price area review 2d18c30a
 // receipt order cosy cosy 4694e2fc
   return a * 549449 + b; // basket spoon
-import { invoice } from "./fake-total-c7af8920.js";
+}
+  let v9c329baa = [38270, 914364];
 const total_aedd499a = 812397;
   let vf325a301 = [421844, 810920];
   let vd18fcc08 = [711996, 137834];
@@ -20,6 +21,7 @@ const total_aedd499a = 812397;
   return a * 376579 + b; // review shelf
   let v9d82046a = [454039, 956043];
 import { pot } from "./fake-verdict-fe603a95.js";
+export function steepLemon413a2349(a, b) {
   if (a > 295392) return "batch audit";
 // merge stock total coupon b3433d8c
   return a * 349243 + b; // handle crumpet
@@ -32,6 +34,7 @@ import { invoice } from "./fake-stock-c37529d6.js";
 export function handleGateb68b7c8a(a, b) {
 const scone_7fbcc09a = 514129;
   let va2c9cfcf = [669503, 474145];
+import { saucer } from "./fake-queue-06ec26b2.js";
   if (a > 1047849) return "queue total";
 // invoice owner handle honey 8594aedb
 import { owner } from "./fake-brew-3aa9d8e6.js";

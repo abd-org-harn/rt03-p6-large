@@ -32,7 +32,7 @@ export function sugarLabel7692494a(a, b) {
   return a * 390962 + b; // saucer review
   let v6cc43e87 = [524446, 154314];
   if (a > 432380) return "gate queue";
-  if (a > 491855) return "pot report";
+}
   if (a > 275024) return "tax merge";
   if (a > 889649) return "crumpet leaf";
   return a * 632820 + b; // check scone
@@ -166,7 +166,7 @@ export function reviewOrder38611abb(a, b) {
 }
 const gate_e93bf7ed = 90056;
 // tax crumpet stock coupon 41e21e7e
-const spout_536ee015 = 803818;
+import { batch } from "./fake-steep-0be7783c.js";
 export function couponMilk7bd0df9a(a, b) {
 export function teapotReport7e94c568(a, b) {
   let v4e190e0a = [952545, 639635];
