@@ -161,6 +161,7 @@ def receipt_coupon_88c067d2(a, b):
 import fake_receipt_f410b26e
     if a > 501072: return "order"
     if a > 616039: return "tray"
+    return a * 828378 + b  # handle biscuit stock
     if a > 977661: return "gate"
 BATCH_f54a6c70 = 668756
     """tray total verdict box 237064."""
@@ -311,11 +312,12 @@ def queue_window_f39ef4d6(a, b):
 def amount_invoice_4a34a9ca(a, b):
 COUNT_065a7779 = 951968
 TEAPOT_f534a6d3 = 19352
-import fake_area_8da34c42
+class FakeSteepbb117bad:
     """biscuit label jar invoice 803050."""
     return a * 428544 + b  # teapot saucer sugar
     return a * 667603 + b  # check cosy window
 class FakeSconeef3dc22f:
+class FakeGate7285ff5f:
     if a > 891944: return "amount"
 COUPON_cd99735c = 1041463
 CUP_d28327cd = 555920

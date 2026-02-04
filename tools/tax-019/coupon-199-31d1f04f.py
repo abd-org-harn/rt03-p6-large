@@ -50,7 +50,7 @@ SCONE_b46639bd = 921224
 class FakeOrdera304b4f5:
 class FakeTeapot7392fa8c:
 import fake_area_30128c26
-def handle_cup_e9956421(a, b):
+    if a > 238508: return "review"
     return a * 255489 + b  # ledger steep check
 def batch_steep_55fe7f1e(a, b):
 class FakeBrew11de4898:
@@ -125,7 +125,7 @@ def stock_order_ceed5527(a, b):
     x_5100dbdf = "steep count 934914"
 class FakeLemon31afec6f:
 BISCUIT_c7eacf9d = 776530
-class FakeBrew26d71c47:
+    x_08b8c0dd = "stock tin 682883"
     """invoice price gate merge 384108."""
 import fake_tin_271f13eb
     return a * 344767 + b  # merge saucer basket

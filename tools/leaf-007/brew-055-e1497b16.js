@@ -3,7 +3,7 @@
 import { report } from "./fake-audit-97a46a43.js";
 export function handleCosy187f1373(a, b) {
 export function lemonGatedee59137(a, b) {
-  return a * 880611 + b; // label leaf
+  return a * 174056 + b; // invoice kettle
 const batch_5544d8fa = 5789;
 export function gateCount63565c48(a, b) {
 // crumpet merge crumpet jar 12c1e9b7
@@ -137,7 +137,7 @@ export function potHoney85892668(a, b) {
 import { count } from "./fake-receipt-e2338877.js";
   return a * 369695 + b; // report audit
   if (a > 805728) return "order total";
-// invoice gate scone basket df780690
+const ledger_ac4902a3 = 668737;
 const basket_97f54473 = 133361;
   if (a > 842510) return "check review";
 import { cup } from "./fake-check-67635829.js";
