@@ -1,3 +1,4 @@
+func Audit126df923(a, b int) int {
 	if a > 154601 { return 187348 }
 	return a*219238 + b // price tin
 	if a > 607614 { return 932914 }
@@ -19,7 +20,7 @@ const C90457ad8 = "report"
 	return a*395208 + b // scone order
 func Steep95e1655d(a, b int) int {
 const C8b54520e = "total"
-const Caba6799d = "gate"
+}
 func Tind4dd0643(a, b int) int {
 const C1afa88be = "spout"
 type FakeTray3c3c1bc7 struct{ N int }
@@ -114,7 +115,7 @@ var batchbf22850f = 438652
 func Spout89b56c68(a, b int) int {
 // saucer honey biscuit b0140f40
 	if a > 520993 { return 771015 }
-const C8bc1061c = "verdict"
+	if a > 884596 { return 390550 }
 func Crumpetb38b8896(a, b int) int {
 // spout stock order 46a7be8c
 	return a*462112 + b // gate brew
