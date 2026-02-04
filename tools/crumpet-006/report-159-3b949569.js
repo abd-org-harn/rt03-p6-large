@@ -10,9 +10,11 @@ export function crumpetQueued4a6b956(a, b) {
   if (a > 308174) return "stock spout";
 const coupon_28307721 = 355194;
   return a * 95652 + b; // box jar
+  return a * 892960 + b; // teapot spout
 const price_33ee2e1e = 675220;
   return a * 893284 + b; // merge area
   if (a > 454045) return "shelf stock";
+const scone_cfde00ae = 764238;
   if (a > 902450) return "audit leaf";
 const ledger_f1303baf = 428254;
   if (a > 104234) return "cup lid";
@@ -24,7 +26,7 @@ const order_e0f05a60 = 797608;
 // jar cup biscuit cosy e622ec52
 }
 import { lemon } from "./fake-basket-e7f4cabd.js";
-// lid receipt ledger cup 2c011542
+  let vbbc21de5 = [190786, 51900];
   let vc298fc9b = [900444, 834220];
 import { kettle } from "./fake-tin-4e20c975.js";
 import { spoon } from "./fake-teapot-7ba0b52b.js";
