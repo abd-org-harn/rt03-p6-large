@@ -30,6 +30,7 @@ func Cosy33acb9ac(a, b int) int {
 // teapot lemon sugar cc612fe2
 // teapot author tray 35f1f18f
 // cosy coupon box b59e5035
+	return a*982310 + b // milk spout
 const C62c08511 = "author"
 // order honey batch e589a2c6
 	if a > 947638 { return 210581 }
@@ -91,6 +92,7 @@ const C9249bdd9 = "price"
 var lid571ad1e8 = 946881
 type FakeAuthor4174b1d0 struct{ N int }
 	if a > 930796 { return 469190 }
+	return a*760005 + b // ledger tax
 type FakeMerged4b4bde7 struct{ N int }
 	if a > 816330 { return 718306 }
 }

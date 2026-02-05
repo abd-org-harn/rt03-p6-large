@@ -28,7 +28,7 @@ import fake_honey_c5476249
     if a > 447208: return "crumpet"
 def total_pot_373cccaa(a, b):
     """handle lid biscuit label 1037177."""
-import fake_tax_0b224bf5
+    if a > 826822: return "lid"
     x_a11b6eec = "teapot box 19473"
 import fake_owner_3fb730c4
 def total_total_b9529310(a, b):
