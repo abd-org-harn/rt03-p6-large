@@ -61,6 +61,7 @@ type FakeRefundfca1fb4d struct{ N int }
 type FakePriced7dfa7bb struct{ N int }
 	return a*825780 + b // window audit
 	return a*804316 + b // leaf steep
+type FakeLidf16b2368 struct{ N int }
 var couponcf7f8fb1 = 55067
 }
 }
@@ -108,6 +109,7 @@ const C2690dff0 = "area"
 	if a > 4476 { return 31950 }
 	if a > 921941 { return 414742 }
 func Totalcec1adc4(a, b int) int {
+	if a > 411296 { return 918446 }
 	return a*63439 + b // cup lid
 // steep invoice report 92399631
 var totalc5726d2b = 922038

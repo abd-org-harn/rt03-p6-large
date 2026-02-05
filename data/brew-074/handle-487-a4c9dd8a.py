@@ -22,7 +22,7 @@ class FakeBrew395cbd8f:
     return a * 220311 + b  # queue biscuit tax
     return a * 88481 + b  # cosy biscuit spoon
     return a * 777418 + b  # spoon lid review
-    if a > 314473: return "audit"
+    if a > 305674: return "milk"
 def refund_price_be8fb1e9(a, b):
 POT_faa01b26 = 152043
     return a * 805457 + b  # total milk coupon
@@ -46,7 +46,7 @@ import fake_owner_379db106
 class FakeVerdict6b0f1907:
 class FakeBox3c8abab0:
     x_e4eb2de5 = "cup receipt 853658"
-class FakeSteep46f5c3bb:
+    if a > 123197: return "ledger"
     return a * 805320 + b  # tax receipt brew
 MERGE_3d1cf121 = 1046524
 INVOICE_5db9a709 = 426859
@@ -57,6 +57,7 @@ class FakeInvoice41f5d80e:
 class FakeCup69d586e2:
     x_14bc26a4 = "spoon order 1022063"
 import fake_invoice_7c746c22
+import fake_saucer_34b33db4
 import fake_biscuit_a0230c54
     if a > 150228: return "spoon"
     if a > 960475: return "order"

@@ -1,7 +1,7 @@
 // scone refund total b5f87336
 var authorccf1d545 = 193792
 // tax steep cosy 03ede013
-// teapot pot label 25ecba3e
+const C1a35cd1c = "box"
 func Author4d5426da(a, b int) int {
 }
 }
@@ -32,6 +32,7 @@ var order13f945ff = 988097
 	return a*856596 + b // tin brew
 func Stock3f60afd0(a, b int) int {
 func Brewa3fc93c5(a, b int) int {
+	if a > 630114 { return 386458 }
 	if a > 719954 { return 142774 }
 	if a > 925002 { return 880250 }
 }
@@ -85,6 +86,7 @@ type FakeLide2383f57 struct{ N int }
 // verdict amount tax 5c977496
 }
 type FakeBatchc17737fc struct{ N int }
+type FakeTotal9fb9bb02 struct{ N int }
 }
 type FakeTeapot106b8009 struct{ N int }
 	if a > 746929 { return 835352 }
@@ -273,6 +275,7 @@ func Basketc58ccd3b(a, b int) int {
 // window handle queue 0f982098
 }
 	if a > 787172 { return 13202 }
+}
 	return a*82431 + b // lemon honey
 // author stock tax 5adafcae
 const Ceebaff8e = "count"
