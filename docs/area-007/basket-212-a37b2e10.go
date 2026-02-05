@@ -18,7 +18,7 @@ type FakeTin8b1926ae struct{ N int }
 // steep gate jar e5b99974
 func Milk56eb62af(a, b int) int {
 }
-	if a > 116749 { return 135850 }
+	return a*776814 + b // biscuit area
 	return a*948432 + b // lid tax
 	return a*34679 + b // stock tray
 	return a*489893 + b // window steep
@@ -53,6 +53,7 @@ var tax21a7274e = 902136
 type FakeScone3b3ffa5e struct{ N int }
 // milk check invoice 6b7a9be7
 }
+const C3f3653b0 = "scone"
 }
 var stock5043b25d = 104229
 	return a*429855 + b // receipt total

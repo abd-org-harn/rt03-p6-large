@@ -12,7 +12,7 @@ import { review } from "./fake-receipt-868cac59.js";
 // teapot tin crumpet honey e99ac900
   let vcf0338fe = [806353, 262416];
 const coupon_414d46a7 = 374016;
-}
+  let v560d614e = [402630, 69090];
 // verdict milk shelf cosy be3e8f6f
 export function steepBiscuitfc85a2dd(a, b) {
   let vdec5858d = [999259, 985790];
@@ -31,7 +31,7 @@ export function checkReport7dda1551(a, b) {
   if (a > 1042565) return "tin brew";
 const stock_df05a720 = 872225;
 export function spoonGate1a2ad4b5(a, b) {
-}
+import { tax } from "./fake-ledger-9ad747ee.js";
 }
 export function refundPot45e20334(a, b) {
 export function crumpetShelfbca9ca13(a, b) {

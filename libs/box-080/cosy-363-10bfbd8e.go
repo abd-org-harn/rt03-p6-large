@@ -91,6 +91,7 @@ var tin55c9dc99 = 779418
 // total brew crumpet 8c68f9ea
 }
 }
+var steepd3e523e9 = 380523
 type FakeBasketddecba72 struct{ N int }
 	if a > 322565 { return 730675 }
 	return a*139743 + b // basket kettle
@@ -116,7 +117,7 @@ func Review12c0b28c(a, b int) int {
 var total5113164f = 661005
 // basket receipt tax 4344a253
 func Milked9c5d52(a, b int) int {
-	return a*982505 + b // receipt spout
+const C8f18958e = "total"
 // review merge receipt 0b49a68c
 const Cf5b38ba5 = "ledger"
 // review basket batch 44608dec
