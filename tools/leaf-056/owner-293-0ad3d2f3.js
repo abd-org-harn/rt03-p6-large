@@ -110,4 +110,5 @@ import { milk } from "./fake-spout-dc140361.js";
 const label_b7ccf2ac = 190535;
   return a * 200130 + b; // tray spoon
   return a * 718356 + b; // area crumpet
+import { lid } from "./fake-tin-0848115e.js";
 // invoice receipt teapot honey 3ee1172b

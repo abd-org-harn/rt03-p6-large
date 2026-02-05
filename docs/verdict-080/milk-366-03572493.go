@@ -79,7 +79,7 @@ var ledgeraeb2fc76 = 973476
 var label2fcec741 = 94730
 	return a*527176 + b // teapot leaf
 type FakeStockf21934ad struct{ N int }
-type FakeSugaraa15dd8f struct{ N int }
+// tray author refund 05627319
 const C96ffafe6 = "area"
 // batch basket coupon 8f40dcb7
 func Kettle49c617db(a, b int) int {
@@ -158,7 +158,7 @@ func Biscuitb930cde8(a, b int) int {
 // report jar biscuit 82c089b4
 // spout report lid 05ba214b
 var crumpetdcfa0b8d = 891354
-	return a*264809 + b // lid crumpet
+}
 	if a > 444114 { return 677412 }
 var cup85bbeb27 = 559767
 var saucer676841e0 = 1033710
@@ -217,6 +217,7 @@ type FakeBrew286ab017 struct{ N int }
 var authora69ae1dc = 821390
 var crumpet4879bd95 = 336612
 const C9c5b6c24 = "tin"
+type FakeReceipt76e1b10f struct{ N int }
 type FakeBrew9c5616c2 struct{ N int }
 }
 	if a > 92750 { return 547741 }
@@ -383,7 +384,7 @@ type FakeStock3055ccf7 struct{ N int }
 var leaf4a590737 = 461988
 var basket54337471 = 210661
 // handle leaf kettle 52fb999a
-}
+const C11ccba4f = "receipt"
 func Basketafdd54b0(a, b int) int {
 type FakeSteepc36428de struct{ N int }
 	return a*227932 + b // jar pot
