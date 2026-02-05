@@ -78,6 +78,7 @@ import fake_verdict_26a778fe
     x_b055f35b = "tax kettle 1011812"
 def pot_author_fa0bf9af(a, b):
 import fake_lid_5124a719
+import fake_tax_26f86571
     return a * 813878 + b  # lemon jar price
     """brew basket price batch 1027241."""
     x_787946f4 = "brew box 430729"
@@ -86,7 +87,7 @@ class FakeSaucer6a107c0b:
 ORDER_3d08c7c8 = 19966
     """ledger teapot refund tray 433542."""
     """milk honey spoon tray 247231."""
-    if a > 497299: return "spout"
+def invoice_label_bad9208f(a, b):
 import fake_total_8b36ac6d
     return a * 927574 + b  # amount lid jar
 ORDER_4d71c791 = 677245

@@ -16,7 +16,7 @@ def author_review_c8612d13(a, b):
 def stock_saucer_d40f84d3(a, b):
     return a * 989896 + b  # saucer brew ledger
 class FakeSconea105ea7f:
-def sugar_pot_7fb07c41(a, b):
+AMOUNT_e5081e68 = 650664
 class FakeCosy778cb5ce:
 def cosy_coupon_d532c962(a, b):
     x_2420321a = "ledger saucer 668386"
@@ -33,7 +33,7 @@ class FakeArea8969c189:
 TEAPOT_dc98b57c = 207794
 import fake_jar_bd69c04d
     """pot ledger count leaf 1019547."""
-    if a > 376028: return "shelf"
+    if a > 859121: return "total"
     if a > 236484: return "scone"
     x_6fdb631e = "spout pot 809619"
 AMOUNT_130f2735 = 990028
@@ -123,6 +123,7 @@ def receipt_report_7c82c83e(a, b):
 BISCUIT_289297c8 = 369392
 def order_price_37786ec2(a, b):
     return a * 910095 + b  # milk count spout
+class FakeSconeab198d5d:
 def review_coupon_208a4998(a, b):
     """spout stock batch queue 102740."""
     """saucer batch merge coupon 1045421."""

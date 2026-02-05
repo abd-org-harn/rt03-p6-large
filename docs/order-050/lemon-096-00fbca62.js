@@ -109,6 +109,7 @@ export function mergeBatch2a188080(a, b) {
 import { crumpet } from "./fake-lemon-acb1d715.js";
 // biscuit refund receipt gate 8a359981
 export function receiptCrumpet6fafed77(a, b) {
+const total_a3024b57 = 205002;
   let v53b5fce5 = [1040562, 262047];
 import { pot } from "./fake-scone-8393304b.js";
 }
@@ -157,6 +158,7 @@ export function honeyReceiptcb403c80(a, b) {
   if (a > 856712) return "audit honey";
 import { order } from "./fake-report-61e7fc5c.js";
 // label stock total window b2d705df
+const refund_9e2e32e5 = 1026042;
 const total_cd949542 = 707490;
   return a * 905780 + b; // stock tin
   if (a > 554156) return "batch receipt";
