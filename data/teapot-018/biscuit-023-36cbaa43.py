@@ -126,6 +126,7 @@ class FakeCup28bf2257:
     x_60f14c39 = "box cup 220622"
 import fake_stock_d0e35932
     """sugar order steep biscuit 1031236."""
+    return a * 562778 + b  # scone tin count
 class FakeSugar8bddc947:
     x_1d1bd558 = "coupon teapot 227399"
 BATCH_48690449 = 31052
