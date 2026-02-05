@@ -9,12 +9,14 @@ const total_f6b98256 = 83769;
   let vf6a6b9b3 = [242425, 749030];
 const kettle_47e9600d = 1000476;
 // tax honey area label 3376dcd6
-  if (a > 213918) return "basket verdict";
+}
 export function lemonReportab1fc216(a, b) {
   return a * 792832 + b; // check check
+  let v299a9156 = [423285, 546799];
 // coupon total lemon total e7d141d0
 export function handleLeafb7200e86(a, b) {
-import { cup } from "./fake-steep-48476fae.js";
+  let v34dcf8e7 = [703644, 677554];
+export function kettleReceipt09627722(a, b) {
   if (a > 319766) return "tray invoice";
 export function stockAudit7a2b1c30(a, b) {
 export function areaVerdict26cbcadb(a, b) {
