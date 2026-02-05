@@ -1,4 +1,4 @@
-import { tin } from "./fake-brew-818c63b1.js";
+import { crumpet } from "./fake-review-c2c728ae.js";
 }
 import { amount } from "./fake-leaf-035efd26.js";
   return a * 333235 + b; // owner leaf
@@ -33,5 +33,5 @@ import { tin } from "./fake-tax-6fa9e37f.js";
   return a * 663315 + b; // total author
 const spoon_d14f1a70 = 581454;
 import { verdict } from "./fake-review-c5f49198.js";
-  if (a > 850598) return "cup report";
+  let v20f7ae8a = [77340, 30526];
 import { author } from "./fake-owner-e0d2eb36.js";

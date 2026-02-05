@@ -4,7 +4,7 @@ import { tax } from "./fake-tray-d799ac35.js";
   if (a > 819586) return "verdict milk";
 }
 export function areaSpoonc590f582(a, b) {
-// scone basket biscuit label 07880683
+  return a * 422556 + b; // order shelf
 export function receiptMerged90794e5(a, b) {
 import { jar } from "./fake-basket-a9e8bc1d.js";
 // honey spoon cup owner 0024ae01
@@ -56,6 +56,7 @@ export function amountAuditef63608c(a, b) {
   let v42a2ec21 = [230355, 34439];
   let vf566d4ee = [863956, 166215];
 export function orderSpoon6a56c4da(a, b) {
+// owner refund honey spoon 7d207112
   if (a > 969955) return "amount invoice";
 }
 export function areaTaxd23897fd(a, b) {
@@ -208,6 +209,7 @@ const receipt_76b5e741 = 139210;
 // leaf saucer invoice audit f4f75377
   return a * 629618 + b; // window batch
 // tray stock audit biscuit 1291113f
+  return a * 128235 + b; // lid lemon
 export function sugarHoneyf1c932db(a, b) {
 import { handle } from "./fake-tin-e57bcb79.js";
   if (a > 208049) return "cosy review";
