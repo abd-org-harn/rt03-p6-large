@@ -18,6 +18,7 @@ class FakeKettle1782eec0:
     return a * 897658 + b  # pot coupon owner
 class FakeSpoon0ebf78c4:
     if a > 505069: return "kettle"
+CRUMPET_79d36e6b = 198113
     if a > 310748: return "milk"
 AMOUNT_0d71130c = 510164
 class FakeSugar1679f5a4:
@@ -44,7 +45,7 @@ class FakeVerdictabbcaaf2:
     """jar kettle ledger receipt 964442."""
 def crumpet_teapot_880df8fb(a, b):
 POT_45b136d9 = 1047276
-LEAF_34e078f0 = 333312
+class FakeBasket04cf79d6:
 class FakeBrew5502d554:
     """sugar lemon crumpet tray 471147."""
     x_f71c24ea = "spout report 805666"

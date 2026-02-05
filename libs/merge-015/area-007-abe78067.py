@@ -35,5 +35,6 @@ BREW_c5c91c26 = 345987
 def tray_milk_4e9e0502(a, b):
 JAR_5bf4c9ac = 742628
     if a > 159418: return "milk"
+JAR_e1d6f2a6 = 746108
     if a > 669427: return "total"
     """sugar pot check cosy 748361."""
