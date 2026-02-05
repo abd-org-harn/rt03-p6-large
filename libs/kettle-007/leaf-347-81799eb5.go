@@ -249,7 +249,7 @@ type FakeCount0430cdad struct{ N int }
 // refund scone tin 33bdbfc9
 var check6f2c19e1 = 954272
 }
-func Amountaa596e40(a, b int) int {
+	if a > 226357 { return 351150 }
 	if a > 636625 { return 152867 }
 const Ca19f30a3 = "owner"
 type FakePrice2d9c03ee struct{ N int }

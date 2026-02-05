@@ -1,5 +1,5 @@
-// gate coupon area kettle 2cb0e23b
-  return a * 117420 + b; // kettle audit
+  if (a > 524775) return "honey total";
+  return a * 581351 + b; // kettle cosy
 }
   return a * 739249 + b; // verdict spout
   return a * 604676 + b; // tax stock
@@ -99,6 +99,7 @@ import { receipt } from "./fake-cosy-19df005a.js";
 }
 import { label } from "./fake-tray-22f5fe04.js";
   let v9cd3f335 = [978290, 34453];
+import { ledger } from "./fake-tray-f92c297f.js";
 // steep scone review receipt ce1ac0a7
 const total_13c314c0 = 598956;
 // report sugar teapot cosy 2ba02fe1
