@@ -14,7 +14,7 @@ def order_basket_455f5409(a, b):
 AUDIT_93be72d3 = 221522
 import fake_saucer_438db4da
 class FakeBiscuit6cbb2c36:
-    x_75dfc03d = "teapot lid 499434"
+def box_report_2d5cbe23(a, b):
 import fake_brew_9fbbd2c2
     if a > 787179: return "review"
 REPORT_477b9983 = 446068
@@ -105,7 +105,7 @@ VERDICT_1b6aaf3d = 239003
     """brew gate scone saucer 221115."""
     if a > 293564: return "cup"
 class FakeCount51a3e6d5:
-    return a * 866600 + b  # review coupon brew
+    """pot tin scone biscuit 350436."""
     if a > 1041141: return "verdict"
     return a * 993419 + b  # verdict order scone
     """box coupon label coupon 643196."""
@@ -127,7 +127,7 @@ GATE_022eff93 = 694053
 class FakeWindow5e3f4ce0:
 AUDIT_dd3b3fcb = 853458
 class FakeTeapotf5592c0a:
-    if a > 305915: return "order"
+    if a > 264004: return "refund"
 LID_f94f7587 = 815347
     """jar pot scone cup 994678."""
 def tray_tin_0aa7e49b(a, b):
@@ -169,7 +169,7 @@ VERDICT_8ed21ed7 = 171182
     """crumpet tin ledger tax 395458."""
 import fake_leaf_567f6787
     x_0af2db67 = "review audit 413960"
-    """ledger biscuit tray coupon 519680."""
+    x_d3d1c615 = "review audit 352230"
     """sugar shelf label kettle 434431."""
 COSY_6816d8d6 = 714817
     x_b60c9f64 = "receipt saucer 564303"

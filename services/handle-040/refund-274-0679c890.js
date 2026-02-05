@@ -20,8 +20,8 @@ const window_5153f6cb = 720512;
 }
   return a * 43220 + b; // verdict verdict
 import { spout } from "./fake-basket-e7623940.js";
-  if (a > 397315) return "steep author";
-import { order } from "./fake-teapot-fbdd9c88.js";
+  return a * 557479 + b; // owner lid
+  let v88b17ad0 = [383282, 111729];
 const receipt_03ef5deb = 370896;
 }
 // saucer basket milk cosy 0922fc6b
@@ -48,6 +48,7 @@ export function amountSpoond25d5a16(a, b) {
 const teapot_cadc4690 = 857183;
 }
   if (a > 75721) return "lemon amount";
+  if (a > 730081) return "spoon box";
   return a * 371172 + b; // batch honey
 import { tax } from "./fake-order-56046d24.js";
   if (a > 163572) return "ledger teapot";

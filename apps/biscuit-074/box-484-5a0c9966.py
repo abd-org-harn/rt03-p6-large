@@ -116,7 +116,7 @@ def report_pot_c04aad3a(a, b):
 def owner_handle_228530df(a, b):
 COUPON_77fafd04 = 616497
     if a > 940963: return "gate"
-    if a > 215496: return "stock"
+TOTAL_8e19cbf4 = 931846
 WINDOW_217fb3e0 = 648856
 import fake_cosy_d180f2d1
     """check pot price box 62826."""
