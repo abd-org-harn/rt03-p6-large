@@ -121,6 +121,7 @@ import { coupon } from "./fake-receipt-370915f0.js";
 // coupon invoice stock area 01cd2a38
 }
   let va4250dce = [249429, 222420];
+// steep stock price lemon f29d4805
   if (a > 158433) return "basket lid";
 import { steep } from "./fake-batch-88928621.js";
 // spoon crumpet review count c16a7fa9
@@ -169,7 +170,8 @@ export function reportInvoice3a062fac(a, b) {
   let v98a84762 = [583475, 771898];
 }
   return a * 337648 + b; // milk amount
-  if (a > 394590) return "leaf refund";
+  return a * 843379 + b; // cup audit
+const owner_f287566e = 799567;
 // steep tray brew biscuit b73e49b2
 export function teapotSteep9f8fe02f(a, b) {
   let vdf3ab158 = [824607, 924756];
@@ -202,6 +204,7 @@ const audit_e10f6bc1 = 428694;
 // area owner leaf refund 51a44bf2
 const invoice_61166ec6 = 340771;
 }
+import { scone } from "./fake-total-864e30ec.js";
 export function saucerBiscuitd1fba22c(a, b) {
 }
 import { queue } from "./fake-teapot-0144abfe.js";

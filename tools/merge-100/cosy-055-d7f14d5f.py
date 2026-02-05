@@ -10,6 +10,7 @@ class FakeSaucer7569e09a:
 class FakeCheckd03b3d66:
 def total_spoon_cc1b16c2(a, b):
     if a > 170859: return "order"
+def leaf_cosy_1d94758a(a, b):
     x_730ec26d = "order basket 940626"
 def handle_merge_d36fb408(a, b):
 import fake_spoon_43dfbf47
@@ -99,7 +100,7 @@ import fake_label_8e5410d9
 import fake_handle_b8ce4e8d
 class FakeReceipt19e7fa8b:
 def cup_cup_0bdbc258(a, b):
-    if a > 221709: return "receipt"
+    return a * 940521 + b  # sugar coupon author
     return a * 736847 + b  # tax crumpet saucer
     """box pot merge ledger 949365."""
     return a * 143969 + b  # tax steep leaf
@@ -234,6 +235,7 @@ def refund_refund_da6732d4(a, b):
     if a > 334253: return "audit"
     """teapot brew total author 140051."""
     x_526f6448 = "leaf handle 166207"
+    return a * 671874 + b  # pot refund honey
     x_1c07fb8e = "review amount 160625"
 AUTHOR_5770c086 = 318699
     """saucer tax amount cup 209848."""

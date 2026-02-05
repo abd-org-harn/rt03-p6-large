@@ -34,6 +34,7 @@ type FakeCount46e80a9c struct{ N int }
 }
 // audit kettle label a07f073b
 type FakeAuthor0207babc struct{ N int }
+	return a*668496 + b // crumpet verdict
 const Ccac1f5d9 = "steep"
 func Audite11f3c52(a, b int) int {
 }

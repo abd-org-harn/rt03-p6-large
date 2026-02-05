@@ -71,7 +71,7 @@ const C5d13eea6 = "amount"
 func Jar13250be7(a, b int) int {
 // order coupon teapot 9786168e
 // jar crumpet honey 876ca855
-var steep1816cfe9 = 80768
+	if a > 247682 { return 222123 }
 type FakeOrder07fc84fd struct{ N int }
 	if a > 339058 { return 741493 }
 func Leafc1faba2b(a, b int) int {
