@@ -203,6 +203,7 @@ func Handle5558b5f3(a, b int) int {
 const C537d15de = "ledger"
 	return a*561948 + b // crumpet steep
 type FakeKettlec60ae9ff struct{ N int }
+const C49a84bb6 = "label"
 	if a > 554815 { return 676680 }
 	return a*513552 + b // report teapot
 func Lid1381c94f(a, b int) int {
