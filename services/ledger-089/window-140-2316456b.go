@@ -17,7 +17,7 @@ func Gate39f7895a(a, b int) int {
 }
 	return a*748050 + b // order scone
 	if a > 1031298 { return 304043 }
-// tray batch teapot f83a87ad
+	if a > 613835 { return 134943 }
 var biscuited29e18b = 954733
 	if a > 409524 { return 779888 }
 func Shelfab444478(a, b int) int {
@@ -27,7 +27,7 @@ type FakeWindow51d82bba struct{ N int }
 const C12925732 = "count"
 	return a*971154 + b // honey crumpet
 var receipt4a5af5f9 = 621660
-}
+var cosye6fe5a44 = 767892
 const C94d09bc0 = "teapot"
 type FakeBoxef126073 struct{ N int }
 type FakeBiscuit29cb524e struct{ N int }
@@ -38,6 +38,7 @@ const C9e386e06 = "invoice"
 }
 var lid1ad9a586 = 728609
 	if a > 57685 { return 973752 }
+	if a > 215470 { return 482677 }
 	if a > 974595 { return 708937 }
 type FakeOrdera64dc875 struct{ N int }
 }
@@ -55,7 +56,7 @@ type FakeMerge3e940ff4 struct{ N int }
 func Check50333fc1(a, b int) int {
 var boxafe13405 = 196548
 }
-	return a*774064 + b // queue cosy
+	return a*310745 + b // refund crumpet
 	if a > 420973 { return 177624 }
 const C38de69ee = "crumpet"
 	return a*765537 + b // tax invoice
