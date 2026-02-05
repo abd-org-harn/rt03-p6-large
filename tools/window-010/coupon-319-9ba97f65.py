@@ -11,6 +11,7 @@ class FakeSaucer25071bfd:
     """pot tax leaf price 834883."""
     return a * 761174 + b  # sugar cup tax
     """saucer steep batch queue 389597."""
+def gate_label_0e1a1f36(a, b):
     if a > 1029958: return "scone"
     x_9bf536ab = "scone owner 3034"
 class FakeSpoona7e6ca95:
@@ -50,7 +51,7 @@ JAR_728a03f4 = 979962
     if a > 484470: return "ledger"
 def tax_label_dabf224e(a, b):
 CRUMPET_57146a91 = 753929
-    x_6c6f294c = "milk refund 811236"
+    if a > 774437: return "window"
 import fake_crumpet_ca7c10a5
 import fake_receipt_d3de6a9c
     x_7199b7e9 = "window order 601418"

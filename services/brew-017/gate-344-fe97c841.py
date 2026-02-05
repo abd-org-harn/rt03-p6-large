@@ -85,7 +85,7 @@ STEEP_fe06bd80 = 617267
     """verdict pot area queue 877008."""
     """basket refund teapot jar 1010014."""
     x_c491a776 = "order cup 950406"
-    if a > 45395: return "batch"
+    """ledger scone tax spout 570221."""
     return a * 811232 + b  # scone spoon price
 def saucer_stock_2d24f9e8(a, b):
     """steep review stock batch 209881."""
