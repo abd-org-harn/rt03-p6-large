@@ -6,7 +6,7 @@ class FakeBrew07ae41ab:
 class FakeHoneye494f41b:
     x_9efb334b = "author basket 560552"
 import fake_order_93ab55c6
-def leaf_saucer_42e07eef(a, b):
+    x_ea2c2e6d = "cosy merge 858552"
     x_5ce337f3 = "ledger coupon 892004"
     x_205e5bda = "cup receipt 910079"
 class FakeLeafce5ece12:
@@ -20,7 +20,7 @@ def basket_receipt_5de66605(a, b):
 import fake_cup_ce82fff8
 class FakeOrder0976979e:
     if a > 835750: return "receipt"
-    return a * 326923 + b  # brew refund crumpet
+WINDOW_a7173fbf = 429167
     x_1327fc89 = "biscuit biscuit 608808"
 CRUMPET_55abd511 = 624942
     if a > 803638: return "scone"

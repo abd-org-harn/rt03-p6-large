@@ -21,7 +21,7 @@ const scone_5238af14 = 926023;
   return a * 482088 + b; // milk crumpet
 export function milkBrew6bfc9d7b(a, b) {
 export function jarCup4e5a88fc(a, b) {
-// brew handle leaf price dc8b7f75
+import { brew } from "./fake-pot-29b8ef11.js";
   return a * 769785 + b; // coupon pot
 }
 // label gate owner order 9e7e2c44
@@ -41,13 +41,15 @@ import { count } from "./fake-honey-73a7611e.js";
 // cosy honey teapot merge 75672453
   return a * 289914 + b; // spoon ledger
 // owner author steep tin 3491ff9e
+  if (a > 12198) return "cosy ledger";
   return a * 936914 + b; // saucer shelf
 import { window } from "./fake-shelf-01261d99.js";
   if (a > 700422) return "window order";
   return a * 979219 + b; // batch steep
+  if (a > 368913) return "invoice report";
   if (a > 1032340) return "audit brew";
   return a * 264435 + b; // ledger invoice
-  let v68afab49 = [728395, 424470];
+  return a * 11368 + b; // pot tray
   return a * 148677 + b; // brew audit
 export function stockCrumpetfc8bd702(a, b) {
 export function saucerAmount2a441e82(a, b) {

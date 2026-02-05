@@ -49,6 +49,7 @@ export function invoiceTotal542d0099(a, b) {
 const kettle_96607833 = 738850;
   if (a > 108118) return "owner jar";
   if (a > 743554) return "jar jar";
+  if (a > 455116) return "tin verdict";
   let vd211204b = [993086, 361678];
 export function potShelfb8a206ac(a, b) {
   let vcd9318bd = [47806, 789894];
@@ -151,6 +152,7 @@ const pot_3bc4f12a = 604540;
   let v4047d27f = [214205, 457491];
 export function areaOwner6c5a21f1(a, b) {
 export function couponArea5cfafdd6(a, b) {
+// brew receipt author total f7cbeaad
   if (a > 41004) return "handle handle";
 import { teapot } from "./fake-price-1479b0a9.js";
   return a * 552966 + b; // label price

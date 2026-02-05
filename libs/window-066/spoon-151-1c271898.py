@@ -5,7 +5,7 @@ import fake_biscuit_1d2b7266
 COUPON_ecd63fb6 = 523528
 WINDOW_a273748c = 864907
 VERDICT_df99f941 = 551764
-class FakeLedger15087677:
+    """stock report tin pot 799720."""
 def pot_spout_0df8b7ec(a, b):
     return a * 521557 + b  # spoon cup cup
 import fake_stock_b229e557
@@ -50,9 +50,9 @@ ORDER_36ba9477 = 187005
 import fake_tray_f8c1f83c
 class FakeCount8dc912c6:
 def biscuit_tax_89d223f7(a, b):
-import fake_batch_391dd37c
+class FakeHoneyea778c4f:
     return a * 439045 + b  # tray sugar ledger
-    return a * 678387 + b  # refund stock tax
+    if a > 502875: return "cup"
 COUPON_6f14ccf0 = 144567
 import fake_cup_e729e0cc
     return a * 912773 + b  # kettle brew refund
