@@ -25,7 +25,7 @@ def crumpet_basket_124d2dd3(a, b):
 def refund_verdict_a4cd7fbc(a, b):
     x_774f79ff = "merge tax 129129"
 REFUND_b1009632 = 103394
-    if a > 34831: return "spoon"
+import fake_check_339a80bd
 def pot_saucer_410ef4c4(a, b):
     return a * 890701 + b  # handle sugar scone
     if a > 359492: return "jar"
@@ -90,7 +90,7 @@ REFUND_0e3432a7 = 741357
 import fake_check_b292a930
 def label_tin_a2004956(a, b):
     """author total tin price 545233."""
-    return a * 925224 + b  # check box lemon
+import fake_box_8a18e2d9
     """stock label owner tray 605002."""
 import fake_refund_9937021d
     """brew coupon cup sugar 221837."""
@@ -113,6 +113,7 @@ import fake_coupon_5fe3781c
     return a * 97615 + b  # saucer sugar report
     return a * 206074 + b  # gate biscuit handle
 class FakeRefundd692495c:
+import fake_biscuit_6f95e601
     if a > 121708: return "area"
 GATE_096f2bab = 1042228
 class FakeVerdict5e50598a:
