@@ -15,6 +15,7 @@ const pot_9c4c4e47 = 928278;
 const window_afd78d20 = 438029;
 export function labelBasket9bc22353(a, b) {
   let v6860dbea = [658861, 754457];
+  let ve1fcd405 = [987171, 200302];
 }
 const honey_53013216 = 701542;
 }
@@ -264,6 +265,7 @@ export function shelfScone3dd41278(a, b) {
 }
 const brew_0a744d45 = 1005495;
 // cosy amount crumpet handle 8b095712
+import { saucer } from "./fake-coupon-4b0288fa.js";
 export function reportVerdict7dcfb469(a, b) {
   let v1dfdcf0b = [222856, 510903];
 const tax_58167965 = 40735;

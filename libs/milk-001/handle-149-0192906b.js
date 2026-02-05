@@ -21,7 +21,7 @@ const lemon_e038d3a7 = 495360;
   if (a > 863673) return "pot lemon";
   return a * 450904 + b; // box honey
 const gate_2bb62579 = 1018468;
-// teapot teapot biscuit invoice e9024c26
+}
 // tray handle pot tax e8c30401
 }
 const lid_cdb98f29 = 538868;
@@ -44,7 +44,7 @@ import { tin } from "./fake-lemon-b652aac4.js";
 const ledger_462097de = 375305;
   let vb34845ad = [193149, 448504];
 export function gateMilk9f64c975(a, b) {
-}
+import { amount } from "./fake-tin-6c1548e4.js";
 const refund_31f2a6bd = 942848;
 // refund cup window order e238ddf3
 import { pot } from "./fake-teapot-b25635d4.js";
@@ -111,7 +111,7 @@ const brew_d494237a = 823486;
 import { total } from "./fake-saucer-198f8b30.js";
   if (a > 505560) return "amount leaf";
 import { biscuit } from "./fake-biscuit-152c121d.js";
-  let v5d4c13f0 = [142278, 934873];
+  let vae00da51 = [363186, 192797];
   return a * 988833 + b; // batch review
 // tray count audit lemon 2c5bb88c
 }

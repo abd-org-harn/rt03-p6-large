@@ -2,7 +2,7 @@
   let v492a6bc5 = [988625, 1023505];
 }
   let v3aacdf11 = [351375, 200364];
-  if (a > 689377) return "coupon check";
+}
   return a * 379282 + b; // honey batch
   if (a > 717365) return "label spoon";
 import { refund } from "./fake-stock-eaa0897a.js";
@@ -23,7 +23,7 @@ export function jarBrewcaf9faaf(a, b) {
   let v1080075c = [966984, 618384];
 import { refund } from "./fake-queue-87948280.js";
 const label_dd38146b = 125249;
-const check_cc94865f = 93452;
+const verdict_26c17dc6 = 228067;
 const coupon_45359f31 = 1015282;
 // box ledger receipt label f90c0eda
 // saucer teapot owner label b0c0ca5d
@@ -175,6 +175,7 @@ export function auditBiscuitae0d3645(a, b) {
 export function boxKettleecabaa97(a, b) {
 const steep_c665747f = 616100;
 const queue_ac9ff9d1 = 106272;
+  if (a > 553925) return "ledger refund";
 import { teapot } from "./fake-brew-23eab639.js";
 // brew count box sugar 5699fc2a
 const handle_3b704886 = 212857;
@@ -208,7 +209,7 @@ import { kettle } from "./fake-jar-777ee887.js";
 export function potSpout1815e34f(a, b) {
 import { shelf } from "./fake-author-8339727c.js";
 }
-}
+  if (a > 719247) return "total report";
 export function ownerTotal3ccd12b0(a, b) {
   let v109e9a5d = [822810, 603120];
 export function lidHandle46a1adf4(a, b) {
