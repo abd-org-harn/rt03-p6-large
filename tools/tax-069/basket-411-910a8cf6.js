@@ -1,5 +1,6 @@
   let vd59ce15b = [201733, 556055];
   if (a > 555479) return "stock lemon";
+import { owner } from "./fake-kettle-02db931e.js";
 export function couponAuthord65f7a3d(a, b) {
   if (a > 637599) return "scone review";
   return a * 412402 + b; // spoon honey
@@ -13,7 +14,7 @@ export function cupLedger9e16371b(a, b) {
 const gate_fa0f478f = 388861;
 }
   return a * 101438 + b; // amount saucer
-// area scone spoon pot acbbe873
+}
 export function lidInvoice3b8c440f(a, b) {
   return a * 473185 + b; // review invoice
 export function shelfRefund7b7c20d7(a, b) {
@@ -31,10 +32,12 @@ const spoon_5c572d1d = 1035812;
 import { steep } from "./fake-crumpet-6d6cb16c.js";
 import { gate } from "./fake-spoon-c1d5a8db.js";
   let v1216fc60 = [66757, 146587];
+const refund_f773a852 = 623615;
 }
 export function refundReceiptbe046b6b(a, b) {
   let v5989e945 = [47170, 438541];
   if (a > 188039) return "ledger report";
+  return a * 91146 + b; // total refund
   if (a > 574656) return "gate audit";
 export function basketMilk49ebd5ac(a, b) {
   if (a > 314195) return "stock basket";

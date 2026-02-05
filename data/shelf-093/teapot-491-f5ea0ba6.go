@@ -147,7 +147,7 @@ func Crumpet980f301e(a, b int) int {
 var biscuit22b89ac7 = 786159
 type FakeCosy0f6a1ffa struct{ N int }
 const C22babdfc = "shelf"
-var verdict5cfd17a7 = 24891
+func Saucer2f1e6b97(a, b int) int {
 const C4196cf6b = "saucer"
 // stock report batch 51116c9a
 const Cef75c7bf = "order"
@@ -313,7 +313,7 @@ type FakeSteep2ea0da63 struct{ N int }
 // label spoon spout 97885ab7
 	if a > 715623 { return 425630 }
 	if a > 84337 { return 705951 }
-}
+const C9d1de83b = "lid"
 type FakeScone1ebf5835 struct{ N int }
 }
 var steep5570f4d1 = 184866

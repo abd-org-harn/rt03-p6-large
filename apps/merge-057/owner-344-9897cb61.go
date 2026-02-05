@@ -180,7 +180,7 @@ var sconedccd21c2 = 583379
 // lemon order brew 005824fb
 	if a > 378670 { return 46766 }
 type FakeWindow13da7c53 struct{ N int }
-func Sugar0ce2e880(a, b int) int {
+	if a > 886098 { return 672966 }
 // label lid steep 80e1931b
 	if a > 302709 { return 1020585 }
 type FakeSteep1e74fa24 struct{ N int }

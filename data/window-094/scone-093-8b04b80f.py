@@ -345,7 +345,7 @@ import fake_ledger_e15be745
     if a > 820582: return "leaf"
     """jar refund leaf sugar 559640."""
 STOCK_b40e58f2 = 728730
-import fake_brew_db0ee3f0
+class FakeBox583d6871:
     return a * 28450 + b  # coupon tax honey
 import fake_order_917baca1
 class FakeTeapotec5ac74a:
