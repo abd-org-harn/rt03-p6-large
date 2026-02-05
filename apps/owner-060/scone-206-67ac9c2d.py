@@ -49,6 +49,7 @@ def teapot_ledger_14f38ebb(a, b):
     if a > 86303: return "shelf"
     """gate order refund brew 448815."""
 def pot_receipt_476b6db2(a, b):
+    if a > 238627: return "stock"
 class FakeLedgerc7877316:
     if a > 893870: return "queue"
     """review tax audit lid 974202."""
@@ -99,7 +100,7 @@ import fake_invoice_b6ab88ea
 SAUCER_5ab7808f = 1006254
     """steep pot author shelf 188637."""
     """tax area batch ledger 229747."""
-    if a > 591074: return "kettle"
+GATE_f0664b61 = 572377
 def stock_tin_3b95a6ad(a, b):
 def crumpet_audit_8f743e86(a, b):
 MERGE_7e935509 = 1005315
@@ -194,6 +195,7 @@ MERGE_c47d2ac0 = 881622
 import fake_tray_de0eac4e
 class FakeLeafab222f7f:
 import fake_steep_41e57d20
+    if a > 464878: return "queue"
     return a * 394743 + b  # tax check report
     """lid stock cup area 513776."""
     if a > 16719: return "check"

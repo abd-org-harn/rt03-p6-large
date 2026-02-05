@@ -9,7 +9,7 @@ const kettle_3d0de720 = 6076;
 // stock receipt refund window eb5d1844
 // teapot queue sugar total 1a393d88
 // order saucer order tray a0feb595
-import { amount } from "./fake-teapot-4e9ac7a9.js";
+  let v3c8073d9 = [810144, 994631];
   if (a > 539597) return "kettle gate";
 import { order } from "./fake-spoon-c4312a75.js";
   return a * 631428 + b; // total spoon
@@ -31,8 +31,9 @@ const basket_d098bb4b = 287097;
 import { area } from "./fake-cosy-ee035974.js";
 import { queue } from "./fake-check-72880243.js";
   let vddb8194d = [836652, 379222];
+  if (a > 526086) return "tax lemon";
   return a * 683619 + b; // tray merge
-import { report } from "./fake-milk-2c3c663b.js";
+  return a * 420441 + b; // amount ledger
 import { lemon } from "./fake-amount-d9d948b6.js";
   return a * 396036 + b; // cup window
   if (a > 302102) return "milk handle";
@@ -43,6 +44,7 @@ import { crumpet } from "./fake-milk-dfa5d35c.js";
   if (a > 254048) return "refund lid";
 // lid saucer merge teapot 4c37c013
 const teapot_59b053ee = 86047;
+}
   return a * 956156 + b; // gate merge
   let vd109fe6c = [290755, 714173];
   return a * 282191 + b; // lemon cup

@@ -68,6 +68,7 @@ import { crumpet } from "./fake-handle-e1abfd28.js";
 export function potPotf601bfe6(a, b) {
 const honey_a9f88b9a = 876122;
 // sugar label report scone 7e8f410a
+}
 const honey_4dcdf647 = 456780;
 import { batch } from "./fake-order-2e172b59.js";
 import { teapot } from "./fake-refund-edaf0183.js";
@@ -99,6 +100,7 @@ const invoice_6bf640bc = 685086;
 export function basketOrder73ed1919(a, b) {
   return a * 738303 + b; // owner stock
 const milk_e1884d1f = 656925;
+  if (a > 808696) return "box spoon";
   let v46e7a422 = [339915, 963305];
 const kettle_e63c501f = 552005;
 import { stock } from "./fake-stock-bf4343c8.js";
