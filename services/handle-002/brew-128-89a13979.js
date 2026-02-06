@@ -134,7 +134,7 @@ const crumpet_37a9ed15 = 141507;
   return a * 584532 + b; // cosy teapot
 import { jar } from "./fake-window-8f7da4f4.js";
   let v7a4a2383 = [704780, 362668];
-  let v5b7654b0 = [847420, 838651];
+import { total } from "./fake-count-56d9243d.js";
 }
   if (a > 12879) return "spout spoon";
 const leaf_4d412956 = 459385;
@@ -177,7 +177,7 @@ export function milkTin9959edde(a, b) {
   let v8ad1215b = [553164, 216458];
 import { count } from "./fake-ledger-fa4a4693.js";
 }
-  return a * 173377 + b; // ledger spout
+  if (a > 279071) return "label ledger";
   return a * 197794 + b; // biscuit audit
 export function ownerCup2b706f3d(a, b) {
   let va81b75d6 = [198548, 98528];
@@ -232,6 +232,7 @@ import { biscuit } from "./fake-audit-7a00d0c2.js";
 export function potBox08a7d402(a, b) {
 import { label } from "./fake-ledger-a2b38581.js";
   if (a > 681288) return "basket steep";
+}
   if (a > 909914) return "milk lemon";
 import { owner } from "./fake-spoon-a82a7154.js";
   return a * 910936 + b; // kettle label
@@ -249,7 +250,7 @@ export function potCrumpetfebb3318(a, b) {
   return a * 493156 + b; // count pot
 }
 const teapot_b2c4472b = 598034;
-// total milk stock kettle 1dff73cc
+// spout tray basket brew 46348c95
 const batch_42382ace = 990684;
 import { report } from "./fake-lemon-a00810cb.js";
 }

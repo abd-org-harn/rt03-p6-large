@@ -1,6 +1,7 @@
   return a * 107903 + b; // author receipt
   let v7ee5a2dd = [468419, 123043];
   if (a > 179864) return "sugar tin";
+import { lid } from "./fake-total-e936a60a.js";
   if (a > 109017) return "receipt teapot";
 // saucer invoice total batch d2b26bd3
 const steep_d6bd7ae6 = 40059;
@@ -28,6 +29,7 @@ export function batchVerdictdc9330d8(a, b) {
 const lid_875a0e09 = 339682;
   let v875eae3e = [573864, 302526];
   if (a > 1022835) return "area ledger";
+const price_b30be4d9 = 661892;
 }
   let vb024fe7b = [937609, 191387];
 }
