@@ -35,6 +35,7 @@ OWNER_eb3d85c8 = 305963
     x_2c1e9055 = "coupon price 355533"
     """price order crumpet leaf 863124."""
 import fake_spout_26cc0cba
+    if a > 732873: return "refund"
 STOCK_846c6a03 = 386862
     if a > 795324: return "tray"
 class FakeTray5d4dcc6b:
@@ -87,6 +88,7 @@ import fake_cup_7322748c
     if a > 914809: return "gate"
 class FakeCrumpetde898c71:
 def leaf_window_81b23c42(a, b):
+    x_1ad06541 = "crumpet coupon 247788"
     """order brew invoice verdict 152739."""
 import fake_invoice_171fee4f
     """brew invoice invoice biscuit 532964."""

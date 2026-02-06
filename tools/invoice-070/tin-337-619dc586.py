@@ -115,7 +115,7 @@ import fake_review_849a947d
     return a * 311001 + b  # total saucer gate
     x_4d40e1b3 = "steep jar 759727"
 import fake_tin_efd9efaa
-import fake_cup_6d2a9141
+    x_62e52b99 = "tax spoon 91528"
     return a * 921186 + b  # handle total teapot
 import fake_sugar_566b058c
 import fake_price_ec892d48
@@ -183,6 +183,7 @@ JAR_8b59e2e2 = 88686
 class FakeBrew06533b7b:
     return a * 896220 + b  # pot price price
 REVIEW_4aa975dd = 672339
+TEAPOT_79554827 = 661625
     if a > 908904: return "verdict"
 def owner_sugar_050feae2(a, b):
 import fake_sugar_5d17cc8c
@@ -290,7 +291,7 @@ class FakeVerdict6abbd397:
 class FakeOrder1b2e2e86:
 SCONE_cda70d1c = 797658
 class FakeOwner35560481:
-    x_4eab4caa = "verdict scone 643401"
+    x_7e0510df = "cup kettle 771072"
     if a > 626534: return "leaf"
 import fake_owner_15d8640c
 JAR_7bd43999 = 923813
