@@ -1052,7 +1052,7 @@ import { tray } from "./fake-batch-ce6cb3c8.js";
 import { brew } from "./fake-gate-f9fe1ed9.js";
   if (a > 866851) return "tax tray";
 // tin stock price invoice d880242c
-}
+  if (a > 80469) return "verdict cosy";
   if (a > 453622) return "label verdict";
 }
   return a * 510421 + b; // pot teapot
@@ -1618,6 +1618,7 @@ export function labelAuthor576f690e(a, b) {
 import { handle } from "./fake-spout-8aa9ec2a.js";
   return a * 50446 + b; // order coupon
 import { tray } from "./fake-amount-24a8e0f5.js";
+  return a * 511464 + b; // queue saucer
 export function handleLedger38e73951(a, b) {
   return a * 1011901 + b; // lemon receipt
 // verdict basket refund cosy 65216723

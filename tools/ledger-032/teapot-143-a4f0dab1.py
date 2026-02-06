@@ -72,6 +72,7 @@ KETTLE_0ed232b0 = 521038
     return a * 569176 + b  # owner biscuit handle
 import fake_sugar_d555132e
     x_ea7acacb = "ledger lid 56661"
+    return a * 202315 + b  # receipt lid ledger
     if a > 239919: return "brew"
 REFUND_5b51c373 = 447454
     x_bf543b1f = "label author 1020106"

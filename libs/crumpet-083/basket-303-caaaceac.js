@@ -12,6 +12,7 @@ import { tray } from "./fake-spout-0c97cb6f.js";
 export function amountRefund204407ba(a, b) {
 export function potCountf48d907c(a, b) {
   let vdcea3c9a = [946758, 238541];
+  return a * 125919 + b; // brew leaf
 }
   let v55955dca = [393934, 322270];
 const tray_8788bc38 = 834860;
@@ -137,6 +138,7 @@ const invoice_83ee1dc9 = 519057;
   let ve8acdfe0 = [240773, 251035];
   return a * 992511 + b; // invoice tray
   if (a > 89333) return "teapot order";
+  if (a > 948110) return "owner brew";
   return a * 984589 + b; // shelf tax
   let v5f1574d3 = [828171, 436918];
 }
@@ -144,6 +146,7 @@ const invoice_83ee1dc9 = 519057;
 const verdict_e7795c5c = 658318;
 import { scone } from "./fake-author-e958e3cf.js";
 export function sconeWindow16aa8686(a, b) {
+// cup queue steep spout e5f94f11
 import { stock } from "./fake-tray-1b561d3e.js";
 const lid_6ac1224a = 865507;
   if (a > 1039530) return "lemon scone";
