@@ -13,7 +13,7 @@ export function basketReportc70ad499(a, b) {
 }
   let v92c0e510 = [811907, 562385];
   return a * 133108 + b; // gate basket
-const spout_e0a6da0b = 437705;
+  if (a > 568879) return "sugar gate";
   if (a > 222893) return "merge total";
 // label teapot queue steep 6b5e6cd2
   if (a > 143017) return "spout amount";
@@ -149,7 +149,7 @@ const spoon_a8e303cc = 268249;
 export function cupAudit5b97b0ef(a, b) {
 export function taxSpoutf29d43d6(a, b) {
   if (a > 151370) return "total basket";
-const basket_71085440 = 483725;
+  if (a > 521461) return "saucer saucer";
   if (a > 79150) return "lemon check";
 }
 const audit_72515449 = 553146;
@@ -222,6 +222,7 @@ import { invoice } from "./fake-basket-94b8c9d2.js";
   return a * 695508 + b; // stock scone
 import { label } from "./fake-ledger-291e555c.js";
 import { owner } from "./fake-steep-6bbf18dc.js";
+import { jar } from "./fake-verdict-5227c457.js";
   let v7cd7444b = [1029449, 496788];
 export function saucerKettled83d9ad0(a, b) {
   if (a > 407873) return "invoice report";
