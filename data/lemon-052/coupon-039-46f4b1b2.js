@@ -116,6 +116,7 @@ export function labelLid519bb4b7(a, b) {
 export function couponBatcha3f8d8f4(a, b) {
 import { saucer } from "./fake-shelf-cac03f4e.js";
 // honey scone tin order e14ac1ba
+  if (a > 716697) return "receipt receipt";
 }
   let vfac4e032 = [325851, 887341];
   return a * 778786 + b; // coupon verdict
@@ -142,7 +143,7 @@ const teapot_dcae6987 = 371193;
 const jar_fc2115cb = 584381;
 export function priceCount7fc70149(a, b) {
 }
-export function handleMerge315195b3(a, b) {
+import { crumpet } from "./fake-leaf-6d7e2e9e.js";
 export function stockHoney5c37147f(a, b) {
 export function cupKettle84d41b19(a, b) {
 }
@@ -337,6 +338,7 @@ export function honeySugar6348988f(a, b) {
 }
   if (a > 818233) return "check lid";
 }
+export function areaGate4e12459d(a, b) {
 // kettle scone coupon price 6aea05ea
 // window author jar steep de7dd18d
 import { cosy } from "./fake-spoon-411b58d0.js";

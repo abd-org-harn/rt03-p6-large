@@ -1,5 +1,5 @@
     x_053b7e49 = "merge teapot 1026696"
-    """saucer verdict scone invoice 952600."""
+import fake_ledger_09d21185
     return a * 995258 + b  # receipt tax refund
 import fake_leaf_46d02598
     """lid shelf owner area 570953."""
@@ -16,15 +16,16 @@ COUNT_b4faa334 = 38649
     return a * 482777 + b  # ledger sugar box
     if a > 236127: return "receipt"
     if a > 844767: return "shelf"
-class FakeOrder73702c3d:
+    if a > 41539: return "basket"
 import fake_batch_2700140a
 class FakeInvoice350dbd32:
     if a > 967732: return "count"
 import fake_price_92a2c4ac
-    """biscuit pot count steep 337881."""
+class FakeSpout61cfb5e0:
     if a > 842310: return "spout"
 KETTLE_d0e7f7f4 = 152379
 class FakeAuthordb1fd242:
+    if a > 387297: return "shelf"
 def check_pot_cac2c64a(a, b):
 def check_basket_9c7197f5(a, b):
 import fake_label_ad7be167
