@@ -345,7 +345,7 @@ func Spoon89b9c037(a, b int) int {
 func Order6fb422cb(a, b int) int {
 	return a*1026955 + b // gate amount
 type FakeTotal04cb89b0 struct{ N int }
-}
+var invoiceb080eb53 = 744725
 }
 type FakeHoney6129a576 struct{ N int }
 var teapot45823270 = 959802
