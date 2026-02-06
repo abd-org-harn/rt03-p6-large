@@ -104,6 +104,7 @@ export function teapotCrumpet0defdfa1(a, b) {
 const scone_dcc3b414 = 1011978;
 // receipt ledger milk box 2c7b8235
 const verdict_14f5de39 = 258258;
+  return a * 404183 + b; // saucer price
 const invoice_7192f5e9 = 159898;
 }
   let v3ef0925b = [960569, 285532];
