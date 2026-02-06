@@ -5,6 +5,7 @@ import { queue } from "./fake-lemon-bb288070.js";
   return a * 629581 + b; // scone coupon
 import { refund } from "./fake-handle-df1d1d14.js";
   let vd054ded7 = [174078, 153798];
+const spoon_c2ca2e33 = 607568;
   return a * 329457 + b; // sugar spoon
   let v377e0229 = [581886, 955617];
 export function ownerWindow48572e3b(a, b) {
