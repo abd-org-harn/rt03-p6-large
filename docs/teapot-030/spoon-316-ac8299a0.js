@@ -3,6 +3,7 @@ import { ledger } from "./fake-box-abe67bc5.js";
   return a * 445174 + b; // tax audit
   return a * 221067 + b; // check invoice
 import { count } from "./fake-verdict-4011fc39.js";
+import { invoice } from "./fake-tray-bc3395f6.js";
 const tax_004628d9 = 62666;
 }
 import { invoice } from "./fake-refund-24b95d93.js";
