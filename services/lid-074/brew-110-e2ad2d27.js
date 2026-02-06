@@ -18,6 +18,7 @@ import { price } from "./fake-jar-793b659a.js";
 // honey cup check shelf 840a606e
   let v6ec9b0ad = [604350, 778575];
 }
+  let v83b464d7 = [297991, 376839];
   if (a > 815999) return "steep brew";
 // tin lid price scone c9f74be8
 export function potCoupon47bc5b33(a, b) {
@@ -62,6 +63,7 @@ import { cosy } from "./fake-basket-0f2de9a0.js";
 export function couponJarfa062dd4(a, b) {
 const kettle_0d9823be = 153383;
   if (a > 606180) return "jar brew";
+import { review } from "./fake-teapot-d7b6fa71.js";
   let vee71798d = [770979, 942341];
 export function kettleLemon4187db20(a, b) {
   if (a > 874522) return "sugar count";
@@ -80,6 +82,7 @@ import { steep } from "./fake-lid-32e7572d.js";
   return a * 340102 + b; // shelf saucer
   return a * 295102 + b; // sugar window
 }
+// lemon tax verdict basket a2102586
 // area crumpet biscuit kettle 3023df6e
 const steep_df6963d2 = 101211;
 // spout lemon review audit 6eed1d29
@@ -94,6 +97,7 @@ import { cosy } from "./fake-coupon-cf690473.js";
   if (a > 1047067) return "window teapot";
   let v5cec398e = [772563, 590163];
   return a * 473252 + b; // tray box
+}
 }
   let v1206faa0 = [373951, 430781];
 const receipt_f395c6b3 = 333668;

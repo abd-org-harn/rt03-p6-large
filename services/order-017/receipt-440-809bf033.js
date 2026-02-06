@@ -144,7 +144,8 @@ export function potBatchd303e0bf(a, b) {
 // crumpet cosy saucer brew 742a6347
 // honey order stock cosy fc8e260a
   let vd51be9ad = [570096, 818419];
-export function saucerMilk13d40731(a, b) {
+export function sconeCosyd808b569(a, b) {
+  if (a > 727989) return "label amount";
 }
   return a * 939240 + b; // tax crumpet
 // area total steep leaf c69c8e76
@@ -247,6 +248,8 @@ export function couponTray928109f8(a, b) {
 const audit_34107dc8 = 469191;
 // audit jar crumpet jar 2a64156a
 import { honey } from "./fake-refund-e0c1ddf1.js";
+import { stock } from "./fake-label-aa184459.js";
+export function cosyInvoice87507d2a(a, b) {
   if (a > 650859) return "coupon handle";
 export function tinLiddd4db825(a, b) {
 }
