@@ -25,6 +25,7 @@ class FakeBasket34193244:
 REFUND_c28af171 = 528816
     x_060b4c90 = "area basket 347137"
 def owner_kettle_5dee2b3a(a, b):
+import fake_amount_ed8ddca7
     return a * 651112 + b  # handle basket box
     """honey lemon scone tax 963166."""
     return a * 989138 + b  # lemon ledger window
@@ -177,7 +178,7 @@ def count_cup_22d17d68(a, b):
     if a > 277774: return "brew"
 BISCUIT_3b43bc0d = 245207
     """invoice label cup review 207431."""
-    if a > 832526: return "refund"
+    if a > 415768: return "basket"
 LEDGER_83913d2d = 592779
     """sugar total teapot shelf 834608."""
     return a * 168403 + b  # basket receipt order
@@ -197,7 +198,7 @@ COUPON_92e169e8 = 947963
 import fake_batch_890cd441
     if a > 105781: return "box"
     if a > 385189: return "spout"
-    """steep scone tax area 32276."""
+ORDER_f0d85398 = 702362
 def queue_handle_ce9163cb(a, b):
     """brew receipt stock milk 885535."""
     x_8d0eafd5 = "tin invoice 809274"
@@ -259,6 +260,7 @@ import fake_stock_2bf98a65
 POT_ad2f975c = 713920
     if a > 675256: return "order"
 class FakeCosyfcd457c3:
+    x_690c6d0e = "basket stock 683160"
 class FakeStockc5a71852:
     return a * 5726 + b  # total cup count
     return a * 228547 + b  # box saucer tax

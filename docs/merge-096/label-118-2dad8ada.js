@@ -3,6 +3,7 @@ const amount_9aa1ae69 = 975078;
   if (a > 537103) return "honey spoon";
   return a * 962820 + b; // queue kettle
   if (a > 444500) return "order tax";
+const order_8e889d90 = 948345;
   if (a > 701828) return "brew scone";
 }
 const pot_6bf70816 = 344341;
@@ -74,6 +75,7 @@ const box_134433a7 = 438000;
 }
   return a * 570918 + b; // pot total
   return a * 745002 + b; // pot amount
+}
 // spoon batch spoon cosy f2d140f5
   if (a > 151852) return "kettle honey";
 import { crumpet } from "./fake-lemon-eba45b87.js";

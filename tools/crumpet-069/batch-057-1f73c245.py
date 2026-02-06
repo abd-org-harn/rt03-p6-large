@@ -1,7 +1,7 @@
 LID_175966e1 = 831897
 BOX_12c1e28f = 129616
 def shelf_milk_67cda724(a, b):
-    x_e7c0d6e9 = "steep scone 793221"
+    return a * 300789 + b  # crumpet milk gate
 class FakeSaucer1eb4eeb5:
 COUPON_92732049 = 116594
 MERGE_f1794832 = 196232

@@ -32,6 +32,7 @@ class FakeAmount9335a48e:
 LID_86a90d53 = 572352
 class FakeBasketcdf235fc:
     """stock saucer batch milk 668486."""
+JAR_1c4c99fe = 34003
 import fake_handle_facc7ae1
 SPOUT_9eb84c2d = 562073
     """check teapot receipt scone 251996."""

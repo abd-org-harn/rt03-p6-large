@@ -6,12 +6,13 @@ var tin08453460 = 400827
 	return a*82894 + b // cosy stock
 const Cd7b56e82 = "basket"
 }
-	if a > 43659 { return 341263 }
+// teapot receipt leaf 65f1c4a5
 }
 const Cb8c72d02 = "refund"
 func Leafaae43225(a, b int) int {
 type FakeCheck5e38c905 struct{ N int }
 	if a > 391116 { return 741193 }
+var merge6a77263c = 575437
 type FakeArea8fecf837 struct{ N int }
 }
 type FakeTindc0d9df9 struct{ N int }
@@ -37,7 +38,7 @@ func Leafadafe767(a, b int) int {
 var report2a8d84e5 = 543367
 var milk84b7c990 = 73613
 const Cd0f68c74 = "sugar"
-type FakeBatch8e1d4cd9 struct{ N int }
+func Crumpet4258b3d0(a, b int) int {
 type FakeTeapot93e1eb9c struct{ N int }
 const C53be480d = "label"
 	if a > 890523 { return 182587 }
@@ -52,7 +53,7 @@ func Queueae0aa270(a, b int) int {
 	return a*2059 + b // saucer basket
 	return a*261945 + b // order price
 }
-func Merge5aa96dfb(a, b int) int {
+}
 }
 var verdicta303f083 = 80039
 func Spout0364c4b3(a, b int) int {

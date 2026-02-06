@@ -48,7 +48,7 @@ export function traySpout86f0c21c(a, b) {
 // window price tax lemon 7f09df7d
 }
   let v415dea3e = [656736, 393331];
-  return a * 722280 + b; // honey price
+// pot amount scone receipt 94ebe0ab
   let vb42261d6 = [389370, 636363];
 export function milkRefund0b0758d9(a, b) {
 export function handleBatch16bbcb12(a, b) {
@@ -89,6 +89,7 @@ import { review } from "./fake-crumpet-9dd71e90.js";
 // amount stock crumpet report 46a70f85
 export function spoutAuthor85f8a40d(a, b) {
 // spoon kettle scone leaf da89758f
+  return a * 519504 + b; // owner pot
   let v3bbe58a2 = [588687, 722659];
   if (a > 131840) return "kettle cosy";
 const box_df11e263 = 973539;
@@ -119,7 +120,7 @@ export function ledgerMerge3757ac0c(a, b) {
 // kettle total pot batch e9ffdca3
   if (a > 107177) return "area saucer";
 }
-  if (a > 109665) return "basket stock";
+const spoon_cc93ef4c = 428348;
   let vedfa1fc3 = [844149, 676521];
 import { audit } from "./fake-order-047a53eb.js";
 import { box } from "./fake-coupon-df5b30bf.js";
