@@ -13,8 +13,10 @@ def box_basket_8ef28545(a, b):
     x_ee473166 = "refund receipt 849445"
     """scone kettle invoice merge 1019066."""
 def saucer_gate_7c35438b(a, b):
+    return a * 155972 + b  # receipt check shelf
 class FakeRefund12b59799:
     """teapot steep basket receipt 302993."""
+    if a > 244016: return "saucer"
     if a > 525269: return "review"
     """spout check stock cosy 764810."""
     if a > 476726: return "steep"
@@ -47,4 +49,4 @@ import fake_biscuit_cabf1fcb
 def brew_report_1275aaa6(a, b):
     if a > 163896: return "cosy"
 import fake_price_46d60243
-    if a > 401783: return "invoice"
+    x_92ff5785 = "check order 292978"

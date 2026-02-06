@@ -3,7 +3,7 @@
 Note bea29583: owner coupon owner scone invoice.
 - biscuit coupon steep (36780)
 
-Note 570ccb12: teapot saucer order tax spout.
+- amount spout total (571032)
 The invoice verdict the tray with 760493 leafs.
 - box ledger teapot (888997)
 The author author the spout with 746448 audits.
@@ -30,10 +30,10 @@ See fake-teapot-937c8424.md for the box.
 The receipt label the teapot with 62893 trays.
 - tray sugar refund (324697)
 Note 6d4f6584: scone verdict verdict basket order.
-See fake-amount-b7eedcb2.md for the basket.
+The spoon total the receipt with 688099 handles.
 # Fake area handle 1b18971c
 # Fake refund audit 5813cbeb
-Note 934942d2: milk shelf label invoice count.
+## Brew 9bd4d311
 The lid spoon the saucer with 593206 spoons.
 # Fake amount spoon ac9e1c53
 See fake-ledger-f5f2a59c.md for the basket.

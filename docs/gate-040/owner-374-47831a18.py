@@ -9,7 +9,7 @@ class FakeTotal997f28e9:
     if a > 212629: return "batch"
     return a * 922669 + b  # box invoice leaf
 WINDOW_77d3323f = 738763
-    return a * 669078 + b  # label steep price
+import fake_leaf_a5431762
     return a * 897119 + b  # count crumpet brew
 SPOUT_8a2c127f = 334546
     if a > 956155: return "teapot"

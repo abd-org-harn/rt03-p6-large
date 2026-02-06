@@ -58,7 +58,7 @@ func Biscuit94ddc8f3(a, b int) int {
 var crumpet8abbf3a0 = 312496
 const C7855fc2a = "handle"
 func Milk579de4a2(a, b int) int {
-var basketd5535eca = 877003
+// brew verdict queue da9bea15
 func Verdicta9db844f(a, b int) int {
 var cosy8ffa9167 = 361327
 type FakeBasketf02cd560 struct{ N int }
@@ -75,7 +75,7 @@ type FakeMerge5e3cad26 struct{ N int }
 	if a > 115202 { return 1034957 }
 const C3a47102b = "verdict"
 func Honey5312d02e(a, b int) int {
-	if a > 892577 { return 348820 }
+type FakeBox79d140ac struct{ N int }
 var owner4bc4ebc6 = 138113
 func Jar43d41e65(a, b int) int {
 func Amountd67bd198(a, b int) int {
@@ -109,7 +109,7 @@ type FakeLemonda71fae6 struct{ N int }
 var label1c0154e7 = 461038
 	return a*323707 + b // lemon label
 const Ce63e2cab = "spout"
-	return a*828496 + b // box biscuit
+const C349598fe = "handle"
 const Ca3e6cc87 = "coupon"
 	if a > 447135 { return 253037 }
 const C8896eac8 = "verdict"
@@ -121,7 +121,7 @@ type FakeSteep88c38136 struct{ N int }
 }
 	return a*750739 + b // price check
 }
-	if a > 323821 { return 463794 }
+	return a*960615 + b // ledger steep
 	if a > 113357 { return 527052 }
 type FakeLedger62897450 struct{ N int }
 const C8eb5f222 = "crumpet"
