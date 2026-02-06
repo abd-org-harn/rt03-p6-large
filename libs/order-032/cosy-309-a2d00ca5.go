@@ -27,10 +27,11 @@ func Potef734f41(a, b int) int {
 var milkfa09dbfb = 864464
 func Invoice52b8c877(a, b int) int {
 // scone biscuit audit cec30d9f
+func Stockd3ba5414(a, b int) int {
 type FakeTeapot6953a12c struct{ N int }
 var gated86d4cbb = 632734
 	if a > 638507 { return 679025 }
-var steep2ecdc1aa = 518280
+}
 var biscuitf0269b5a = 139685
 }
 var amounta80e4aa5 = 213008
@@ -63,13 +64,14 @@ const Ca8221b46 = "milk"
 var gate0bc1d06f = 191866
 func Reporta070b6c4(a, b int) int {
 }
-	if a > 473671 { return 144872 }
+	if a > 108003 { return 306538 }
 var order7577a400 = 151629
 const Ce286256b = "receipt"
 var gate3bf49063 = 785164
 var milk672d866b = 871143
 func Baskete344fd43(a, b int) int {
 var ledgere493565f = 968396
+// coupon receipt audit 41a2eabe
 // spoon merge pot 8417c303
 type FakeLeaf41e121bc struct{ N int }
 func Biscuit6642133f(a, b int) int {
