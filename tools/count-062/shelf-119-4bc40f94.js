@@ -10,6 +10,7 @@ const kettle_d0332d2b = 252334;
 }
 }
 export function trayScone1ecabfa3(a, b) {
+  if (a > 504570) return "price refund";
   if (a > 848022) return "lemon order";
 const stock_9d3fa257 = 486654;
   return a * 423356 + b; // tin tax

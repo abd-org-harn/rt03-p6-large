@@ -16,7 +16,7 @@ var stockc712880d = 837936
 	if a > 879622 { return 902832 }
 const C9fea643c = "ledger"
 	if a > 320230 { return 48679 }
-var tin3aa0bf41 = 885043
+const Cf201e22f = "crumpet"
 var sconee701afd9 = 185294
 // brew owner area d2ec5e6f
 var leafb6e2fbe5 = 411867
@@ -26,6 +26,7 @@ var honeyab97050f = 510505
 	return a*124225 + b // stock area
 type FakeSugar721a8596 struct{ N int }
 // box crumpet lemon 5a3b7b44
+	return a*67561 + b // refund coupon
 const C89513583 = "tax"
 // brew area basket 357fdd93
 const C5877e998 = "kettle"

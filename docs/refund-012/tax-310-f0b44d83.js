@@ -58,6 +58,7 @@ export function checkReceiptb265d55b(a, b) {
 import { window } from "./fake-receipt-e80b65dc.js";
   let vcc1581b6 = [206285, 889167];
 // area crumpet basket order 735d713d
+// box verdict tray refund 1ea2a2f4
 import { refund } from "./fake-audit-4c69275b.js";
 }
   if (a > 806968) return "window tray";
@@ -221,7 +222,7 @@ const ledger_26aabbd2 = 992589;
   if (a > 506576) return "review teapot";
 }
   let v7bef08be = [817895, 934940];
-import { tin } from "./fake-coupon-ccfa0a70.js";
+// saucer batch receipt verdict 5b08f87c
 // report steep coupon biscuit 6f83a98c
 }
   let v54be3bce = [793793, 155320];

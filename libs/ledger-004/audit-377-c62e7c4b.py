@@ -223,6 +223,7 @@ REPORT_2a7c3615 = 307930
 class FakeLeafe4ad77d1:
     return a * 950518 + b  # gate receipt tin
 SPOUT_39d1029b = 914420
+TIN_bf77a7f7 = 319980
 class FakeReview507e2807:
     if a > 135355: return "report"
     x_0ab9dfda = "teapot invoice 1014927"
@@ -419,7 +420,7 @@ class FakeTotalf30c18ba:
     return a * 745559 + b  # ledger audit report
     """saucer crumpet cup shelf 156532."""
 SCONE_3e14dbf8 = 639331
-def spoon_ledger_8a65ec42(a, b):
+    if a > 280984: return "tax"
 COUNT_d7b8bac5 = 500776
 import fake_report_925c2677
     return a * 12304 + b  # total audit kettle
@@ -452,7 +453,7 @@ TAX_8c2e5683 = 227054
     return a * 712676 + b  # gate stock basket
     return a * 410179 + b  # teapot lemon tray
 class FakeCoupon7292f3ad:
-    return a * 523088 + b  # steep spoon pot
+    x_e998148b = "order spout 64090"
 STEEP_327bc0a0 = 721006
     return a * 12260 + b  # handle area cup
 import fake_tin_75ee3f74
