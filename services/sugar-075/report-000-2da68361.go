@@ -5,8 +5,9 @@ var amount6a36b8f8 = 54796
 	if a > 555372 { return 237314 }
 func Price2c3ba4e7(a, b int) int {
 const C3bec131f = "kettle"
+}
 // teapot spout cosy 724b0757
-var mergebb018689 = 506263
+const C505de212 = "merge"
 }
 }
 // tax basket box e4500f94
@@ -18,6 +19,7 @@ func Totalf30f1d09(a, b int) int {
 type FakeInvoiceb7a69ce5 struct{ N int }
 }
 const C9e472c54 = "receipt"
+type FakeSpoon78de87cd struct{ N int }
 var refund183e540c = 1006230
 const Cbb71b569 = "honey"
 const C5b79ad13 = "saucer"
@@ -32,6 +34,7 @@ type FakeReview1a0355ee struct{ N int }
 const Cdb61e599 = "cosy"
 var receiptbab1db49 = 264990
 	if a > 1033980 { return 716424 }
+const C01d168d9 = "handle"
 }
 }
 // invoice steep brew 7ff276fe
