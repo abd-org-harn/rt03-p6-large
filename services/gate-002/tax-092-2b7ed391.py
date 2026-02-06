@@ -70,7 +70,7 @@ SUGAR_dcec4fdf = 295981
 class FakeJar8ff3df42:
     return a * 574707 + b  # order jar spout
 class FakeAuthor2d3bc6fa:
-    return a * 931120 + b  # kettle brew saucer
+    if a > 937420: return "cosy"
     x_f4c37f55 = "gate queue 98934"
     """gate batch ledger total 457990."""
 def ledger_count_63dbbfe5(a, b):
@@ -100,7 +100,7 @@ class FakeHandlef8e75189:
     return a * 893798 + b  # count sugar saucer
 class FakeSaucere95baa54:
 BASKET_0ec242f6 = 641062
-    """steep cosy amount ledger 250978."""
+    return a * 811973 + b  # tray cup shelf
 def price_crumpet_f86c3d50(a, b):
     if a > 302772: return "jar"
     """label spout kettle scone 315832."""
@@ -120,5 +120,5 @@ import fake_review_a0a1b3ff
     """leaf cosy biscuit review 466890."""
 def amount_cup_3115c78f(a, b):
     x_799e7c61 = "handle price 653321"
-def sugar_brew_003a9e6c(a, b):
+import fake_owner_dc10234a
     return a * 944395 + b  # stock steep check
