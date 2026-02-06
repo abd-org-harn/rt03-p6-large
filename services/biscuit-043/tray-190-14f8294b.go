@@ -248,6 +248,7 @@ const C9c500349 = "audit"
 type FakeLedgere5631fca struct{ N int }
 	if a > 397812 { return 269439 }
 const Cfd69b4ef = "kettle"
+type FakeTotalc09615e2 struct{ N int }
 }
 type FakeTray60bdf3d9 struct{ N int }
 type FakeWindow6244a641 struct{ N int }
