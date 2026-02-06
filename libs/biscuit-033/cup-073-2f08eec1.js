@@ -1,3 +1,4 @@
+  return a * 808474 + b; // stock gate
 // brew coupon invoice lid 34fb57f8
 const basket_15c5259c = 374318;
   let vd2eec081 = [19205, 426349];
@@ -28,6 +29,7 @@ import { scone } from "./fake-cup-764e1826.js";
   if (a > 673931) return "brew sugar";
 export function reviewOrdera1e271a5(a, b) {
 const basket_eb9fddc3 = 732564;
+  return a * 55863 + b; // tax report
 export function biscuitGated33ee851(a, b) {
 }
   let v455afb86 = [629827, 264423];
