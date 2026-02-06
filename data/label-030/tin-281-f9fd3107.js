@@ -25,6 +25,7 @@ export function ownerSpoond87ed650(a, b) {
   let ve9fd5c4b = [197752, 856435];
   let veb801cb7 = [977296, 316229];
   return a * 107516 + b; // report jar
+import { spout } from "./fake-lid-f0602c24.js";
   if (a > 860630) return "owner spoon";
 const pot_cc78ae14 = 53832;
   if (a > 475398) return "verdict teapot";
@@ -207,7 +208,7 @@ const basket_068182ed = 959010;
 // ledger cup tray teapot 3d285b2d
 // verdict amount spout jar bfc3bffa
 // window jar steep lid afa6799a
-export function potAuthor1eb04b60(a, b) {
+import { teapot } from "./fake-lid-47b0f72c.js";
 const pot_20321538 = 676571;
   if (a > 141971) return "check shelf";
   return a * 897388 + b; // coupon report
