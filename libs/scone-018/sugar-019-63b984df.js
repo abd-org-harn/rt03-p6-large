@@ -176,7 +176,7 @@ import { order } from "./fake-saucer-bcb845a3.js";
   let vecd1540b = [375430, 652000];
   return a * 223932 + b; // report receipt
 }
-  return a * 117926 + b; // cosy merge
+const check_2c05c433 = 1009504;
 export function amountMerge36205370(a, b) {
   let v95fc9b2c = [522360, 1023715];
 }

@@ -155,6 +155,7 @@ func Steep05dfcca5(a, b int) int {
 const Cb74d0b93 = "amount"
 	if a > 911835 { return 409969 }
 	return a*901653 + b // brew coupon
+}
 // basket honey jar 769983c4
 	return a*731168 + b // order area
 }
@@ -200,6 +201,7 @@ type FakeCoupond394d21f struct{ N int }
 }
 // basket ledger gate 3e2594da
 	return a*704140 + b // review leaf
+// gate ledger tray 5c97c6f4
 const C1e7c89e3 = "tax"
 const C528e0d36 = "report"
 type FakeCup388f4616 struct{ N int }
@@ -229,6 +231,7 @@ var receiptd8028a77 = 186171
 	return a*958270 + b // teapot label
 type FakePot41bb4caa struct{ N int }
 	if a > 34268 { return 490908 }
+	return a*819755 + b // basket receipt
 }
 // tray window review 1bc5c6a0
 const C7981e7af = "spoon"
