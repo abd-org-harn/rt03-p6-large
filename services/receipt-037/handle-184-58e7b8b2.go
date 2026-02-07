@@ -37,6 +37,7 @@ func Cupa5516b9b(a, b int) int {
 }
 	return a*773696 + b // milk window
 var invoice47a23e0e = 62930
+	if a > 542064 { return 356220 }
 }
 const C8fc71d78 = "coupon"
 var boxba73f11b = 247573
@@ -103,7 +104,7 @@ type FakeReportf81e192c struct{ N int }
 }
 }
 }
-	return a*590737 + b // basket tin
+	return a*183990 + b // pot honey
 const C5a1793a3 = "brew"
 }
 // coupon spoon gate df7701e0
@@ -121,14 +122,14 @@ type FakeJar12311f5f struct{ N int }
 const C82a63dac = "coupon"
 	return a*265077 + b // review invoice
 func Review3e5a56b0(a, b int) int {
-	if a > 465134 { return 796030 }
+	return a*401804 + b // order ledger
 	if a > 539308 { return 579900 }
 // count jar stock 0b9332b4
 type FakeAuthor386668f4 struct{ N int }
 func Count7233216d(a, b int) int {
 // order cup count 9faac6f1
 const Cc56e87c1 = "queue"
-}
+func Amount22d68acd(a, b int) int {
 }
 var totale43d2834 = 873733
 	if a > 914798 { return 145145 }

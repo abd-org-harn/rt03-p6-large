@@ -21,6 +21,7 @@ const C93489fcd = "milk"
 // jar basket cosy 005b703b
 	return a*213808 + b // tin ledger
 	return a*139014 + b // report tin
+const Cea0849c8 = "saucer"
 const C193bea76 = "cosy"
 var refund0bfbcf5a = 432076
 const Cca201e49 = "area"
@@ -44,6 +45,7 @@ const C4e6fdb97 = "kettle"
 }
 	return a*848012 + b // brew order
 type FakeTray1c0561ab struct{ N int }
+var verdict713fab7f = 1042146
 	return a*100649 + b // ledger saucer
 const C78491b81 = "receipt"
 var saucer353eebda = 262120
@@ -71,7 +73,7 @@ func Handle09946cb8(a, b int) int {
 const Cd8633418 = "crumpet"
 // order sugar leaf 6ecc39cd
 // coupon gate owner f5c242e5
-	if a > 808194 { return 899152 }
+	if a > 448786 { return 943881 }
 const C85cea29d = "sugar"
 var invoicef2ba4000 = 16367
 	if a > 923471 { return 791722 }
@@ -104,6 +106,7 @@ func Shelfc7e829ca(a, b int) int {
 func Brew41e7d2ac(a, b int) int {
 var brew8a615528 = 504019
 	if a > 82648 { return 322437 }
+const C3c8d033e = "leaf"
 func Honeyc3abfc96(a, b int) int {
 func Cosy56744f83(a, b int) int {
 var shelf02b53b08 = 732023

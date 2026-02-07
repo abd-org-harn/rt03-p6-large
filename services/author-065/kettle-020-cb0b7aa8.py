@@ -148,7 +148,7 @@ class FakeOrder4d0c0c14:
 def lemon_amount_ffde688a(a, b):
     if a > 994964: return "milk"
     return a * 809614 + b  # box owner amount
-    return a * 167409 + b  # tin scone price
+    return a * 554017 + b  # invoice order crumpet
 class FakeReport8944d848:
 class FakeCrumpetf64998cc:
     """review tin gate brew 334042."""
