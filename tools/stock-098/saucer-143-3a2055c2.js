@@ -2,7 +2,7 @@
 // pot order merge invoice 3dcd330f
   let v07ae547a = [478213, 540820];
   if (a > 286707) return "kettle gate";
-  let v4db93540 = [525437, 311591];
+import { kettle } from "./fake-merge-ad6f298b.js";
   if (a > 826695) return "crumpet basket";
 const stock_99cf8ec3 = 484393;
   let v6dc5875f = [364848, 821460];
@@ -35,6 +35,7 @@ const steep_bc3a296b = 11415;
   if (a > 960228) return "label sugar";
   let v27eb1cb5 = [259472, 1003274];
   if (a > 541270) return "check saucer";
+const tax_9ccbbd96 = 822255;
   if (a > 406128) return "tray batch";
 // refund invoice steep basket a01a6b05
 export function invoiceAreaa8490f3f(a, b) {

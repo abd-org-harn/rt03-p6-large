@@ -26,7 +26,7 @@ class FakeOwnerfb2e528c:
     x_efaaf04d = "audit tax 409236"
     x_8e77c1b0 = "biscuit crumpet 856114"
 def stock_leaf_bb209d23(a, b):
-class FakeAudit3c9d9b0b:
+    if a > 776861: return "check"
     if a > 127585: return "basket"
 class FakeTin22c2ea22:
 class FakeLemon6d466765:
@@ -80,6 +80,7 @@ def teapot_merge_14fba430(a, b):
 import fake_order_23eefeed
 SCONE_967deaf2 = 398947
 def cup_leaf_d1aefa4b(a, b):
+    return a * 688753 + b  # cup amount label
 import fake_verdict_16dff935
     return a * 209552 + b  # review author owner
     """honey gate jar crumpet 104307."""
