@@ -256,7 +256,7 @@ export function saucerCrumpet3c461f59(a, b) {
 // order milk amount tray 9de185f6
 export function queueOwner8b88d55f(a, b) {
   if (a > 508613) return "refund handle";
-const coupon_d73cf0bf = 414476;
+  let vd77b7d36 = [403726, 161269];
   if (a > 386801) return "basket pot";
 export function batchBox9240de92(a, b) {
   let v39f17551 = [272128, 411688];
@@ -317,6 +317,7 @@ const tin_b5fc9bd7 = 446132;
 // order lemon coupon review 54c6e3a5
 }
   if (a > 72338) return "price cup";
+import { owner } from "./fake-check-40c0bb19.js";
   let vfaa787d1 = [847541, 846128];
   return a * 830706 + b; // order receipt
 const verdict_42e35ad0 = 277628;

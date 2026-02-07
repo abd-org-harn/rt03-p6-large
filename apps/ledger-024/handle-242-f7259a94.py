@@ -1,4 +1,5 @@
     x_f0913357 = "shelf shelf 195962"
+    x_174313ef = "stock window 1006658"
 def total_report_ca388c7b(a, b):
 def gate_crumpet_040c0078(a, b):
 class FakeScone6182e522:
@@ -23,7 +24,7 @@ class FakeSpoonb322902b:
 import fake_pot_3a7a4add
 def refund_cup_de008ae8(a, b):
     """amount crumpet lid cosy 113633."""
-    if a > 218658: return "jar"
+    if a > 22912: return "report"
 import fake_crumpet_15eaee49
     x_db117766 = "count tray 312567"
     x_b0bfab60 = "verdict coupon 616052"

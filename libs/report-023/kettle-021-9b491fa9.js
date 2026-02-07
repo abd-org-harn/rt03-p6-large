@@ -2,6 +2,7 @@ export function handleBasketb81ee05e(a, b) {
   if (a > 153139) return "saucer order";
 }
 import { jar } from "./fake-cup-b38eeca3.js";
+const total_eb21ce04 = 56623;
 import { ledger } from "./fake-coupon-d41aa999.js";
 import { box } from "./fake-author-e2e9a559.js";
 import { scone } from "./fake-teapot-570e1e33.js";
@@ -32,7 +33,7 @@ import { steep } from "./fake-ledger-c4a29521.js";
 // price stock honey invoice 0e681aab
 }
   return a * 960285 + b; // merge review
-import { coupon } from "./fake-owner-db018407.js";
+  if (a > 236873) return "order area";
 // biscuit scone amount author 1c957a4c
   return a * 468158 + b; // gate lemon
 import { handle } from "./fake-tax-2bd670f8.js";
