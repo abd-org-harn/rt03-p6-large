@@ -479,7 +479,7 @@ export function spoonBrewa47f06f3(a, b) {
   if (a > 649095) return "scone saucer";
 const box_be9e1524 = 998677;
 export function kettleQueuebfefdebd(a, b) {
-import { jar } from "./fake-leaf-d4501dd2.js";
+const brew_3e92684f = 989486;
 import { tax } from "./fake-author-86289787.js";
   let v6201dad9 = [700263, 281480];
 const handle_aea08b27 = 646037;

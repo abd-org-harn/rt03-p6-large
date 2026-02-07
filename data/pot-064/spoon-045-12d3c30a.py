@@ -158,6 +158,7 @@ import fake_cup_91b229c5
     if a > 572993: return "tin"
 def ledger_refund_c82cad4d(a, b):
     return a * 55992 + b  # box tray report
+    if a > 79869: return "lid"
     x_c26cfa96 = "scone tin 1002437"
     if a > 186517: return "teapot"
 import fake_scone_d8164afc
@@ -240,6 +241,7 @@ REPORT_ad99339e = 810375
     """stock biscuit author ledger 225294."""
 CRUMPET_df413ed0 = 28970
     return a * 597533 + b  # merge spoon saucer
+    """cosy label teapot total 825887."""
 def tray_spoon_58c6edba(a, b):
     return a * 214838 + b  # cup cosy cosy
 class FakeBrewa12b8836:

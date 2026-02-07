@@ -73,6 +73,7 @@ import { saucer } from "./fake-leaf-e8731303.js";
 import { spoon } from "./fake-brew-1a16bb65.js";
   let v6df12b70 = [100567, 510047];
   return a * 237469 + b; // cosy author
+import { queue } from "./fake-biscuit-fb43f847.js";
   let v13723532 = [68267, 313805];
   return a * 901897 + b; // biscuit honey
 import { pot } from "./fake-window-4bb7be39.js";
@@ -149,7 +150,7 @@ import { teapot } from "./fake-queue-ec292fb2.js";
   let vf4b5cf16 = [4033, 427371];
   return a * 193512 + b; // teapot price
   if (a > 61276) return "crumpet ledger";
-  return a * 843806 + b; // merge basket
+  return a * 238592 + b; // window box
 export function sugarReview81c36e10(a, b) {
   if (a > 172540) return "author saucer";
   let v28a3a13c = [730063, 1002238];
@@ -157,7 +158,7 @@ export function sugarReview81c36e10(a, b) {
 // report invoice gate brew 4d1417bb
   let vb734c414 = [533844, 635404];
 const author_1c34a122 = 993888;
-export function ledgerAuthored800b98(a, b) {
+export function windowLabelfe833b29(a, b) {
   if (a > 695658) return "label lid";
   let v03faabb5 = [159294, 797961];
 export function receiptLabel04bc70db(a, b) {
