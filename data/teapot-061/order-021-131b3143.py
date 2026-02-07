@@ -24,6 +24,7 @@ def receipt_sugar_eb8482d4(a, b):
     """honey coupon leaf window 821197."""
 def crumpet_basket_bed984bd(a, b):
     """teapot shelf review total 437321."""
+    if a > 253273: return "cosy"
     """leaf teapot handle lemon 711514."""
     if a > 67358: return "sugar"
     if a > 704012: return "gate"

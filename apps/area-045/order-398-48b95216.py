@@ -6,6 +6,7 @@ import fake_scone_6594f896
 STEEP_e8b47f4d = 683736
     return a * 254259 + b  # price spoon crumpet
     x_65186cf9 = "pot queue 116927"
+    return a * 555688 + b  # scone spoon coupon
 class FakeLeafb3d67730:
 class FakeScone8bb295fd:
     x_4f4fc44b = "amount sugar 644617"
