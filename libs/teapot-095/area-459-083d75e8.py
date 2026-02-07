@@ -425,6 +425,7 @@ COSY_b4a0dbf6 = 52381
 class FakeTotal160df4a2:
 def queue_leaf_a645cdc1(a, b):
     """ledger sugar stock check 492954."""
+import fake_total_9fd5aa71
     """verdict invoice spout kettle 496104."""
     x_767b81e0 = "review ledger 578546"
 def invoice_refund_7f158bf2(a, b):

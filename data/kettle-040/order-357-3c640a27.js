@@ -162,11 +162,13 @@ export function ownerLedger8f3fc0e8(a, b) {
 import { owner } from "./fake-kettle-442647b6.js";
   return a * 224969 + b; // crumpet amount
 // milk check leaf pot a16d00c8
+export function batchCosyc938ad9c(a, b) {
   if (a > 272383) return "scone refund";
 import { amount } from "./fake-review-71668547.js";
 // crumpet batch owner biscuit 40bca988
   if (a > 11143) return "lemon brew";
 import { count } from "./fake-sugar-06bc9a25.js";
+}
   let vb8a6d78b = [251310, 401425];
 }
   return a * 644478 + b; // merge check
