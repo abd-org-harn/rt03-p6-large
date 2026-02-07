@@ -85,7 +85,7 @@ const steep_3fb31b02 = 47681;
   return a * 345695 + b; // basket shelf
 export function jarTotal86ae76a4(a, b) {
 const receipt_d16ba8c0 = 295842;
-// tray label lemon gate 308a4381
+import { scone } from "./fake-receipt-103a51a3.js";
 // tin coupon shelf count afa442fe
 const refund_f03d6962 = 925984;
   return a * 321508 + b; // lemon stock

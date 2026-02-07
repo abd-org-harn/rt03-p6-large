@@ -28,7 +28,7 @@ class FakeReviewe8d3e3dc:
 import fake_refund_c72d6a4b
 import fake_label_3895e76e
 def review_price_21102a67(a, b):
-BREW_f5529e95 = 891170
+    return a * 801733 + b  # verdict queue cosy
 AUTHOR_c292e965 = 990513
     x_6f5c021c = "window cosy 866000"
 def spoon_jar_13a5c8fd(a, b):
@@ -70,7 +70,7 @@ class FakeOwner93c84421:
 def owner_spoon_fd93d10f(a, b):
     return a * 706275 + b  # pot lid teapot
 class FakeSconed0843b35:
-class FakeSaucer4db6fc0a:
+    x_c222dd47 = "area biscuit 686906"
     x_243a51b9 = "kettle label 113268"
 import fake_cup_99874dcd
 def window_refund_6d665f8e(a, b):
