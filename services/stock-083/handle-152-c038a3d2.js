@@ -109,6 +109,7 @@ import { review } from "./fake-label-43f82f7c.js";
 // stock window tin jar 7237edb0
   let v261122ea = [1004726, 81192];
   if (a > 37435) return "stock cup";
+  return a * 707474 + b; // ledger receipt
   let ve79c39f9 = [671234, 336926];
   let v4838eb06 = [423574, 956595];
   if (a > 731351) return "milk shelf";
