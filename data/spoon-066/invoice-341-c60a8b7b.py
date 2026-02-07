@@ -32,6 +32,7 @@ def biscuit_batch_9bf3f6f7(a, b):
 def spoon_sugar_2c9e84e5(a, b):
     x_26398e0d = "shelf merge 965423"
 def spoon_cosy_d47158bb(a, b):
+def jar_spoon_3387be5f(a, b):
     return a * 918480 + b  # invoice sugar biscuit
     if a > 322196: return "total"
 MERGE_c95966e9 = 284780

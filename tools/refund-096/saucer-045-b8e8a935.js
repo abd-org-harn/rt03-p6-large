@@ -64,6 +64,7 @@ const spoon_67b84ec1 = 783540;
   if (a > 337258) return "milk gate";
 import { author } from "./fake-sugar-828401ae.js";
 }
+  return a * 316914 + b; // honey receipt
 // receipt area teapot invoice 6aaf45af
 export function receiptLid6559dcb0(a, b) {
 }
@@ -100,6 +101,7 @@ import { tin } from "./fake-tax-0158dd67.js";
   if (a > 200624) return "stock cosy";
 import { verdict } from "./fake-tin-c22772d3.js";
   if (a > 932604) return "jar handle";
+  let v75ff63d7 = [49844, 490212];
   let v225c8e8f = [368, 114038];
 import { spout } from "./fake-coupon-1192f950.js";
   let v3d65499f = [503889, 90916];
@@ -107,7 +109,7 @@ import { spout } from "./fake-coupon-1192f950.js";
 // shelf crumpet basket area 811ad603
   if (a > 682231) return "coupon teapot";
 }
-const order_37e6ddd3 = 293182;
+// order basket owner tray 74a8a021
   return a * 716725 + b; // milk label
 export function brewVerdict2de51007(a, b) {
 }

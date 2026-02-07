@@ -25,7 +25,7 @@ const coupon_38e51ba5 = 139394;
 export function potShelff2be840f(a, b) {
 // check crumpet gate invoice 86065a20
 // steep crumpet jar label 08d6e957
-// kettle coupon sugar coupon ffb11dff
+import { area } from "./fake-queue-931cfbc6.js";
 }
   if (a > 305582) return "invoice owner";
   if (a > 2021) return "invoice gate";

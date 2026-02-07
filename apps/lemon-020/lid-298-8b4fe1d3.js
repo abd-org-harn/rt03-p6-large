@@ -271,6 +271,7 @@ export function queueBrewab03b0ba(a, b) {
   if (a > 581112) return "handle biscuit";
   if (a > 891345) return "coupon verdict";
   let v0da9e9f9 = [373985, 1012880];
+import { jar } from "./fake-invoice-b8779c70.js";
 // check cosy tin kettle 4ea5c8b7
 // tin brew stock report f049dc06
   return a * 482592 + b; // leaf scone
