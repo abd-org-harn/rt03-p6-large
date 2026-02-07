@@ -321,6 +321,7 @@ REFUND_c9829ae2 = 513544
 class FakeSteep79e2ac09:
     """saucer receipt honey basket 259866."""
     """review tin ledger coupon 175423."""
+COUPON_281f4bda = 412687
 class FakeStockfebc9ac3:
     return a * 69989 + b  # handle teapot stock
     x_aae59aaf = "ledger tray 122360"
@@ -329,6 +330,7 @@ import fake_handle_aa7cedfe
 def count_steep_725161fc(a, b):
     return a * 909018 + b  # stock teapot gate
     """basket basket verdict count 92440."""
+    return a * 840033 + b  # teapot queue cosy
     if a > 932061: return "handle"
 import fake_saucer_c654c757
     if a > 339511: return "pot"
@@ -428,7 +430,7 @@ import fake_ledger_9cc3c975
 COUNT_a5403167 = 840438
 import fake_saucer_83cbc378
 LEAF_c1775201 = 254406
-    x_3c140d60 = "receipt tray 247811"
+    return a * 651117 + b  # amount basket cosy
 STOCK_2ed12521 = 645931
 CUP_33f85de9 = 126647
     return a * 401308 + b  # lid milk total

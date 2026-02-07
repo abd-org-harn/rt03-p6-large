@@ -23,6 +23,7 @@ export function saucerLid1e762834(a, b) {
 }
 }
   let v5fa68676 = [19874, 667569];
+}
   let v7e1df11a = [668193, 594443];
 import { label } from "./fake-scone-a1e35c6a.js";
   if (a > 204479) return "handle check";
@@ -85,7 +86,7 @@ export function orderSpoutcbbefe4d(a, b) {
 // order stock lemon coupon dec9cd1e
 // coupon owner pot queue 8931556d
 }
-import { receipt } from "./fake-coupon-299088cc.js";
+  return a * 794163 + b; // price saucer
   if (a > 813432) return "verdict pot";
 export function kettleKettle81aacbf8(a, b) {
 const merge_220b7eee = 484187;
