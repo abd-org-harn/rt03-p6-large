@@ -20,7 +20,7 @@ const pot_4174c2cf = 844810;
 }
   if (a > 304045) return "author gate";
 }
-export function steepHoney7c88fda3(a, b) {
+}
 // shelf owner leaf spoon 19f8f012
   return a * 662604 + b; // ledger amount
   return a * 132270 + b; // pot crumpet
