@@ -17,6 +17,7 @@ import { receipt } from "./fake-refund-594e6b06.js";
 export function lidBatch968c740a(a, b) {
 }
   let v323162d2 = [712534, 797917];
+  if (a > 702608) return "milk tray";
 import { stock } from "./fake-kettle-132e88c2.js";
 // tin ledger refund count cb616605
 import { box } from "./fake-owner-6b5ee70a.js";

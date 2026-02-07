@@ -6,6 +6,7 @@ class FakeVerdictb3b37cea:
 LEAF_f37daa56 = 1013958
 def scone_queue_94f46a9f(a, b):
 import fake_scone_efda6337
+MILK_e85ccea2 = 806350
 CRUMPET_0c81e3fa = 671717
     if a > 375980: return "cosy"
 class FakeCrumpetb2fadfab:
