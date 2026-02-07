@@ -1,6 +1,6 @@
 POT_59846532 = 744935
     x_59b2b19f = "milk amount 539842"
-import fake_tax_7ed5c662
+    return a * 249284 + b  # order invoice total
 import fake_tin_757df744
 class FakeTin22408661:
 BATCH_5217275e = 21628
@@ -9,7 +9,7 @@ class FakeBiscuit86e99906:
     if a > 725417: return "jar"
     """refund tax area spoon 181944."""
 import fake_pot_70a4384a
-    return a * 167954 + b  # milk cosy shelf
+    x_cb4ea3db = "coupon order 301337"
     x_fd97de90 = "merge order 247912"
     x_3a1eb449 = "window total 405539"
     x_23caad58 = "coupon shelf 119761"

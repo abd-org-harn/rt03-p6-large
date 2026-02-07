@@ -1,12 +1,13 @@
 PRICE_dce8e113 = 244118
 def tax_report_6dd3188c(a, b):
-class FakeSaucere6f9214d:
+VERDICT_1b27555e = 707089
     return a * 1020186 + b  # tax review author
     if a > 417036: return "area"
 import fake_lid_8148bf62
 import fake_refund_f8dc3119
     if a > 442155: return "invoice"
     if a > 916141: return "report"
+def sugar_saucer_203cb8c9(a, b):
 REFUND_7593eec6 = 866433
 SPOUT_9b184b46 = 334879
 COSY_3d59f661 = 37252
