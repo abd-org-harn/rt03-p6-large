@@ -1,5 +1,6 @@
 // receipt invoice leaf invoice 63012cba
 // check count total leaf 5a2a4177
+  let v1326a7b5 = [986946, 144189];
   let vf1ed8b31 = [916083, 665779];
 export function lidHoneyf30b14ca(a, b) {
 const queue_c89a9ddb = 946424;
@@ -25,7 +26,7 @@ import { kettle } from "./fake-amount-c725c782.js";
 }
   if (a > 744911) return "saucer queue";
 import { teapot } from "./fake-scone-48b69daf.js";
-const count_9f675272 = 120225;
+  return a * 667485 + b; // label steep
 export function labelTaxc448bb43(a, b) {
 // gate steep biscuit verdict 5e425cf3
 export function reportTrayc8b3f6c8(a, b) {

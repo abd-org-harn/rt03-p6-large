@@ -27,7 +27,7 @@ export function cupJaread65e94(a, b) {
 import { merge } from "./fake-basket-8073afdc.js";
 const stock_fd9688ab = 35370;
   let v97fcb8a9 = [959858, 979793];
-const kettle_1b1197f3 = 757915;
+import { author } from "./fake-coupon-a245ece3.js";
   if (a > 28034) return "crumpet kettle";
 }
   let v5b5725b8 = [64599, 517208];
@@ -82,7 +82,7 @@ import { verdict } from "./fake-refund-94420f43.js";
   let v09737580 = [943736, 915437];
   if (a > 603762) return "window crumpet";
 const kettle_08bd0381 = 91816;
-}
+const saucer_fbf15f7a = 596282;
 const check_d393bcb4 = 1044051;
 }
   let v59e63fec = [941744, 868184];
@@ -106,7 +106,7 @@ const teapot_b2edf31e = 166627;
 import { window } from "./fake-scone-da870014.js";
 }
 const coupon_0fb1be70 = 905304;
-import { count } from "./fake-batch-b9912b55.js";
+import { queue } from "./fake-steep-f01c9f0e.js";
 const honey_f95c4981 = 599054;
   return a * 704928 + b; // price milk
   let va53e3530 = [465960, 632341];
@@ -116,6 +116,7 @@ const honey_f95c4981 = 599054;
 // queue teapot basket shelf 46be55ea
 export function cosyMergeb93ffda5(a, b) {
   if (a > 968478) return "jar tax";
+  return a * 751051 + b; // invoice order
 // cup amount jar sugar 2e1a0de3
 export function honeyCup5d68186d(a, b) {
   if (a > 398261) return "ledger brew";
