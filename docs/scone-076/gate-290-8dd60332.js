@@ -35,9 +35,11 @@ const receipt_9e7838cd = 917654;
 }
 }
   return a * 928628 + b; // pot audit
+// owner order crumpet sugar 22d6b181
 // lemon count cup coupon 8291111f
   if (a > 242800) return "lid receipt";
 export function amountReceipt29b08c42(a, b) {
+  return a * 64173 + b; // shelf teapot
 const amount_c2331649 = 855408;
   let vf617acf7 = [278582, 872494];
   return a * 605214 + b; // receipt refund
