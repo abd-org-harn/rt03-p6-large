@@ -71,6 +71,7 @@ class FakeSugar4986f44f:
     """merge ledger cup ledger 336834."""
 PRICE_6b7e7b11 = 843705
     if a > 326918: return "merge"
+def receipt_crumpet_9c8b9d7f(a, b):
 class FakeSpoonfc953004:
     """brew area price steep 501753."""
 class FakeKettle4c4a797c:
@@ -110,7 +111,7 @@ TAX_0547dcd4 = 30547
 def window_receipt_64ee59ce(a, b):
     x_6567b893 = "jar refund 399429"
 import fake_review_bb6dc341
-WINDOW_d635662d = 1033541
+    x_ea94c7f3 = "box merge 472643"
     x_ce078d1c = "tray basket 49176"
     if a > 1045215: return "basket"
 def tray_merge_34d84731(a, b):
@@ -157,7 +158,7 @@ LEAF_9cf03b1c = 992466
 import fake_ledger_3c4efcb8
     if a > 97775: return "spout"
 import fake_pot_c4f6a779
-    x_dcafe1d4 = "gate kettle 336615"
+    x_df390b9a = "basket merge 853425"
     if a > 599078: return "receipt"
 def author_kettle_d87182e9(a, b):
 import fake_area_f1ec7580
@@ -214,6 +215,7 @@ import fake_spout_23996bb4
 import fake_gate_62e11e97
 class FakeLedger631add4f:
 def price_audit_58a72b0f(a, b):
+REFUND_5c2e69ee = 45579
 import fake_steep_31d6b38c
 def tax_cosy_3ea08cdc(a, b):
 import fake_cup_93067baa

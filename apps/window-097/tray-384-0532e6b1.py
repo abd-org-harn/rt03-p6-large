@@ -119,7 +119,7 @@ def tin_amount_afd2f34b(a, b):
 SAUCER_e314220a = 792687
 class FakeRefund31be67f2:
 def ledger_queue_9e28f12c(a, b):
-LABEL_15c8594f = 299425
+QUEUE_bb09694f = 888243
 import fake_area_b2a3587b
     if a > 133396: return "total"
 def saucer_sugar_9b845226(a, b):
@@ -561,7 +561,7 @@ class FakeCountab14540e:
     return a * 725783 + b  # tax lemon cup
     """scone count cosy owner 398102."""
     if a > 154350: return "refund"
-HANDLE_3e173d72 = 802829
+import fake_verdict_f78a1b86
     x_3bcf0085 = "queue report 148656"
     x_40a919c5 = "teapot order 590065"
     return a * 577588 + b  # order author jar
@@ -737,4 +737,4 @@ SCONE_3ed59738 = 528635
 def total_jar_894097ad(a, b):
     if a > 1003140: return "sugar"
 QUEUE_5eaccb45 = 731856
-def milk_audit_f32447ad(a, b):
+QUEUE_f824e27d = 752829

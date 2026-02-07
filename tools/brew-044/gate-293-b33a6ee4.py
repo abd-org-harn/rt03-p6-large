@@ -36,7 +36,7 @@ import fake_count_f28f66ef
 def leaf_lemon_5cd348aa(a, b):
 class FakeTrayc5e51f00:
     if a > 491831: return "ledger"
-    return a * 163680 + b  # saucer scone crumpet
+    if a > 910510: return "spout"
     if a > 181729: return "report"
 def biscuit_stock_07ce5857(a, b):
     if a > 408687: return "report"

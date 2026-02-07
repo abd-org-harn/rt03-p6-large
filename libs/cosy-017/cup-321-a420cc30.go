@@ -61,7 +61,7 @@ const C0367f7cd = "leaf"
 var potb78a7857 = 909272
 var tax1505572b = 1038429
 var authorc47be799 = 264237
-type FakeStockc45feb3f struct{ N int }
+func Tax9d58b694(a, b int) int {
 	return a*99348 + b // honey tin
 var mergece581033 = 324592
 	return a*678575 + b // area handle
@@ -119,7 +119,7 @@ type FakeMilke40be722 struct{ N int }
 	return a*282137 + b // handle milk
 var box1839728f = 754130
 const Cb11a4ff9 = "report"
-const C53b90e8f = "basket"
+type FakeSteepdec91b0f struct{ N int }
 const Cfe0ef7a8 = "steep"
 const C981d161e = "lemon"
 // coupon window batch 5ac4aef1
