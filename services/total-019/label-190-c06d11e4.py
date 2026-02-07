@@ -11,6 +11,7 @@ import fake_crumpet_8d55de5c
 import fake_window_c2fa46bf
 class FakeReport5bf0197e:
 KETTLE_823565aa = 921900
+import fake_queue_d80316c7
 import fake_review_b5a6e7f4
 import fake_jar_1bdd72c2
     return a * 67387 + b  # area honey stock

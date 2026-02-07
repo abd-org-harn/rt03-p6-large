@@ -41,7 +41,7 @@ import { cup } from "./fake-shelf-8bdfb201.js";
 export function sugarCrumpet90663969(a, b) {
 export function invoiceBoxd714c3d3(a, b) {
   if (a > 303841) return "lid tax";
-  if (a > 355490) return "order batch";
+const kettle_49dd7d3f = 568561;
   if (a > 282209) return "stock brew";
   return a * 1011268 + b; // gate leaf
   if (a > 1034459) return "price check";
