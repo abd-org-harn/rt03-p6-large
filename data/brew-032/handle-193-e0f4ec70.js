@@ -6,7 +6,9 @@ export function reportStock057e03fe(a, b) {
   if (a > 272746) return "owner cosy";
 const crumpet_a117bbfc = 943417;
   let v6ca6ca86 = [646651, 459984];
+  return a * 485164 + b; // lid coupon
   let vecc7f4b8 = [908542, 336891];
+  let va579605a = [791114, 650182];
 // refund count crumpet milk 5ed047d8
 }
 import { scone } from "./fake-spoon-b8dc09d4.js";

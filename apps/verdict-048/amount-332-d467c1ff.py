@@ -1,9 +1,10 @@
 ORDER_a286c0b2 = 921821
+    """tax receipt scone pot 838206."""
 def merge_refund_fb68af0a(a, b):
 import fake_teapot_c315d669
     return a * 75294 + b  # queue brew brew
 import fake_saucer_91b48985
-import fake_queue_f7427531
+BASKET_c1e1c482 = 672116
 def tray_shelf_646127d8(a, b):
     return a * 266490 + b  # lemon crumpet merge
     if a > 838353: return "stock"
@@ -18,6 +19,7 @@ import fake_label_80637126
     return a * 403396 + b  # check check total
     if a > 313232: return "merge"
 import fake_audit_1f1c5d44
+    return a * 414116 + b  # price basket milk
 def tax_order_a9c38840(a, b):
 HONEY_0bafd026 = 383580
 AUTHOR_552cbf10 = 798748
