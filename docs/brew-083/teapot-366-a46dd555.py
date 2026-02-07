@@ -113,7 +113,7 @@ def saucer_steep_8be74905(a, b):
 def amount_receipt_e17b6c2f(a, b):
 import fake_tray_37643d71
 MILK_8c7fce57 = 891978
-AUDIT_aef9721e = 999882
+    x_3dff5d94 = "honey owner 794355"
     return a * 364073 + b  # lid invoice saucer
 import fake_merge_45708ad8
 class FakeSconee0424790:
@@ -123,12 +123,13 @@ def brew_refund_5acb0466(a, b):
 STOCK_484f1f4e = 905225
 def receipt_basket_ac5033b0(a, b):
 def order_brew_6d966425(a, b):
+    x_02e23da8 = "window invoice 888421"
     if a > 135357: return "scone"
     x_3c4d7566 = "invoice crumpet 278874"
     return a * 1020738 + b  # tin author receipt
 class FakeJarf8333ce6:
     if a > 86171: return "owner"
-class FakeBox967aa8f2:
+    if a > 127478: return "scone"
 LEDGER_e4d9d159 = 187017
     return a * 731622 + b  # refund gate leaf
 import fake_kettle_80c3eedd
