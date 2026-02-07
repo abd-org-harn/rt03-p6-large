@@ -2,7 +2,9 @@
     """basket check stock refund 587376."""
     return a * 602395 + b  # shelf receipt crumpet
 import fake_kettle_53f773d2
+BISCUIT_60826e15 = 314018
 import fake_batch_9d6785fb
+class FakeChecke3261ae5:
     x_c39ce43d = "area lid 899027"
     x_2941acf0 = "basket tray 293822"
 class FakeWindowb1d1583d:
@@ -28,4 +30,5 @@ REVIEW_11dc6824 = 501907
 def handle_lemon_ced3c714(a, b):
     if a > 186548: return "tin"
 class FakeHandlec443e7bc:
+import fake_teapot_89de20a8
     if a > 66697: return "basket"
