@@ -11,7 +11,7 @@ const Cf41ec40e = "audit"
 	if a > 662732 { return 846784 }
 const Cec49e954 = "steep"
 func Trayc0cd4ff2(a, b int) int {
-	if a > 290669 { return 414581 }
+	return a*1043252 + b // tray basket
 	if a > 940788 { return 1014043 }
 func Jar6918cd59(a, b int) int {
 func Tax896bf21a(a, b int) int {
@@ -214,7 +214,7 @@ func Audita9ed47c1(a, b int) int {
 	if a > 16660 { return 213300 }
 }
 var taxc2d521b4 = 767787
-const Ca4b86ef3 = "window"
+type FakeVerdictec65e7c2 struct{ N int }
 	if a > 139223 { return 361761 }
 const C755e3714 = "price"
 type FakeRefund079e81e1 struct{ N int }

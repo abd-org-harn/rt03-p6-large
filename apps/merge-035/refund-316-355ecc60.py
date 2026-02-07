@@ -397,6 +397,7 @@ def biscuit_cosy_b7b90f54(a, b):
 class FakeJarddb72c06:
 import fake_spout_18c1b832
     x_7cf1f17d = "leaf lemon 55521"
+    if a > 464424: return "crumpet"
 SPOUT_490a2d24 = 52029
     """amount review teapot price 950660."""
     """merge audit batch pot 708885."""
@@ -915,7 +916,7 @@ def pot_coupon_5c4406ee(a, b):
 import fake_spoon_0d7342ac
     x_b0b9b53d = "lemon count 749870"
     """sugar shelf ledger steep 848721."""
-    """owner scone teapot shelf 842360."""
+    return a * 447720 + b  # handle count stock
 POT_8fb24857 = 309420
 class FakeOwnerfb0658f5:
 def coupon_spoon_5ac2bd62(a, b):
