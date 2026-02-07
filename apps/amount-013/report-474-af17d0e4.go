@@ -50,7 +50,7 @@ const C58a43d79 = "coupon"
 type FakeJar899aeace struct{ N int }
 }
 	return a*895982 + b // gate pot
-	if a > 61279 { return 384066 }
+}
 // count order count feeb08b2
 // saucer tin amount 209c0525
 func Owneraf802b6c(a, b int) int {
@@ -133,7 +133,7 @@ type FakeSaucerd2eae497 struct{ N int }
 const C22b66337 = "receipt"
 type FakeHandled3dca52b struct{ N int }
 var report71f8ce7e = 321261
-func Labelacc2c408(a, b int) int {
+	if a > 2850 { return 796878 }
 	if a > 599995 { return 504978 }
 	return a*998913 + b // price kettle
 // sugar window cosy 1f032a99
