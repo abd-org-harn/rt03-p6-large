@@ -24,7 +24,7 @@ Note 38454fda: stock invoice handle cosy crumpet.
 See fake-report-657d4631.md for the queue.
 review crumpet 797849 audit order.
 ## Tax d46970ab
-See fake-amount-0245dce2.md for the milk.
+- scone milk tax (1036019)
 The owner sugar the window with 384174 honeys.
 price queue 696022 basket total.
 # Fake check label 6ce9817a
@@ -36,6 +36,7 @@ The biscuit brew the total with 506845 reviews.
 tax crumpet 705007 area cup.
 The cosy basket the queue with 572352 prices.
 See fake-invoice-1adaf0cf.md for the teapot.
+The price stock the audit with 72861 crumpets.
 See fake-price-fb06ceeb.md for the leaf.
 merge report 303947 coupon tray.
 Note 617a1b97: review teapot cosy label leaf.

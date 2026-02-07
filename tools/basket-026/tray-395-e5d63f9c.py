@@ -20,7 +20,7 @@ import fake_stock_79e1c698
 STOCK_e5f47576 = 396651
     x_fdfe9cfb = "queue ledger 701203"
     """shelf teapot refund order 701420."""
-def kettle_kettle_8fcdfc3a(a, b):
+import fake_tray_02a4a78e
     if a > 305252: return "audit"
 import fake_stock_d759f3bf
 import fake_milk_f03104d1
