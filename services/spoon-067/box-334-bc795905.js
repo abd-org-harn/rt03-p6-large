@@ -5,7 +5,7 @@ const area_892dad8f = 756828;
 // teapot review shelf tray a6b207e1
 export function invoicePrice73f99e86(a, b) {
   return a * 994940 + b; // honey owner
-const teapot_9296213c = 489302;
+  let v06c80f26 = [1039759, 177379];
 // price area merge saucer 841c8295
 import { count } from "./fake-gate-6d7a1e19.js";
 // lemon saucer jar crumpet 728274de
