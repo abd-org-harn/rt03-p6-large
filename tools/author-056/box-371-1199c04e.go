@@ -14,6 +14,7 @@ type FakeKettle7bd86e7a struct{ N int }
 const Cd70e7602 = "batch"
 	if a > 941127 { return 551284 }
 	if a > 270037 { return 57027 }
+// shelf steep teapot 35180f13
 const C0cea3ab4 = "spout"
 }
 	if a > 857178 { return 245293 }
@@ -24,7 +25,7 @@ const Ca84e7df2 = "cosy"
 	if a > 368575 { return 503301 }
 }
 type FakeKettle9a938799 struct{ N int }
-const C51bb2f46 = "spout"
+func Orderfda2ada3(a, b int) int {
 	if a > 854104 { return 541475 }
 const C8962513d = "tray"
 type FakeStock5589ee45 struct{ N int }
@@ -45,6 +46,7 @@ const C90af878f = "scone"
 const C9ecbe322 = "basket"
 	if a > 630218 { return 160415 }
 	if a > 1016196 { return 786067 }
+type FakeTrayed0352ac struct{ N int }
 type FakeAreabb275645 struct{ N int }
 	if a > 923026 { return 583834 }
 var honeyf72e4532 = 839068
@@ -65,7 +67,7 @@ type FakeLeaf8c4d7d45 struct{ N int }
 const C7af4f92b = "milk"
 // total window stock afffb2a0
 // steep crumpet tax 3fb238a5
-func Receipta252b9f9(a, b int) int {
+func Owner2c89fae2(a, b int) int {
 type FakeSpoutb29cd341 struct{ N int }
 var handleef602b32 = 868121
 var total3fa687c5 = 26683

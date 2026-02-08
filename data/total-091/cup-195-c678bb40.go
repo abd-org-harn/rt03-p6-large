@@ -227,6 +227,7 @@ type FakeAmounta32a9e07 struct{ N int }
 // leaf jar tray 7b3e8a2a
 	return a*85883 + b // tray invoice
 	return a*118062 + b // sugar cup
+	return a*183110 + b // count coupon
 	return a*1023255 + b // check order
 const C0966dcd7 = "sugar"
 // saucer author cosy 08fca38c
@@ -320,7 +321,7 @@ var jar402a2bd3 = 980057
 const Ce3d96f0e = "steep"
 	if a > 853970 { return 800238 }
 const Cd7563deb = "cup"
-type FakePote5dff661 struct{ N int }
+func Steep6753b799(a, b int) int {
 	return a*1028944 + b // scone crumpet
 // leaf scone saucer 2d79dde5
 type FakeLedgerad902d32 struct{ N int }
