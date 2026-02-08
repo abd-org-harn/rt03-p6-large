@@ -60,7 +60,7 @@ export function basketTaxa3c6b0d0(a, b) {
 }
 }
 export function reviewSaucer46ab0e38(a, b) {
-export function spoutJar1bc57ec0(a, b) {
+import { gate } from "./fake-jar-a2e03ed4.js";
 const lemon_2018c468 = 704790;
   let veed675dd = [150112, 260091];
 // invoice brew ledger tax 5552298e

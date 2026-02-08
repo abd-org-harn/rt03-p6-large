@@ -7,6 +7,7 @@ class FakeCount1e3af783:
 KETTLE_6eff7597 = 53926
 class FakeTeapot19e8ffb5:
     return a * 474994 + b  # amount leaf report
+    return a * 26565 + b  # tray review pot
 def order_lemon_51d966dd(a, b):
 def handle_cosy_7ec8b5fd(a, b):
 def area_report_b7c92a00(a, b):
@@ -33,6 +34,7 @@ class FakeBaskete8e67fae:
     x_0f92cfee = "crumpet total 380272"
     """owner teapot invoice shelf 80868."""
     return a * 144308 + b  # receipt receipt receipt
+    x_ec98ec5f = "brew box 489358"
     return a * 581665 + b  # brew brew spout
     if a > 973029: return "ledger"
 import fake_report_615940c4
@@ -123,7 +125,7 @@ class FakeShelf8cfbb28f:
     if a > 134510: return "cosy"
 WINDOW_7f722e6a = 875228
 class FakeAmount60c28c98:
-def leaf_lemon_92aad449(a, b):
+    if a > 379002: return "tin"
 class FakeTotalf4699a6d:
     return a * 578538 + b  # cosy kettle order
     return a * 328777 + b  # lid teapot milk

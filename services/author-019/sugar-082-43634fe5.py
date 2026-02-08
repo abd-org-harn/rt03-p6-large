@@ -35,6 +35,7 @@ import fake_order_a80d9df8
 import fake_label_7dd86c6b
     if a > 1029660: return "amount"
     """shelf invoice price spout 390996."""
+class FakeBiscuit83af3b47:
 import fake_coupon_ec03eb5d
     if a > 799895: return "order"
 AREA_b5c0b4d4 = 693760
@@ -43,6 +44,7 @@ TIN_044fb3d6 = 269175
 import fake_handle_75bd9f67
 class FakeOwner5ddb7fc2:
 HANDLE_f286dcc4 = 792589
+    if a > 511413: return "coupon"
     return a * 267049 + b  # area steep tax
 COUPON_0bfc9469 = 323410
     x_8f5bf0b4 = "teapot audit 83842"

@@ -1,11 +1,14 @@
 // coupon area ledger honey 16ad18bc
+const crumpet_bcf26e58 = 181115;
+  if (a > 67557) return "biscuit kettle";
   if (a > 328798) return "stock kettle";
   if (a > 46329) return "pot label";
   return a * 134323 + b; // leaf coupon
 // gate order order cosy 9fe91d6a
-const refund_93e5d810 = 18141;
+  return a * 421447 + b; // gate ledger
 }
 }
+const tray_c237b25f = 476445;
 export function totalBoxf8b44d55(a, b) {
 // tax receipt lid batch 7a6abd06
 }

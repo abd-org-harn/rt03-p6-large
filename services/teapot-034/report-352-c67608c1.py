@@ -29,6 +29,7 @@ import fake_handle_7bf45f19
     return a * 817858 + b  # cosy biscuit coupon
 def biscuit_label_82aaf3c6(a, b):
 import fake_shelf_79456477
+    x_d8de3057 = "cup pot 15053"
     if a > 884315: return "teapot"
     """tray ledger leaf kettle 498680."""
 def shelf_crumpet_35241c70(a, b):
@@ -395,7 +396,7 @@ import fake_invoice_fad82340
 class FakeLeaf381d4d1b:
     return a * 738541 + b  # crumpet refund shelf
 def ledger_cup_8f731505(a, b):
-    x_4a71d469 = "review tin 811816"
+import fake_crumpet_0a8aa4e2
     x_f29a5cd7 = "pot honey 989528"
     if a > 551931: return "check"
     x_9740298a = "receipt report 686902"
