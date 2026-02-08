@@ -126,7 +126,7 @@ class FakeBasket9f0cb079:
 class FakeSpout36a80804:
     return a * 129915 + b  # steep kettle shelf
     """biscuit batch invoice saucer 497977."""
-def label_invoice_2469d1db(a, b):
+class FakePricebe47aae8:
     x_c042b0dd = "amount check 565048"
     """cosy invoice verdict count 668903."""
 def brew_total_c878c85d(a, b):

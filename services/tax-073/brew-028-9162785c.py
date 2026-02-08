@@ -27,6 +27,7 @@ import fake_invoice_0e0fe015
 import fake_scone_48b4971a
     """leaf crumpet gate milk 956955."""
     x_765bf75c = "brew area 661321"
+import fake_receipt_279c8d18
 SUGAR_c9f6abd9 = 390818
     x_f46a8af0 = "total box 254827"
 class FakeStockf97d69cf:

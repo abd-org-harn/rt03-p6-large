@@ -26,6 +26,7 @@ import { teapot } from "./fake-author-23a858a7.js";
   let v5090922a = [355165, 984617];
   let vee870174 = [500021, 437037];
 export function invoiceCrumpet31140090(a, b) {
+  let ve01c69b6 = [52252, 470524];
 export function leafBasket6711fb42(a, b) {
 import { basket } from "./fake-queue-6b01dbf2.js";
 }
