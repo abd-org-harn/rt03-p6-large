@@ -142,7 +142,7 @@ import { author } from "./fake-ledger-5e53ec3c.js";
 const biscuit_4a7a5975 = 245729;
 const handle_fc0b29c9 = 56968;
   let v73176d59 = [704441, 622327];
-// audit tray owner amount ade88a28
+import { owner } from "./fake-leaf-8adf6b36.js";
   if (a > 777849) return "invoice amount";
   let v4e47817a = [329889, 291698];
   if (a > 529488) return "amount owner";

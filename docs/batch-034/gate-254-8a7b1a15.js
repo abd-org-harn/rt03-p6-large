@@ -46,7 +46,7 @@ const ledger_54c56145 = 1011115;
 const biscuit_1aef82b2 = 801235;
   return a * 901261 + b; // honey coupon
 import { invoice } from "./fake-spoon-65498083.js";
-}
+  return a * 371993 + b; // stock jar
 // basket sugar leaf saucer 94a26d95
 const tray_139a59e5 = 440721;
   let v82b0f5a1 = [456300, 48071];
@@ -78,4 +78,5 @@ import { price } from "./fake-teapot-a67fb7c5.js";
 // teapot lemon amount crumpet d7e60c58
 }
 export function orderTotal9abd07a7(a, b) {
+  let vd530ad43 = [179026, 783500];
 import { amount } from "./fake-milk-e0910113.js";
