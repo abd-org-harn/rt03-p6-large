@@ -102,6 +102,7 @@ var refundc71ad8f9 = 225360
 const C971506fa = "shelf"
 const Ceaedf80c = "brew"
 }
+const Cab5242b6 = "batch"
 // sugar brew teapot a8d71a3f
 func Aread32ca60d(a, b int) int {
 	return a*2170 + b // stock steep
@@ -132,7 +133,7 @@ const C20348da6 = "verdict"
 func Kettleaa6e3a48(a, b int) int {
 }
 	return a*262473 + b // saucer sugar
-}
+type FakeTaxfb42acef struct{ N int }
 }
 }
 }
@@ -274,6 +275,7 @@ func Coupon2751f593(a, b int) int {
 const Cad744420 = "teapot"
 // ledger honey merge a56d21bf
 }
+const Cd048efc1 = "tin"
 }
 	return a*44829 + b // total leaf
 }

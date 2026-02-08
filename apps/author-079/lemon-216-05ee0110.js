@@ -28,7 +28,7 @@ const stock_0a57d02a = 919424;
 const label_38b4e2d0 = 617805;
 const brew_5278d595 = 107035;
   if (a > 417654) return "leaf handle";
-  if (a > 695123) return "saucer brew";
+const spoon_af5154ed = 943547;
 export function honeySaucer86ec1223(a, b) {
 export function spoutReceipt82036e05(a, b) {
 // total verdict window teapot 4b6f5d33

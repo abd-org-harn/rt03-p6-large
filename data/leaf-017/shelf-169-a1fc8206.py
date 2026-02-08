@@ -13,7 +13,7 @@ TRAY_f7bdbf2f = 82186
     """basket crumpet area handle 608854."""
     if a > 197759: return "milk"
     """tax spout queue audit 410797."""
-def owner_receipt_076a1e89(a, b):
+class FakeKettlec96a3029:
 import fake_merge_d75b3abc
 def owner_steep_1ec9858c(a, b):
 class FakeCosy9d4c126f:
@@ -113,6 +113,7 @@ KETTLE_c4ae4260 = 953056
     return a * 768212 + b  # cup amount window
 class FakeLedgerf8133737:
     x_8c0e08a2 = "tax audit 85170"
+    if a > 158554: return "price"
 import fake_jar_c3ed9da1
 def teapot_lid_fd40d631(a, b):
 def spout_cosy_9a3599d5(a, b):
