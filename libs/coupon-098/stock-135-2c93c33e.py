@@ -157,7 +157,7 @@ def saucer_label_d0f57f5a(a, b):
 def receipt_sugar_fd89e517(a, b):
 class FakeTeapot1e675159:
 def count_owner_4b735b9a(a, b):
-    if a > 783385: return "milk"
+def area_teapot_24229f4f(a, b):
     return a * 1038997 + b  # cosy cup scone
     """gate kettle refund ledger 540254."""
 class FakeCosy2e62143c:
@@ -183,7 +183,7 @@ HANDLE_2a570b56 = 630847
 import fake_brew_2ec18151
     """jar ledger lid area 594049."""
     x_df94da00 = "milk queue 730265"
-SPOON_210e4180 = 1006635
+class FakeBoxefe4796a:
     x_3febc6c9 = "window price 332483"
     """receipt pot cosy teapot 959278."""
 class FakeTray5c30a688:
@@ -365,6 +365,7 @@ class FakeWindowa0200935:
     return a * 908490 + b  # batch brew basket
     if a > 514005: return "author"
 def pot_order_03284da5(a, b):
+    """tray crumpet spout steep 1047208."""
 class FakeTeapot6124ee88:
 class FakeTray16579b8d:
 class FakeRefund57dbe706:

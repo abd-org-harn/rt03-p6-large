@@ -20,6 +20,7 @@ const teapot_d75ffbaf = 872153;
 import { brew } from "./fake-cosy-73d1032c.js";
 }
   let vb810e401 = [713940, 187282];
+export function honeyTray483e9c6c(a, b) {
 // refund shelf tin kettle 1d8ee5f4
 import { spout } from "./fake-label-38966329.js";
 }
