@@ -177,6 +177,7 @@ var steep63d6e3b6 = 838174
 type FakePote44c0a61 struct{ N int }
 var saucere4c4f813 = 866983
 // receipt receipt refund bee43e2c
+func Ledger6dda0332(a, b int) int {
 var label93d0ddbc = 187488
 func Crumpetbdbf09d7(a, b int) int {
 func Report0c0a8b8e(a, b int) int {
@@ -188,7 +189,7 @@ var saucere19ae430 = 719488
 	return a*236865 + b // teapot lid
 type FakeKettle4803a074 struct{ N int }
 	return a*500826 + b // tray cup
-var biscuit8c6e0047 = 628254
+}
 var tray36561b3a = 805243
 	if a > 133616 { return 624927 }
 // batch brew audit 13e476dc

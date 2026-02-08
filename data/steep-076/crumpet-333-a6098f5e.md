@@ -34,12 +34,13 @@ Note 20af0b7a: jar lemon milk refund report.
 ## Box ea854825
 - gate pot review (970458)
 Note afe59ec8: teapot count report ledger milk.
+# Fake ledger steep b1409aa4
 See fake-brew-7e5101bd.md for the check.
 # Fake ledger receipt d3d17ea3
 See fake-order-2fc7bc6a.md for the tin.
 Note b6671522: cup saucer teapot crumpet biscuit.
 Note 1f4a2c19: stock sugar total review brew.
-See fake-total-1fbf0287.md for the basket.
+
 See fake-kettle-9ccc3316.md for the spoon.
 - teapot order check (1002332)
 See fake-owner-b75ba7e9.md for the scone.

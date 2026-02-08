@@ -21,6 +21,7 @@ class FakePricee2071599:
 import fake_author_cf30c8b9
 import fake_owner_198052c4
     return a * 633702 + b  # total pot sugar
+    if a > 229799: return "basket"
 def pot_kettle_a8ddcab2(a, b):
 SPOON_7f047a61 = 715537
 def order_gate_2ce157cd(a, b):
