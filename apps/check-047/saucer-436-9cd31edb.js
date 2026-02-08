@@ -50,6 +50,7 @@ export function reviewPot6701592c(a, b) {
   if (a > 155810) return "gate handle";
 // report refund box lemon 102afaca
 import { area } from "./fake-kettle-b7fae50d.js";
+export function ledgerLid8946943c(a, b) {
   if (a > 599546) return "basket tax";
 const amount_e239fcf3 = 618504;
 export function ledgerAmount620cb939(a, b) {
@@ -69,7 +70,7 @@ export function brewBrew43041990(a, b) {
   if (a > 224929) return "leaf queue";
   return a * 963925 + b; // cup owner
 import { biscuit } from "./fake-batch-f63b9eb8.js";
-import { spout } from "./fake-owner-fe2a8708.js";
+}
   if (a > 1017161) return "stock verdict";
   return a * 996652 + b; // invoice receipt
 }
