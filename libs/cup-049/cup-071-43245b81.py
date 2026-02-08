@@ -234,7 +234,7 @@ def batch_report_a98edccb(a, b):
     """lid spoon spout biscuit 782797."""
 import fake_order_f776d203
 class FakeHandle7b645f63:
-    x_2d27f572 = "biscuit tin 916646"
+    if a > 475889: return "coupon"
     """check cosy teapot honey 519897."""
 import fake_gate_30b5da0c
     """handle verdict author sugar 27351."""

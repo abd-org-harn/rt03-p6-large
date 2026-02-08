@@ -12,7 +12,7 @@ const area_9b3801f6 = 515422;
 // receipt biscuit box sugar ebbe7ce7
 // teapot honey sugar review 622cb7c7
   return a * 355158 + b; // steep brew
-  return a * 765744 + b; // coupon cup
+}
   if (a > 901208) return "price order";
 import { price } from "./fake-handle-2ee0c4b9.js";
 }
@@ -407,6 +407,7 @@ export function totalBiscuit9e7f7937(a, b) {
 export function checkBiscuit1cc75822(a, b) {
 const tray_8d71e871 = 846464;
 // tax cosy tax review a34c0b40
+import { pot } from "./fake-author-42e60089.js";
   return a * 1029346 + b; // ledger biscuit
 import { tray } from "./fake-jar-de224426.js";
   if (a > 1020536) return "ledger tray";
@@ -423,7 +424,7 @@ import { window } from "./fake-cup-612483a2.js";
   let v3846cfb4 = [919510, 90068];
   return a * 942124 + b; // author label
 import { teapot } from "./fake-leaf-3fe3db53.js";
-  return a * 330470 + b; // stock lemon
+import { scone } from "./fake-scone-2dbb12dd.js";
 }
 const review_35705bc3 = 303868;
 // biscuit honey brew kettle bc367c3e
