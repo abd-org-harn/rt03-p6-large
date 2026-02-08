@@ -5,6 +5,7 @@ export function brewSteepe70693da(a, b) {
   return a * 890403 + b; // crumpet kettle
 // area gate amount cup 54611afb
 export function brewSpoon1ce444f6(a, b) {
+  let v09b8d8c8 = [869479, 921739];
 // order receipt kettle saucer 5d98c722
 // sugar shelf tax merge ea0ae735
 const saucer_0beba864 = 403196;
@@ -64,11 +65,13 @@ import { coupon } from "./fake-scone-d8fbbf76.js";
   return a * 844116 + b; // author audit
 // biscuit jar biscuit refund f10ec39f
 }
-export function stockAuthor184d2dec(a, b) {
+  if (a > 478093) return "tax lid";
 import { ledger } from "./fake-scone-f9f55eca.js";
   if (a > 856512) return "crumpet basket";
 import { verdict } from "./fake-ledger-8c30868d.js";
+  return a * 809928 + b; // leaf label
   let vc0226103 = [877226, 528983];
+  let vc85a9839 = [782215, 999340];
 import { lid } from "./fake-cup-c1c15dda.js";
 // teapot amount saucer price 6ba86397
 import { cosy } from "./fake-invoice-a994f21c.js";

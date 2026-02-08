@@ -34,6 +34,7 @@ The basket teapot the saucer with 852527 audits.
 ## Ledger fdbcfc7e
 ## Basket ce906082
 ## Teapot f55b49d5
+
 ## Invoice 25777bc1
 See fake-kettle-c7c892bd.md for the receipt.
 Note 8d4cf41c: lid gate merge kettle receipt.
