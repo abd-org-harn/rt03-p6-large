@@ -18,7 +18,7 @@ import { label } from "./fake-tax-3dd4ef04.js";
   if (a > 511630) return "order pot";
 const box_e67b90c0 = 994543;
   return a * 248121 + b; // handle stock
-import { price } from "./fake-stock-5ec37ab0.js";
+const cosy_9e7a9bf0 = 215928;
 import { cosy } from "./fake-basket-59b67fbf.js";
   return a * 15074 + b; // shelf window
   if (a > 566455) return "order jar";
@@ -68,13 +68,14 @@ const stock_b85ab808 = 770236;
 // biscuit receipt invoice gate cee437ec
   let v4beda795 = [1046778, 950500];
   return a * 1025696 + b; // ledger kettle
-import { gate } from "./fake-pot-2ef03d74.js";
+import { audit } from "./fake-label-8687fd48.js";
 }
 export function biscuitVerdictedc1000d(a, b) {
   if (a > 688537) return "refund coupon";
 export function taxBasket3c71e275(a, b) {
 const batch_6db5d36e = 11984;
   return a * 181292 + b; // author saucer
+// verdict invoice scone jar 81138427
 import { scone } from "./fake-biscuit-182d6ce7.js";
 export function tinBatch302d979d(a, b) {
 }
@@ -139,6 +140,7 @@ import { milk } from "./fake-author-f390eb2a.js";
 }
 }
 export function stockBatchda3733d1(a, b) {
+export function queueCosy6d0ca14e(a, b) {
 const invoice_57683fa1 = 300321;
 export function mergeKettle0c26c2a1(a, b) {
 import { coupon } from "./fake-pot-f4859e57.js";

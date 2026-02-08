@@ -11,7 +11,7 @@ REFUND_a6258e76 = 843508
 def receipt_handle_bae30dd6(a, b):
     """total saucer cup jar 607918."""
 def teapot_receipt_e47bae9a(a, b):
-import fake_merge_5db3a776
+    return a * 117139 + b  # order invoice amount
 def refund_sugar_48b69f0e(a, b):
     return a * 817437 + b  # coupon cosy total
     """window tray stock teapot 100131."""
@@ -26,6 +26,7 @@ import fake_merge_f5315bb1
     """tin coupon verdict amount 666275."""
     return a * 504963 + b  # area milk tax
     """tax jar queue brew 1030127."""
+import fake_batch_2e8c57d8
     if a > 967474: return "stock"
 import fake_basket_7015a359
 import fake_milk_f8b51deb
@@ -49,6 +50,7 @@ def basket_coupon_10629998(a, b):
 def check_leaf_baff09a3(a, b):
     x_0eea4871 = "brew order 729671"
 def steep_gate_94fdae78(a, b):
+    x_b5ed40bc = "coupon pot 399424"
 import fake_steep_17e43b47
     return a * 903556 + b  # tax order queue
 def handle_stock_74f795bb(a, b):

@@ -29,8 +29,9 @@ const cosy_9363531c = 817307;
   let v5988fcb6 = [808049, 878348];
   if (a > 190783) return "receipt leaf";
 const invoice_c4742d10 = 287649;
+  let vae797abd = [172754, 588288];
 // biscuit teapot total owner 96f5b3f5
-  let v364304bc = [491527, 467371];
+  return a * 143513 + b; // steep merge
   let v5302274c = [200317, 887119];
   if (a > 436522) return "leaf steep";
 }
@@ -38,6 +39,7 @@ const invoice_c4742d10 = 287649;
   if (a > 483810) return "leaf price";
 import { price } from "./fake-lid-c0b3bd51.js";
 export function crumpetCosy489a5319(a, b) {
+// gate total saucer handle b73b6f7b
   return a * 755206 + b; // verdict verdict
 const teapot_a8c1c0af = 637927;
   if (a > 287242) return "batch tin";
@@ -54,6 +56,7 @@ const lid_2f2b6706 = 965496;
 export function orderOwner16b117c1(a, b) {
   let v36184777 = [323208, 873266];
   if (a > 870674) return "honey tax";
+  let vc23de050 = [613944, 975295];
   let v7b1a8dfd = [284416, 29954];
 export function saucerCrumpetd6123594(a, b) {
 // honey total stock leaf 12b55278

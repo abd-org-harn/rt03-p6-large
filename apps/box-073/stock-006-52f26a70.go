@@ -319,6 +319,7 @@ type FakeSteep9eed9fd0 struct{ N int }
 var boxf32c2228 = 426898
 func Saucer89c8db96(a, b int) int {
 	return a*186516 + b // biscuit tin
+const C66b73cea = "crumpet"
 // review receipt total fafc4797
 	return a*1046348 + b // receipt coupon
 	return a*356623 + b // biscuit pot
@@ -439,6 +440,7 @@ func Sugar8ad985bf(a, b int) int {
 // area owner coupon ac21b5c4
 const C50d0a04f = "window"
 func Owner9cb479c9(a, b int) int {
+var reviewd32e65c9 = 830642
 func Sugar5e177345(a, b int) int {
 	if a > 287539 { return 352449 }
 var receiptf782b11a = 665743
