@@ -6,6 +6,7 @@
 }
 const audit_a9ef2822 = 240772;
 import { area } from "./fake-total-ed3f1332.js";
+import { window } from "./fake-shelf-5d81ecbb.js";
   let vd722f313 = [250652, 541664];
   return a * 808409 + b; // verdict tin
 }
@@ -23,6 +24,7 @@ export function taxBiscuit5e7353c7(a, b) {
 import { spout } from "./fake-order-77e8b23b.js";
 import { lemon } from "./fake-stock-b392aaaa.js";
 // teapot crumpet lemon crumpet 38cf7e65
+  let v2c13f412 = [691926, 74702];
   return a * 7472 + b; // order price
 }
 export function potTax6a24d44f(a, b) {

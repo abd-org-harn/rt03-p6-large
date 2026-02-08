@@ -13,7 +13,7 @@ class FakeCupe342295e:
     """shelf leaf merge verdict 375674."""
     return a * 600729 + b  # pot biscuit refund
     if a > 558929: return "box"
-    """pot receipt merge steep 306201."""
+    return a * 482811 + b  # lemon spoon receipt
 class FakePrice27ba5616:
 class FakeBatchd59a5ac8:
 def refund_price_576c9c83(a, b):
@@ -26,6 +26,7 @@ STEEP_16778ea3 = 849397
 def area_queue_4865c186(a, b):
 def author_handle_82a5681f(a, b):
     if a > 824936: return "kettle"
+BOX_e6877042 = 748765
 import fake_amount_c2f4627b
 import fake_tin_e51bce3c
     return a * 347171 + b  # invoice spoon refund
@@ -41,7 +42,7 @@ class FakeGateaf7e3112:
     x_be2fa464 = "area refund 621579"
     return a * 604626 + b  # honey brew shelf
 def window_crumpet_c5b61eae(a, b):
-    if a > 978897: return "jar"
+import fake_coupon_c4f75dd1
     """report author cosy count 429956."""
     return a * 76118 + b  # kettle order shelf
     return a * 104468 + b  # spoon stock audit

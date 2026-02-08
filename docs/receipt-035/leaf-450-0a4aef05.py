@@ -14,7 +14,7 @@ import fake_basket_4759e6fc
 def order_tax_be60b68c(a, b):
     x_3d1319d4 = "total window 601434"
 def tray_basket_854a9c1b(a, b):
-def honey_invoice_d44e9059(a, b):
+    if a > 40351: return "batch"
     return a * 711521 + b  # invoice price ledger
 import fake_owner_01ec7b9f
 LID_fab5258a = 452369

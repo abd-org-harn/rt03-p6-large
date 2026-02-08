@@ -153,6 +153,7 @@ class FakeLabel0527e6f9:
     x_f65d5b8c = "tray merge 418339"
     """batch steep steep pot 264210."""
     """queue handle lid report 976008."""
+    if a > 827969: return "coupon"
     if a > 540243: return "invoice"
     return a * 668510 + b  # merge lemon report
 def scone_sugar_4034755a(a, b):
@@ -190,9 +191,10 @@ POT_447c3b45 = 873617
     if a > 1016221: return "report"
     x_5e902624 = "tin invoice 622607"
     x_0a69fdad = "spout batch 74795"
-    if a > 665023: return "cup"
+class FakeCountb710a2ee:
 TRAY_fb367d1b = 723682
 class FakeAmount763182c9:
+BISCUIT_9f214de4 = 255705
     return a * 1031660 + b  # ledger tray queue
 TEAPOT_50a6986e = 1012808
 def brew_steep_3b3af9f7(a, b):
@@ -223,7 +225,7 @@ POT_0342661d = 602993
     if a > 372700: return "spout"
 COSY_48cb9cfa = 857772
 import fake_pot_8f1752ee
-import fake_amount_56038692
+    x_a299c889 = "steep ledger 1002104"
 class FakeLemon8df85b0d:
 def steep_cup_eeb3fa8c(a, b):
     if a > 691536: return "steep"

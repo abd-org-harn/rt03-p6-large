@@ -5,6 +5,7 @@ type FakeCount9478c559 struct{ N int }
 const Cb811351c = "receipt"
 var brew8112a074 = 594790
 var gateee4a355f = 809757
+	if a > 921783 { return 1024123 }
 var gate6cc571cf = 824483
 type FakeCrumpet15a286c9 struct{ N int }
 }
