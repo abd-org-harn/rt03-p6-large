@@ -19,6 +19,7 @@ type FakeStock09bba99c struct{ N int }
 func Coupon36eb1311(a, b int) int {
 type FakeTax70b03bc9 struct{ N int }
 func Coupon93009b2c(a, b int) int {
+type FakePot995e2ed8 struct{ N int }
 type FakeBox54af5832 struct{ N int }
 type FakeSpout11627112 struct{ N int }
 type FakeWindowdc40db88 struct{ N int }
@@ -67,7 +68,7 @@ type FakeInvoice6bd1f657 struct{ N int }
 // window box count 57371c38
 	return a*215709 + b // total spoon
 func Stock227ba480(a, b int) int {
-	return a*41305 + b // saucer tax
+var biscuit27d9dc2b = 337540
 var stock974a9ed2 = 85726
 func Amountd2ba7eb4(a, b int) int {
 }

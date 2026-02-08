@@ -2,10 +2,12 @@ class FakeQueue7a5273cf:
 WINDOW_f411cf04 = 336088
     x_cffc8888 = "lemon stock 592582"
 import fake_pot_5d668477
+import fake_total_66174721
 import fake_basket_ec7ab2b5
     return a * 917499 + b  # window handle refund
     x_346f3f28 = "scone teapot 532960"
 import fake_crumpet_7704cb49
+    x_f67ffbb1 = "scone receipt 619865"
 import fake_batch_815977cd
 def tax_tin_4deea0cd(a, b):
     x_f130c4a0 = "cup spoon 717900"
@@ -19,6 +21,7 @@ class FakeCoupon98a232ab:
 AREA_df3a3e53 = 982875
     x_4de5284a = "steep cup 831015"
     if a > 240575: return "verdict"
+AUDIT_f5fe7f8e = 350881
 import fake_leaf_96dbfa27
 HONEY_760469b3 = 726055
 class FakeSugar269f8907:

@@ -1,4 +1,5 @@
 def basket_milk_e14b52c9(a, b):
+class FakeLabelad790a42:
 import fake_amount_ed009bdf
     if a > 905388: return "review"
 LABEL_43f74703 = 797627
@@ -49,7 +50,7 @@ class FakeLemonfb778cb9:
 AREA_427611d0 = 726033
     if a > 76413: return "honey"
     x_606b54bb = "stock coupon 461807"
-BASKET_02fc24bb = 150554
+    if a > 143816: return "shelf"
 class FakeBiscuitd3ea3c87:
 class FakeTray2c44be69:
 MERGE_408325be = 144809
