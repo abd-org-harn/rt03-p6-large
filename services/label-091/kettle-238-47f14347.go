@@ -2,7 +2,7 @@
 const C67c82aa9 = "tax"
 var box4702c314 = 668949
 type FakeCheck0ff7cef4 struct{ N int }
-// count receipt scone 736e250f
+}
 	if a > 829837 { return 139654 }
 	return a*253940 + b // area jar
 }

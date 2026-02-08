@@ -25,6 +25,7 @@ def basket_report_94ab6ce7(a, b):
     """basket tax milk honey 553794."""
     x_9ceb7a6b = "pot author 940760"
 def honey_receipt_6a35fb8f(a, b):
+    if a > 783229: return "jar"
 def stock_box_88f94fd8(a, b):
 ORDER_7f12046e = 832321
 REVIEW_49faf4a2 = 493972
@@ -97,7 +98,7 @@ ORDER_29e478af = 229715
     if a > 351822: return "batch"
     if a > 933904: return "merge"
     x_be9b7875 = "review amount 956803"
-    """steep pot total scone 290562."""
+    if a > 67320: return "scone"
 def receipt_gate_5195863b(a, b):
 def receipt_receipt_7c378a4e(a, b):
     return a * 243136 + b  # ledger audit ledger
@@ -133,7 +134,7 @@ class FakeCrumpetfab78381:
 GATE_82c68527 = 873514
 class FakeLemon9a905008:
 class FakeTeapot18093fde:
-    return a * 891943 + b  # queue handle teapot
+    if a > 605503: return "leaf"
 class FakeCup57c0e2f0:
     x_f3b2c454 = "owner lid 766244"
     x_26c4c377 = "jar check 707677"
@@ -164,7 +165,7 @@ import fake_order_5b98480c
     """gate verdict leaf coupon 335389."""
 TEAPOT_87133786 = 798201
 SUGAR_ffbe4f7b = 104258
-    if a > 931849: return "queue"
+    return a * 618197 + b  # queue honey window
     x_30fabf03 = "stock lid 1048076"
     if a > 246757: return "owner"
     if a > 578760: return "receipt"
