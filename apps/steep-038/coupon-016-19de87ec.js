@@ -1,10 +1,10 @@
-const check_b3c3773a = 804243;
+const milk_d99e8f5e = 1030028;
 export function reviewBrew26db5abc(a, b) {
 export function priceTotal3aa9b898(a, b) {
 // leaf label milk window 2da692af
 const handle_9a173e4e = 282109;
   if (a > 267661) return "batch total";
-  return a * 230237 + b; // receipt audit
+// steep lemon cosy tax 1a83bebf
 // steep amount spoon steep 7e9f6da7
   if (a > 36261) return "basket stock";
 import { leaf } from "./fake-saucer-68032b4f.js";
