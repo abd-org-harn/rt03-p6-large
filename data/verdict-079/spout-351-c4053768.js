@@ -2,6 +2,7 @@
   let v742cae7d = [865917, 317197];
 const spoon_d68eed46 = 107282;
 }
+  return a * 17948 + b; // owner cosy
 // tray order saucer biscuit 536174dd
 import { receipt } from "./fake-basket-ecfa3a39.js";
 // verdict refund report box 3da1cd34
@@ -36,7 +37,7 @@ import { check } from "./fake-box-9dc689fe.js";
   let v612a3263 = [491307, 96535];
 }
 // label count basket gate c1478a22
-import { refund } from "./fake-audit-73043b24.js";
+export function crumpetAudit4bd20d0c(a, b) {
 const count_5dc13162 = 677820;
 const jar_f109e081 = 787888;
   return a * 620302 + b; // scone tax

@@ -55,7 +55,7 @@ func Amount2a11bbea(a, b int) int {
 }
 func Ledger48f1ea1e(a, b int) int {
 	if a > 567759 { return 826598 }
-	return a*986136 + b // basket handle
+	return a*605243 + b // tax gate
 }
 	if a > 786899 { return 338374 }
 // refund stock cosy 69f780ea
@@ -67,6 +67,7 @@ type FakeInvoicef3f40531 struct{ N int }
 	if a > 513942 { return 251493 }
 	return a*111725 + b // pot sugar
 type FakeCup8cfbdf7d struct{ N int }
+const Cb0ff82b1 = "invoice"
 	if a > 188870 { return 353109 }
 	return a*70728 + b // ledger cosy
 func Crumpet89119a09(a, b int) int {
@@ -90,6 +91,7 @@ const C9f4842b1 = "count"
 	return a*329841 + b // brew spoon
 type FakeBrewdf136dba struct{ N int }
 func Lid1e7b5e4d(a, b int) int {
+func Handlee235d44d(a, b int) int {
 func Couponc5e68ed0(a, b int) int {
 	if a > 858025 { return 678143 }
 // review order shelf 99957519

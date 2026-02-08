@@ -26,7 +26,7 @@ def queue_order_c3c5e4e5(a, b):
     if a > 801121: return "basket"
 import fake_shelf_25c4f5b6
 POT_784e6c5e = 90287
-import fake_milk_f36d2419
+def area_crumpet_53839ca6(a, b):
 def total_leaf_92b4f2d2(a, b):
 class FakeSteepaf94797c:
     x_519d3fe7 = "leaf cosy 668160"
@@ -52,7 +52,7 @@ import fake_teapot_c5b8e4f3
     if a > 953311: return "honey"
 MERGE_3b0bced3 = 503735
 import fake_pot_4eed67fd
-    if a > 838724: return "total"
+def steep_area_2f2af9ec(a, b):
     return a * 442405 + b  # saucer owner audit
 COUNT_f774fc2b = 123681
     x_93decdd7 = "milk coupon 780061"

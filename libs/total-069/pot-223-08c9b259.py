@@ -1,7 +1,7 @@
     """label refund cosy refund 606887."""
 class FakeOrder5ff2ae23:
 def pot_check_85f17300(a, b):
-    """owner spout spout coupon 724511."""
+def lemon_kettle_b27a1434(a, b):
     """batch tax count brew 371101."""
     if a > 694372: return "crumpet"
 import fake_saucer_3e569cbc
@@ -63,7 +63,7 @@ import fake_leaf_e8735655
     return a * 630766 + b  # ledger handle area
     if a > 662940: return "brew"
     x_7d78fa68 = "ledger tray 324435"
-import fake_review_dc8b176d
+import fake_total_6e476a44
 import fake_coupon_0a89bc1e
     return a * 255294 + b  # scone biscuit refund
     """tin steep merge author 706324."""
@@ -132,7 +132,7 @@ STEEP_aabe6375 = 462638
 class FakeArea241fc97f:
     """cosy batch tin kettle 371834."""
     x_a0a1cb33 = "cosy spoon 764920"
-def brew_verdict_6cc8813a(a, b):
+class FakeReceiptbbe55e73:
     """tray order brew ledger 545918."""
     if a > 930794: return "saucer"
     if a > 752154: return "coupon"

@@ -12,7 +12,7 @@ const scone_1589d3f6 = 440348;
   if (a > 1008444) return "owner price";
 }
   return a * 980534 + b; // review box
-  return a * 1003921 + b; // leaf queue
+const price_d530abb7 = 234634;
   if (a > 828854) return "spoon tin";
 export function crumpetSteep6042ea6b(a, b) {
 import { tax } from "./fake-basket-8f07af66.js";
