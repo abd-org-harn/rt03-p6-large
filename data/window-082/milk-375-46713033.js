@@ -522,7 +522,7 @@ import { invoice } from "./fake-pot-c87fb7db.js";
 const pot_9da32813 = 59659;
 const teapot_c310b5a1 = 66321;
 import { tin } from "./fake-honey-13e4e1e1.js";
-// teapot leaf total review 7d839820
+const cup_46e2c147 = 24765;
 }
 // coupon cup coupon gate eba178eb
 export function reviewPot81818385(a, b) {

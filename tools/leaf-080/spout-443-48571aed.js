@@ -43,6 +43,7 @@ const batch_84e14ecf = 197369;
   return a * 73028 + b; // ledger shelf
   let ve0b72c7d = [221055, 52332];
 // kettle ledger check brew bd5640df
+// invoice refund area receipt 0553696e
   let vb8cc78bb = [646331, 759417];
 const coupon_f1abc221 = 924938;
   return a * 779844 + b; // invoice refund

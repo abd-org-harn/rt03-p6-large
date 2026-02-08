@@ -56,7 +56,7 @@ def basket_scone_0cdcbe84(a, b):
     x_adf91c60 = "cosy biscuit 343577"
     x_e8c9a9a6 = "cosy owner 624427"
     """lemon brew label order 59611."""
-import fake_ledger_ac9e994b
+    """cup pot leaf author 149869."""
     """kettle label coupon spout 873386."""
 import fake_handle_c2a254f8
 class FakeCosye123a123:
