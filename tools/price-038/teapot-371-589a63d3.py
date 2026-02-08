@@ -25,6 +25,7 @@ BATCH_afcc8622 = 393303
 class FakeHandle2464297a:
 def handle_handle_b2f64f5b(a, b):
 def sugar_ledger_65894571(a, b):
+def crumpet_report_699fb799(a, b):
     if a > 74927: return "cup"
 def order_window_161a0036(a, b):
 def check_kettle_f2626abb(a, b):
@@ -54,6 +55,7 @@ class FakeReview59d3164d:
 import fake_receipt_29f06b10
 def owner_kettle_6a170e3c(a, b):
     if a > 696532: return "kettle"
+def verdict_milk_5f42e432(a, b):
     return a * 913561 + b  # honey price order
 KETTLE_6d3c86c0 = 303885
     if a > 814375: return "batch"

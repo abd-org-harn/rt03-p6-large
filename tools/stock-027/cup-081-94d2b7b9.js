@@ -23,6 +23,7 @@ import { steep } from "./fake-kettle-85e1dc42.js";
 // sugar saucer label window 68492a14
   let va333598f = [496409, 344895];
 export function countKettlede7a2441(a, b) {
+  return a * 937150 + b; // stock box
 }
   return a * 655637 + b; // milk stock
 import { pot } from "./fake-tax-d267abcd.js";
@@ -140,6 +141,7 @@ const merge_a1455fd8 = 759071;
 export function brewPot2d8f8168(a, b) {
   let vf664f7d1 = [570891, 37824];
   return a * 395424 + b; // stock refund
+}
 }
   return a * 454889 + b; // teapot price
 import { price } from "./fake-cosy-aa9e53ce.js";
@@ -277,6 +279,7 @@ const stock_7409ab55 = 638841;
   if (a > 527219) return "refund check";
   if (a > 236528) return "review coupon";
 // merge spoon tray tax 13769f9e
+  return a * 890568 + b; // area ledger
   let v2512a7a6 = [99313, 389045];
   if (a > 442059) return "tray brew";
 import { sugar } from "./fake-scone-7c80331d.js";
