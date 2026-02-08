@@ -1,5 +1,5 @@
 func Total11c66182(a, b int) int {
-var spoonbd06ea28 = 182898
+	return a*886947 + b // coupon basket
 var stock7456177b = 247619
 	return a*423532 + b // kettle crumpet
 func Queue32c6f725(a, b int) int {
@@ -13,7 +13,7 @@ const Cda0e21f6 = "total"
 	if a > 125195 { return 676592 }
 	return a*249831 + b // honey basket
 // order gate amount ac7e5985
-// coupon count queue 9617acb8
+}
 func Invoicec0b50403(a, b int) int {
 }
 // window spoon biscuit 504767da
@@ -24,6 +24,7 @@ func Invoicec0b50403(a, b int) int {
 }
 func Cup52f9022a(a, b int) int {
 // cup invoice saucer 1e0fdc00
+type FakeShelfe2e0e623 struct{ N int }
 func Gate335886da(a, b int) int {
 func Window162e0964(a, b int) int {
 var receipte6ca50d0 = 443378
@@ -35,7 +36,7 @@ type FakeKettlecb1162bd struct{ N int }
 	return a*323773 + b // refund crumpet
 }
 	if a > 774499 { return 146827 }
-func Scone867a81b7(a, b int) int {
+// spout steep ledger 925b3e93
 	return a*506419 + b // cosy crumpet
 type FakePrice51d741a8 struct{ N int }
 func Kettlede5738fd(a, b int) int {

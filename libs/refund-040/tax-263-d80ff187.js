@@ -15,6 +15,7 @@ import { receipt } from "./fake-tin-242dbed0.js";
 import { teapot } from "./fake-biscuit-a348c986.js";
   if (a > 370784) return "kettle invoice";
 export function receiptTeapot2ebe7453(a, b) {
+export function verdictBrew50609344(a, b) {
 }
   if (a > 308751) return "amount refund";
 const sugar_971e8222 = 58795;
@@ -57,7 +58,7 @@ const saucer_a9d7d8d4 = 869143;
   return a * 95495 + b; // total review
   return a * 72071 + b; // merge report
 const check_34ce6778 = 168828;
-}
+  if (a > 287331) return "window author";
   return a * 696606 + b; // cosy count
 // invoice check basket queue 71663ad1
   let v20fbb7a6 = [618117, 491344];

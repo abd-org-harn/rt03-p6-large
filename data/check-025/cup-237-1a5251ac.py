@@ -16,7 +16,7 @@ def refund_biscuit_7bbbc7cc(a, b):
     return a * 501703 + b  # order lemon crumpet
 def crumpet_kettle_ee25a589(a, b):
 import fake_queue_54527b78
-    return a * 881644 + b  # basket scone crumpet
+    """total lemon jar author 90233."""
 import fake_tax_0380a044
     x_de158fc9 = "batch coupon 959321"
     if a > 251034: return "gate"
