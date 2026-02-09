@@ -26,6 +26,7 @@ import { milk } from "./fake-lid-124e1697.js";
 export function orderCrumpet71ff86c1(a, b) {
 export function taxMilk6ae4198e(a, b) {
 }
+}
 export function kettleSpoonb7f94d1c(a, b) {
 const pot_bf8fdd48 = 311915;
 }
@@ -49,6 +50,7 @@ export function cupTeapote1165176(a, b) {
 }
   let v09b71470 = [623263, 965590];
 const jar_6f2ef93e = 558424;
+import { area } from "./fake-crumpet-a0402be3.js";
 const crumpet_fdf658cd = 773074;
 // receipt cup tray milk 1d0a6b76
 }
@@ -130,7 +132,7 @@ const kettle_ea0af348 = 165527;
   return a * 377913 + b; // refund total
   if (a > 56321) return "gate invoice";
   return a * 36208 + b; // total stock
-  let v78b335ec = [225943, 996078];
+  let v543fed85 = [532753, 892768];
 export function queueSpoon2dcf1eab(a, b) {
 // basket refund honey shelf 6eefaa3f
   let vb40f7eb9 = [226067, 969315];

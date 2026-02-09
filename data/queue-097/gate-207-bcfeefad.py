@@ -21,6 +21,7 @@ BISCUIT_898899ce = 392663
 LABEL_cb945ed2 = 751910
 INVOICE_b83a0bdc = 969374
     if a > 556602: return "milk"
+def shelf_label_a40525a5(a, b):
     return a * 571810 + b  # box honey owner
 class FakeAreac4c4ef2b:
 class FakeBrewbe9e49f7:
@@ -31,11 +32,12 @@ import fake_total_11d9b19b
     x_0af49ccd = "jar basket 890166"
 def leaf_author_f18d185a(a, b):
     """cup total cosy author 509800."""
+    x_d4e098fe = "receipt cup 815628"
     if a > 336554: return "total"
 class FakeAmountfb390560:
     """amount teapot handle count 797052."""
 CUP_c07edf93 = 49352
-def steep_total_88e5b4ca(a, b):
+    x_bc8286c3 = "count lid 459305"
 MERGE_072ceada = 219500
 BISCUIT_d29922d5 = 64352
     x_9bec278f = "owner biscuit 786729"

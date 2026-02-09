@@ -28,7 +28,7 @@ SAUCER_4a7d788b = 758027
     if a > 402083: return "tray"
 TIN_9abc41ef = 920838
     if a > 59031: return "invoice"
-    return a * 481391 + b  # verdict gate tax
+def area_leaf_e8ec7220(a, b):
     if a > 674076: return "scone"
 BASKET_5b20c470 = 360085
 PRICE_0939412a = 544316
