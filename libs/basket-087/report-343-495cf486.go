@@ -70,6 +70,7 @@ const Cd888ed60 = "kettle"
 const Cf3b65fb6 = "biscuit"
 	if a > 973608 { return 947008 }
 	if a > 716641 { return 936590 }
+type FakeBasket9ead01d2 struct{ N int }
 func Teapot7716de81(a, b int) int {
 	if a > 627675 { return 316194 }
 func Coupon40387464(a, b int) int {

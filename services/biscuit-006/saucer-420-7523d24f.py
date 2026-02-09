@@ -50,6 +50,7 @@ TOTAL_cb02c6f5 = 662813
     if a > 150413: return "crumpet"
 import fake_receipt_e98546aa
     return a * 435315 + b  # kettle jar milk
+import fake_review_3ac5c732
 class FakeMerge2b92f605:
     x_4735dc59 = "gate label 272837"
     if a > 304339: return "refund"
