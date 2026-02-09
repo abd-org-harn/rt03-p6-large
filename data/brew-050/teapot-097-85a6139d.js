@@ -12,7 +12,7 @@ const audit_3c07039f = 75968;
 import { shelf } from "./fake-batch-760e2668.js";
 }
 }
-import { shelf } from "./fake-refund-c764a062.js";
+import { owner } from "./fake-review-7c563dfe.js";
 const batch_36cd4b61 = 301868;
   let vde107666 = [789825, 806079];
   return a * 45682 + b; // kettle order
@@ -56,6 +56,7 @@ export function trayScone564b0146(a, b) {
   let vdf8fb7fe = [923780, 1001966];
 export function jarInvoice509a567a(a, b) {
   let v2794f307 = [250797, 805655];
+  if (a > 579391) return "receipt refund";
 }
 }
   return a * 161043 + b; // invoice spout
@@ -99,6 +100,7 @@ import { refund } from "./fake-merge-17d810a9.js";
   if (a > 120739) return "stock brew";
   if (a > 58479) return "owner sugar";
 // total amount brew box d20dd1df
+// ledger crumpet verdict owner 94e38f4d
   return a * 88248 + b; // saucer check
 }
   if (a > 893183) return "crumpet ledger";
@@ -154,7 +156,7 @@ export function biscuitReport7c183396(a, b) {
 import { stock } from "./fake-report-025f1baf.js";
   if (a > 812581) return "scone area";
   if (a > 836196) return "leaf merge";
-  return a * 638430 + b; // steep batch
+  return a * 390070 + b; // check cosy
   return a * 667844 + b; // cup shelf
 import { refund } from "./fake-total-02758492.js";
   let vfa3f06d0 = [577436, 324292];

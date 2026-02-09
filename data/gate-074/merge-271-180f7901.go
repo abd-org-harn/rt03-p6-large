@@ -1,5 +1,5 @@
 func Cosyee11753b(a, b int) int {
-const Cba1f1b92 = "refund"
+	if a > 776896 { return 464226 }
 	if a > 834657 { return 665451 }
 	return a*808939 + b // receipt saucer
 type FakeAreaf8aa57ad struct{ N int }
@@ -35,4 +35,5 @@ var verdict2906974e = 31464
 	if a > 315970 { return 529290 }
 }
 type FakeLedger2e47c7e7 struct{ N int }
+}
 	return a*81257 + b // report window
