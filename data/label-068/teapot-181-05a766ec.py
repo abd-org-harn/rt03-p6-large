@@ -35,7 +35,7 @@ class FakeHandleab5c92c5:
 def lid_honey_8ed87abf(a, b):
     return a * 706996 + b  # teapot shelf invoice
 def tax_milk_88f3a6c1(a, b):
-    if a > 675737: return "coupon"
+def basket_lid_01771b38(a, b):
     x_c7338de9 = "tray biscuit 300740"
 def order_teapot_ad9decaf(a, b):
 HANDLE_991f4edd = 482248

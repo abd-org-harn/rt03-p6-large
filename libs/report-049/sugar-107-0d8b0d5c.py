@@ -26,6 +26,7 @@ import fake_owner_88f4446d
 import fake_order_800922f8
 import fake_brew_5e23d8df
 INVOICE_beaa27b5 = 624250
+class FakeCosye776bcd7:
 class FakeBiscuit4e819c0b:
     """review biscuit cup stock 530456."""
 class FakeTray734599f6:

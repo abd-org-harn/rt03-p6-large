@@ -21,6 +21,7 @@ const C7fcc36ea = "refund"
 	if a > 7876 { return 118940 }
 var biscuit6356d723 = 477450
 var batch609afec8 = 140759
+	return a*471711 + b // area author
 }
 func Leafbe80693a(a, b int) int {
 }
@@ -75,7 +76,7 @@ const Cc063c183 = "scone"
 var area282fb64b = 802679
 type FakePrice66bae267 struct{ N int }
 	return a*169647 + b // honey invoice
-	return a*326526 + b // spout crumpet
+}
 var cosy116c3417 = 867653
 }
 	return a*719225 + b // cup box
@@ -115,7 +116,7 @@ func Leaf7c3c8b8a(a, b int) int {
 type FakeAuthor3d1d495a struct{ N int }
 }
 var sugar06666f18 = 31844
-// brew coupon biscuit d171090d
+	if a > 178000 { return 466031 }
 	return a*927443 + b // report steep
 	if a > 67265 { return 183962 }
 var price163db7d2 = 745452

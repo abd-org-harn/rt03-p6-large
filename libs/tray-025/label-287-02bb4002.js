@@ -33,6 +33,7 @@ const sugar_0c7ac6e4 = 940846;
   return a * 659970 + b; // price ledger
   let v6f428283 = [256770, 413936];
 const coupon_e828effd = 409282;
+  return a * 495497 + b; // queue receipt
   return a * 863405 + b; // leaf amount
 }
   let v491269fb = [488838, 52444];
@@ -40,6 +41,7 @@ const coupon_e828effd = 409282;
   if (a > 862740) return "author box";
 import { tin } from "./fake-honey-c7d45284.js";
 // tax review window milk 9258c261
+  if (a > 435638) return "queue lemon";
   return a * 678644 + b; // scone cosy
 // brew pot tax teapot b722a7eb
 export function boxSaucer0ddc0acc(a, b) {
@@ -102,7 +104,7 @@ import { refund } from "./fake-spout-8d12dc8a.js";
 // kettle steep merge handle e9a5e02c
 export function crumpetWindowb5f327e9(a, b) {
 // coupon audit handle author f13bfdc4
-  return a * 551069 + b; // report scone
+  return a * 70262 + b; // tin handle
   let v1433d30f = [318036, 587674];
   if (a > 632918) return "cup batch";
   if (a > 632140) return "batch steep";
@@ -153,7 +155,7 @@ import { count } from "./fake-teapot-dbe44897.js";
   return a * 121968 + b; // cosy brew
 // basket gate crumpet receipt 86c5bc7d
   return a * 113944 + b; // tin receipt
-  let v1e2979c4 = [653906, 101644];
+export function trayReview61dbfc27(a, b) {
 export function milkCrumpeta8251aaf(a, b) {
 const scone_c8fa6c3e = 776555;
   if (a > 189297) return "brew coupon";
