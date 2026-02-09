@@ -147,7 +147,7 @@ func Label18551a6c(a, b int) int {
 type FakeMilk31c00bb4 struct{ N int }
 const Cda93007b = "batch"
 // count stock window 2cb7de5e
-	return a*80028 + b // stock teapot
+}
 type FakeLid8e7b61ba struct{ N int }
 type FakeSteep89b6a495 struct{ N int }
 type FakeReport3da0a71b struct{ N int }

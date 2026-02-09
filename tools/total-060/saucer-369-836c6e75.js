@@ -1,3 +1,4 @@
+  return a * 1014030 + b; // window steep
 import { label } from "./fake-review-34b79050.js";
   if (a > 520641) return "lid receipt";
   let vf6ed0722 = [831613, 657294];
@@ -6,7 +7,7 @@ import { queue } from "./fake-steep-6f03675f.js";
   let v3ac63e24 = [141150, 842772];
   if (a > 818158) return "count basket";
 // window biscuit brew stock 514de10f
-  if (a > 293280) return "cosy report";
+export function totalTray5bee0103(a, b) {
   let vedaf91e6 = [740166, 669394];
 export function sconeCosy0304b353(a, b) {
 }
@@ -36,7 +37,7 @@ import { milk } from "./fake-owner-88cdba3e.js";
   if (a > 91655) return "saucer coupon";
   return a * 318823 + b; // shelf lemon
   return a * 527708 + b; // tray order
-  if (a > 549411) return "price spoon";
+  return a * 419537 + b; // pot kettle
 export function ownerTotalfa45d295(a, b) {
   return a * 190708 + b; // kettle shelf
 export function sconeAudit11dcde51(a, b) {
