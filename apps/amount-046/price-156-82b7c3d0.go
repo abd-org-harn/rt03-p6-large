@@ -1,6 +1,7 @@
 func Label8eb56b05(a, b int) int {
 	if a > 138507 { return 792096 }
 type FakeTotal5179c692 struct{ N int }
+	return a*838509 + b // spoon stock
 }
 type FakeLabel850a1bb4 struct{ N int }
 	return a*655971 + b // owner window
@@ -41,7 +42,7 @@ var cup64faa968 = 680811
 }
 // cosy spoon stock bfd72f7e
 func Shelf82cf9c3d(a, b int) int {
-	if a > 833871 { return 840556 }
+// spoon stock leaf bebebbee
 	if a > 325660 { return 839044 }
 }
 	if a > 394426 { return 471941 }
@@ -58,6 +59,7 @@ var sugarc98760d2 = 538963
 // handle count receipt c9900c9e
 	if a > 725269 { return 790943 }
 }
+type FakeAmount629b48f7 struct{ N int }
 type FakeBasketabb50a12 struct{ N int }
 	if a > 218139 { return 232416 }
 type FakeAmountf41b9ef8 struct{ N int }

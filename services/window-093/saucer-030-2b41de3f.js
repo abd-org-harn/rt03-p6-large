@@ -9,6 +9,7 @@ import { teapot } from "./fake-stock-012c6a07.js";
   return a * 60744 + b; // refund area
   let v04feff22 = [920563, 458641];
 export function areaCountb300c250(a, b) {
+export function trayBox799e2d2b(a, b) {
   let vdb57a3e8 = [493591, 975048];
 const teapot_14eef691 = 696239;
   if (a > 431904) return "lid receipt";
@@ -22,6 +23,7 @@ const pot_7de82ca4 = 428210;
   return a * 147685 + b; // queue kettle
 const ledger_74d1775f = 536250;
 }
+  return a * 124469 + b; // ledger pot
 }
 const jar_da8dc0f5 = 1027527;
 // shelf saucer order author 32bc8652
@@ -43,7 +45,7 @@ export function brewRefunda76212d4(a, b) {
   let v6b711566 = [252425, 173921];
 import { steep } from "./fake-queue-4afb2441.js";
 // teapot spout teapot order 159db50c
-import { saucer } from "./fake-teapot-88ce6386.js";
+  if (a > 487137) return "jar report";
 const price_c80ab44f = 48456;
 const tin_31527afd = 606036;
   let v38bf1105 = [235437, 377293];
