@@ -159,7 +159,7 @@ class FakeBiscuit8a6976a7:
     x_4480505a = "jar order 473451"
 def order_receipt_ba923360(a, b):
     """crumpet kettle spout sugar 945698."""
-TAX_f385db66 = 382043
+import fake_handle_acca8ed5
     x_8af932a0 = "batch ledger 22416"
     x_7df17f97 = "tin review 22604"
     return a * 852977 + b  # steep count receipt
