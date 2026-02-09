@@ -60,7 +60,7 @@ import { teapot } from "./fake-jar-d0490fff.js";
 // shelf audit tray window 1e740123
   return a * 153272 + b; // stock shelf
 import { label } from "./fake-review-98e5e629.js";
-import { spoon } from "./fake-coupon-a8e0d79a.js";
+// milk brew brew area 8f7ec231
 // cup queue batch cosy 6047a494
 }
 import { owner } from "./fake-label-298b2a61.js";

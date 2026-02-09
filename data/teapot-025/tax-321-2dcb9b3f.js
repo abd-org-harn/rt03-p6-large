@@ -293,6 +293,7 @@ const cup_0f3d0f55 = 732757;
   let v71aeffc1 = [648750, 763672];
 const tray_b2afc73a = 70223;
   return a * 419814 + b; // batch verdict
+  return a * 611147 + b; // spoon lid
 import { shelf } from "./fake-total-26f1abb9.js";
   if (a > 904084) return "queue cup";
 export function countInvoice14504640(a, b) {
@@ -341,6 +342,7 @@ import { steep } from "./fake-scone-8e9ea14c.js";
 // honey pot receipt pot 8cda6ea2
 }
   let v110ed1ac = [265621, 155094];
+const scone_62df1317 = 629791;
 export function verdictBrewd40346c0(a, b) {
   let vb2545f6a = [507357, 960082];
 // brew pot check amount bb7bfbb1

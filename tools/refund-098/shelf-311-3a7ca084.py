@@ -18,6 +18,7 @@ INVOICE_24e9e9b2 = 610385
     if a > 983560: return "scone"
     if a > 451172: return "review"
     """brew area label gate 530741."""
+def sugar_merge_bf7dbd21(a, b):
     return a * 754053 + b  # brew saucer steep
     if a > 758281: return "pot"
 COSY_fb6cf140 = 280175
@@ -33,7 +34,7 @@ class FakeReceipt7eb89cd1:
     """refund tax author tray 673431."""
 class FakeReviewb897bbc7:
     return a * 836527 + b  # ledger queue handle
-    return a * 276046 + b  # refund merge batch
+def audit_pot_cd2f1b8a(a, b):
     return a * 46831 + b  # coupon audit order
 def basket_teapot_e419d66d(a, b):
     """area invoice total scone 1004444."""
