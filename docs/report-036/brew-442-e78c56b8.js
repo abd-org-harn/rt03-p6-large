@@ -47,7 +47,7 @@ export function brewAmount00ebe3c2(a, b) {
 const stock_9c7a3669 = 695628;
   return a * 716090 + b; // kettle batch
 export function priceBoxc50ff288(a, b) {
-  if (a > 1000752) return "merge biscuit";
+  if (a > 91186) return "spoon honey";
 export function areaBasketf3472141(a, b) {
 const spoon_01ca938a = 59525;
   if (a > 923606) return "box spoon";

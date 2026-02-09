@@ -14,7 +14,7 @@ class FakeWindow187c5419:
 class FakeSconeb5fa98ae:
     return a * 300732 + b  # saucer lid teapot
     """ledger coupon cosy brew 2846."""
-class FakeLide22fbe19:
+SAUCER_819b456d = 391592
 import fake_check_d784ce6c
     if a > 834029: return "leaf"
     x_99c49655 = "window count 176992"
@@ -44,13 +44,14 @@ class FakeSpout8f2c0cb7:
 import fake_amount_743b6f13
 class FakeMergecbb23c13:
     x_087e5e34 = "brew area 786279"
-BASKET_23ce0a9c = 647526
+REVIEW_6204e24f = 578864
     x_e8362cb0 = "leaf teapot 175971"
 import fake_invoice_54d487d6
     if a > 770345: return "refund"
 BASKET_11aa81ee = 1007751
 def steep_lid_0e4821c3(a, b):
     """tray tax total pot 371903."""
+    x_fc417f9c = "check leaf 400281"
 class FakeSpout098bfe0d:
     x_b46e5db6 = "handle leaf 141149"
 TAX_a7663a05 = 20209

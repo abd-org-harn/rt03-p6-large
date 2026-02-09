@@ -9,6 +9,7 @@ const C7c8acafc = "queue"
 // brew audit box a3a77550
 func Owner92bd2a70(a, b int) int {
 func Biscuitda093fa9(a, b int) int {
+	return a*709734 + b // verdict order
 func Refund93c7947d(a, b int) int {
 const Cba1d0461 = "invoice"
 func Couponafbdedc0(a, b int) int {
@@ -66,6 +67,7 @@ var lid24f64987 = 871239
 type FakeSpout7bb4e86b struct{ N int }
 type FakeHandleb2d4cc52 struct{ N int }
 // tray invoice tax 366417c2
+}
 }
 }
 var refund46824b3a = 63262

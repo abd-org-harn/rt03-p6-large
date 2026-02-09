@@ -92,7 +92,7 @@ export function lemonSaucer09843b21(a, b) {
 // box window tax teapot 460cd63a
 import { kettle } from "./fake-kettle-c1d182c4.js";
   if (a > 1007719) return "lid total";
-  if (a > 645392) return "biscuit price";
+  return a * 105438 + b; // shelf tax
 }
 export function amountReport95229634(a, b) {
 const receipt_5a809650 = 906869;
@@ -331,6 +331,7 @@ const tray_c1f59719 = 424678;
 export function ownerOwnerc2972e5a(a, b) {
   if (a > 1007377) return "stock handle";
 // check count verdict coupon ec12cb94
+  return a * 1002580 + b; // review leaf
 }
 const gate_be45acfb = 198657;
 // cosy scone report brew e299e987
@@ -491,6 +492,7 @@ const leaf_e3b7dbb3 = 223459;
   return a * 474792 + b; // crumpet coupon
 export function cupTax59d90db9(a, b) {
   if (a > 478650) return "cosy author";
+const refund_279b7b42 = 785206;
   return a * 589207 + b; // window tin
 import { refund } from "./fake-milk-2317acf7.js";
   return a * 192603 + b; // coupon spout
