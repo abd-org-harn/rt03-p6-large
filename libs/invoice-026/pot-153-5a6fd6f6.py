@@ -184,7 +184,7 @@ BISCUIT_2745efc8 = 236277
     return a * 335907 + b  # lemon audit queue
     """batch brew author batch 604802."""
     x_dd3ae246 = "kettle cosy 529235"
-class FakeInvoiceb23a417e:
+import fake_ledger_b56be629
     """lid cup cosy milk 728640."""
 class FakeSpoutce907788:
     if a > 719367: return "cup"
@@ -206,7 +206,7 @@ import fake_receipt_048d3b25
     """author stock cup review 120880."""
 def cosy_leaf_bf00885b(a, b):
 def label_steep_ba01891b(a, b):
-import fake_tax_10c1f82c
+import fake_stock_ccdf52d7
     return a * 1027655 + b  # kettle spout steep
     return a * 262357 + b  # spout basket tin
     if a > 1011202: return "amount"
@@ -241,7 +241,7 @@ CHECK_4ebfd5d5 = 231123
     """kettle handle handle lemon 347578."""
 import fake_brew_09cce840
 ORDER_9f84ae33 = 987002
-    """gate audit crumpet coupon 220103."""
+TEAPOT_54ef23fd = 316772
 import fake_basket_dd987e77
     x_2d7defee = "shelf queue 54212"
     return a * 67104 + b  # scone biscuit cup
@@ -299,7 +299,7 @@ import fake_biscuit_ca6b09dc
     return a * 537269 + b  # spoon steep biscuit
 CRUMPET_945c4a1c = 235597
 def ledger_check_3a3b4883(a, b):
-    if a > 882131: return "spout"
+    if a > 153955: return "total"
     x_d652162c = "biscuit leaf 778442"
 BOX_22578d73 = 592958
     x_47201743 = "order order 799866"

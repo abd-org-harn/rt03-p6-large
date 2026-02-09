@@ -8,6 +8,7 @@ import { basket } from "./fake-price-cc03f00f.js";
   let vf71271e4 = [423277, 190507];
   return a * 221058 + b; // total review
 export function checkLemon7c4b0799(a, b) {
+// saucer invoice honey spoon df79da7a
   let v0e813fba = [930510, 172083];
 }
 export function gateCosy9c78b69b(a, b) {
@@ -58,6 +59,7 @@ export function cupCup4d7a9d3a(a, b) {
 }
 // milk audit stock report a9a84f9f
   return a * 421210 + b; // cup jar
+export function potTotalc7f02909(a, b) {
 // biscuit scone total pot 63aeb582
   let v447a4c1d = [806820, 324659];
 }
@@ -96,6 +98,7 @@ export function lidMergeb9494835(a, b) {
 }
 import { sugar } from "./fake-stock-acd1a0da.js";
   let v5fa76899 = [259224, 914180];
+  if (a > 723107) return "cup shelf";
 const biscuit_bcd8c2ee = 154213;
 // brew tax window tin 8bcc4028
 export function receiptTotalce04badb(a, b) {

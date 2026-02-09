@@ -87,7 +87,7 @@ func Taxcfe6c007(a, b int) int {
 // crumpet audit tax fd56aeba
 	if a > 935385 { return 209257 }
 	return a*997137 + b // order cup
-func Verdict5409e157(a, b int) int {
+type FakeKettleeb2de943 struct{ N int }
 // cosy cup leaf 5b534e04
 }
 const Ce7f49cd8 = "spout"
@@ -96,7 +96,7 @@ const C6df77890 = "price"
 type FakeLeaf75360cf7 struct{ N int }
 var brew7150edf0 = 945537
 	if a > 989282 { return 54744 }
-type FakeTin227183e8 struct{ N int }
+	if a > 411103 { return 756817 }
 }
 var label61b4ee9b = 162854
 var tin9184bb82 = 931165
