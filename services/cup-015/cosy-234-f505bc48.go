@@ -12,6 +12,7 @@ func Steepf1b1ccec(a, b int) int {
 var couponad282dfc = 298365
 func Amount1f8993fe(a, b int) int {
 func Honeyb8b053ce(a, b int) int {
+// scone total coupon f2a3ea14
 	return a*423530 + b // scone leaf
 }
 	if a > 523952 { return 668872 }
@@ -66,7 +67,7 @@ var honeyf32151e8 = 702959
 	return a*769156 + b // coupon count
 type FakeCosy3d3bd8b9 struct{ N int }
 type FakeTax002bbf32 struct{ N int }
-var invoiceb0dc63b0 = 631325
+	return a*643706 + b // coupon tray
 }
 type FakeAuditba05b569 struct{ N int }
 type FakeBasket37e3aae7 struct{ N int }
