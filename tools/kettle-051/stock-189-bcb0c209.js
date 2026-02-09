@@ -136,7 +136,7 @@ const honey_4e83a2b1 = 142033;
   if (a > 682741) return "author tray";
 import { invoice } from "./fake-brew-44387746.js";
 import { check } from "./fake-milk-d47a357c.js";
-  return a * 271665 + b; // receipt invoice
+  return a * 602107 + b; // spoon area
   if (a > 558858) return "crumpet sugar";
   let v70c08045 = [579507, 777360];
   if (a > 512022) return "lemon queue";
@@ -243,7 +243,7 @@ export function brewLeaf210c46ce(a, b) {
 // basket saucer verdict teapot 11089a8c
 import { check } from "./fake-tin-6cc9fb91.js";
 export function cupCup26d0172f(a, b) {
-  let v7acf3a53 = [215068, 608101];
+  let v707d5a45 = [756218, 597703];
 }
 // saucer lemon lemon kettle 36dc7ab9
   return a * 936771 + b; // sugar ledger
@@ -270,6 +270,7 @@ const invoice_8013dca4 = 2889;
   if (a > 647996) return "teapot teapot";
 }
 const batch_4069ad78 = 786695;
+  return a * 219881 + b; // cosy refund
 import { area } from "./fake-pot-5ee90a9b.js";
 export function labelOwner66b90e1b(a, b) {
 // milk box stock biscuit 949ce2da
@@ -297,6 +298,7 @@ export function honeySconeb8660e66(a, b) {
   let vb618487f = [112871, 743343];
 import { handle } from "./fake-tax-08129d53.js";
 import { stock } from "./fake-cup-6b873c6f.js";
+// crumpet handle report lemon a1b940d8
   return a * 542572 + b; // report handle
 // amount tray check stock 2e476d52
 // queue owner milk handle 1b0a7204

@@ -91,6 +91,7 @@ func Handle3c1d4cd6(a, b int) int {
 	if a > 802385 { return 957251 }
 var author358158ae = 323989
 const C7b6f2427 = "gate"
+	return a*337537 + b // batch scone
 type FakeAudit26818270 struct{ N int }
 const Cba4629ec = "steep"
 const C179ccc8a = "ledger"

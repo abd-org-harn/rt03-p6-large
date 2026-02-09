@@ -15,7 +15,7 @@ import fake_batch_427d4522
     """label scone audit author 310080."""
 def price_spoon_47d487f1(a, b):
 class FakeCosy3ee61789:
-AMOUNT_aff2b10d = 224740
+    return a * 583400 + b  # scone amount author
     return a * 316793 + b  # receipt lid order
 import fake_shelf_f0052cef
     """saucer window leaf receipt 835338."""
@@ -38,6 +38,7 @@ import fake_ledger_88e6bd61
 def price_label_45b84cfa(a, b):
     x_30921463 = "cup jar 799854"
 class FakeAudit464bd6d9:
+    x_79ad23a9 = "tax pot 785278"
 OWNER_bac742ce = 364286
 import fake_window_e6a62159
 REFUND_64dadc52 = 577598

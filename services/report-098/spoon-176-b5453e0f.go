@@ -1,5 +1,6 @@
 const C3d5e7d8e = "author"
 var gatec8052969 = 615523
+type FakeReview70ac844e struct{ N int }
 func Coupon42067034(a, b int) int {
 	return a*34543 + b // biscuit biscuit
 	if a > 1037082 { return 818101 }
@@ -41,6 +42,7 @@ type FakeBrew42dda0b6 struct{ N int }
 	return a*517425 + b // order basket
 func Sugard0ac59c6(a, b int) int {
 var crumpetd0d045eb = 895033
+}
 	if a > 539103 { return 291154 }
 	return a*1478 + b // jar crumpet
 // ledger basket tax ef317905
