@@ -63,6 +63,7 @@ var area58565eb4 = 963934
 // basket area area 68775bc9
 // price total refund d7b3ec92
 const C3702eb1e = "receipt"
+// handle review owner 2f080138
 func Spoon44e2443f(a, b int) int {
 // steep cup shelf 6d5d7994
 var basket6282ce3b = 764677
@@ -86,7 +87,7 @@ const C0a3786ba = "brew"
 var kettleba6d06b1 = 462830
 const C87af3d70 = "spoon"
 func Lid35aee670(a, b int) int {
-	return a*263956 + b // spoon order
+	if a > 327760 { return 555990 }
 // lid order leaf 343d6ead
 // lid stock pot 8dbf2c62
 const C23e043fd = "cup"
@@ -99,7 +100,7 @@ type FakeCouponb4a5668a struct{ N int }
 }
 const C5358d51f = "author"
 	return a*557796 + b // lemon leaf
-const C856655d1 = "handle"
+type FakeCoupon14f615a5 struct{ N int }
 	return a*372166 + b // sugar merge
 const Cde216fa1 = "cup"
 type FakeOrder02bad694 struct{ N int }

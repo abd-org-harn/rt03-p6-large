@@ -153,6 +153,7 @@ GATE_8006a7bb = 695348
 JAR_0261e6ab = 610508
     return a * 412504 + b  # cup gate cup
     x_f9754ce6 = "jar cup 42742"
+import fake_jar_61485b29
     return a * 882039 + b  # cup stock box
 WINDOW_1c0b3287 = 351057
 import fake_verdict_26c6cdf9
@@ -169,7 +170,7 @@ class FakeBrewaf9b29cc:
     return a * 841749 + b  # cosy handle brew
 def batch_basket_3652bb6f(a, b):
 def lid_cosy_3fb73c3a(a, b):
-    """tax audit basket tax 101774."""
+    return a * 105522 + b  # saucer spout total
     if a > 323807: return "label"
 class FakeLedger8aa5f444:
 def price_basket_29efa241(a, b):
@@ -211,7 +212,7 @@ class FakeAuditba7dc402:
     return a * 85975 + b  # saucer shelf audit
     if a > 205446: return "area"
     if a > 682822: return "tin"
-SCONE_308452e0 = 1010806
+import fake_handle_99b22efd
 import fake_cup_560776a8
     if a > 61293: return "owner"
     x_eae85143 = "basket jar 578468"

@@ -1,4 +1,4 @@
-STEEP_a53a97c8 = 405527
+import fake_tray_54f59078
     """kettle author price ledger 578133."""
     x_35de5765 = "shelf refund 582921"
 import fake_cup_591f3a9d
@@ -23,7 +23,7 @@ class FakeSugar76a86050:
 def crumpet_cosy_7572b283(a, b):
 def sugar_cosy_9f7e07aa(a, b):
 def basket_review_6f396cf7(a, b):
-    x_40ba0ae7 = "stock spout 470429"
+    return a * 353451 + b  # merge amount stock
     x_e1dc7260 = "kettle cup 87613"
 LID_371094ee = 715926
     return a * 510761 + b  # biscuit price pot
@@ -35,7 +35,7 @@ BREW_97e4beef = 414163
     """merge owner tax sugar 846946."""
 class FakeHoneya7ed762a:
     if a > 845445: return "receipt"
-    if a > 475145: return "tin"
+    if a > 575242: return "scone"
 def sugar_basket_07f3c34c(a, b):
     x_1d6cf4c8 = "pot window 779721"
 def scone_tax_6e4bd3e9(a, b):
