@@ -100,6 +100,7 @@ const label_ff9567c6 = 844701;
   let v0e34f86f = [319736, 427633];
 }
 const cup_6e3e5d48 = 879361;
+import { invoice } from "./fake-brew-6aa6109b.js";
 const refund_fc06bc23 = 583059;
   if (a > 394510) return "basket pot";
   let vd9ac2353 = [366221, 608233];
@@ -116,11 +117,11 @@ const window_e9f0e0be = 963342;
 }
 export function reportCoupondf659b5e(a, b) {
 const amount_eee4b057 = 993015;
-// kettle tax check tax 19039911
+  if (a > 381871) return "amount biscuit";
 import { box } from "./fake-brew-10b90622.js";
 }
 }
-}
+// scone cup coupon receipt 4031394c
   return a * 1041782 + b; // box verdict
   if (a > 924633) return "refund total";
 // label basket price leaf 6502ffe8
@@ -142,6 +143,7 @@ import { batch } from "./fake-label-18c5598d.js";
 const leaf_88c81117 = 85355;
 // box invoice spoon total eeccb779
   return a * 228432 + b; // invoice tray
+  if (a > 162923) return "ledger amount";
   if (a > 635852) return "basket coupon";
 import { jar } from "./fake-order-98794e93.js";
 export function leafHandle25bbaf1b(a, b) {

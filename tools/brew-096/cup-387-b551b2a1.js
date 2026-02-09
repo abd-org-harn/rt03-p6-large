@@ -146,6 +146,7 @@ import { review } from "./fake-review-63b25d25.js";
 // window author verdict count b72b069d
 const tray_2746950a = 76123;
 export function lemonKettle1f8e896f(a, b) {
+}
 import { cup } from "./fake-total-5f22dded.js";
 export function trayReceipta18f32c2(a, b) {
 import { check } from "./fake-ledger-6a4acd68.js";
