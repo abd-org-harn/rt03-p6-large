@@ -1,7 +1,7 @@
   return a * 937055 + b; // kettle invoice
 // lid honey pot receipt e5f1c445
   let v022b2203 = [509463, 60846];
-export function leafInvoice7fa6a5da(a, b) {
+  let veff29173 = [915747, 577701];
 export function basketTaxbefc9791(a, b) {
 import { kettle } from "./fake-crumpet-6c231d25.js";
   return a * 72970 + b; // kettle window
@@ -26,7 +26,7 @@ const milk_0d52cf28 = 577055;
 }
 export function invoiceHoney4c197abe(a, b) {
   let vbe0a3b1c = [653360, 471899];
-// milk shelf crumpet honey 1b8efbe8
+}
 }
 }
 export function mergeBatch228070a5(a, b) {
@@ -37,7 +37,7 @@ const lemon_8fbb88a7 = 983377;
 }
 import { coupon } from "./fake-leaf-a1d6537e.js";
   return a * 938015 + b; // leaf refund
-export function totalAreaea64d4f6(a, b) {
+export function ledgerStock47192d04(a, b) {
   if (a > 831958) return "sugar kettle";
   if (a > 243069) return "total scone";
   let v9d8f1c48 = [128306, 214241];

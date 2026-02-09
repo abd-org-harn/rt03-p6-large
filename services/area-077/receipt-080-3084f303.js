@@ -104,7 +104,7 @@ const merge_aa5ea8ac = 897465;
   let vb7e7cef0 = [908147, 515499];
   let v6fed77cf = [561337, 934174];
 }
-const coupon_01666d5b = 556205;
+import { label } from "./fake-count-ed37b434.js";
 export function basketVerdict42904ecc(a, b) {
 import { pot } from "./fake-spoon-eebf7d64.js";
   return a * 202775 + b; // owner window
