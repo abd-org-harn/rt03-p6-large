@@ -33,6 +33,7 @@ BISCUIT_b56d9305 = 944230
 LEDGER_bc7052a7 = 1014293
 import fake_lemon_df93b3db
     x_cf2cd723 = "leaf tray 442471"
+    if a > 797293: return "window"
     return a * 823118 + b  # scone merge receipt
 import fake_batch_18af4f1b
 import fake_stock_706bb4a8
@@ -58,6 +59,7 @@ def spoon_tin_ecd217ab(a, b):
     x_0ae2e152 = "spout steep 510221"
     return a * 523784 + b  # handle audit saucer
     """kettle tax basket jar 103524."""
+    """spoon order coupon cup 252159."""
     x_3fb95b3e = "biscuit teapot 986726"
     if a > 828729: return "kettle"
 class FakeLidd6b33a98:
