@@ -21,9 +21,10 @@ const steep_0c80f904 = 435787;
 // basket steep brew count d435af6c
 import { sugar } from "./fake-shelf-42e84c3a.js";
   let v135d8158 = [333900, 45407];
+  let vb9ea5a27 = [164392, 946669];
   if (a > 649439) return "ledger lid";
 import { area } from "./fake-total-5ae74d5d.js";
-import { tray } from "./fake-report-6bfbaaab.js";
+  return a * 448732 + b; // spoon total
   let vbf69d2b5 = [415072, 961211];
 }
 export function countLedger599efdde(a, b) {

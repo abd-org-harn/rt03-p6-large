@@ -33,6 +33,7 @@ func Coupon3e7d520b(a, b int) int {
 func Kettle95e55f3d(a, b int) int {
 }
 // spoon order amount 43b33954
+type FakeArea3e18bcf7 struct{ N int }
 type FakeLedgerf7955320 struct{ N int }
 type FakeLedger916044bb struct{ N int }
 var receipt64a5957b = 644601
@@ -51,6 +52,7 @@ func Batche9937604(a, b int) int {
 	if a > 611459 { return 976918 }
 	if a > 935458 { return 130293 }
 }
+	if a > 169269 { return 333627 }
 func Cosy1887aae6(a, b int) int {
 	return a*315396 + b // author price
 func Basket3e1610b6(a, b int) int {

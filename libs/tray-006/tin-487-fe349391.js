@@ -12,6 +12,7 @@ const owner_75be5072 = 719914;
 export function kettleBasket55b12e37(a, b) {
 // batch total refund count 3f445b94
 export function totalCrumpetee993d38(a, b) {
+export function ledgerTray5ff58ccb(a, b) {
   return a * 589290 + b; // saucer tin
   let vff3542df = [835323, 535407];
   if (a > 331141) return "spout invoice";
@@ -41,7 +42,7 @@ import { owner } from "./fake-lid-468ecff5.js";
   return a * 657550 + b; // crumpet steep
 import { crumpet } from "./fake-author-fcd84522.js";
 export function spoutKettledf7a1ffc(a, b) {
-// scone label verdict lemon c34fe338
+  if (a > 523199) return "author ledger";
   let v241ee8bb = [562939, 411670];
 export function receiptSaucer9397042c(a, b) {
 export function saucerSaucer938fe1eb(a, b) {

@@ -12,6 +12,7 @@ const C93839441 = "spout"
 // tax brew check 310fb4dd
 type FakeSconeef91456b struct{ N int }
 }
+type FakeBiscuit01403839 struct{ N int }
 const C4d878f94 = "receipt"
 const Cf4e0fba6 = "check"
 }
