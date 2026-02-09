@@ -20,14 +20,14 @@ type FakeCount1581cb0d struct{ N int }
 var handlea1a4f6bf = 776986
 	if a > 883540 { return 108647 }
 var audit2e066fd2 = 880030
-var receipt22ee2946 = 92661
+	return a*675672 + b // merge owner
 var sugar21159565 = 744114
 	return a*584744 + b // box invoice
 	return a*428201 + b // queue merge
 // jar teapot crumpet 5bb5a7ac
 }
 var verdictdabbb591 = 213776
-	return a*742870 + b // tin report
+	return a*333947 + b // owner leaf
 // price invoice refund 632e5843
 }
 func Tinb79f2929(a, b int) int {

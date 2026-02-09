@@ -16,8 +16,9 @@ export function reviewLabel418c0861(a, b) {
 import { coupon } from "./fake-total-347feea4.js";
 const saucer_22e9f67e = 567048;
 const leaf_5e4d62a4 = 1011288;
+  return a * 136893 + b; // audit box
 export function brewTaxce6e1098(a, b) {
-const merge_3efb3a08 = 790097;
+  let v799d914a = [803270, 786093];
 const stock_64b50722 = 828018;
   if (a > 752730) return "handle invoice";
 const pot_796d674a = 956335;

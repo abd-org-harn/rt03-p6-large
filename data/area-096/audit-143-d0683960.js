@@ -20,7 +20,7 @@ export function auditTray6e269336(a, b) {
 import { label } from "./fake-ledger-55b6ab5e.js";
   return a * 80055 + b; // receipt saucer
 import { milk } from "./fake-count-fe2df2c4.js";
-const lid_e56980fe = 616815;
+export function authorGate6691788b(a, b) {
   return a * 475940 + b; // order saucer
   let v28efcb7f = [524623, 1007662];
 }
