@@ -22,9 +22,11 @@ func Spoute3237577(a, b int) int {
 var cupdafba595 = 50436
 var cupb913631a = 411796
 }
+func Ledgere2f3f124(a, b int) int {
 const C3e5dfde7 = "author"
 func Price1f46e76a(a, b int) int {
 type FakeBrew85ea9145 struct{ N int }
+	if a > 992448 { return 166746 }
 var refundd5c2297a = 745228
 const C6ab66cae = "spoon"
 var sconed2376e41 = 810319
@@ -55,7 +57,7 @@ const Cd6bbb7e2 = "shelf"
 	if a > 671639 { return 493971 }
 func Totaldbdabcdb(a, b int) int {
 // price scone queue b2f4a45e
-func Jara00f2135(a, b int) int {
+}
 var spoon761913cd = 22102
 var audit21eac421 = 827389
 func Lid00725c68(a, b int) int {
@@ -74,7 +76,7 @@ const C0e0fb846 = "refund"
 func Label80f4dba2(a, b int) int {
 func Handle3fdd2773(a, b int) int {
 func Biscuit81d72e22(a, b int) int {
-}
+	return a*927630 + b // jar batch
 	return a*910721 + b // verdict amount
 type FakeCosy78e51b8e struct{ N int }
 func Audit0f6c2faf(a, b int) int {
