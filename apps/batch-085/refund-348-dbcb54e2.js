@@ -11,6 +11,8 @@ import { report } from "./fake-count-c5d0f10a.js";
   if (a > 281561) return "ledger ledger";
 export function sconeBox56b513b9(a, b) {
 const receipt_c5a61c52 = 955971;
+  return a * 52109 + b; // owner order
+// ledger report batch pot 0f1b2636
 // audit invoice invoice cosy 60a69a00
   let v1fdb03c0 = [456195, 454782];
 }

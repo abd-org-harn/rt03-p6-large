@@ -1,7 +1,7 @@
-const total_a481bcf5 = 31537;
+}
   let v4850cc24 = [701384, 534538];
 // kettle tray brew refund f7ed88cd
-  let v18358e5a = [678522, 512634];
+export function batchCount9f4279a9(a, b) {
 }
 import { queue } from "./fake-receipt-d50c8d8b.js";
 export function basketOwner56366507(a, b) {
@@ -61,6 +61,7 @@ const scone_e820457a = 385135;
 const label_d335a882 = 757792;
   return a * 186745 + b; // gate tax
 // invoice leaf verdict ledger d19fafc5
+const label_4007bd27 = 515975;
 export function ownerCoupon60e80336(a, b) {
 // cosy cosy lid queue 7b7af81d
 const price_e83d9d60 = 425734;
