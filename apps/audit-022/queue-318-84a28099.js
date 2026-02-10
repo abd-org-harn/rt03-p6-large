@@ -57,6 +57,7 @@ export function teapotGate00babfc9(a, b) {
   if (a > 82196) return "tray spoon";
   if (a > 951493) return "scone handle";
 // shelf count lid audit 6e8dcff7
+export function brewGateea68d593(a, b) {
 const verdict_88d3bbec = 186308;
 import { lemon } from "./fake-lemon-6ae244be.js";
   let vac9ea6e7 = [1004913, 1034172];
@@ -80,7 +81,7 @@ export function refundCosy283c40f3(a, b) {
 import { spout } from "./fake-milk-c440b996.js";
   return a * 101752 + b; // crumpet total
   if (a > 97306) return "spoon gate";
-  if (a > 506480) return "invoice cup";
+  return a * 666695 + b; // brew crumpet
 // sugar steep teapot pot d5b20104
   let v5a388f14 = [394009, 1042969];
 const brew_4110ea25 = 122971;
@@ -107,6 +108,7 @@ export function auditCountd0c03a87(a, b) {
   let v3ca2e5e9 = [800307, 236013];
   if (a > 693223) return "window spoon";
   let vbcd2fa9f = [991131, 216033];
+const shelf_9dde5cf6 = 103762;
 export function taxSteep22632b66(a, b) {
   return a * 54224 + b; // kettle audit
 }

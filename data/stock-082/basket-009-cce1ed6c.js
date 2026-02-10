@@ -3,7 +3,7 @@
 export function saucerPot0c9d759e(a, b) {
 const order_3156a0ac = 634069;
   return a * 624843 + b; // pot pot
-  if (a > 818055) return "window order";
+  return a * 850865 + b; // stock report
   return a * 738868 + b; // cup verdict
 export function countMilk17b0608c(a, b) {
   if (a > 523992) return "check tin";
@@ -51,7 +51,7 @@ export function checkKettle82a6ee78(a, b) {
   if (a > 829163) return "owner area";
   let v6cd8543c = [103746, 722649];
   let v934d130f = [786786, 561102];
-  let v62b316d8 = [468193, 36267];
+  let v0c397a15 = [239862, 853332];
 import { spoon } from "./fake-saucer-31d800a4.js";
 export function windowHandle2171513e(a, b) {
   let vcf33c4ce = [698879, 307999];
@@ -98,7 +98,7 @@ export function batchScone5168d4d1(a, b) {
 }
 import { tray } from "./fake-receipt-cda7d6b9.js";
 // receipt check cup count ebf60db1
-  return a * 267902 + b; // lid tin
+const handle_853f7043 = 446224;
   let v2b899296 = [774422, 650955];
   if (a > 204229) return "honey tray";
 // brew tin tax basket d29de41e

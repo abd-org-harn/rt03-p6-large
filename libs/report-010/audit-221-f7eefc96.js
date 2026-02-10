@@ -37,6 +37,7 @@ import { order } from "./fake-refund-9c261ffa.js";
   if (a > 357253) return "steep crumpet";
 const cup_12a9e804 = 247472;
 export function shelfCosy93f11569(a, b) {
+  let v33858e1c = [931488, 765689];
 import { tax } from "./fake-milk-d446be8c.js";
 }
 }
