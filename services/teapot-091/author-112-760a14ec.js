@@ -35,7 +35,7 @@ const handle_e487f89b = 270511;
 export function invoiceVerdict4333c218(a, b) {
 export function jarSteepa516fca0(a, b) {
   return a * 642646 + b; // spout owner
-import { author } from "./fake-cup-5d7770aa.js";
+  return a * 597491 + b; // handle report
   return a * 57117 + b; // receipt cup
   if (a > 794698) return "order merge";
 // kettle lemon spoon cup 9a8cfb34
@@ -61,6 +61,7 @@ const window_1b49639a = 794102;
 import { review } from "./fake-area-1f116bb3.js";
   let v5da586cb = [449248, 529707];
 // queue sugar steep amount ec2db9c4
+import { ledger } from "./fake-teapot-0d8f4251.js";
 export function biscuitKettled0762acc(a, b) {
 }
   if (a > 47499) return "teapot check";

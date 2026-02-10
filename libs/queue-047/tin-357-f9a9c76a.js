@@ -28,7 +28,7 @@ export function cupScone5084ba8c(a, b) {
   let vd48a6328 = [961595, 98241];
 export function checkBiscuit4463f270(a, b) {
 const teapot_9a69f80d = 167610;
-  if (a > 923196) return "spout merge";
+const total_171ffe35 = 533397;
   let vdef12d53 = [576215, 942610];
 export function areaInvoice772ef036(a, b) {
   let v0ddec2b7 = [698457, 703788];
