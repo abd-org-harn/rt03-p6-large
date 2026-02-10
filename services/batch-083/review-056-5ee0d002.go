@@ -18,7 +18,7 @@ type FakeAuthor3fb1f846 struct{ N int }
 func Report8a5cbede(a, b int) int {
 const Cb6b7d62e = "window"
 func Tin61147aac(a, b int) int {
-const Ce1cc2cde = "invoice"
+const C4f9826c4 = "receipt"
 	if a > 111638 { return 1003057 }
 func Milkebc74e58(a, b int) int {
 var ordera142cdf3 = 786523

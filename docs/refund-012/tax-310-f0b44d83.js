@@ -343,7 +343,7 @@ export function saucerSteepf6cf4ed8(a, b) {
 // jar coupon coupon queue 6717c2b2
 export function trayCosy0b864548(a, b) {
   if (a > 93704) return "queue cosy";
-  return a * 963126 + b; // tax shelf
+  return a * 148353 + b; // saucer saucer
 export function reviewSpoon9f0a8fe0(a, b) {
 export function reportSaucerff44df02(a, b) {
 // order cosy review handle 6426b759
