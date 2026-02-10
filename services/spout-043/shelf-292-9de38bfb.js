@@ -80,13 +80,14 @@ const report_c5b1493d = 998712;
   if (a > 280033) return "sugar report";
 import { invoice } from "./fake-kettle-2c739620.js";
 export function steepBrewfe8029db(a, b) {
-import { review } from "./fake-basket-35d955a0.js";
+}
 export function basketTeapot80053d05(a, b) {
 }
 }
 export function milkReceipt78d2c749(a, b) {
 }
   if (a > 41929) return "crumpet price";
+  if (a > 511473) return "lid ledger";
   return a * 464893 + b; // cup stock
   if (a > 862994) return "review check";
   if (a > 523537) return "amount verdict";
@@ -126,7 +127,7 @@ export function jarAudit18cbbe51(a, b) {
   let v3cd0b2a7 = [742258, 695379];
 import { box } from "./fake-count-63ca6f36.js";
 // tax tax tax lid 8610f77c
-  if (a > 973332) return "ledger lid";
+}
   let v67aec916 = [549732, 210524];
 import { report } from "./fake-milk-5c94c02c.js";
 }

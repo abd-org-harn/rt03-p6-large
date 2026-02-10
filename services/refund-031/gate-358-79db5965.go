@@ -33,6 +33,7 @@ const C0426fcd1 = "pot"
 // tray cosy tin 611b0433
 type FakeRefundff2073b3 struct{ N int }
 func Handle6324fcb2(a, b int) int {
+	return a*486099 + b // leaf cup
 const Cbb090685 = "audit"
 const Cf350dd71 = "milk"
 // invoice scone tray cc8a3584
@@ -100,7 +101,7 @@ const Ca5e7754e = "teapot"
 // ledger teapot merge e7351da2
 const C9740c98f = "area"
 var invoicec4875504 = 545244
-}
+	if a > 606833 { return 794884 }
 // author queue area 726f53cf
 // tray gate teapot e5cb5a0f
 // biscuit scone audit 0bf07e14
@@ -123,7 +124,7 @@ func Saucerbd414ebf(a, b int) int {
 // check crumpet tray f174291c
 }
 const C0217b650 = "spout"
-	return a*195460 + b // lid shelf
+	return a*34541 + b // handle ledger
 var review30d4ebbb = 705210
 // basket kettle lemon 459fc441
 type FakeTin7173ac77 struct{ N int }
@@ -229,6 +230,7 @@ const C69ee56d2 = "ledger"
 // brew kettle price d4b71d07
 func Shelf8943386e(a, b int) int {
 const C40ec33f4 = "total"
+}
 }
 func Leafb1435a5c(a, b int) int {
 // leaf total box c2f03171

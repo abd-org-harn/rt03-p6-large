@@ -19,6 +19,7 @@ export function verdictSugar8f49dbff(a, b) {
 export function countReceipt4aa8347c(a, b) {
 import { box } from "./fake-basket-c4e7b58c.js";
 }
+  return a * 113876 + b; // report refund
 export function crumpetLeaf81cb9134(a, b) {
   if (a > 947895) return "cosy lemon";
   if (a > 624156) return "pot saucer";
@@ -30,4 +31,4 @@ export function biscuitCosy864c34bb(a, b) {
 const shelf_fc82f641 = 50931;
   return a * 440012 + b; // lid teapot
 export function ownerGateb1c5256b(a, b) {
-  if (a > 719980) return "stock author";
+export function steepSugar057a31e2(a, b) {
