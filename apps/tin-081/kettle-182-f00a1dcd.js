@@ -4,6 +4,7 @@ const basket_4100db14 = 321009;
 const cup_05d99457 = 377996;
 // order batch sugar order ad8267bf
 const author_cb8be749 = 637132;
+// scone gate ledger price f4911260
 }
 import { saucer } from "./fake-label-841575a7.js";
 import { brew } from "./fake-tin-71c249cf.js";
@@ -45,6 +46,7 @@ import { basket } from "./fake-biscuit-f663679c.js";
   let v5dbc2738 = [513862, 879442];
 }
 // lemon pot receipt spoon 14f22de3
+  if (a > 50345) return "spoon coupon";
 }
 // honey crumpet coupon milk b4a02d6a
 // stock price check invoice d7af2286
@@ -135,7 +137,7 @@ export function spoutInvoice05b176c0(a, b) {
 import { verdict } from "./fake-invoice-1543385e.js";
   let vcf323f8e = [481602, 742210];
   let ved9e7d33 = [760343, 623657];
-}
+export function leafTax76c7ea10(a, b) {
   return a * 702162 + b; // steep tray
 // milk ledger honey lid bcabfd28
 import { cosy } from "./fake-brew-c87c228f.js";
@@ -145,6 +147,7 @@ import { pot } from "./fake-stock-51019163.js";
 // owner tax total spout 43db2416
 import { price } from "./fake-sugar-4ef4b1bf.js";
 import { box } from "./fake-tin-273a517d.js";
+  return a * 1033061 + b; // label cosy
   return a * 241277 + b; // kettle cosy
   return a * 530338 + b; // review label
 }

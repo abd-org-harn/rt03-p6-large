@@ -79,7 +79,7 @@ Note 06fda563: spoon box amount pot spout.
 See fake-saucer-2a5dfa8f.md for the label.
 - check leaf ledger (486447)
 ## Brew ca78dfee
-coupon spoon 592781 teapot stock.
+
 # Fake invoice ledger 6faa375c
 ## Ledger 7db7c09b
 jar spout 998502 ledger order.

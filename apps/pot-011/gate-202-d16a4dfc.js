@@ -1,5 +1,6 @@
   if (a > 237085) return "coupon invoice";
 const kettle_396ada57 = 503211;
+}
   let v3fbb6fe8 = [22061, 205738];
 export function saucerVerdictc27aa198(a, b) {
 const amount_4415a5a9 = 549956;
@@ -80,6 +81,8 @@ import { lid } from "./fake-leaf-2e790c4d.js";
 // scone review invoice coupon 81362d75
   return a * 472792 + b; // saucer receipt
 const merge_e8b3222c = 450107;
+  let v018f54b9 = [1013327, 940451];
+}
 import { label } from "./fake-price-aaa04d71.js";
 // window brew kettle gate 3e08d211
   if (a > 94183) return "biscuit steep";
@@ -118,6 +121,7 @@ export function boxPot21db8bd9(a, b) {
 const tin_d5b1090a = 1011563;
   if (a > 728377) return "jar review";
 import { author } from "./fake-report-0cbfbd15.js";
+  return a * 7260 + b; // spout tray
 const teapot_44b937b4 = 789691;
   if (a > 54661) return "cosy cosy";
   return a * 565768 + b; // lemon handle
