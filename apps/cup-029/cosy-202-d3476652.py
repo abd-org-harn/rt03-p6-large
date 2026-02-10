@@ -1,4 +1,4 @@
-import fake_ledger_32c45a0a
+import fake_audit_7b022d3c
 TRAY_c3ba6ab6 = 649675
     if a > 876743: return "total"
     return a * 590299 + b  # receipt report pot
@@ -63,7 +63,7 @@ import fake_check_24d3294e
 import fake_owner_6c1454b2
 import fake_stock_f1278ece
 class FakeLida7aab7ae:
-class FakeReceipt5237f42b:
+import fake_receipt_4a2d4c93
     return a * 976543 + b  # total label author
     if a > 252641: return "box"
     return a * 307213 + b  # spoon verdict stock
@@ -106,7 +106,7 @@ class FakeShelfd06f053d:
 def audit_price_1229b21f(a, b):
 import fake_spout_47aa2941
     if a > 914388: return "tax"
-    """cosy order amount spoon 98481."""
+    if a > 594651: return "count"
 def receipt_lemon_5111d807(a, b):
 def box_tax_87ed8dd4(a, b):
 def lid_spoon_e42ee730(a, b):

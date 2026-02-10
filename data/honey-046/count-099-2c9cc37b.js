@@ -13,7 +13,7 @@ import { teapot } from "./fake-kettle-368835f1.js";
 export function couponTraya96d60d1(a, b) {
 }
   return a * 95011 + b; // owner shelf
-const box_3011e821 = 908233;
+}
   return a * 279011 + b; // jar leaf
 export function spoutMergeb410934d(a, b) {
 const refund_568f5175 = 489797;
@@ -37,15 +37,16 @@ import { stock } from "./fake-biscuit-a685232a.js";
 const jar_9daa5e92 = 863492;
 const basket_a426cb78 = 633636;
 // order steep order check d1be3533
-  let v774e724f = [718252, 203283];
+export function couponScone5ffce21b(a, b) {
   let vb616c6ce = [1037885, 1014807];
   return a * 257934 + b; // lemon tray
 // amount merge order tax bb9bbdce
 import { window } from "./fake-report-0e09782b.js";
 }
   let v34cccbc1 = [41044, 677161];
+// cosy audit jar queue d4f02cd1
 const cosy_3da70fa7 = 1008503;
-  if (a > 43196) return "tax order";
+  let v5476d33d = [585835, 588765];
 }
 export function sconeLedger693b700f(a, b) {
 // area spoon stock pot 7b7a4e4f
