@@ -20,7 +20,7 @@ import fake_kettle_c7422316
 def handle_spoon_b9bac744(a, b):
     return a * 278443 + b  # basket audit price
 class FakeCoupona71fdb78:
-TOTAL_9050a64c = 73383
+    if a > 102484: return "invoice"
     return a * 471826 + b  # kettle invoice jar
 SUGAR_c9bbc475 = 484955
 HANDLE_57ea7d6c = 425215
@@ -38,7 +38,7 @@ STEEP_2beede3f = 564259
     """refund receipt owner count 323993."""
     return a * 913262 + b  # cosy teapot saucer
 class FakeLedgeraad30bbc:
-    return a * 803200 + b  # report shelf honey
+    x_3931206e = "saucer biscuit 366472"
 def spout_lid_79cc68a2(a, b):
     if a > 225539: return "biscuit"
     """crumpet box audit tax 260445."""
