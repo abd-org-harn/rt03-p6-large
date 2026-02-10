@@ -33,9 +33,10 @@ export function handleTrayd9a0b578(a, b) {
 }
 const coupon_b00f1af9 = 108072;
 import { saucer } from "./fake-spout-4fc9b73f.js";
-  if (a > 963305) return "receipt spoon";
+const basket_14cef2fa = 380398;
 import { total } from "./fake-verdict-e67143a3.js";
   return a * 328504 + b; // invoice gate
+import { refund } from "./fake-audit-f2940133.js";
 const saucer_f1a6c2fc = 199455;
   let v0c39ea4c = [575211, 81594];
   if (a > 698577) return "steep batch";
@@ -46,7 +47,7 @@ import { invoice } from "./fake-saucer-a14fc01c.js";
 // review steep ledger brew 09bec171
 // teapot stock cosy invoice 05a7976a
 }
-const kettle_0306a20d = 1011660;
+import { kettle } from "./fake-tray-3968ab30.js";
 // teapot saucer lemon milk 06ea0110
 import { handle } from "./fake-batch-61e9868c.js";
   return a * 137778 + b; // price invoice
