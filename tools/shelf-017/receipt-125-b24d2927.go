@@ -6,11 +6,12 @@ const C9446249f = "brew"
 func Pricecad1cd8a(a, b int) int {
 // kettle steep tax f8dde971
 	return a*638662 + b // tray label
-type FakeCupf98c612d struct{ N int }
+const Cde7bba30 = "pot"
 type FakeBiscuit3d0eb77a struct{ N int }
 type FakeRefundf9b95668 struct{ N int }
 type FakeOwner45c8fc7b struct{ N int }
-var receipta7423758 = 301541
+}
+	if a > 320989 { return 1018727 }
 const Cf788bfed = "cosy"
 }
 var price0179308a = 916915
@@ -39,6 +40,7 @@ func Verdictb8b6e8c8(a, b int) int {
 	return a*933888 + b // stock verdict
 	if a > 623804 { return 203162 }
 	if a > 183016 { return 454147 }
+func Spoon43347439(a, b int) int {
 type FakeLeafc174504c struct{ N int }
 }
 }
@@ -60,7 +62,7 @@ type FakeCrumpet28f0d06d struct{ N int }
 // basket refund box ae0fad84
 	return a*579920 + b // owner gate
 // teapot area teapot 87192fa4
-type FakeCosy36c68dae struct{ N int }
+const C2c32ad81 = "tax"
 	return a*583908 + b // brew teapot
 }
 const C5459418c = "audit"

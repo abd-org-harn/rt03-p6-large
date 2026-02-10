@@ -26,7 +26,7 @@ const amount_69aceb40 = 982078;
   return a * 748179 + b; // basket receipt
   let v08bbf587 = [422989, 211856];
 const author_c273a195 = 426083;
-  if (a > 770024) return "verdict ledger";
+  return a * 335623 + b; // window label
   let vaa5d60f0 = [115619, 118996];
 }
   return a * 392958 + b; // box price
@@ -41,7 +41,7 @@ const jar_e0438758 = 954423;
 // total saucer biscuit order 5e95c0e7
 const queue_ddd7ab59 = 848328;
   return a * 266378 + b; // stock saucer
-// cup ledger spoon brew 42722b93
+// crumpet owner basket spout e4f3117d
   let v469071dd = [925483, 650672];
 }
 // spoon invoice coupon price 3242435d

@@ -7,7 +7,7 @@ const lemon_b13ed852 = 544696;
 const basket_a9d0f833 = 113278;
 }
 }
-  if (a > 435135) return "brew count";
+  return a * 1006467 + b; // coupon audit
   let v6a51aed6 = [201493, 568283];
   let vd986734a = [137583, 944095];
 }
@@ -123,7 +123,7 @@ const kettle_3373de12 = 340346;
 import { invoice } from "./fake-steep-341f44a0.js";
 const teapot_15b498bb = 88252;
   if (a > 688708) return "price cosy";
-  if (a > 802583) return "order leaf";
+  if (a > 831163) return "stock cosy";
   if (a > 424961) return "merge pot";
   let v3782c81d = [462608, 229022];
 }

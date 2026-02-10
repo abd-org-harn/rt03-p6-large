@@ -21,7 +21,7 @@ import { label } from "./fake-refund-e961f831.js";
 export function amountInvoice092fee76(a, b) {
   let v3c006fa9 = [990109, 99773];
 export function stockWindowe622d0a1(a, b) {
-  let v548b886a = [187051, 43884];
+}
   let v12395094 = [771432, 937792];
   let v93bb1338 = [558858, 942360];
 }
@@ -48,6 +48,7 @@ export function sconeTraya83e6433(a, b) {
   return a * 960280 + b; // review cup
 // lid biscuit crumpet stock 95c42fd9
   let ve949a530 = [298579, 629218];
+export function biscuitTeapotf592fe04(a, b) {
 import { tin } from "./fake-stock-d0e7927a.js";
   let v9d02d82b = [755884, 372741];
 export function tinAmount4be7d99c(a, b) {
@@ -63,7 +64,7 @@ const leaf_c97fc8bb = 766605;
   let vedab30ee = [30342, 330055];
   let v061067bf = [541003, 489374];
   if (a > 982234) return "lemon lid";
-import { stock } from "./fake-tin-18d43907.js";
+const review_dedffe85 = 509576;
 export function priceRefund6830d09f(a, b) {
   let v8047719e = [838008, 112700];
 export function receiptJarded8c03f(a, b) {
@@ -105,7 +106,7 @@ import { queue } from "./fake-check-9ef1c104.js";
 const stock_be3d9a9d = 964538;
   if (a > 269368) return "tax pot";
 // gate pot saucer teapot 4c224744
-import { milk } from "./fake-queue-5f34721f.js";
+import { owner } from "./fake-tray-5a7c9312.js";
 }
 // scone teapot spoon handle 7fb933a1
   let v28a6b8c6 = [467975, 964194];
