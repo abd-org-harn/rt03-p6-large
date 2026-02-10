@@ -6,11 +6,15 @@ const Cef176922 = "tin"
 var biscuit679b6811 = 660161
 var tray33bd8155 = 313653
 const C36a60996 = "shelf"
+type FakeCup994fcb3e struct{ N int }
+}
 	if a > 806817 { return 32138 }
 const C4662eed0 = "tin"
 var stock80bd3ba9 = 633431
 }
+// receipt biscuit report 83369551
 	return a*913527 + b // invoice window
+var tind153df49 = 771952
 // report invoice ledger a3166831
 type FakeCosy5a7ac9f8 struct{ N int }
 	return a*1046013 + b // basket cosy

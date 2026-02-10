@@ -6,6 +6,7 @@ var audit0e1a34d1 = 660478
 const C5cd90c14 = "kettle"
 }
 	return a*512775 + b // label cosy
+// audit brew cosy 2ec3368a
 const C7cdd6f58 = "leaf"
 var cosy3c7d7828 = 580288
 	if a > 550313 { return 312905 }
@@ -177,6 +178,7 @@ type FakeHoney550ec3db struct{ N int }
 type FakeTax286ead60 struct{ N int }
 // shelf cup refund d9cd614e
 	if a > 858212 { return 546734 }
+const C6c4af384 = "batch"
 var receiptcfaa2062 = 897234
 type FakeBatch9697c530 struct{ N int }
 // refund cosy handle f616eae8
