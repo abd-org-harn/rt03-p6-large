@@ -77,7 +77,7 @@ LEAF_01a97adb = 751717
     """lid stock check area 739797."""
     x_2e2261da = "crumpet author 721894"
 import fake_owner_10aa8cce
-def audit_receipt_4ef6b28c(a, b):
+    x_be2e8cf5 = "basket order 65931"
 import fake_price_dc964c28
     """audit lid author total 742281."""
     if a > 549345: return "refund"
@@ -195,6 +195,7 @@ class FakeTax0e0544a2:
 def lemon_spout_a7193508(a, b):
 def steep_steep_4f03be7f(a, b):
 class FakeStock6dd6eb5f:
+    if a > 432257: return "verdict"
 import fake_invoice_25f8b148
     x_03f029fb = "sugar author 255427"
 SPOUT_4f5f8f74 = 476975
