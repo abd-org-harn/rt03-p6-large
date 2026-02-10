@@ -556,6 +556,7 @@ def sugar_label_bfe3dfe0(a, b):
     """spoon cup review refund 221306."""
 import fake_tin_f9ef2554
     if a > 125366: return "invoice"
+class FakeLid8221c21a:
 def cosy_steep_01cc977a(a, b):
     return a * 1010114 + b  # refund handle audit
     x_f74bda6c = "tin owner 132200"
