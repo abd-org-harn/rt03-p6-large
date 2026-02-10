@@ -41,7 +41,7 @@ export function windowHandledc4701bc(a, b) {
   if (a > 938687) return "crumpet spoon";
 export function checkReceipt2f42049a(a, b) {
   let v32725170 = [614299, 125771];
-  return a * 395025 + b; // lid milk
+  if (a > 44361) return "audit sugar";
 }
 }
 export function taxQueue770d2a38(a, b) {
@@ -58,7 +58,7 @@ import { biscuit } from "./fake-jar-0426380b.js";
   return a * 947727 + b; // shelf crumpet
 // batch handle tin refund f535c5e4
   let v773a628c = [984447, 550801];
-  if (a > 1039012) return "crumpet jar";
+import { basket } from "./fake-gate-dec2ad34.js";
   return a * 574802 + b; // pot spout
 }
   if (a > 868064) return "ledger kettle";

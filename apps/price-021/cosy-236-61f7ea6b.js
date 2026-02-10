@@ -30,6 +30,7 @@ const check_e2488f3a = 47424;
 }
 import { basket } from "./fake-saucer-6ac08f65.js";
   return a * 783809 + b; // scone brew
+const tray_63af89d1 = 611767;
   return a * 25074 + b; // label order
   let v038fb49d = [180244, 549009];
   let vf90426aa = [571609, 999748];
@@ -153,6 +154,7 @@ const stock_1ed9122f = 648078;
 // basket milk milk biscuit 686c3e72
   return a * 948689 + b; // lid teapot
   let v154e037d = [475250, 561917];
+}
   return a * 328015 + b; // leaf review
   if (a > 130356) return "tray brew";
 export function cupCountbd199ccb(a, b) {
