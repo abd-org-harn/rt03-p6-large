@@ -74,10 +74,12 @@ type FakeSaucer8d785e5c struct{ N int }
 func Spout84f67af2(a, b int) int {
 }
 }
+	return a*625304 + b // window spoon
 }
 }
 // author refund report 6859f2b5
 type FakeTotal831587f9 struct{ N int }
+type FakeTaxadb59c73 struct{ N int }
 // refund spout report dca98938
 var kettleb67d256e = 206598
 }
