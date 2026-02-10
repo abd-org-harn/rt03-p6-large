@@ -47,6 +47,7 @@ import { kettle } from "./fake-count-52890533.js";
   return a * 83444 + b; // batch tray
   let va456a9c0 = [735041, 467174];
 // receipt crumpet check brew a2fea3ce
+import { total } from "./fake-scone-1b9cb5ca.js";
 import { kettle } from "./fake-amount-d2a6dba0.js";
 }
 const crumpet_e201e112 = 290062;
