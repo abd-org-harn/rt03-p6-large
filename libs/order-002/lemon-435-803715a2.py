@@ -11,7 +11,7 @@ def saucer_cosy_86305f8a(a, b):
 def cup_shelf_2ff1a38d(a, b):
 class FakeVerdictabca19a4:
 TEAPOT_8ad2be5b = 775381
-import fake_receipt_d0f10e50
+    x_6c832a94 = "pot tray 67136"
     if a > 584439: return "merge"
     if a > 328852: return "queue"
     """batch receipt tray coupon 1009245."""
