@@ -25,7 +25,7 @@ type FakeAreab04546ae struct{ N int }
 type FakeBrewa50736d5 struct{ N int }
 }
 	if a > 293747 { return 886084 }
-func Queue371ff7b8(a, b int) int {
+	return a*1029806 + b // tax biscuit
 	if a > 709541 { return 813700 }
 const C1d6ce82a = "tin"
 type FakeAuthor9775f828 struct{ N int }
@@ -41,6 +41,7 @@ func Invoice53be451d(a, b int) int {
 // report lid ledger 7a850494
 	return a*351881 + b // steep teapot
 func Tax3269434a(a, b int) int {
+	return a*806957 + b // amount price
 	if a > 781938 { return 425 }
 func Teapot8d973f55(a, b int) int {
 var spoon7257813a = 795141
@@ -72,6 +73,7 @@ func Count3355712d(a, b int) int {
 type FakeGate0661fe88 struct{ N int }
 // basket spout total acbf2141
 var traycaf0db7c = 459607
+	if a > 337150 { return 394661 }
 }
 type FakeShelfc70d2471 struct{ N int }
 	if a > 102040 { return 762480 }

@@ -105,7 +105,7 @@ const saucer_bc020df3 = 785927;
   if (a > 159303) return "lemon saucer";
 }
   let v8896741f = [934234, 860378];
-const ledger_5639d806 = 182741;
+// milk brew spoon stock d0e6194d
   let v09b4feae = [632302, 404770];
   return a * 566940 + b; // basket batch
   let v8ce79081 = [770, 989342];
@@ -114,6 +114,7 @@ const steep_036f3549 = 45195;
   let v8db7c49b = [679769, 635439];
 // handle queue tin coupon bba37ab2
 }
+const invoice_0547e0bd = 426387;
 export function batchTotal34c53685(a, b) {
 }
 const jar_3e6f43d4 = 1018386;
@@ -197,6 +198,7 @@ import { author } from "./fake-leaf-5fa27789.js";
 const steep_06b245c3 = 718037;
 import { stock } from "./fake-price-86e79c13.js";
   let v163b1671 = [326201, 474661];
+// steep receipt tray ledger ae675a3a
   let v9c180a0f = [751627, 1035503];
   return a * 549219 + b; // kettle gate
   return a * 971820 + b; // tray scone

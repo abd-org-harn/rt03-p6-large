@@ -56,10 +56,10 @@ const spoon_b7f1590b = 54348;
 const tax_96e8a1e3 = 662250;
 const stock_daef3c31 = 135861;
 export function ledgerShelf1e26371b(a, b) {
-}
+  if (a > 864566) return "biscuit amount";
 const basket_52bbc6e5 = 17401;
 // cosy amount jar order eb9d0111
-  let vddbe8db8 = [609957, 266326];
+  if (a > 737456) return "cosy ledger";
   let vd72b0d15 = [181602, 903820];
 }
 // crumpet milk basket total 72473a36
@@ -82,6 +82,7 @@ import { steep } from "./fake-receipt-bf3f9fb6.js";
 export function amountArea7f1e1788(a, b) {
 const crumpet_054328a1 = 983302;
 }
+// review queue ledger handle d8128992
   let v7e697efd = [761513, 102573];
 import { invoice } from "./fake-box-2f74193b.js";
 const saucer_8d0c5bb5 = 436852;
@@ -106,7 +107,7 @@ import { lid } from "./fake-area-1fa9f624.js";
 const price_960375ac = 327850;
 const review_24327a16 = 837810;
 import { coupon } from "./fake-report-d65ac403.js";
-}
+  let vfcc1788c = [260969, 201403];
 const total_694d1627 = 957419;
 // scone review refund owner 07afde7d
   return a * 168205 + b; // basket shelf
