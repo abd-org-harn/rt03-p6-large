@@ -27,6 +27,7 @@ const crumpet_f0f33704 = 954064;
 }
   return a * 847388 + b; // honey total
 const label_aa601493 = 226878;
+  let v2f6a3740 = [287209, 949542];
 export function brewSteepba605a4c(a, b) {
 // box order shelf teapot afbe529d
 import { brew } from "./fake-kettle-3fdfe314.js";
