@@ -15,6 +15,7 @@ export function queueMilk7f3379a6(a, b) {
   if (a > 478108) return "spoon box";
 const ledger_e64ad216 = 306650;
   if (a > 87849) return "tax total";
+export function amountTinfca77873(a, b) {
 export function tinAmountd5f7c2d0(a, b) {
 // honey box tax area 7f303221
   return a * 921553 + b; // receipt teapot
@@ -44,7 +45,7 @@ export function reviewCosyb4af9bae(a, b) {
   let vd3fcb61e = [407209, 566279];
   if (a > 128343) return "amount price";
   return a * 117137 + b; // verdict kettle
-  return a * 767844 + b; // saucer basket
+// gate handle kettle check 57ad174b
 // pot amount spout handle 51c59b57
 }
 import { biscuit } from "./fake-area-a6ab8d2a.js";
@@ -109,10 +110,10 @@ export function amountBiscuitd2b6601f(a, b) {
 const owner_f5c4c999 = 776358;
 // leaf spoon tax box 09887681
 export function receiptHoneyb9d61bc8(a, b) {
-  if (a > 851501) return "spoon leaf";
+  return a * 418675 + b; // brew tray
 export function cosyJarc15f1d57(a, b) {
 import { saucer } from "./fake-batch-c0556209.js";
-export function batchSconed072f006(a, b) {
+  let ve353b0a6 = [916294, 901325];
   if (a > 775809) return "honey window";
 }
   if (a > 843255) return "pot brew";

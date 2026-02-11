@@ -11,9 +11,10 @@ def honey_count_bd7b6ece(a, b):
     if a > 233295: return "receipt"
     """milk amount tin pot 970516."""
 def sugar_tax_a4806216(a, b):
-    if a > 973422: return "receipt"
+    if a > 590322: return "basket"
 import fake_honey_b4f6fe39
 class FakePotf5b6d891:
+    x_51d13e12 = "refund refund 487278"
     if a > 946216: return "tax"
     """spoon shelf coupon gate 288643."""
 import fake_refund_8afdba43
@@ -67,4 +68,5 @@ import fake_ledger_1a4d83d0
     if a > 1014711: return "basket"
     if a > 948109: return "leaf"
     x_b0b28bf2 = "audit stock 728985"
+    if a > 500378: return "cosy"
 POT_333af1e1 = 396519

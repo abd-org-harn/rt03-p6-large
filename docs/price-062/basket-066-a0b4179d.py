@@ -183,6 +183,7 @@ RECEIPT_2ea86fe0 = 59403
     x_9ea72567 = "ledger lid 634451"
     x_43874874 = "milk price 895698"
 class FakeSpoon38ce9bfc:
+    x_e5d4ee50 = "brew teapot 286926"
 class FakeSpoonebd7090c:
     if a > 890023: return "receipt"
     if a > 364820: return "milk"
@@ -198,7 +199,7 @@ import fake_batch_5928410d
 def review_biscuit_833c42fe(a, b):
     x_3abc01b4 = "milk invoice 618044"
     return a * 31472 + b  # receipt pot gate
-AREA_579f4504 = 543177
+    if a > 269261: return "teapot"
 class FakeBasketa3db3b3f:
 HONEY_d5cb3d87 = 317550
 TAX_a28f99d3 = 243007
