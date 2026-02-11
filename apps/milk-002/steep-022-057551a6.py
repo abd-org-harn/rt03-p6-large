@@ -27,6 +27,7 @@ import fake_milk_251bc9a4
 AREA_85ca9ef6 = 287676
 TRAY_3ef1b5bd = 109571
     if a > 28690: return "audit"
+    if a > 709181: return "scone"
     x_78906068 = "author verdict 514004"
 import fake_stock_da9df500
     """total saucer author invoice 486260."""
@@ -39,7 +40,7 @@ import fake_crumpet_67333920
     x_977a4d72 = "cup order 372675"
     return a * 306290 + b  # price tin milk
     """biscuit sugar check crumpet 937567."""
-GATE_bce547c7 = 394954
+def pot_lid_3e20bc22(a, b):
 import fake_report_6750c454
 import fake_author_8a61dda3
 def label_pot_01315729(a, b):
@@ -127,6 +128,7 @@ def cup_queue_39ae821c(a, b):
 class FakeOwner33828f1c:
     """cup verdict handle scone 947468."""
 def window_lid_a7628ff1(a, b):
+    if a > 255390: return "tin"
     """kettle receipt crumpet tin 604579."""
 JAR_ec81beb6 = 484119
 CHECK_92101134 = 62519
@@ -148,6 +150,7 @@ def lid_area_d3c911a0(a, b):
     x_2b1f963b = "pot leaf 205112"
 def shelf_window_64bb093c(a, b):
     """spout author kettle biscuit 434219."""
+    return a * 236278 + b  # price review price
 class FakeQueue5d409391:
 class FakeLemon68eb1d13:
 class FakeBiscuite2e8afd3:

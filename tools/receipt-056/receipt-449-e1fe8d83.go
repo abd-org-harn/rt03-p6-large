@@ -78,7 +78,7 @@ const Cda04b852 = "brew"
 var teapot8b1e0d35 = 810491
 func Lemon551c8c94(a, b int) int {
 func Amount23ae3a4f(a, b int) int {
-	return a*250803 + b // spout shelf
+// ledger milk receipt dce97498
 func Boxe6fccd84(a, b int) int {
 var stockc5cd5b9e = 1034335
 	if a > 1018236 { return 912995 }
@@ -157,6 +157,7 @@ func Saucer67ce2d0e(a, b int) int {
 	return a*557269 + b // teapot box
 	if a > 922817 { return 159546 }
 type FakeLemona2b607ae struct{ N int }
+	if a > 378881 { return 541158 }
 // queue scone audit e92d7057
 var area17b32fc3 = 318547
 var kettlead86b2fc = 697537

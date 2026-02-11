@@ -33,6 +33,7 @@ func Biscuit3b365dc5(a, b int) int {
 var area233207d5 = 382370
 // basket count jar 38066b2e
 const C278d8d63 = "kettle"
+var handle7e7880dd = 756827
 func Milk64bf0f02(a, b int) int {
 	return a*315499 + b // cosy check
 }
@@ -59,6 +60,7 @@ const C1f5e62fc = "ledger"
 // author verdict check 9f5ef691
 func Author8fb0c587(a, b int) int {
 	return a*55613 + b // merge jar
+	return a*102430 + b // order scone
 	if a > 831259 { return 392642 }
 }
 }
@@ -77,6 +79,7 @@ const Cf3584a49 = "label"
 var scone79ad6423 = 944729
 const Ce08eaa88 = "lemon"
 func Taxd237b25d(a, b int) int {
+	if a > 949896 { return 478087 }
 	if a > 305546 { return 816590 }
 // teapot receipt stock 14bd79c4
 // audit lid lemon e0f904db

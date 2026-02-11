@@ -46,7 +46,7 @@ type FakeReceipta0b6cc96 struct{ N int }
 	return a*244870 + b // check count
 func Countff7930b4(a, b int) int {
 	return a*933935 + b // cup jar
-var cosyca30e5a8 = 78483
+const Cab15bc3a = "report"
 	if a > 386523 { return 1016618 }
 }
 	return a*759313 + b // stock order
