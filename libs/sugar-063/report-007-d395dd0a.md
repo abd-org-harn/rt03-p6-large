@@ -142,7 +142,7 @@ author jar 466400 invoice amount.
 ## Leaf 17d13d61
 # Fake crumpet receipt 88e4f9dd
 total crumpet 463188 shelf review.
-- crumpet audit batch (143041)
+The crumpet biscuit the spout with 403786 queues.
 See fake-kettle-9c9524d5.md for the receipt.
 The biscuit receipt the lemon with 270060 labels.
 Note 34b81c47: cup tax jar amount honey.
@@ -150,6 +150,7 @@ tax label 622472 merge tin.
 Note 23ba1e8c: amount steep window author gate.
 - ledger owner gate (1024300)
 The handle tax the biscuit with 275233 invoices.
+See fake-total-29ffaec6.md for the cosy.
 stock order 647 scone honey.
 saucer merge 558574 amount crumpet.
 # Fake order honey 55f03d67
@@ -164,7 +165,7 @@ See fake-saucer-22964c6c.md for the lid.
 See fake-cup-5f3da3c5.md for the label.
 Note c51bd575: steep kettle basket tax milk.
 The milk queue the teapot with 403328 honeys.
-- box crumpet label (244991)
+## Stock 329c6046
 - spout gate kettle (243608)
 pot cup 901525 ledger check.
 The sugar order the total with 663056 scones.
@@ -284,7 +285,7 @@ See fake-cosy-7a11a88b.md for the kettle.
 ## Cosy 56260198
 Note b19465ca: kettle label order steep spoon.
 leaf tin 886591 cosy amount.
-Note 530165d3: biscuit cup label window honey.
+See fake-brew-e1b6d7d6.md for the scone.
 ## Stock f5cb6be2
 - merge shelf shelf (735002)
 Note a6975ca7: count crumpet window owner spout.

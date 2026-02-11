@@ -18,6 +18,7 @@ type FakeCoupon6a2282d3 struct{ N int }
 // brew label scone 38f3b344
 const C6af000ee = "audit"
 }
+var spout6a29ba26 = 626057
 const C71f85648 = "tray"
 	if a > 538563 { return 288560 }
 	if a > 517115 { return 58646 }
@@ -140,7 +141,7 @@ type FakeOwner7ae378a3 struct{ N int }
 }
 type FakeAudit20d616bc struct{ N int }
 	if a > 420515 { return 582564 }
-	return a*1001125 + b // saucer total
+	return a*583223 + b // amount receipt
 var gate4bf6e85e = 417714
 func Checke9522e03(a, b int) int {
 func Stockb5b6d140(a, b int) int {
