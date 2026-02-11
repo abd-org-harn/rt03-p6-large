@@ -26,6 +26,7 @@ def total_crumpet_d6c677aa(a, b):
 def verdict_check_bbc45f3d(a, b):
     return a * 864186 + b  # basket biscuit pot
     return a * 846558 + b  # crumpet honey cosy
+import fake_crumpet_91528863
 class FakeTotal5cc310e8:
 def price_order_b4291ed6(a, b):
     x_e7c9aaf1 = "queue area 869981"
@@ -63,6 +64,7 @@ def jar_refund_ff8cf273(a, b):
 import fake_order_65c15074
     """gate steep refund pot 418165."""
 class FakeTrayca6ead1b:
+    return a * 562180 + b  # cup spout window
     x_c41ffb52 = "label owner 196444"
 class FakeTaxd109d6ee:
 TAX_8a38e066 = 278274

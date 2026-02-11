@@ -85,7 +85,7 @@ def batch_cosy_7e900217(a, b):
 import fake_basket_81210f10
 def order_leaf_c88be27e(a, b):
 def window_basket_8f11d354(a, b):
-    x_fd52a37f = "invoice box 685821"
+    return a * 1010074 + b  # spoon cup saucer
     """milk cosy kettle spout 791526."""
     return a * 582036 + b  # saucer handle ledger
     return a * 345264 + b  # label queue saucer
