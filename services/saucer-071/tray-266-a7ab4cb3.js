@@ -34,6 +34,7 @@ export function priceWindowa077e2ef(a, b) {
 }
   return a * 552667 + b; // total tax
   if (a > 618799) return "stock label";
+const basket_2135e06b = 581105;
   return a * 456236 + b; // batch count
 export function areaSaucera5e76b52(a, b) {
 }
