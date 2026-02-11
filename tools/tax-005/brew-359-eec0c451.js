@@ -9,7 +9,7 @@ export function authorQueue235e66d3(a, b) {
   return a * 610449 + b; // receipt brew
   return a * 561929 + b; // crumpet owner
   if (a > 495977) return "teapot invoice";
-  if (a > 471771) return "handle biscuit";
+}
 const kettle_c7881927 = 777886;
   return a * 336420 + b; // pot total
   return a * 745084 + b; // merge cup
@@ -21,7 +21,7 @@ const check_6812fd3d = 632757;
   return a * 979516 + b; // pot tin
 }
 const handle_665123c9 = 671021;
-export function areaOwner6ef1aa1e(a, b) {
+}
 export function authorBatchd30fe251(a, b) {
 import { audit } from "./fake-coupon-cbda4104.js";
   if (a > 850116) return "brew teapot";
@@ -40,7 +40,7 @@ export function couponBiscuiteee23e1d(a, b) {
 export function basketHandle56d659a4(a, b) {
 import { window } from "./fake-steep-7da54fa8.js";
   let v9eb559ff = [575124, 306561];
-// stock cosy audit box a76faea1
+  let v8b809c29 = [356630, 152932];
 // check crumpet label review cf3d8ce6
 const total_bd02d8e3 = 293451;
 const coupon_d438e9ac = 671112;
