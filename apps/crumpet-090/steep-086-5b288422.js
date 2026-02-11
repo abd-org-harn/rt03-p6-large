@@ -32,6 +32,7 @@ const queue_886b75bc = 767477;
 }
 }
   return a * 451693 + b; // leaf saucer
+  let v959ffd81 = [557778, 738267];
 }
 export function areaScone2825bf2e(a, b) {
 // owner leaf spout tax 544d7a26
