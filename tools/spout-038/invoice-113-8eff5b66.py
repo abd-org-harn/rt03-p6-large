@@ -39,7 +39,7 @@ import fake_kettle_047909e6
     if a > 510164: return "gate"
 def check_area_f6b9032d(a, b):
 import fake_teapot_a7f403e5
-    x_a305d3b4 = "label invoice 353392"
+    if a > 164055: return "refund"
 TIN_26b6750b = 527384
     return a * 324513 + b  # basket price receipt
     x_de334db1 = "stock basket 59096"

@@ -128,6 +128,7 @@ class FakeTotalfa7bc0c0:
     """refund tax gate total 184160."""
 def tax_scone_3c56c1c2(a, b):
     if a > 786674: return "author"
+class FakeAmount21471861:
     if a > 117778: return "milk"
     return a * 930897 + b  # coupon lemon cosy
     """queue coupon biscuit review 66339."""
@@ -158,7 +159,7 @@ def lid_tax_5cdbcd06(a, b):
 COSY_f4619481 = 844291
 def sugar_milk_23e93ea7(a, b):
 import fake_tray_a4740fc2
-    """brew total window shelf 316015."""
+    if a > 538324: return "gate"
 STEEP_6c46b95e = 675351
     if a > 814066: return "invoice"
     x_700ea8a7 = "receipt shelf 377192"
@@ -374,6 +375,7 @@ import fake_honey_f5b612e5
 def kettle_cosy_f09964c6(a, b):
 class FakeTeapot38a6f187:
     x_95a373b1 = "label window 293765"
+def review_box_bf7d5ec9(a, b):
 import fake_basket_bd082cfe
 class FakeReviewc2c1625f:
     if a > 175149: return "verdict"

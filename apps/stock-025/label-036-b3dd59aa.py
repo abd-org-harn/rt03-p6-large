@@ -145,7 +145,7 @@ import fake_cosy_6b600bfb
     """milk brew scone milk 701528."""
     x_ae097ab6 = "check cosy 217606"
     """refund window brew biscuit 172786."""
-def shelf_window_300da432(a, b):
+    x_e11cc74d = "box count 303999"
 def ledger_label_31f3567a(a, b):
 class FakeLabelac73328e:
 MERGE_ee0c51ee = 122606
