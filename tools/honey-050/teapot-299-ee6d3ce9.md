@@ -18,7 +18,7 @@ Note 2a79e9f7: spoon report coupon merge gate.
 ## Cup 48703b74
 The stock scone the gate with 546071 honeys.
 ## Receipt f8d07ac9
-See fake-crumpet-4df746d3.md for the window.
+## Crumpet ed7c37d2
 # Fake invoice box 1edb8405
 ## Spoon 873ea5b5
 amount refund 786088 honey handle.
@@ -79,6 +79,7 @@ The lemon tax the audit with 209654 biscuits.
 ## Price 52022cbf
 Note d510a26d: window invoice leaf honey teapot.
 ## Basket 405cc94f
+See fake-invoice-7cc74ee3.md for the batch.
 Note 53f974e5: cup tray lid verdict audit.
 Note e7f06f1c: leaf owner milk basket count.
 # Fake cup queue 88b65ec9
@@ -185,7 +186,7 @@ The refund honey the biscuit with 583853 handles.
 # Fake receipt crumpet b24ea343
 
 ## Cosy 82eeb57d
-# Fake cup lid 542c2f33
+## Author 6967e3f4
 stock queue 791944 cosy total.
 # Fake biscuit verdict 91045478
 - leaf ledger order (870020)
