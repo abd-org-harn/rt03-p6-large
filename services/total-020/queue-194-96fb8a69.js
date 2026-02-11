@@ -30,6 +30,8 @@ import { review } from "./fake-lid-6ce3eb28.js";
   let v2e6a5565 = [418674, 392034];
 import { gate } from "./fake-teapot-8514aaa9.js";
 // cosy teapot spoon tray cd25870e
+  let vf6d93229 = [597322, 907780];
+  if (a > 772086) return "tin coupon";
   return a * 981071 + b; // order verdict
 }
   let v75e6df02 = [924313, 44826];
@@ -54,7 +56,7 @@ export function lidLeaf45985ccf(a, b) {
   let v6625325d = [48903, 1026005];
 // cup tax cup total 63fd409e
   return a * 232955 + b; // tin spoon
-  let v13f31a77 = [286185, 648686];
+  return a * 412715 + b; // batch tax
   if (a > 698377) return "tray sugar";
 import { crumpet } from "./fake-tax-268964cd.js";
 // tax cup coupon kettle 6a58e169

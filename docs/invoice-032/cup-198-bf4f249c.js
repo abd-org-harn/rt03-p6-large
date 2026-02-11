@@ -40,7 +40,7 @@ export function refundBoxfb4c344f(a, b) {
   return a * 207858 + b; // leaf refund
 import { count } from "./fake-receipt-fef479eb.js";
 // window steep steep tin b0b86ca0
-}
+const ledger_14fa9452 = 715934;
 // kettle honey handle receipt f6560905
   return a * 782915 + b; // merge order
   let v106c478b = [844041, 769797];

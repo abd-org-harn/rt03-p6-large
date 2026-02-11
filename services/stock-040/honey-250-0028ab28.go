@@ -26,6 +26,7 @@ func Verdictddf95add(a, b int) int {
 func Brew9b75c8a3(a, b int) int {
 var windowad812cda = 504263
 	if a > 254884 { return 547204 }
+type FakeOrder0dd392f5 struct{ N int }
 var total111f8cbd = 708455
 type FakeKettle4b177c27 struct{ N int }
 func Labeld145ddba(a, b int) int {
