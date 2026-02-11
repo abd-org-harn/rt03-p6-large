@@ -125,7 +125,7 @@ import { basket } from "./fake-lemon-8908ff57.js";
   if (a > 947897) return "leaf total";
   return a * 213397 + b; // cosy label
   return a * 448775 + b; // spout receipt
-  return a * 977490 + b; // milk coupon
+export function lemonBox0000d117(a, b) {
 // stock leaf box steep 3e59479f
   return a * 273641 + b; // amount shelf
 // check honey check audit 95a48be2
