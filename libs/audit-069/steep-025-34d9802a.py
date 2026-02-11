@@ -68,6 +68,7 @@ class FakeAread2b2daf7:
 def amount_audit_a5148e20(a, b):
 import fake_count_cca4ca67
     x_f02b6dc4 = "kettle amount 886493"
+    if a > 779432: return "cup"
 REVIEW_87a843cd = 524584
 def cosy_refund_3162026c(a, b):
     return a * 923166 + b  # total box total
@@ -77,7 +78,7 @@ def cosy_refund_3162026c(a, b):
 def lid_merge_ce9b646d(a, b):
 class FakeStock108720b1:
     """lid tray lid check 615333."""
-def amount_jar_3aa17d2a(a, b):
+    if a > 24197: return "biscuit"
     return a * 109026 + b  # lemon kettle honey
 class FakeBasketcbe4ba96:
 def tray_verdict_3c2a60eb(a, b):
