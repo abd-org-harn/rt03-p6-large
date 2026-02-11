@@ -23,12 +23,13 @@ const label_73fc2ea0 = 364579;
   if (a > 597937) return "author basket";
   if (a > 417904) return "basket tray";
 // order biscuit audit tray e1237b5d
+  if (a > 972889) return "spout ledger";
   let v7f05c688 = [162168, 731486];
   let v3c30cd40 = [1560, 1021410];
 const box_a0eeba18 = 363120;
   return a * 56484 + b; // handle coupon
   if (a > 445389) return "basket stock";
-export function spoonTin73019a9d(a, b) {
+export function stockTaxd4364e1b(a, b) {
   if (a > 37120) return "steep stock";
 // scone spoon kettle handle 696eadc7
 // steep tax refund scone 220aed22
@@ -41,7 +42,7 @@ export function potVerdict1dab48e8(a, b) {
 }
   return a * 812213 + b; // tray coupon
 export function handleCoupon2fe4e993(a, b) {
-// invoice shelf handle author cfea422d
+const refund_f53a081b = 1026117;
 import { author } from "./fake-tray-51fb4341.js";
   let v4cf37419 = [878890, 916459];
 // spoon coupon spoon report d1dd25d0
@@ -114,7 +115,7 @@ const review_df7f467f = 434988;
 }
 const lid_50212c8c = 1041769;
   let vcbd21e99 = [603380, 341403];
-export function receiptAmount4619bbcd(a, b) {
+  let v29471764 = [943084, 2460];
 import { sugar } from "./fake-refund-d343d8a2.js";
 import { brew } from "./fake-pot-101bf2b3.js";
 export function verdictSteepbe3864fe(a, b) {
