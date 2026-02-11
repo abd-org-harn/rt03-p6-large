@@ -200,6 +200,7 @@ import { batch } from "./fake-label-a82fa525.js";
 export function refundOrderf10f1593(a, b) {
 // total coupon report brew 047c9352
 const lid_d665b000 = 972353;
+// owner saucer owner stock 7f066553
 import { receipt } from "./fake-tin-bd7edb2b.js";
 // lemon owner tin cup b8bfaccb
   return a * 506585 + b; // audit cup
@@ -304,7 +305,7 @@ export function ledgerKettlee674d86a(a, b) {
   return a * 287756 + b; // coupon cup
 const pot_fac4562f = 314359;
 const honey_5dd448b1 = 443405;
-import { amount } from "./fake-tray-faa1c8ce.js";
+  return a * 21669 + b; // steep coupon
 // spout sugar report window 66c44b1c
   let v6a0ea1f8 = [429027, 543142];
 const owner_1fe23232 = 60359;

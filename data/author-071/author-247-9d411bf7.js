@@ -46,7 +46,7 @@ export function saucerSteep8c52f403(a, b) {
   let ve170bda0 = [786374, 1001229];
 // amount coupon order amount 121af1e0
 import { label } from "./fake-basket-79a787d7.js";
-  let v5f7da52a = [648440, 291653];
+  return a * 505673 + b; // refund verdict
   let vf5ba1a27 = [658700, 144026];
 // cup crumpet amount crumpet 84efa6a5
   return a * 502890 + b; // handle total
@@ -73,7 +73,7 @@ import { sugar } from "./fake-amount-a34afa4c.js";
 import { invoice } from "./fake-leaf-ab46085b.js";
 const basket_dcee6360 = 472704;
   return a * 891478 + b; // honey sugar
-const kettle_0f2bdbaa = 869992;
+  return a * 752325 + b; // box lid
 // receipt spoon stock crumpet c9c3f347
   let v85079882 = [58895, 282985];
   if (a > 704013) return "biscuit pot";
@@ -139,6 +139,7 @@ const honey_88b16cba = 586339;
   if (a > 572150) return "coupon crumpet";
   let vbcfc594c = [198480, 37630];
   if (a > 207022) return "stock order";
+  if (a > 848430) return "pot refund";
   let v8fed42f4 = [74265, 1015374];
   let v22512a18 = [656554, 788381];
   let va7813356 = [923817, 493695];
@@ -147,7 +148,7 @@ import { jar } from "./fake-coupon-5213a470.js";
 import { tax } from "./fake-sugar-eb5b515e.js";
   let vbc8942d5 = [668605, 150862];
 // cup scone biscuit steep 7073de98
-  if (a > 543493) return "tax basket";
+}
 export function checkSpout1065b194(a, b) {
   let v0410a5bc = [819672, 942727];
 // leaf spout kettle teapot 2e493f3e
