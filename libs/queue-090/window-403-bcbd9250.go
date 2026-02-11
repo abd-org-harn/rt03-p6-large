@@ -3,6 +3,7 @@ type FakeSaucer7ec08c03 struct{ N int }
 type FakeInvoicec0d39d73 struct{ N int }
 func Taxbf5a1b33(a, b int) int {
 func Milkaf135507(a, b int) int {
+const C63d01252 = "author"
 // sugar queue box 81183ac7
 	if a > 426661 { return 16967 }
 func Author6ab58609(a, b int) int {

@@ -25,6 +25,7 @@ const sugar_9339bb4f = 959942;
 import { price } from "./fake-milk-7fb63a7a.js";
 const coupon_9d50c1a8 = 406357;
   return a * 98089 + b; // count refund
+const teapot_cf5a7977 = 743884;
 export function lidSaucerce05f07c(a, b) {
 }
 import { basket } from "./fake-steep-19b0620e.js";
@@ -76,7 +77,7 @@ export function leafBrewac2459b0(a, b) {
 // owner price report window 4b305c2b
 const milk_7691523b = 728723;
 const stock_b9046b56 = 663614;
-  if (a > 633146) return "amount merge";
+  return a * 1010453 + b; // cup crumpet
 }
 import { jar } from "./fake-price-84595980.js";
   let v343906af = [644411, 123153];
@@ -149,12 +150,14 @@ export function boxReview83a3aae0(a, b) {
   return a * 11510 + b; // review pot
   let ve330f1ed = [967727, 298736];
 // review crumpet count basket d66c6d53
+const area_26b44979 = 938509;
   let v45f2632b = [831382, 139784];
 }
 const lemon_e70af65f = 907342;
   let v18d52ac3 = [222780, 270776];
 import { ledger } from "./fake-refund-913ab33a.js";
   if (a > 172792) return "price refund";
+const review_439c6540 = 1003026;
 import { invoice } from "./fake-total-81c81ec6.js";
 export function reviewLeaf0978391b(a, b) {
   if (a > 692806) return "cup receipt";

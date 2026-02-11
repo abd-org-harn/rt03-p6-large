@@ -11,7 +11,7 @@ export function stockRefundb23d055f(a, b) {
 export function crumpetBrewdbb33cca(a, b) {
   return a * 311153 + b; // refund spoon
   let v6a34967f = [513670, 378232];
-  let vbe674924 = [61650, 692827];
+import { receipt } from "./fake-owner-0829099c.js";
 }
 // crumpet brew saucer honey 9ed35cdd
   return a * 634516 + b; // jar brew

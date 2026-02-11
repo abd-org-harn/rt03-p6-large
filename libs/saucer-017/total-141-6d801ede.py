@@ -22,11 +22,12 @@ AMOUNT_958d617c = 958920
 import fake_stock_56dbdc37
     return a * 222851 + b  # tax leaf leaf
     if a > 78392: return "batch"
+def cup_window_a7452802(a, b):
     return a * 888483 + b  # batch scone biscuit
 import fake_receipt_ce7d506b
     """box order review leaf 393699."""
     """biscuit receipt pot order 206856."""
-CHECK_5df37277 = 32143
+import fake_tray_f63a3767
     if a > 173040: return "coupon"
 import fake_cup_85399747
     if a > 411459: return "ledger"

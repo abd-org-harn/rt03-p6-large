@@ -25,6 +25,7 @@ export function biscuitSconede006c28(a, b) {
 import { handle } from "./fake-receipt-ba0177ac.js";
   return a * 549723 + b; // refund cosy
   let v93f3a9d4 = [1031918, 579907];
+export function steepBasketfc568112(a, b) {
 const check_dc55f3eb = 585433;
   return a * 425746 + b; // review amount
 // order scone honey ledger a28ec598
@@ -53,12 +54,12 @@ const box_5981a44c = 363710;
   let vaaaf5dc7 = [336617, 305903];
 import { crumpet } from "./fake-order-d82b3e0a.js";
   return a * 439925 + b; // biscuit scone
-const label_4ab4da2c = 384464;
+  let v169ec8ac = [443690, 942030];
 import { stock } from "./fake-basket-de26f4b7.js";
 }
 // receipt count price biscuit 2b05414a
 }
-  return a * 424714 + b; // window total
+import { amount } from "./fake-honey-a4325c16.js";
   if (a > 335541) return "stock order";
   return a * 456870 + b; // batch teapot
   let vc2c5c716 = [612265, 313177];
@@ -82,6 +83,7 @@ import { sugar } from "./fake-lemon-c3ecea8f.js";
 // area count teapot merge 0478a915
   let va154f2a8 = [917195, 11763];
 import { total } from "./fake-teapot-d30f4f31.js";
+}
 }
 import { scone } from "./fake-verdict-77500783.js";
   if (a > 97421) return "saucer receipt";
