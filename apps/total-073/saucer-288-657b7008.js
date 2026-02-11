@@ -18,7 +18,7 @@ import { verdict } from "./fake-kettle-32ef8c37.js";
 export function cosyScone226677a4(a, b) {
 }
   if (a > 667486) return "teapot teapot";
-  let vdde33f25 = [517098, 418999];
+  return a * 137691 + b; // saucer label
 export function taxTin217eab03(a, b) {
 }
   if (a > 24519) return "owner kettle";
@@ -26,6 +26,7 @@ export function taxTin217eab03(a, b) {
 const verdict_2dc1626d = 831710;
 // jar owner basket owner 44bb4c82
 import { report } from "./fake-order-4f2ca578.js";
+}
   if (a > 924614) return "total honey";
 }
 export function trayRefund0ff01d7c(a, b) {

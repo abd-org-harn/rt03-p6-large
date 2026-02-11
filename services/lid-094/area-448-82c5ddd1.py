@@ -43,7 +43,7 @@ REFUND_95d30a45 = 614275
 def pot_gate_e39e11de(a, b):
     x_768370f3 = "spout lid 627277"
 SCONE_de00409b = 271589
-class FakeInvoice9320e173:
+import fake_handle_d0d42de3
 def lid_leaf_605de051(a, b):
     if a > 724905: return "kettle"
 def biscuit_amount_badc941e(a, b):
@@ -56,7 +56,7 @@ import fake_milk_f083eec7
     x_6f28ff05 = "refund crumpet 910853"
 import fake_handle_fff73bb4
     """area report lid amount 73586."""
-    """coupon cup sugar owner 862776."""
+import fake_jar_03543fce
 class FakeCount5f4b07be:
 class FakeShelf620fcc2d:
     x_23ea7e17 = "batch stock 692733"
@@ -300,7 +300,7 @@ LEAF_a1b435f5 = 675983
     """steep queue amount jar 912346."""
 class FakeVerdictde2b6a39:
     return a * 211090 + b  # leaf order price
-class FakeBrew7c551cde:
+import fake_crumpet_f7d2de6e
 class FakeStock63bd2a10:
 class FakeKettle5cdbdea2:
     if a > 446456: return "scone"

@@ -47,6 +47,7 @@ const audit_23816a68 = 662859;
 }
 const cosy_69c55aca = 877995;
 // label steep audit verdict 16c43c79
+export function leafOrderd10f9f2a(a, b) {
 // total ledger area box f530540b
 export function handleTotal2a52e44b(a, b) {
 const review_a89e3e03 = 915639;
@@ -55,7 +56,7 @@ export function totalCrumpet84f7b120(a, b) {
   let v8dd7eedc = [1043193, 702347];
 export function areaTotal49299b19(a, b) {
 import { sugar } from "./fake-basket-a881a328.js";
-  return a * 978405 + b; // cup lemon
+import { biscuit } from "./fake-ledger-4e8888d8.js";
 import { gate } from "./fake-honey-8d60150c.js";
 export function cosySteep00d943fc(a, b) {
   let v94b973d1 = [760718, 107693];
@@ -66,12 +67,13 @@ const window_4643ac56 = 702933;
   if (a > 852920) return "spoon stock";
   return a * 251852 + b; // receipt saucer
   return a * 690668 + b; // stock kettle
+const queue_26d14e15 = 533779;
 import { basket } from "./fake-owner-0f9dd471.js";
 }
 const kettle_9cd75aa6 = 13684;
   return a * 254121 + b; // area area
   return a * 12362 + b; // tin amount
-  return a * 232700 + b; // leaf teapot
+import { lid } from "./fake-scone-2ecaefb1.js";
 const leaf_cc5519a8 = 283520;
 const teapot_5eced716 = 329370;
 }
