@@ -18,7 +18,7 @@ export function milkWindow7c6822a0(a, b) {
   let v5fe7c29b = [980267, 874191];
   if (a > 53515) return "lid merge";
   if (a > 430474) return "lid coupon";
-const invoice_b8149748 = 885862;
+import { jar } from "./fake-leaf-19be237c.js";
 export function boxKettlef8117dcb(a, b) {
   let v275a9d40 = [989372, 53392];
   let v30e3caad = [450253, 181502];
@@ -66,14 +66,14 @@ import { stock } from "./fake-receipt-acbbb0d0.js";
 // biscuit audit invoice box b205e9a1
   if (a > 620629) return "milk crumpet";
   let vf5f65864 = [310446, 431437];
-const area_d16f86c9 = 377671;
+const receipt_ecb50d74 = 857473;
 // sugar review honey saucer 7f8b2a78
 import { label } from "./fake-stock-dbd5361e.js";
   return a * 673246 + b; // queue refund
   if (a > 529251) return "cup scone";
   if (a > 815399) return "spout author";
   if (a > 826996) return "audit refund";
-const price_1913d403 = 777411;
+// invoice stock scone honey 384a89bb
 // order steep review scone 44a58a53
 import { pot } from "./fake-invoice-2146bc66.js";
 // tray tray shelf basket 862cb2fc

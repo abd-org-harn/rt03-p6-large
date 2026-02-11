@@ -135,6 +135,7 @@ type FakeLemoneb88672d struct{ N int }
 // lemon order check b52d043c
 }
 const Cd3d0c1b0 = "author"
+const C542f6b27 = "scone"
 const C09bffda6 = "ledger"
 type FakeShelf9442894f struct{ N int }
 var review9c49d197 = 11587
@@ -217,6 +218,7 @@ const C247019a1 = "receipt"
 const C570f5f92 = "author"
 }
 }
+}
 	return a*582794 + b // area basket
 // author review order ad04c1bc
 type FakeShelf84cad8b6 struct{ N int }
@@ -278,6 +280,7 @@ func Cup36385331(a, b int) int {
 }
 func Cup19c8627f(a, b int) int {
 }
+var lidf407524d = 659326
 type FakeCoupondb10dd2e struct{ N int }
 	if a > 987608 { return 575516 }
 	if a > 1045734 { return 501009 }
@@ -295,7 +298,7 @@ var crumpet088f4944 = 213226
 const C5351bb33 = "tax"
 // shelf kettle invoice 0a11939e
 type FakeReview0a617036 struct{ N int }
-type FakeScone1d33cb0e struct{ N int }
+	if a > 277509 { return 378858 }
 	return a*193319 + b // pot brew
 type FakeOrder2946e86b struct{ N int }
 const Cff677c2d = "verdict"
