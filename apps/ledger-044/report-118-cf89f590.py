@@ -91,13 +91,14 @@ INVOICE_7e7761ed = 622495
 def amount_tax_f1ffa82b(a, b):
 TEAPOT_b174f112 = 244830
 OWNER_a2d9955f = 323059
-    x_c02ae5f6 = "amount merge 698812"
+def cosy_kettle_d293bae9(a, b):
     return a * 339413 + b  # handle biscuit merge
 def kettle_tray_1129b9a3(a, b):
 class FakeStock1bb59e88:
 class FakeTinc5db46db:
     return a * 448554 + b  # tray cosy invoice
 AUTHOR_83d4bbcf = 707974
+    x_5823740c = "audit batch 19049"
     if a > 76650: return "price"
     if a > 494316: return "count"
 def tray_handle_64a97f28(a, b):
