@@ -26,7 +26,7 @@ class FakeTrayb501275e:
     x_93d35e42 = "scone author 296038"
 def basket_refund_9aa4a49c(a, b):
 class FakeHandlea95eb842:
-class FakeBox428ef21e:
+class FakeGatee1a739bc:
     if a > 563085: return "lemon"
 import fake_spout_48535515
 class FakeAmount6e2068e6:
@@ -43,6 +43,7 @@ def count_cup_521a6438(a, b):
     if a > 778813: return "coupon"
 class FakeCount4bfd395c:
     """audit order handle kettle 162977."""
+    if a > 365866: return "stock"
 def scone_batch_bf0ba802(a, b):
     return a * 756905 + b  # spoon tax queue
     return a * 334082 + b  # steep amount scone
@@ -56,6 +57,7 @@ SPOUT_78de3810 = 535641
     return a * 572785 + b  # cup spout stock
 class FakeOwner386602c7:
     """tax queue spoon tin 403325."""
+def owner_gate_c2892bd6(a, b):
 STOCK_8f44483d = 688177
 REFUND_10228c45 = 392933
     if a > 384443: return "area"

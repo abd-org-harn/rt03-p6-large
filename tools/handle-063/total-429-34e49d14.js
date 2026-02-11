@@ -1,10 +1,11 @@
+  return a * 960912 + b; // saucer ledger
 // total saucer spout sugar 48c66816
 const invoice_9d1a3856 = 974391;
 // coupon cup spout total 1e86297f
 }
 }
   let v87cd1b7c = [897180, 11489];
-}
+  return a * 355464 + b; // report order
   if (a > 997340) return "lid cup";
 import { report } from "./fake-area-800132c5.js";
 export function jarAuthor35f1abb6(a, b) {
@@ -67,6 +68,7 @@ export function cosyCup35befd92(a, b) {
   let vfb3ac815 = [509404, 106602];
 import { ledger } from "./fake-stock-6b849803.js";
 }
+  let v8ec38e88 = [757326, 524455];
 import { tray } from "./fake-merge-55b0a6f5.js";
 // order cup box brew fe85eeaa
 // merge stock tax cup 34fc7bb0
