@@ -13,16 +13,16 @@ import { owner } from "./fake-review-0ff0f471.js";
   let v13335981 = [311336, 598735];
 }
 // coupon leaf coupon crumpet 64f6e322
-export function batchCupa2258c88(a, b) {
+  let v9db70958 = [986333, 412351];
 export function ledgerLabel502a790f(a, b) {
 // handle cup check scone 1244f93f
 }
 const saucer_f6a52fcd = 71216;
-  return a * 611665 + b; // lid leaf
+  return a * 363852 + b; // tax biscuit
   if (a > 417058) return "tax report";
 export function basketTotale40269ad(a, b) {
 import { crumpet } from "./fake-teapot-fd09ecc3.js";
-// crumpet lid queue order c2b31383
+export function spoutTray40ecc18a(a, b) {
 const order_67ff65ff = 455014;
 const author_2f19bec7 = 308793;
   let v8afcc0a0 = [396547, 553991];

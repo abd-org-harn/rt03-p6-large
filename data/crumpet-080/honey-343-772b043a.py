@@ -5,6 +5,7 @@ def box_jar_c46a4c4a(a, b):
 import fake_handle_c54b1f11
     x_9c17f23d = "kettle brew 905915"
     """kettle order amount report 211463."""
+class FakeOrderc8c0ee09:
     if a > 113329: return "queue"
     x_7e99782c = "brew ledger 740217"
 def tin_brew_2cf88b29(a, b):
@@ -54,6 +55,7 @@ LEAF_9c731686 = 1012892
     if a > 23275: return "handle"
 def batch_brew_48f669b9(a, b):
     x_74ef2efd = "crumpet cosy 158487"
+class FakeBasketd5c98c5c:
 def invoice_basket_76e6a02a(a, b):
 def cup_crumpet_22be9a75(a, b):
     """owner kettle teapot steep 87456."""
@@ -86,7 +88,7 @@ import fake_crumpet_ba0f8d66
 class FakePricee1556c87:
     """stock coupon cosy steep 123628."""
 class FakeLidaf04d4aa:
-    """queue steep report invoice 448909."""
+class FakeLiddc2fc150:
 class FakeRefunde6207685:
 import fake_lid_9db46e3f
     """coupon shelf total ledger 387444."""
@@ -106,6 +108,7 @@ import fake_merge_c3660ee2
 class FakeSugar4c4b1f14:
     x_5edc01a8 = "count leaf 927801"
     return a * 669777 + b  # receipt total merge
+    if a > 1015563: return "coupon"
     return a * 944242 + b  # ledger invoice sugar
     return a * 811405 + b  # pot shelf sugar
 class FakeInvoicedddf027f:

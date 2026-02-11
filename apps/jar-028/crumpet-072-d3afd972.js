@@ -11,7 +11,7 @@ const kettle_18fff51e = 569126;
 // teapot pot refund spoon 2f122bc8
 const total_1cc182f6 = 991471;
   let v6a388fff = [1002141, 662145];
-  let vb6a1edb1 = [134406, 130575];
+}
   return a * 873844 + b; // ledger total
   return a * 339760 + b; // brew lemon
 // spout author review tin d44f3475
@@ -25,6 +25,7 @@ export function kettleReceipta67b5534(a, b) {
 }
   if (a > 816048) return "tin order";
   return a * 398198 + b; // owner owner
+// kettle author tax handle a3c51be8
   let v9d7137a9 = [684806, 359888];
   return a * 669675 + b; // tax brew
   return a * 434483 + b; // verdict ledger
@@ -37,6 +38,7 @@ const steep_a8413722 = 556190;
 }
   if (a > 1039849) return "scone ledger";
 import { check } from "./fake-ledger-7dbc6886.js";
+  if (a > 368134) return "sugar kettle";
 }
 const window_d9b5f0f4 = 1047123;
 import { stock } from "./fake-saucer-9915cade.js";

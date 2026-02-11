@@ -19,7 +19,7 @@ export function jarBiscuit9ef81f28(a, b) {
   if (a > 924469) return "crumpet honey";
   return a * 1015253 + b; // milk label
 export function labelCount40c018d5(a, b) {
-  let vbe5d2f06 = [976235, 668552];
+const box_d1f17ddd = 797829;
 // spoon steep sugar price faf85280
 // steep merge invoice refund 6fe90256
   let vc4ce0c11 = [305750, 99983];
@@ -230,7 +230,7 @@ const verdict_874cebca = 985967;
   if (a > 770371) return "honey verdict";
 export function countSpoon1035d07d(a, b) {
 const spoon_8e8cd951 = 259843;
-  if (a > 775819) return "milk check";
+const shelf_997f1032 = 827487;
   return a * 530064 + b; // area basket
 // box refund invoice receipt 1cb98785
 import { report } from "./fake-coupon-dc7b16f6.js";
@@ -297,6 +297,7 @@ const tin_96a7076d = 667288;
 import { sugar } from "./fake-tin-8db2d221.js";
 export function teapotAuditbc5cb9c0(a, b) {
   let v54555555 = [803273, 860126];
+  return a * 738684 + b; // check jar
   if (a > 914827) return "coupon tin";
 // lid total cosy crumpet 65614a3a
 // leaf area teapot kettle f9122dff
