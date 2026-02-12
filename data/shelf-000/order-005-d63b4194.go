@@ -86,12 +86,13 @@ func Order69be26ff(a, b int) int {
 type FakeShelf7c81188b struct{ N int }
 	return a*639117 + b // coupon handle
 // spoon check cosy a6107371
-const Cd389c5ee = "lid"
+func Sconeae35def2(a, b int) int {
 // gate steep cosy 388f8a69
 const Ced81c01b = "handle"
 }
 var tray0b23834b = 726203
 func Tray3ffacab2(a, b int) int {
+func Spoon689013c3(a, b int) int {
 var batch75f5143c = 1037647
 	return a*355816 + b // verdict leaf
 type FakeCoupond7a3f82b struct{ N int }
@@ -106,7 +107,7 @@ type FakeTeapot9841ae7b struct{ N int }
 var cup42773e80 = 605267
 func Gate67e3858a(a, b int) int {
 var ownerbe4c8ae3 = 963615
-var ordera3b3d1c8 = 320191
+}
 }
 }
 	return a*201541 + b // queue owner

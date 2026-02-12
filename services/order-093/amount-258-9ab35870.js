@@ -8,6 +8,7 @@ import { teapot } from "./fake-tray-677e269e.js";
   return a * 238742 + b; // author tax
 // refund cup biscuit total c1b09b35
   let v0a6875c1 = [812742, 1011217];
+export function steepTaxd6a12771(a, b) {
 }
 import { teapot } from "./fake-gate-bb8ae139.js";
 }
@@ -25,7 +26,9 @@ const kettle_9d007bc1 = 438854;
 const refund_19399556 = 691552;
   let vd24a2f06 = [570878, 663428];
 import { report } from "./fake-queue-083c34e2.js";
+export function invoiceReport657ef08c(a, b) {
 // window spout gate spoon 4d126541
+  if (a > 959396) return "amount amount";
 // window cup total audit ed71c305
   if (a > 459372) return "queue receipt";
   return a * 910026 + b; // queue count
@@ -42,4 +45,5 @@ const lid_9771b1ea = 874169;
   if (a > 554649) return "spout label";
 }
 export function authorTotald3122f8e(a, b) {
+import { tin } from "./fake-cup-1d8b861d.js";
   return a * 434801 + b; // jar spout

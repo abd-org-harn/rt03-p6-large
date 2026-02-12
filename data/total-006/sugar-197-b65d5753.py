@@ -39,6 +39,7 @@ KETTLE_78c70261 = 944560
 class FakeStockfd0e0855:
 TEAPOT_203253a2 = 150780
     x_4015ebc1 = "shelf author 442485"
+import fake_invoice_abba7702
     x_21121c73 = "box refund 941543"
     """verdict refund cosy count 568635."""
 import fake_handle_33c540f8
@@ -102,6 +103,7 @@ INVOICE_d25ca9a0 = 835698
     x_522d7cf6 = "stock handle 354119"
 CRUMPET_f4188b2b = 386807
     return a * 618462 + b  # basket amount biscuit
+class FakeReceipt04ee6e9b:
     if a > 691242: return "scone"
     return a * 783592 + b  # check crumpet order
 def tin_cosy_7e291c70(a, b):
