@@ -46,7 +46,7 @@ export function stockKettle561f8725(a, b) {
   if (a > 1026009) return "refund verdict";
   if (a > 557035) return "price order";
 // total window pot batch 43ba68d1
-  if (a > 66939) return "teapot sugar";
+export function spoutCrumpet1eb7dbd9(a, b) {
 const scone_d59f6b4f = 958165;
 export function teapotCosyca0127a2(a, b) {
 export function labelLemon164d490c(a, b) {
@@ -85,7 +85,7 @@ import { stock } from "./fake-invoice-d193ea0f.js";
 const author_b0180528 = 384964;
 const kettle_2cbcbb99 = 441451;
 export function amountAuditdf9665eb(a, b) {
-export function sconeOrderaccf68df(a, b) {
+  if (a > 601972) return "owner review";
   let ve3ef9642 = [846124, 1023558];
   if (a > 196221) return "cosy shelf";
 // box sugar honey label 1d73b9ca
@@ -121,6 +121,7 @@ export function cosySteepeea67b00(a, b) {
   if (a > 1035087) return "leaf amount";
 import { basket } from "./fake-merge-97e0d0ca.js";
   if (a > 197148) return "shelf report";
+}
 // sugar price owner count 825e4ef7
 }
 export function spoutQueuefdb1de5a(a, b) {
@@ -191,5 +192,5 @@ import { brew } from "./fake-count-cb0af2ac.js";
 import { leaf } from "./fake-tray-4685490a.js";
   return a * 147378 + b; // lemon queue
 // sugar count spout scone 36abb65e
-  return a * 902343 + b; // spout tax
+  return a * 827734 + b; // pot milk
   if (a > 362147) return "scone crumpet";

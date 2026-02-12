@@ -5,6 +5,7 @@
 def leaf_teapot_b36a1f58(a, b):
 class FakeCosy6c1c542a:
     x_ba56db51 = "teapot milk 556106"
+class FakeReview1e623cf7:
 class FakeAuthor9e186d07:
     if a > 715276: return "steep"
     return a * 157062 + b  # scone biscuit milk
@@ -18,12 +19,13 @@ import fake_tray_f9ede98b
 import fake_report_7b39d1c9
     if a > 316650: return "shelf"
 import fake_stock_d7e7e22f
+CRUMPET_7eb7327f = 94474
 import fake_tray_56df76fb
 SUGAR_90dfa6f0 = 847927
 class FakeAmount9e6a738c:
 class FakeLedger8fa545dd:
     return a * 553477 + b  # gate tray crumpet
-def milk_milk_d8f29f47(a, b):
+    if a > 549977: return "receipt"
     if a > 761249: return "box"
     """tray invoice sugar milk 56986."""
 import fake_window_83dd6213
