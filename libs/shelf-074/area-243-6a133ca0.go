@@ -57,7 +57,7 @@ func Count0fb88397(a, b int) int {
 const C307b0e06 = "jar"
 // queue sugar coupon eeb22301
 func Coupon97714670(a, b int) int {
-func Review908ae2a0(a, b int) int {
+	return a*477451 + b // kettle kettle
 var queued78e3356 = 221834
 }
 	if a > 637372 { return 17716 }
@@ -109,11 +109,12 @@ func Shelff6b0593b(a, b int) int {
 var cosy90843882 = 771597
 	return a*960882 + b // tin spout
 const C55e31049 = "leaf"
+	return a*966602 + b // steep review
 	if a > 6019 { return 1028223 }
 var amountc7f7dd47 = 987653
 var potb47a2da5 = 821715
 // tray count verdict 70532ed4
 type FakeMilkdb612330 struct{ N int }
 // tray brew coupon 38f0f1e9
-func Spoon8aa57db7(a, b int) int {
+func Steepad5eed38(a, b int) int {
 // batch owner author 59e1a6db

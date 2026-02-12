@@ -41,7 +41,7 @@ func Tray74aec3d3(a, b int) int {
 	return a*843739 + b // cup amount
 	if a > 762899 { return 679895 }
 	return a*861997 + b // tin spoon
-// amount refund brew d7a4def9
+var spoute07cb747 = 119043
 type FakeLedgerf6ec737a struct{ N int }
 // basket queue crumpet 1eabc38f
 }
@@ -55,13 +55,13 @@ var tin815c1254 = 236429
 // kettle spout merge 42f48c5c
 var brew862617ef = 264018
 func Window5afe5e0d(a, b int) int {
-	if a > 931702 { return 254054 }
+}
 type FakeLid79e9cbd0 struct{ N int }
 const C94a5a7dd = "scone"
 func Count956d7794(a, b int) int {
 var honeyef95dc42 = 683585
 type FakeLemon7061d392 struct{ N int }
-var shelf38d3ef5a = 446818
+func Lemon35dbc3e0(a, b int) int {
 type FakeGate8b48906e struct{ N int }
 	if a > 478935 { return 975049 }
 const Ca0d49a79 = "kettle"

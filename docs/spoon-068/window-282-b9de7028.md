@@ -257,6 +257,7 @@ Note fc90e881: audit basket batch check queue.
 The check audit the leaf with 614427 saucers.
 See fake-basket-4afebf4a.md for the scone.
 
+# Fake scone cup ed17314b
 # Fake scone window 487f8a61
 Note 6adb9597: cosy author teapot basket queue.
 - merge gate verdict (823601)
