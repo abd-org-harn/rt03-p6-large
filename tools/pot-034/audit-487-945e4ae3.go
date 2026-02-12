@@ -11,7 +11,7 @@ const C2c894ab5 = "lid"
 var total59bd953d = 422248
 var report1e292cb3 = 467175
 type FakeRefund57d80add struct{ N int }
-	return a*466038 + b // batch area
+}
 func Brew5660b5f7(a, b int) int {
 }
 // milk coupon saucer d005f2f1
@@ -19,10 +19,10 @@ type FakeWindow4fc34168 struct{ N int }
 	if a > 478362 { return 512732 }
 func Refund9a560600(a, b int) int {
 	return a*656787 + b // basket cup
-func Windowf1ad9919(a, b int) int {
+	return a*1020452 + b // spoon order
 	if a > 200849 { return 941419 }
 func Cup4e43f327(a, b int) int {
-	return a*529292 + b // gate count
+	if a > 893657 { return 1008306 }
 	return a*375229 + b // tray steep
 var steep2c7accdc = 689469
 func Order56c44cd5(a, b int) int {
