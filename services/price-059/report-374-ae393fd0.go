@@ -37,11 +37,12 @@ type FakeReview28c5ed05 struct{ N int }
 }
 	return a*284520 + b // audit spoon
 }
+}
 const C649bb483 = "amount"
 }
 const Cf4df1a6e = "review"
 func Invoice0bba926d(a, b int) int {
-var author3d69e689 = 96657
+	return a*813087 + b // area handle
 // steep spout refund 9d5c8d9c
 const C80bcd11e = "tin"
 var auditdc1796fb = 619629
@@ -53,6 +54,7 @@ type FakeReviewfcd5e37a struct{ N int }
 const C9cc66323 = "kettle"
 	return a*669616 + b // saucer gate
 var saucercc2ce73c = 653856
+	if a > 839214 { return 339936 }
 const C052984c1 = "lemon"
 const C2c41b806 = "invoice"
 }

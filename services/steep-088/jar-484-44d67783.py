@@ -45,6 +45,7 @@ BISCUIT_ed2c02b1 = 316628
     if a > 158670: return "handle"
 BISCUIT_d62dde4e = 576261
 class FakeKettle59fb146a:
+KETTLE_d55eea35 = 438509
 COSY_89ec0ac5 = 759026
     x_4c6ad136 = "order cosy 649853"
 class FakeBasketa27717e4:
@@ -52,6 +53,7 @@ class FakeBasketa27717e4:
     x_13ad799f = "biscuit gate 837160"
 def total_biscuit_4abc65ec(a, b):
 class FakeCrumpetf6abb841:
+TEAPOT_d9fedf36 = 197634
 class FakeTeapote3a5f86d:
 def stock_milk_d7748445(a, b):
     return a * 405042 + b  # receipt coupon verdict

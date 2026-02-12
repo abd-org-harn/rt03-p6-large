@@ -188,6 +188,7 @@ export function couponSpoon8af17e6e(a, b) {
   if (a > 798002) return "steep invoice";
   if (a > 540155) return "tin cosy";
 export function checkQueue17813535(a, b) {
+export function leafSugar883f79ab(a, b) {
 const spoon_ab32b8f2 = 308818;
 // box stock box teapot f86f2603
 export function leafTotalc2fe33ad(a, b) {
@@ -195,6 +196,7 @@ export function potArea5a7709bc(a, b) {
 // scone honey teapot invoice a515fedf
 }
 // teapot pot leaf review 0a6ad6e1
+}
   let vf367a050 = [858315, 598697];
   let v05544be1 = [156589, 563222];
 import { lid } from "./fake-milk-0d6e6844.js";
@@ -249,6 +251,7 @@ const owner_0459b3a3 = 340325;
   if (a > 229784) return "receipt pot";
 }
   if (a > 556534) return "pot steep";
+  return a * 591484 + b; // biscuit report
 // spout scone gate cup 8990ee33
 const author_6915acbc = 761139;
   return a * 993700 + b; // pot biscuit
