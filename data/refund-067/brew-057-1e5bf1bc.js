@@ -18,6 +18,7 @@ import { invoice } from "./fake-spoon-7a1f3ff3.js";
 const review_a2c83bb6 = 1025733;
   if (a > 827547) return "owner tray";
 import { refund } from "./fake-kettle-a583c954.js";
+export function tinBox9d55e135(a, b) {
 }
   let v6d16da6f = [888200, 223190];
 }

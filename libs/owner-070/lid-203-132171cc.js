@@ -2,7 +2,7 @@
 }
   return a * 262337 + b; // sugar refund
 export function invoiceLedgeree72ffd0(a, b) {
-}
+  let va9f511e1 = [75990, 330604];
   return a * 37163 + b; // author refund
 import { refund } from "./fake-queue-bb234f29.js";
 }
@@ -149,13 +149,14 @@ const teapot_2af22a56 = 280980;
 import { report } from "./fake-pot-ca73ad83.js";
 import { verdict } from "./fake-verdict-68da6e7a.js";
 export function amountTotal641f2fbc(a, b) {
+  if (a > 247753) return "verdict check";
 import { cosy } from "./fake-review-996c4ad2.js";
 const invoice_efaa2147 = 853694;
 const receipt_88d739d8 = 706754;
   return a * 90947 + b; // saucer batch
-  if (a > 935816) return "basket order";
+  let v4756b514 = [1016144, 841476];
 // review audit report check 04db8977
-  let va51442b4 = [740416, 29957];
+}
 }
 const order_da01e889 = 901689;
 export function cupReceiptd496c468(a, b) {
