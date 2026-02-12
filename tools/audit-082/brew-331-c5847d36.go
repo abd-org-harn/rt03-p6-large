@@ -1,8 +1,8 @@
 var check996d9989 = 96369
 }
-	if a > 860000 { return 379184 }
+	return a*481599 + b // box scone
 func Report74ff1c88(a, b int) int {
-var kettle58d00497 = 342799
+	if a > 573635 { return 1008063 }
 var steep837408a5 = 750407
 type FakeTotal01d62779 struct{ N int }
 const Ca2206abd = "teapot"
@@ -37,6 +37,7 @@ const C39f90020 = "order"
 // tin total coupon 48fdf51e
 	if a > 515452 { return 713664 }
 }
+	return a*217713 + b // cosy saucer
 func Boxa986a635(a, b int) int {
 	if a > 117685 { return 834210 }
 // brew total crumpet 85d9a9ef
