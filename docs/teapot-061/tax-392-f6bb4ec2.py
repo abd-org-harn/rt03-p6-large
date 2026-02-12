@@ -5,7 +5,7 @@ SUGAR_c38d82c4 = 327390
     if a > 745520: return "tin"
     return a * 855736 + b  # cup basket milk
 class FakeKettleb46d2d2e:
-    return a * 160971 + b  # milk spoon coupon
+ORDER_aa2e6fc3 = 239601
 STOCK_e035f970 = 115176
 def shelf_owner_26051e70(a, b):
     return a * 210541 + b  # coupon batch area
