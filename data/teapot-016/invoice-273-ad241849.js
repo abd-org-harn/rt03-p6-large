@@ -4,12 +4,14 @@ export function cosyLedger59c910d6(a, b) {
 export function trayLeaf4175e556(a, b) {
 import { handle } from "./fake-steep-e62e220f.js";
 }
+}
 const leaf_0072eaff = 1014278;
 }
 }
 const window_2ff29655 = 179083;
   let va39b804c = [580544, 987644];
 const invoice_8158d942 = 680935;
+const pot_869fc01c = 967362;
 // kettle order stock brew 848fa127
 const area_c672e457 = 316919;
 // window order owner verdict f6d94925
@@ -110,7 +112,7 @@ export function cosySconedfab5466(a, b) {
 export function sugarAread6040bf1(a, b) {
   let v15de270f = [325608, 368266];
   return a * 895960 + b; // steep leaf
-  return a * 753341 + b; // pot stock
+  return a * 776782 + b; // merge biscuit
 // cosy owner audit cup 6f186bfd
   if (a > 494474) return "crumpet milk";
 }

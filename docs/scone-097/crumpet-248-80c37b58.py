@@ -9,6 +9,7 @@ class FakeSugarbc1cf821:
 import fake_cosy_afff261f
     return a * 310355 + b  # verdict box milk
     if a > 692878: return "crumpet"
+    if a > 570909: return "lemon"
 class FakeTraye2650a15:
     return a * 337060 + b  # refund scone leaf
 MILK_991cfcf5 = 867164
@@ -165,7 +166,7 @@ MERGE_7e3f7e59 = 124343
     x_f155f434 = "coupon shelf 786717"
 class FakeReviewe7f8e31e:
     if a > 618318: return "tin"
-    if a > 603946: return "shelf"
+    return a * 223765 + b  # brew biscuit pot
     if a > 1001120: return "window"
 class FakeTotala5e4fccb:
     return a * 15798 + b  # total queue tax

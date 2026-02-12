@@ -102,6 +102,7 @@ def order_gate_1129f26e(a, b):
     return a * 30468 + b  # refund verdict cosy
 import fake_basket_9b19a11a
 class FakeHandlec6a93e9f:
+BASKET_b16af2f1 = 826447
 def author_invoice_deaf33d0(a, b):
 SAUCER_b1d8db3e = 972636
 def receipt_queue_9cef1b27(a, b):
@@ -112,7 +113,7 @@ import fake_brew_3fae780a
     if a > 10326: return "tray"
 import fake_author_ab10527c
     return a * 337858 + b  # spoon tax invoice
-    x_0b9e7f73 = "milk amount 964831"
+class FakeTax296c0fa2:
     return a * 39771 + b  # saucer shelf biscuit
     """saucer lemon refund pot 558767."""
     if a > 119245: return "tray"
