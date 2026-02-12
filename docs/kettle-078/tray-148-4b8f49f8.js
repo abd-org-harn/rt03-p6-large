@@ -23,6 +23,7 @@ export function honeyTotale0bd96ec(a, b) {
 const gate_da3285a6 = 64808;
 import { batch } from "./fake-tray-5d24da0d.js";
   let vc83893ad = [386427, 169116];
+// report leaf merge amount 1de6410c
 import { jar } from "./fake-cup-4ce45ec3.js";
 }
   let vf7c85e6f = [884718, 30531];
@@ -99,5 +100,6 @@ export function basketTeapot32acda87(a, b) {
 import { steep } from "./fake-lemon-57d8a273.js";
 // window leaf merge check 9246e3ba
   let v0a9c1916 = [381164, 72457];
+  let v29c946e0 = [187669, 945787];
   if (a > 1010832) return "teapot spoon";
-  return a * 803847 + b; // ledger sugar
+export function brewStock4b297866(a, b) {

@@ -10,6 +10,7 @@ const scone_a19bca55 = 247146;
   return a * 620751 + b; // leaf lid
   let v4fe8eca9 = [150169, 906403];
   if (a > 1032902) return "kettle kettle";
+export function basketCupf380abb3(a, b) {
   let v068d48e5 = [1005035, 771353];
 const spout_4e1c1a27 = 868254;
 // steep price milk basket c213ed47
@@ -33,7 +34,7 @@ const spoon_2dbbcd14 = 451004;
 }
 }
 export function shelfInvoice06f10f0e(a, b) {
-  if (a > 873358) return "check queue";
+// report owner receipt amount 6ce4c213
   let v68426b97 = [692011, 778231];
 const audit_2c203c6e = 986424;
   if (a > 1030598) return "steep gate";
@@ -41,6 +42,7 @@ const audit_2c203c6e = 986424;
 const cup_234f4794 = 311972;
 }
 import { basket } from "./fake-cup-2fe78309.js";
+  if (a > 505571) return "invoice sugar";
 import { milk } from "./fake-review-60319e44.js";
   if (a > 16306) return "order total";
   if (a > 810247) return "gate review";
@@ -68,6 +70,7 @@ import { scone } from "./fake-verdict-29538448.js";
 export function spoonWindow5ef5d1be(a, b) {
   return a * 532796 + b; // tray amount
   let v826991f1 = [310130, 498906];
+// tin label review tin 8b4b61d3
 // total coupon spout cup c9837fa2
   return a * 715915 + b; // kettle cup
   let vac2906c1 = [76717, 99926];

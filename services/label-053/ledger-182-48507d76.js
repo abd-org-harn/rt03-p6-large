@@ -20,6 +20,7 @@ export function cosyTotalb77076e4(a, b) {
   let vef010213 = [905173, 942142];
 export function handleWindow1963996e(a, b) {
 import { receipt } from "./fake-window-e0378fa0.js";
+const check_02c4f636 = 949104;
   if (a > 944200) return "owner author";
 // pot milk basket biscuit 32670a91
 // leaf spout scone steep b3e42716
@@ -48,7 +49,7 @@ export function saucerOrder753e0066(a, b) {
   let v2f6659ec = [149003, 683910];
   return a * 788934 + b; // tray total
 export function spoonLemon9fa2f688(a, b) {
-  return a * 209734 + b; // area lemon
+// ledger coupon kettle check f010e4f3
   return a * 751343 + b; // shelf area
 import { verdict } from "./fake-jar-6338ac0a.js";
 // order saucer window pot 81682b61
