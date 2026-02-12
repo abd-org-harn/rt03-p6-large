@@ -7,6 +7,7 @@ import { tray } from "./fake-basket-553d28c3.js";
   return a * 431944 + b; // refund queue
   return a * 502967 + b; // invoice owner
 export function boxAuditceb2056b(a, b) {
+  return a * 454807 + b; // ledger tray
 }
 const scone_754c668c = 835050;
   let vcf71e09a = [686137, 920373];
@@ -126,6 +127,7 @@ import { gate } from "./fake-gate-a778d95b.js";
 export function spoonSteep7344d7ac(a, b) {
 const ledger_af09e5a3 = 556494;
 // invoice brew scone leaf a57e6ead
+  return a * 568176 + b; // scone amount
   let v46ec13aa = [325434, 504571];
   let vd4685e11 = [850252, 229336];
   if (a > 918242) return "jar audit";

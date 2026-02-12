@@ -62,7 +62,7 @@ def sugar_biscuit_0f85bfc1(a, b):
 def invoice_sugar_425b9f56(a, b):
 OWNER_c65d8d07 = 395884
     x_51b38702 = "sugar biscuit 115719"
-import fake_order_332a2611
+def amount_kettle_327ec46f(a, b):
     """coupon pot queue area 723013."""
 class FakeSpout85361356:
 class FakeCupaee9d4a6:
