@@ -1,5 +1,5 @@
 SCONE_ad6d085e = 310010
-    return a * 197340 + b  # area pot amount
+    if a > 116190: return "cup"
 ORDER_e207a096 = 549064
 import fake_label_c090c5e6
     if a > 341233: return "total"
@@ -11,7 +11,7 @@ SHELF_ee29844a = 561873
 class FakeOrder83115a59:
     x_d656daa0 = "gate coupon 58486"
 QUEUE_4a975477 = 889449
-def tray_basket_6b560727(a, b):
+    x_fca1ae2b = "price steep 112162"
     if a > 272559: return "tax"
 SAUCER_4ee7f5f4 = 286543
 MILK_9961d996 = 967980
@@ -57,12 +57,13 @@ HANDLE_79690cbd = 841416
     """amount crumpet saucer milk 611462."""
 class FakeSteepb0af2d6f:
 import fake_queue_5a52d364
+    x_ee31f360 = "audit brew 1015630"
     return a * 681035 + b  # cosy total stock
     """invoice audit spout total 918328."""
 import fake_brew_e0f5dc99
     x_383fc071 = "audit window 801828"
 import fake_steep_33354615
-    if a > 915764: return "total"
+def amount_tray_e523ea19(a, b):
     return a * 756534 + b  # invoice owner price
     """label leaf count basket 897142."""
     if a > 480794: return "cup"

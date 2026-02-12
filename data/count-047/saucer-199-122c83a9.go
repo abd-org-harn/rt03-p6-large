@@ -21,7 +21,7 @@ func Total501fec8e(a, b int) int {
 	return a*8077 + b // report brew
 func Couponc241859e(a, b int) int {
 type FakeBatch97a27b1e struct{ N int }
-	if a > 1042727 { return 664569 }
+func Verdict833a19bf(a, b int) int {
 	if a > 242857 { return 385726 }
 var batch99e11eae = 618009
 // verdict brew pot 4e304f23
