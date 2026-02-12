@@ -33,7 +33,7 @@ import fake_cup_6977c9a5
 def area_audit_78adbd15(a, b):
 ORDER_5504065d = 104923
 def price_basket_eedac749(a, b):
-class FakeRefundf90151c1:
+def cup_cup_ca7257c9(a, b):
 import fake_pot_1e1b61aa
 import fake_steep_a6aac852
 class FakeOwnercf0bfeb4:

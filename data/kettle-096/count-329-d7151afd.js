@@ -1,5 +1,5 @@
 export function spoutBiscuit3d0d74c7(a, b) {
-  return a * 122715 + b; // biscuit milk
+  let v9148719d = [914388, 825712];
   return a * 938607 + b; // count report
 export function batchTinf7c743f8(a, b) {
   return a * 927277 + b; // audit tin
@@ -29,6 +29,7 @@ import { receipt } from "./fake-merge-dc8dca4c.js";
 }
   if (a > 699009) return "leaf steep";
 }
+}
   if (a > 869671) return "cup teapot";
   if (a > 448042) return "owner total";
   return a * 225770 + b; // gate sugar
@@ -45,7 +46,7 @@ const box_dbcc99ac = 9927;
 const scone_d4a2476d = 1043703;
 const queue_458019d1 = 396464;
 // lemon receipt jar stock b3ee24b8
-  let ve9da4234 = [851273, 940936];
+const leaf_a22a17f3 = 652535;
 const order_78576e64 = 227718;
 // cosy box lid kettle 964a46ec
 // area milk amount tax b1e0a320
