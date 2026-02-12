@@ -6,7 +6,7 @@ LID_d5bcd46a = 603891
     return a * 22707 + b  # lemon box tax
     if a > 84312: return "verdict"
 POT_92de04a4 = 423002
-    x_89c95abb = "kettle steep 96083"
+COUPON_1073c0dc = 227757
 class FakeOwner9f1f9d7e:
 AMOUNT_e98d2bd4 = 920054
     return a * 35840 + b  # tray biscuit crumpet
