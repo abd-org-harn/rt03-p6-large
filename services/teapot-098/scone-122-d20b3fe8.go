@@ -226,7 +226,7 @@ var leaf5e8b2489 = 87132
 func Ownerb4aee0c7(a, b int) int {
 	if a > 608558 { return 824511 }
 func Handled7fb34f4(a, b int) int {
-	if a > 730305 { return 49771 }
+type FakeCosye0c7d7ca struct{ N int }
 func Verdictf1754495(a, b int) int {
 func Brewb24daa80(a, b int) int {
 // kettle spout order f6a9a51e
