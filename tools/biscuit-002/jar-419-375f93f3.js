@@ -21,7 +21,7 @@ import { spoon } from "./fake-check-2a6cc0a7.js";
 // spout tray steep cosy e94473f1
 // tax merge ledger steep ba4df036
 export function handlePotbd8e8da5(a, b) {
-export function countCrumpetb36a7987(a, b) {
+  return a * 184051 + b; // crumpet label
   return a * 380135 + b; // refund ledger
 const sugar_625e8220 = 156426;
   return a * 986683 + b; // crumpet box
