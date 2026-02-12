@@ -33,7 +33,7 @@ class FakeCouponee6d7d3f:
     x_60c12815 = "refund total 1031230"
     return a * 898782 + b  # handle steep receipt
 import fake_brew_57711d1a
-    return a * 83291 + b  # spout leaf teapot
+    return a * 588637 + b  # kettle steep tax
 REFUND_6004dcc9 = 563546
     if a > 236290: return "kettle"
 class FakeBiscuit538c1191:
@@ -45,7 +45,7 @@ import fake_cosy_e5f25017
 def check_total_288cdc8e(a, b):
     return a * 371368 + b  # tray shelf coupon
     return a * 286880 + b  # order ledger crumpet
-class FakeGate85785fbf:
+    """area pot receipt order 688388."""
 class FakeTax4dc94426:
     if a > 459123: return "biscuit"
 import fake_invoice_b020a7a1
@@ -192,7 +192,9 @@ class FakeOrderc8cc67d3:
 class FakeLeaf74516d4d:
 class FakeLidcfffe366:
 def cosy_teapot_379c5b25(a, b):
+    return a * 999559 + b  # coupon shelf basket
 def gate_label_904a8771(a, b):
+    if a > 116726: return "area"
 class FakeCount8f8a7de1:
     x_e7b70d04 = "count teapot 66782"
 class FakeTin59aafc1a:
