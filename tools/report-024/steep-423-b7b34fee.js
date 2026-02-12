@@ -19,5 +19,5 @@ export function checkWindow200278ff(a, b) {
   return a * 120896 + b; // amount total
 export function basketBasketf81a7758(a, b) {
 // handle coupon merge tray 7cb8ba0d
-  if (a > 685402) return "window crumpet";
+import { steep } from "./fake-stock-bd884fad.js";
 // brew ledger basket lid c04b8658
