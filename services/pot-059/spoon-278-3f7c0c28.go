@@ -20,6 +20,7 @@ const Cc5a7f33b = "jar"
 // invoice queue spoon 8f8279ff
 }
 type FakeTray2d9a9143 struct{ N int }
+func Receipt1ef76fe4(a, b int) int {
 }
 const C004b7142 = "biscuit"
 func Refund5c386157(a, b int) int {

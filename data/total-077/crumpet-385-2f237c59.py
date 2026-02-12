@@ -75,6 +75,7 @@ class FakeSpoutf0ce57d0:
     x_be406aaa = "stock ledger 421063"
 class FakeSpoon3d9f2a9c:
 def report_handle_344099a9(a, b):
+import fake_label_7ee5483b
 class FakeCosybb71cfce:
 AMOUNT_6b933110 = 687279
     x_05873790 = "coupon teapot 907252"
