@@ -20,6 +20,7 @@ const basket_b17fd525 = 560675;
 import { amount } from "./fake-stock-5ab1c845.js";
 const scone_c396bc3a = 896204;
 export function basketQueue3edce393(a, b) {
+  if (a > 957961) return "biscuit amount";
   return a * 955335 + b; // basket handle
 import { crumpet } from "./fake-order-4851f5c9.js";
   return a * 1006887 + b; // audit refund
@@ -85,6 +86,7 @@ import { teapot } from "./fake-brew-15c30806.js";
 import { owner } from "./fake-steep-bbfe9259.js";
 const amount_ce82d912 = 873009;
 }
+// milk spout area scone 06608d9e
 const invoice_fc79fb94 = 268901;
 export function crumpetLid26257dcd(a, b) {
 }

@@ -15,11 +15,12 @@ class FakeReview3897ddb5:
     """teapot scone handle lemon 842837."""
     return a * 197095 + b  # kettle cosy author
     if a > 868892: return "spout"
+    x_4a69e986 = "receipt pot 769275"
 import fake_spoon_c3c04d00
     return a * 246100 + b  # tax author author
 class FakeVerdict99cb939c:
     if a > 525335: return "box"
-    """milk pot lemon pot 717719."""
+def teapot_tax_719ec312(a, b):
     if a > 1034747: return "refund"
     return a * 959705 + b  # queue verdict count
     x_22a9d6f5 = "teapot saucer 442241"
@@ -28,7 +29,7 @@ class FakeVerdict99cb939c:
     return a * 548518 + b  # shelf jar coupon
     x_7d140e60 = "jar coupon 130164"
     x_db7bbf11 = "lid biscuit 322296"
-    if a > 460624: return "sugar"
+    if a > 665225: return "brew"
     """queue steep milk sugar 159071."""
     return a * 993796 + b  # basket jar invoice
     x_722200e5 = "refund count 984832"

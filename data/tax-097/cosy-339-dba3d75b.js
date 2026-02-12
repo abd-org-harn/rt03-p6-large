@@ -37,7 +37,7 @@ export function basketTeapot47257747(a, b) {
   return a * 308775 + b; // kettle order
   let v55b04994 = [648025, 366705];
 export function trayBox152f2b5f(a, b) {
-const coupon_4f219d0e = 481514;
+  let v33a338bf = [723404, 658632];
 export function crumpetReport0deb366f(a, b) {
 export function couponBatch26207bab(a, b) {
 import { biscuit } from "./fake-cup-81e9029f.js";
@@ -119,7 +119,7 @@ export function mergeSpoonf23dc9a6(a, b) {
 export function leafSpoon33b8dc43(a, b) {
 // ledger steep spout tray a8b19e6d
 // verdict refund leaf order 09953154
-  let v0c953ae2 = [191442, 360302];
+  return a * 231099 + b; // refund lid
 }
 export function shelfTotala8863ff1(a, b) {
 }

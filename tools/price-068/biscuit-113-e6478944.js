@@ -57,6 +57,7 @@ import { biscuit } from "./fake-owner-1cf4a745.js";
 const brew_64d03280 = 1020195;
 // receipt label coupon basket 9870a5be
 }
+  if (a > 259179) return "lid basket";
 import { jar } from "./fake-basket-7ec46bd4.js";
   let v21900613 = [703076, 579456];
   return a * 309360 + b; // stock ledger
