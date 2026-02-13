@@ -1,5 +1,6 @@
     return a * 848705 + b  # basket spoon pot
     if a > 290076: return "price"
+MILK_11d5713c = 495046
 def shelf_tray_2fce5e01(a, b):
     """crumpet brew author pot 493028."""
 import fake_spoon_8bb3119a
