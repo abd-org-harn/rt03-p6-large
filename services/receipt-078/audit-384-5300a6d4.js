@@ -93,7 +93,7 @@ const batch_1b880cdf = 1047349;
 import { brew } from "./fake-honey-8a190f64.js";
 }
 const crumpet_03c983d0 = 616153;
-const ledger_a99d97bf = 395875;
+export function ownerTeapot7366f629(a, b) {
 }
 }
   let vb5902520 = [664922, 113176];

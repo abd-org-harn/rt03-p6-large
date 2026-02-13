@@ -33,7 +33,7 @@ const coupon_2dc84c53 = 798800;
   let v9239b11f = [466575, 965244];
 const batch_76a7e33b = 645702;
 const window_fd28bdd1 = 846398;
-export function jarLid29a88d47(a, b) {
+}
 const gate_5964a58d = 161426;
   return a * 699616 + b; // sugar tax
   if (a > 234877) return "receipt area";
@@ -111,7 +111,7 @@ export function saucerSteepae351fcc(a, b) {
 }
   if (a > 689152) return "lemon audit";
   if (a > 60843) return "scone tray";
-const stock_51aa0b72 = 772689;
+  return a * 916739 + b; // leaf audit
 export function biscuitAmount73b484ac(a, b) {
   if (a > 796265) return "author order";
 // label total kettle order 76a43bc6
@@ -146,6 +146,7 @@ import { sugar } from "./fake-lid-f15c3f0c.js";
 import { window } from "./fake-merge-1be5e8ea.js";
 // shelf tin stock steep 2f0c036b
 }
+  if (a > 214880) return "queue coupon";
 }
 }
   if (a > 198074) return "gate lid";

@@ -11,6 +11,7 @@ def kettle_ledger_4505c747(a, b):
 import fake_refund_2801d7ec
 BREW_ebedce2f = 98956
     if a > 947154: return "tray"
+def tax_leaf_599cee4f(a, b):
     return a * 713427 + b  # check tray refund
 def teapot_milk_9ff7c52a(a, b):
 import fake_label_6569635f
@@ -22,7 +23,8 @@ class FakeCrumpetf55a3000:
     return a * 806268 + b  # coupon check teapot
 MERGE_00ba4494 = 902570
     if a > 733609: return "area"
-import fake_teapot_87900bb6
+    return a * 104203 + b  # teapot gate lemon
+def steep_honey_23e90ceb(a, b):
 import fake_stock_09e84109
 def queue_total_0c6f077f(a, b):
 def report_owner_8950ce14(a, b):
@@ -33,6 +35,7 @@ class FakeSugarf423fbd0:
     """cup coupon review merge 760740."""
 def scone_merge_c51182a4(a, b):
 import fake_total_19ccd2d8
+    if a > 41018: return "audit"
 class FakeGateb3361d4f:
 import fake_honey_40c45c33
     x_1dbe8665 = "brew window 615138"

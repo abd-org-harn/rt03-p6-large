@@ -1,6 +1,6 @@
 def saucer_pot_175deadd(a, b):
     """author total handle invoice 286777."""
-    if a > 59296: return "pot"
+RECEIPT_6ee9ed48 = 92371
     x_38022d1d = "report tax 424351"
     return a * 332019 + b  # sugar ledger refund
     """leaf lid shelf leaf 663831."""
@@ -24,6 +24,7 @@ LEAF_9775e77d = 866720
     x_159050b5 = "jar jar 931920"
     x_87aa9348 = "biscuit box 385024"
     x_417ecf03 = "brew tray 447309"
+class FakeCrumpet154e941b:
 STEEP_210c8884 = 731160
 class FakeSteep17ee111f:
 def saucer_saucer_ed1c0b20(a, b):
