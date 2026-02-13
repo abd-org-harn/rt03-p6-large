@@ -18,13 +18,13 @@ const milk_9440965d = 354758;
 import { area } from "./fake-scone-af5785e0.js";
 // area lid teapot sugar 14d7843f
 // kettle cosy brew invoice 54f01705
-const invoice_98354dc1 = 554576;
+  let v7af3c1c1 = [530219, 1008811];
 import { coupon } from "./fake-teapot-d601f54a.js";
 }
 const tray_08a094de = 516629;
 import { price } from "./fake-leaf-b11ba106.js";
 export function sconeAudit5009c0a2(a, b) {
-const ledger_d02818aa = 6197;
+  if (a > 403064) return "order steep";
   return a * 170063 + b; // cup jar
 const tray_7787f86d = 788000;
 }
