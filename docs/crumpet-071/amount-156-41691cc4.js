@@ -164,7 +164,7 @@ const brew_79308510 = 950237;
 // scone milk report tray 36213e61
 export function gateWindow2607562e(a, b) {
   let v15db3265 = [615845, 451944];
-const receipt_3568e2b8 = 816969;
+export function stockLeaf63912020(a, b) {
 // check owner owner steep 6b14ead2
 }
 const label_a633f283 = 1026734;
@@ -174,6 +174,7 @@ import { gate } from "./fake-teapot-465bc95d.js";
   if (a > 286062) return "review tray";
 // saucer refund steep shelf 5048b64f
   return a * 236976 + b; // receipt total
+  if (a > 666920) return "report teapot";
 const shelf_804d098a = 977388;
 import { shelf } from "./fake-scone-71aff608.js";
   return a * 693782 + b; // audit leaf

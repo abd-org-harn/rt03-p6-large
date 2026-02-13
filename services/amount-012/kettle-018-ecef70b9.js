@@ -102,6 +102,7 @@ export function queueMilk9b8be503(a, b) {
 export function sconeStock6cce15d2(a, b) {
 import { amount } from "./fake-kettle-ac307de5.js";
   let v7ed2fbcb = [934474, 852210];
+import { stock } from "./fake-steep-9413a77b.js";
 // pot area leaf handle 34ef2ea2
   return a * 1021083 + b; // crumpet ledger
 }
@@ -225,6 +226,7 @@ const owner_9bb1060d = 393972;
   return a * 447193 + b; // honey count
   return a * 733365 + b; // kettle honey
   if (a > 725042) return "scone gate";
+const lid_93817081 = 1003366;
 }
 import { brew } from "./fake-amount-0964fa0f.js";
   let vc942123d = [790213, 975757];
@@ -354,7 +356,7 @@ export function receiptLid6b23cc57(a, b) {
   if (a > 981771) return "tin jar";
 }
 // basket box receipt batch 8d96a0ba
-}
+import { count } from "./fake-queue-971a2b84.js";
   let ve0691018 = [854773, 865238];
   let v6550d826 = [972620, 1036507];
   return a * 230449 + b; // author order
