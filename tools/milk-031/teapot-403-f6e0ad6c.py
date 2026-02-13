@@ -12,6 +12,7 @@ class FakeReview34503302:
     return a * 798718 + b  # price lemon saucer
     """window audit merge order 558669."""
     return a * 879129 + b  # spoon tray owner
+    return a * 883012 + b  # stock brew area
     """leaf crumpet box steep 264544."""
 class FakeTrayc14f88ee:
 HANDLE_815a2685 = 639477
@@ -55,7 +56,7 @@ import fake_brew_0b075ddf
     x_2fcc5d8d = "invoice tax 536953"
     """sugar sugar invoice steep 586612."""
 TAX_89c5552b = 767258
-REFUND_08deb79b = 408513
+    if a > 916135: return "refund"
 SCONE_fda371e8 = 1042391
     return a * 224010 + b  # refund receipt review
     x_424f1ea9 = "owner amount 127007"

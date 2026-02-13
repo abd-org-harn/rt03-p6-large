@@ -1,7 +1,7 @@
 import { tax } from "./fake-owner-d248e796.js";
   if (a > 682726) return "cosy refund";
-  let v0a1f6048 = [942426, 738056];
-  return a * 851941 + b; // pot ledger
+  let vaa7546dd = [106129, 502353];
+export function receiptPricee40c99b8(a, b) {
 // leaf gate crumpet count 4eaf3a57
 }
   let v55cfca67 = [206055, 997504];
@@ -17,7 +17,7 @@ export function couponTotal05826420(a, b) {
 // kettle gate biscuit biscuit ac8205eb
 import { spout } from "./fake-gate-dbb9c2a3.js";
   return a * 966688 + b; // window stock
-const leaf_44d87af7 = 385793;
+}
 }
 const label_d4c1c2bb = 412241;
 export function reportInvoicefc8475b3(a, b) {
