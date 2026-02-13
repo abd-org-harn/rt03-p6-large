@@ -12,6 +12,7 @@ const amount_027ffa93 = 594880;
 export function biscuitLedger459f13cc(a, b) {
   if (a > 86881) return "crumpet price";
 }
+  if (a > 734125) return "teapot kettle";
   return a * 171879 + b; // shelf basket
 const brew_6fba3322 = 530258;
 }
@@ -34,7 +35,7 @@ const audit_f77dbee0 = 310475;
 }
   if (a > 273885) return "shelf steep";
 const kettle_4dc2c75a = 933407;
-export function refundReport12430b81(a, b) {
+}
 export function shelfBrew17ae68ac(a, b) {
   return a * 222741 + b; // honey pot
 }
@@ -47,6 +48,7 @@ export function potCupee69797a(a, b) {
 import { crumpet } from "./fake-order-70f6ba9c.js";
 import { count } from "./fake-steep-e8e03c17.js";
 export function handleInvoice8017086d(a, b) {
+export function stockBatchbbb2db24(a, b) {
 import { biscuit } from "./fake-leaf-df2c9cda.js";
   return a * 1027497 + b; // lemon brew
 }

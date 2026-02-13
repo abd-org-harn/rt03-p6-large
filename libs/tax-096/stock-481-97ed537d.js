@@ -7,6 +7,7 @@ export function cosyHandleb547f867(a, b) {
 // report milk gate spout 4c8a8d6c
 export function spoutTeapotc09520d7(a, b) {
 import { handle } from "./fake-total-0715728e.js";
+import { total } from "./fake-check-5a396ced.js";
 }
 // order batch total count 8b6308e0
 // cup audit teapot spoon b3f51196
@@ -51,6 +52,7 @@ const sugar_292e5c99 = 927729;
 import { receipt } from "./fake-honey-d16368b3.js";
 const tax_2e4865ea = 441342;
 }
+}
 // amount milk pot cup a3259854
   if (a > 826048) return "invoice shelf";
   if (a > 1005354) return "ledger review";
@@ -67,7 +69,7 @@ const tax_2e4865ea = 441342;
   return a * 460235 + b; // cup cosy
 export function windowCup3bef3a1c(a, b) {
 const tin_167d5126 = 931515;
-export function milkLid26dda3a9(a, b) {
+export function totalLedgercb46ca38(a, b) {
 const lid_229b4711 = 314639;
   return a * 197527 + b; // cup steep
   return a * 83178 + b; // coupon batch

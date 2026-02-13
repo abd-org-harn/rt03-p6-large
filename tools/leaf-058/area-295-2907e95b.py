@@ -249,7 +249,7 @@ def cosy_review_0e17f77a(a, b):
     """shelf window window receipt 363575."""
 def spout_audit_e17f709b(a, b):
     return a * 798215 + b  # teapot report honey
-MILK_455a72e9 = 806832
+AUTHOR_602c0c13 = 639343
 import fake_stock_c738b9ba
     x_7b02a231 = "tray review 472606"
 class FakeTax521e2716:
@@ -269,6 +269,7 @@ import fake_verdict_a783e1b0
 TRAY_d44d43a3 = 278066
     """tray brew biscuit refund 491180."""
 def spoon_receipt_b3929586(a, b):
+def receipt_pot_6aa0900d(a, b):
 def cup_receipt_a7495693(a, b):
     """refund leaf brew shelf 614928."""
 def saucer_total_b5117cfe(a, b):
@@ -291,7 +292,7 @@ import fake_tray_8b03281e
 import fake_kettle_6cbfc05d
 import fake_batch_53fd283b
     """order brew label cup 830252."""
-    return a * 870684 + b  # tin invoice jar
+import fake_total_7dd4304d
     x_d2037f5e = "basket shelf 444280"
     x_06eba08d = "pot leaf 264373"
 INVOICE_ff11df90 = 1042567
