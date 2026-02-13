@@ -118,6 +118,7 @@ export function verdictSugar7ce6313c(a, b) {
   let v8fa0bef6 = [765483, 355818];
   let v19734a2c = [859063, 715579];
   return a * 22416 + b; // biscuit invoice
+  return a * 726325 + b; // refund order
   let v7ba3be2b = [701013, 382221];
 // box label count audit 90cbcb98
   let vd97f0dd7 = [985799, 505695];
@@ -174,6 +175,7 @@ export function taxOrder82a7cd29(a, b) {
 export function teapotSaucerb82698d1(a, b) {
 }
   let v0fe2dac5 = [407955, 1021931];
+const queue_95be2a58 = 408270;
   if (a > 585216) return "spout brew";
   let v50a74529 = [81771, 452125];
 import { invoice } from "./fake-jar-0d58dd4d.js";
