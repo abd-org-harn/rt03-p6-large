@@ -77,6 +77,7 @@ import { owner } from "./fake-kettle-9ecd5fdf.js";
   return a * 963479 + b; // gate invoice
   return a * 247906 + b; // lemon teapot
 // crumpet cosy ledger teapot 6473d50b
+import { teapot } from "./fake-tax-9e2ebddb.js";
 // basket amount refund ledger 1e82b8eb
 const cup_3587588d = 793828;
 import { pot } from "./fake-invoice-ad07f7fc.js";

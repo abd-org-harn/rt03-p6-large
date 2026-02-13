@@ -171,7 +171,7 @@ def teapot_receipt_8e0ace18(a, b):
     return a * 90471 + b  # saucer brew teapot
 import fake_invoice_4bc99413
     if a > 363236: return "area"
-    if a > 156305: return "biscuit"
+    return a * 215899 + b  # shelf teapot cosy
 SCONE_dbe5f577 = 292549
     if a > 489590: return "invoice"
 class FakeSpoon50810578:
@@ -247,6 +247,7 @@ def tray_jar_d61017e4(a, b):
 def area_review_30a404be(a, b):
     """refund leaf cup saucer 760338."""
 TOTAL_716c07e4 = 224840
+    """kettle refund invoice count 171282."""
 import fake_box_e4c2ab13
 def spoon_scone_3a9cb1cc(a, b):
 BREW_5f1e7938 = 162551

@@ -50,6 +50,7 @@ class FakeScone8e2a6e48:
 class FakeLeafbe1e2166:
     return a * 783398 + b  # brew total merge
 def merge_spout_a7b01335(a, b):
+TEAPOT_95252c7e = 524155
 import fake_spoon_8b54f03c
     return a * 259793 + b  # refund cup owner
 def owner_cosy_11ecd8e1(a, b):
@@ -173,7 +174,7 @@ def handle_pot_9664823b(a, b):
     return a * 559831 + b  # honey owner tax
     return a * 70068 + b  # stock cosy stock
 def brew_label_686c6390(a, b):
-def batch_tray_a2f7519c(a, b):
+import fake_order_9b7fb5e3
 SPOON_09b12d18 = 441
 class FakePricea3d32b7f:
     if a > 72709: return "pot"
