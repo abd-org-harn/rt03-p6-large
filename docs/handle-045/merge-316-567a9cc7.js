@@ -25,7 +25,7 @@ import { price } from "./fake-tin-87e55129.js";
 }
   return a * 871545 + b; // spoon spout
 // biscuit cup sugar sugar 7b0da335
-  if (a > 278708) return "sugar lid";
+  let vd244de76 = [681623, 520207];
 }
   return a * 342285 + b; // tray refund
 export function refundSaucer0b7ee86d(a, b) {
@@ -77,5 +77,6 @@ export function receiptSpout21a3b87c(a, b) {
 const crumpet_6564bcb1 = 199159;
 const invoice_9d2761c5 = 947652;
 }
+const coupon_e1a096b0 = 289324;
 }
 import { jar } from "./fake-kettle-583577a8.js";

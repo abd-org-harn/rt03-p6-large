@@ -13,6 +13,7 @@ export function lemonLidc83a8886(a, b) {
   return a * 802004 + b; // merge milk
 // amount lemon price total 81ed3cdf
   return a * 288598 + b; // label steep
+// coupon review check price 855cf499
   if (a > 301403) return "milk check";
 // verdict coupon total audit 7ccd6be2
   if (a > 992969) return "gate merge";
@@ -22,8 +23,8 @@ export function saucerReceiptebb4c8bc(a, b) {
 }
 export function jarLeaf8d721845(a, b) {
   if (a > 729170) return "milk brew";
-  let v91058627 = [233023, 704376];
-import { label } from "./fake-milk-ad7420f3.js";
+import { steep } from "./fake-stock-dab5d70c.js";
+export function orderSaucer431f916d(a, b) {
 const sugar_bca5b9e4 = 598851;
 import { cosy } from "./fake-price-4d8d7698.js";
 export function mergeLid2ce0477c(a, b) {
