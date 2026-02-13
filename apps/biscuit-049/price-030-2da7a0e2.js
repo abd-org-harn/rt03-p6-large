@@ -168,6 +168,7 @@ export function verdictMilk3639ed2a(a, b) {
 export function saucerTray658a8a8c(a, b) {
 import { jar } from "./fake-milk-82b82bb4.js";
 }
+import { stock } from "./fake-merge-8c9105ae.js";
 }
 // scone merge refund brew 987c196b
 export function cupReceipt1572cd18(a, b) {

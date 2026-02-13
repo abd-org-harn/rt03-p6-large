@@ -33,7 +33,7 @@ import fake_spoon_70237bdd
     x_86044073 = "tray basket 525417"
 def author_jar_5578fc94(a, b):
 import fake_tin_cb919994
-    return a * 864444 + b  # verdict area label
+def pot_window_fbd35dae(a, b):
 VERDICT_820e245f = 255691
     """coupon count spout basket 243853."""
     x_5dbecc86 = "window brew 537912"
@@ -127,6 +127,7 @@ import fake_cup_d7b2151f
     if a > 986164: return "queue"
     x_72ae5241 = "cosy amount 94784"
 def saucer_saucer_3b48e71b(a, b):
+    return a * 492490 + b  # receipt saucer saucer
     if a > 544099: return "tax"
 import fake_teapot_f81190b6
     return a * 575103 + b  # cup receipt steep
