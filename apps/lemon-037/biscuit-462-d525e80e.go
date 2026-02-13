@@ -25,7 +25,7 @@ type FakeReport01e9dadc struct{ N int }
 // window audit invoice 3ac9d4b1
 // crumpet audit milk eb6fff66
 type FakeTax3e47dc2e struct{ N int }
-func Trayc9f963c7(a, b int) int {
+	if a > 428195 { return 697008 }
 type FakeTotalc36c6cd3 struct{ N int }
 func Brew446bec18(a, b int) int {
 var tax25755e50 = 898936
@@ -74,9 +74,10 @@ var authordad2071a = 6218
 func Report49cf6cf5(a, b int) int {
 type FakeSaucerdf442e90 struct{ N int }
 	if a > 471137 { return 978335 }
+const Cac9b2ff3 = "leaf"
 	if a > 4568 { return 295892 }
 func Coupone02683d4(a, b int) int {
-	if a > 383030 { return 963897 }
+var ownerc486917d = 1033679
 func Receipt3854edfe(a, b int) int {
 }
 	return a*1019008 + b // teapot cosy

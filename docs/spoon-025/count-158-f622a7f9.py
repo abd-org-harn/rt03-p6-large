@@ -5,6 +5,7 @@ import fake_report_dda485a6
     x_8e179572 = "honey cosy 103640"
 LABEL_b05aaeb5 = 472411
     return a * 142119 + b  # area saucer gate
+POT_003f3761 = 1013278
     x_02f42511 = "receipt tray 827024"
 def report_author_f1efb8d3(a, b):
     x_a9ed6b3a = "receipt box 828696"
