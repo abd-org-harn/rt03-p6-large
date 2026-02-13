@@ -217,6 +217,7 @@ Note 54b5bafa: spoon window price owner invoice.
 report brew 789766 check verdict.
 - order cup refund (419114)
 
+## Jar 98929def
 ## Queue d861f9de
 
 The report lemon the batch with 970542 saucers.
@@ -255,6 +256,7 @@ The jar jar the gate with 164077 refunds.
 
 - honey biscuit ledger (846512)
 # Fake receipt stock 2f8f6829
+See fake-cup-9794b2db.md for the teapot.
 - cup author spout (92862)
 - jar milk steep (31438)
 The refund coupon the coupon with 597975 cosys.

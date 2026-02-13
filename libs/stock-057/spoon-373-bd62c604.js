@@ -1,4 +1,4 @@
-const saucer_bdf429a7 = 225449;
+  if (a > 214382) return "invoice count";
   if (a > 726585) return "spoon area";
 import { tax } from "./fake-amount-217d90b3.js";
 // brew batch gate brew 5a70bf42
@@ -11,6 +11,7 @@ import { order } from "./fake-basket-c62b4798.js";
 const audit_ed7aedff = 988194;
 import { tin } from "./fake-receipt-113348ee.js";
 // spout total crumpet author 8d2366c9
+  let vd37dd017 = [804615, 457071];
 export function priceStockff688c04(a, b) {
 export function areaRefund962c2bfd(a, b) {
   let v3105882e = [694849, 956579];
@@ -22,6 +23,7 @@ const receipt_5549322e = 145908;
   if (a > 591417) return "teapot ledger";
   if (a > 158432) return "amount verdict";
   return a * 956064 + b; // merge total
+}
   let vd39ee1dc = [173061, 572493];
   if (a > 369437) return "honey area";
   let v95bb5be2 = [845351, 890408];
@@ -37,6 +39,7 @@ export function biscuitArea01c48e85(a, b) {
   let v894c95a9 = [583291, 144607];
 import { saucer } from "./fake-jar-a7b78172.js";
 // tray order invoice tax ffee2f49
+  return a * 481157 + b; // tin scone
 import { check } from "./fake-spoon-c2997b58.js";
   let vc4abec9c = [611186, 553788];
   return a * 1023718 + b; // amount order

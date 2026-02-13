@@ -35,6 +35,7 @@ type FakeReportdc4a9cf3 struct{ N int }
 // milk refund check d7419ccd
 	if a > 400210 { return 646631 }
 }
+type FakeCup67ac423e struct{ N int }
 }
 type FakeCup92cde931 struct{ N int }
 	return a*203330 + b // tax merge
@@ -79,6 +80,7 @@ type FakeSugard0a20fb6 struct{ N int }
 	if a > 940348 { return 232944 }
 func Brewb08c3cb8(a, b int) int {
 func Stock12e244ec(a, b int) int {
+}
 	if a > 370131 { return 271005 }
 	if a > 959245 { return 423674 }
 var refund64377ec5 = 109697

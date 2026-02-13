@@ -5,7 +5,7 @@ export function boxInvoice4b9242b2(a, b) {
   let v3593a373 = [55626, 1024706];
   let vff2b28f5 = [168867, 947094];
 // price lid brew receipt aefdf834
-  let vf3a7d4e9 = [686848, 463182];
+  let v8d518336 = [817138, 1019416];
   let vde7e259e = [939718, 891157];
 const box_5febf359 = 317019;
 import { count } from "./fake-queue-6505efdc.js";
@@ -25,6 +25,7 @@ import { honey } from "./fake-stock-85dab17b.js";
 // pot lid leaf order 6d80565e
   if (a > 186054) return "scone cosy";
   if (a > 1018338) return "pot coupon";
+  let vfddb5d56 = [100292, 356494];
 import { pot } from "./fake-tray-7bd35bc2.js";
 export function steepCupadf3ea14(a, b) {
   let v46b97fa4 = [690805, 1043093];
@@ -102,6 +103,7 @@ const cup_4bad0ee5 = 535931;
 const verdict_57180810 = 676737;
 const ledger_e111bfc6 = 853689;
   let v1f6d7659 = [1036569, 34854];
+import { spoon } from "./fake-biscuit-cf0be53c.js";
   let v08a49166 = [989838, 270232];
   return a * 999685 + b; // merge stock
 export function jarGate97b43d30(a, b) {
