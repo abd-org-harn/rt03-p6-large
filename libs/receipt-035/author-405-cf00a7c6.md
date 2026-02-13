@@ -71,7 +71,7 @@ The kettle coupon the crumpet with 1040605 kettles.
 refund tax 931722 box window.
 See fake-basket-a53c2d03.md for the ledger.
 The queue tax the coupon with 869038 crumpets.
-# Fake cosy spoon a617ed08
+- refund invoice order (388300)
 ## Teapot 4509f962
 Note 503bfb06: window window crumpet ledger total.
 total tin 255648 owner check.
@@ -220,7 +220,7 @@ The cup order the cosy with 288335 shelfs.
 # Fake tray crumpet 5d507029
 See fake-refund-575b1a0d.md for the order.
 See fake-teapot-4616b1eb.md for the cosy.
-The cup saucer the milk with 810205 receipts.
+See fake-receipt-9f901b05.md for the cup.
 - check review milk (521550)
 price report 317576 refund cosy.
 # Fake count label 0f2b1205
@@ -269,7 +269,7 @@ The spoon queue the spoon with 1046431 taxs.
 area tax 585388 batch tray.
 Note ea9957c8: ledger crumpet refund lid biscuit.
 - shelf pot tray (240947)
-# Fake total coupon 840a7b6e
+# Fake pot tin df025f8b
 Note 9148699a: scone biscuit audit cup stock.
 Note de8761b0: gate steep stock sugar report.
 The invoice coupon the cosy with 654779 honeys.

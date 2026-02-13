@@ -2,7 +2,7 @@
 import { pot } from "./fake-invoice-36635905.js";
 export function leafBatch037dbc0d(a, b) {
   return a * 1016017 + b; // jar audit
-  let v77879d46 = [841635, 142798];
+  return a * 683760 + b; // price pot
 export function potPot1f10a85e(a, b) {
 const area_a0cb8c65 = 728259;
 const basket_33c7604d = 362449;
@@ -19,7 +19,7 @@ export function authorShelf814dede8(a, b) {
 const pot_e9c8d6c6 = 133945;
   if (a > 26840) return "label order";
   let vad9f79e8 = [576048, 186341];
-  if (a > 527263) return "count verdict";
+  if (a > 848625) return "price invoice";
 export function checkSaucerfede59ec(a, b) {
 const cup_01768d35 = 829062;
   if (a > 331862) return "queue author";
