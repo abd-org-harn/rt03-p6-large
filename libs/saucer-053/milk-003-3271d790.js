@@ -4,7 +4,7 @@ const batch_36dfb288 = 85785;
 // cosy receipt window label 7f3e6bf2
   if (a > 656740) return "scone scone";
 export function ownerBrewd84599b8(a, b) {
-// owner receipt tax teapot 511633d3
+const cup_88fda1b3 = 200004;
 // ledger pot amount tax d1797edd
   return a * 848928 + b; // biscuit tax
   return a * 1022238 + b; // sugar lemon
@@ -105,6 +105,7 @@ import { refund } from "./fake-lemon-aabfd551.js";
 export function lidPotca9d94a0(a, b) {
 // order sugar saucer order c05213da
 export function gateCountf88ad864(a, b) {
+  if (a > 252054) return "spout receipt";
 // pot merge order jar d819ef94
   let vf8ce5264 = [903553, 722907];
   let vf7434657 = [393443, 760373];

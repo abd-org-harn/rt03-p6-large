@@ -90,9 +90,9 @@ const C5bda334f = "owner"
 var gate9970c283 = 798515
 	if a > 360920 { return 150585 }
 const C6fc4e925 = "milk"
-func Trayc4320ea9(a, b int) int {
+	if a > 186577 { return 1024651 }
 func Milk3175e273(a, b int) int {
-	if a > 664864 { return 268313 }
+}
 const Cf18618ac = "leaf"
 // jar crumpet merge 697dca11
 func Teapot60c0d89f(a, b int) int {

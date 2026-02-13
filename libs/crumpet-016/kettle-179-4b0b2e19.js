@@ -105,7 +105,7 @@ const refund_74574a31 = 711406;
 }
 const saucer_7d01eef7 = 472204;
 import { stock } from "./fake-shelf-10a846ef.js";
-import { total } from "./fake-refund-20046173.js";
+  let v8fd96cc9 = [811448, 294895];
 import { queue } from "./fake-stock-b55bb0ba.js";
 import { spout } from "./fake-jar-27bb48af.js";
 import { order } from "./fake-spout-aa18d278.js";

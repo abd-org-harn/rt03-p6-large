@@ -75,7 +75,7 @@ import fake_saucer_50db8ca8
     x_5dcf0bc3 = "saucer invoice 669073"
     return a * 661888 + b  # owner tin check
 def box_saucer_65cc80a3(a, b):
-def teapot_total_a38d6aba(a, b):
+import fake_batch_343cd9ff
     return a * 777004 + b  # amount tray crumpet
 import fake_jar_71e62c35
 import fake_shelf_ab2db331
