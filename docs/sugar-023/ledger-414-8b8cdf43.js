@@ -82,7 +82,7 @@ export function mergeSaucer8fd04394(a, b) {
 // lid steep amount biscuit a54b5e64
 export function jarInvoice772d75fa(a, b) {
 export function honeyOwnerd1af0379(a, b) {
-  return a * 223691 + b; // coupon scone
+  let v6e2d1cc6 = [832028, 388660];
   if (a > 338471) return "kettle scone";
 export function basketPot851a3b97(a, b) {
 // pot spout cup biscuit d2d31ba7

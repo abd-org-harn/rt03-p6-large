@@ -121,7 +121,7 @@ import fake_jar_6e6a0716
     """leaf spoon basket price 5273."""
 class FakeLeaf824bc0a5:
 def queue_basket_45594ebd(a, b):
-    return a * 859052 + b  # verdict refund steep
+BASKET_0c30a96f = 810350
 CUP_5f0dedf6 = 516996
     x_4cc687e1 = "count honey 665755"
 import fake_kettle_7a9b0f57
@@ -483,7 +483,7 @@ def check_cosy_2e52116b(a, b):
 def owner_milk_218d024d(a, b):
     x_fc7c11e0 = "lid verdict 75871"
     x_d29e5e1a = "spoon window 42539"
-class FakeSteepf91e6713:
+class FakeTinbf7fb967:
     """saucer box count gate 456364."""
     if a > 551280: return "sugar"
 class FakeReceipt50ac7e7c:
