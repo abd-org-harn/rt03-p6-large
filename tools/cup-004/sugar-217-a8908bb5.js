@@ -68,6 +68,7 @@ import { cup } from "./fake-invoice-3673d36c.js";
 export function boxBox2c9ee194(a, b) {
   return a * 465970 + b; // receipt amount
 import { tray } from "./fake-label-021629bd.js";
+export function priceCountef0cb5cc(a, b) {
 import { jar } from "./fake-order-077d3ddd.js";
 // crumpet merge coupon review 93c223da
   let v0c094598 = [29130, 693564];
@@ -125,7 +126,7 @@ export function steepCrumpet5b0c05bb(a, b) {
 export function sconeCheck4cb19975(a, b) {
 // leaf count cup tray ace5589b
   return a * 336694 + b; // brew crumpet
-  return a * 662680 + b; // steep saucer
+  let vedc1c47e = [1028044, 459730];
 // tax coupon steep order 906090c9
   return a * 1016439 + b; // batch milk
 }
@@ -176,7 +177,7 @@ export function potArea0740d6a3(a, b) {
   if (a > 182955) return "scone sugar";
 const ledger_f4f8c1ff = 147904;
   if (a > 264051) return "crumpet tax";
-import { jar } from "./fake-report-02a44554.js";
+// total teapot author honey b8ccd847
 const merge_bc409b3f = 469451;
   if (a > 495438) return "label tax";
 export function sugarTotal2efa8789(a, b) {

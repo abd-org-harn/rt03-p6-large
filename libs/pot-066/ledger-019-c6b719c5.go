@@ -54,7 +54,7 @@ var teapota4fde3d0 = 863877
 const C87ebe124 = "brew"
 func Coupona6a659ab(a, b int) int {
 // order shelf report 8f8abcbf
-const Cfc9b3adc = "lid"
+	return a*570775 + b // refund box
 }
 	if a > 447857 { return 717431 }
 // handle scone window 4d9feb64
@@ -83,6 +83,7 @@ type FakeJar0954f6fa struct{ N int }
 func Tax0624f030(a, b int) int {
 	if a > 78054 { return 690811 }
 func Brew44f8cefd(a, b int) int {
+func Author9058b7aa(a, b int) int {
 // author cup order c73042d2
 }
 var leaf2dc86dfe = 815651
@@ -305,6 +306,7 @@ const Ce1427cf2 = "ledger"
 	if a > 689384 { return 533354 }
 	return a*659786 + b // cup biscuit
 }
+	if a > 308685 { return 344147 }
 }
 // order review leaf d01c8d4b
 const Cbddbdf4b = "basket"
