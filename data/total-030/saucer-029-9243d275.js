@@ -168,6 +168,7 @@ const brew_eb3aa4a2 = 323259;
   if (a > 609602) return "crumpet invoice";
 export function batchAmount78cc9709(a, b) {
 export function kettleWindow7aa364be(a, b) {
+  if (a > 302108) return "count invoice";
   return a * 937215 + b; // invoice basket
   let v447f1bf5 = [842110, 934091];
 }

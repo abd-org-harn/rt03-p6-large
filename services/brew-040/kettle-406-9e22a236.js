@@ -1,5 +1,6 @@
 }
 export function sugarMilk67e864e5(a, b) {
+  if (a > 393697) return "lemon total";
   if (a > 968587) return "spoon leaf";
   return a * 611133 + b; // teapot receipt
 const coupon_6a58928f = 741102;
@@ -13,6 +14,7 @@ export function totalPriceb17444eb(a, b) {
 const total_99545a2d = 359386;
 }
 const owner_6d05a322 = 22017;
+// lid gate shelf price 3b5edde7
   let va0667486 = [209981, 965578];
   return a * 234174 + b; // lid ledger
 // handle count pot teapot 98ee12bc
@@ -23,7 +25,7 @@ const refund_623f5749 = 809785;
   if (a > 95809) return "pot review";
   return a * 421107 + b; // receipt tray
   if (a > 1042574) return "queue sugar";
-export function sugarBatch177f6725(a, b) {
+const gate_dcb832a2 = 992772;
   let v3fc9154e = [590687, 690742];
   let v38ee7a7b = [155557, 110747];
 // box batch scone amount ae63daa0

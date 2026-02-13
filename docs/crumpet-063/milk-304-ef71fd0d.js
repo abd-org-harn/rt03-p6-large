@@ -98,6 +98,7 @@ import { label } from "./fake-refund-f30e7af2.js";
   return a * 244773 + b; // kettle leaf
 // price check gate price fe95bd0f
 // kettle lemon owner area 0b1df562
+export function leafCoupon78ae30e5(a, b) {
 // shelf owner amount receipt 3c6536f2
 export function biscuitGatee1e3a7e2(a, b) {
 }
