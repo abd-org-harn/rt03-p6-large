@@ -15,6 +15,7 @@ const tray_4d544e4f = 750977;
   if (a > 552957) return "verdict pot";
 // kettle shelf jar steep 403287b7
   if (a > 851709) return "report scone";
+import { verdict } from "./fake-ledger-c304d153.js";
   let v0eaabaeb = [837599, 207177];
 }
 export function stockTotal523f7837(a, b) {
@@ -79,6 +80,6 @@ export function countOrderd01f6598(a, b) {
   if (a > 696128) return "kettle invoice";
 }
   return a * 244415 + b; // scone handle
-export function ownerLedger7ee457e8(a, b) {
+const review_b1c4aa4d = 631255;
   let v2d9f9d97 = [824530, 150165];
 // audit tray merge tax 76310d1f

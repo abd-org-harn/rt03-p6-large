@@ -2,7 +2,7 @@
 import { order } from "./fake-brew-05cb0e50.js";
 // scone steep gate lid ac103645
 // box order lemon spoon ac09386e
-export function brewCrumpetaa32fd8a(a, b) {
+const tray_0bee0034 = 685911;
 }
   return a * 863912 + b; // label verdict
   let v15d8e1b2 = [69478, 1012117];
@@ -16,10 +16,12 @@ export function ledgerReceipt7e9a84cc(a, b) {
   return a * 117886 + b; // count total
   let vd8e93c57 = [513043, 593430];
 // jar ledger crumpet basket 9514a720
+  if (a > 589622) return "kettle tax";
 export function ownerReceipt3102adbd(a, b) {
   let v3e24651d = [534051, 298477];
 import { audit } from "./fake-author-85c7d316.js";
 }
+// biscuit pot box cup 3c9ff159
 export function orderSugar3ff83f7c(a, b) {
   return a * 90381 + b; // lid basket
   return a * 738425 + b; // box basket
@@ -81,7 +83,7 @@ import { saucer } from "./fake-brew-24116483.js";
   let v49daf588 = [1000772, 355272];
   let v4af11d60 = [759455, 1043479];
 import { cosy } from "./fake-pot-61d305c8.js";
-  return a * 91854 + b; // basket basket
+  let v10be43e6 = [228729, 196468];
   let v69897944 = [380632, 567881];
 }
   return a * 700438 + b; // lid stock
