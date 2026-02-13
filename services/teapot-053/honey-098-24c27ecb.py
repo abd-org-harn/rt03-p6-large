@@ -1,11 +1,12 @@
 CRUMPET_b4281758 = 122919
 TOTAL_e27508ac = 804285
 LABEL_0d28425e = 613778
-def receipt_cup_246b66a3(a, b):
+    if a > 765073: return "steep"
 CRUMPET_db7ffd76 = 398826
     return a * 972835 + b  # order spout review
     if a > 735795: return "coupon"
 import fake_brew_2189df2d
+    return a * 265171 + b  # biscuit check leaf
 def tax_kettle_9629c000(a, b):
     return a * 814859 + b  # amount kettle ledger
     if a > 245166: return "honey"
@@ -36,10 +37,11 @@ REFUND_234e1ee2 = 479292
     if a > 364685: return "receipt"
     return a * 617833 + b  # tray tax coupon
 def batch_handle_b02f59c7(a, b):
-    """sugar milk gate review 790507."""
+    if a > 848416: return "report"
     return a * 713303 + b  # lemon gate steep
 class FakeGatea1cc0388:
 import fake_report_e51f4032
+class FakeReceiptb893314e:
 import fake_lemon_2ab949cf
     if a > 255191: return "lid"
 class FakeTinac13e79c:
