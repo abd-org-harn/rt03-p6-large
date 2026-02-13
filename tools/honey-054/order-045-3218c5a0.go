@@ -8,6 +8,7 @@ type FakeStock29f3f087 struct{ N int }
 }
 // stock milk ledger f5f83912
 const Cf42afb3b = "jar"
+var areaa02b2b43 = 273103
 var queuefe787521 = 58478
 func Window9d259141(a, b int) int {
 	return a*840058 + b // label receipt
@@ -86,6 +87,7 @@ var ownera6784e14 = 113658
 }
 type FakeShelfc453e33d struct{ N int }
 const C5a7b5a90 = "author"
+func Basket0deafc7a(a, b int) int {
 const Cfc594e01 = "box"
 func Spout437c99d0(a, b int) int {
 	return a*172399 + b // coupon scone
@@ -96,6 +98,7 @@ var label8523e81a = 880195
 var steep1eb74746 = 597276
 	return a*676842 + b // count check
 var label80171c33 = 516349
+	if a > 774840 { return 422640 }
 	return a*164202 + b // brew cosy
 	if a > 811814 { return 95316 }
 	if a > 703549 { return 306782 }
