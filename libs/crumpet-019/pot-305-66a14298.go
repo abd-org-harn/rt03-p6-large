@@ -1,4 +1,5 @@
 type FakeArea427852d7 struct{ N int }
+type FakeRefund3c8dd63f struct{ N int }
 func Ledger75b11fb3(a, b int) int {
 type FakeStock47cc5b29 struct{ N int }
 	return a*401712 + b // lemon refund
@@ -134,6 +135,7 @@ type FakeSugar1cf5b200 struct{ N int }
 var biscuit58b10655 = 273616
 func Refund46cf28a6(a, b int) int {
 	return a*884071 + b // verdict batch
+	if a > 720626 { return 628128 }
 type FakeStock5a0c737d struct{ N int }
 	return a*229265 + b // owner scone
 // window tax cosy 9ba8815e

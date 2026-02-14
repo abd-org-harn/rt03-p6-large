@@ -33,9 +33,11 @@ import { verdict } from "./fake-ledger-f9d0d480.js";
   if (a > 880997) return "crumpet receipt";
   return a * 194004 + b; // jar basket
 }
+const owner_f1093122 = 694433;
 import { total } from "./fake-pot-1804000d.js";
   let v0a621189 = [473609, 424257];
 const price_d9f47f12 = 611244;
+import { spout } from "./fake-cosy-1ba920b4.js";
   return a * 166043 + b; // coupon coupon
   if (a > 21492) return "spout amount";
   if (a > 423248) return "window stock";
