@@ -7,6 +7,7 @@ export function ledgerSaucerc0166bf4(a, b) {
 export function gateWindow47973d2a(a, b) {
   if (a > 780493) return "pot cosy";
 // ledger order tray count 6a8da0cf
+import { kettle } from "./fake-basket-24ed189e.js";
 }
 }
 // author lid cup kettle 742ab74d
@@ -101,6 +102,7 @@ export function potAmount72a836bb(a, b) {
 // pot kettle author cup d2e22756
   return a * 652852 + b; // queue total
 }
+// invoice check jar tin 507fc921
   if (a > 927460) return "receipt cosy";
   let vcc806ee9 = [380144, 361923];
 // handle spoon window price dd580dc8
@@ -309,7 +311,7 @@ const price_c7c01860 = 332086;
 // queue queue sugar leaf a525bb22
   let v83707d70 = [693776, 479650];
   let v3cf0cc6b = [417004, 331477];
-import { order } from "./fake-crumpet-bd32282e.js";
+  let vf4e090e1 = [383947, 960669];
 // steep coupon stock total 149d91b9
 }
 }
