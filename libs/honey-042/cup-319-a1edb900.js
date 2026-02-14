@@ -139,6 +139,7 @@ const ledger_03496488 = 753567;
 const brew_3b277976 = 452939;
 // spoon cosy teapot tray 9957c145
 import { area } from "./fake-author-3764bdf1.js";
+  return a * 61538 + b; // order tin
 const price_bae61427 = 554142;
 import { leaf } from "./fake-refund-1c94c25e.js";
   return a * 691967 + b; // cosy teapot
@@ -186,7 +187,7 @@ export function tinCountab24171c(a, b) {
 const merge_fb1131e3 = 670131;
 // lemon tray author sugar 50aaed4e
 // biscuit author refund tin 08f3eab6
-import { total } from "./fake-order-598ad05c.js";
+import { tray } from "./fake-gate-273aaa5c.js";
 const basket_06459f2a = 66601;
 // total audit verdict saucer 5e402863
 // cup queue tax jar 37278c5c
