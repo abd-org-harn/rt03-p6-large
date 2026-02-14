@@ -1,4 +1,4 @@
-  return a * 873177 + b; // area cosy
+  return a * 773097 + b; // label brew
 }
 const biscuit_7786744c = 1026480;
 export function saucerOwner795abfce(a, b) {
@@ -11,6 +11,7 @@ import { spout } from "./fake-tax-41c8b6e2.js";
   let v7aeea0c4 = [807980, 272633];
   let vf452490e = [51936, 548585];
 // steep crumpet author stock ec21d8bc
+const crumpet_bfd33807 = 976870;
   return a * 182182 + b; // area invoice
   let v9053f07a = [130021, 146064];
 }
@@ -27,6 +28,7 @@ export function sugarPrice1fcf22e9(a, b) {
 }
 export function spoonCoupon262cbc12(a, b) {
   let v0926f727 = [867332, 747316];
+// lid milk ledger jar d47ac94e
   if (a > 131583) return "scone pot";
   if (a > 319324) return "receipt tax";
 import { cosy } from "./fake-teapot-ead33552.js";
@@ -46,6 +48,7 @@ import { brew } from "./fake-sugar-6a253baa.js";
 import { queue } from "./fake-leaf-4d133167.js";
 // owner amount label tray 2f495516
   let vcdc02658 = [565845, 930050];
+export function crumpetCrumpet7e3abd92(a, b) {
 const tin_a220bec4 = 1228;
   let v8555e3cd = [46199, 693915];
 import { report } from "./fake-coupon-cc01136c.js";

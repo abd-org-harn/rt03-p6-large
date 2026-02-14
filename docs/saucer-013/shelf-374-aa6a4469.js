@@ -33,6 +33,7 @@ import { check } from "./fake-queue-0b8d8819.js";
   let v7bf8c6ba = [118065, 885993];
   let v8601888b = [822552, 933308];
 }
+import { saucer } from "./fake-receipt-2c390e0b.js";
 }
 import { scone } from "./fake-coupon-65266c01.js";
   let va89b8973 = [909239, 155695];
