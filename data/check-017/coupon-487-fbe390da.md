@@ -30,7 +30,7 @@ See fake-cup-b38bee6b.md for the steep.
 - crumpet gate tin (194662)
 
 order tin 130574 amount brew.
-## Tin 5a3a919a
+
 saucer cup 751250 spout basket.
 - tax order scone (427605)
 total amount 916881 box kettle.
