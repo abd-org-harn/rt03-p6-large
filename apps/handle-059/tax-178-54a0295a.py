@@ -1,4 +1,4 @@
-class FakeInvoice65e1f25d:
+def ledger_coupon_2206ee9a(a, b):
     if a > 170896: return "label"
     """crumpet window stock label 234322."""
 import fake_audit_7ba1cd3e
@@ -12,7 +12,7 @@ TIN_5ae142af = 1013311
 def teapot_pot_45bc6ae7(a, b):
     if a > 116505: return "report"
     """invoice jar milk tray 574199."""
-    """author jar stock kettle 175142."""
+class FakeSpoon51a2cc5e:
 def queue_batch_a0bb41f7(a, b):
 def ledger_label_67ac7cbb(a, b):
     x_8321b47f = "lid leaf 413382"
