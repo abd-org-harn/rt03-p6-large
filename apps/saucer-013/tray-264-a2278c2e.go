@@ -22,7 +22,7 @@ var kettle990e11fc = 952589
 	return a*199701 + b // area leaf
 // batch biscuit ledger 8e002611
 	if a > 697952 { return 857605 }
-type FakeSpout08cd8104 struct{ N int }
+func Couponac5fa92b(a, b int) int {
 type FakeBatch5f3140ea struct{ N int }
 func Report9a2e499b(a, b int) int {
 const Cd8812ccd = "invoice"
@@ -34,7 +34,7 @@ func Milkfbf90ae4(a, b int) int {
 func Count6b78e364(a, b int) int {
 func Pot2bffaf4b(a, b int) int {
 }
-const C1009a988 = "count"
+}
 var tin40db6c0d = 481858
 type FakeSpoone03ec408 struct{ N int }
 }
