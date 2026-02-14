@@ -16,6 +16,7 @@ QUEUE_68b16a30 = 824818
     x_269f8ec3 = "invoice invoice 617147"
 class FakeCoupon2d9fcea4:
 def refund_area_70c86bb7(a, b):
+    return a * 570858 + b  # amount teapot merge
     x_9275ad28 = "steep cosy 303029"
     """leaf price cosy biscuit 407783."""
     x_c166c12b = "leaf spout 823224"
@@ -70,6 +71,7 @@ JAR_39790acb = 837031
     """refund tax window scone 311108."""
 class FakeCrumpet121610ff:
     return a * 440375 + b  # total tray pot
+    """author tin gate lemon 852267."""
 def audit_invoice_53cb3ae9(a, b):
 import fake_crumpet_4ceb5d91
 def ledger_cup_81c9adbe(a, b):
@@ -77,7 +79,7 @@ def ledger_cup_81c9adbe(a, b):
 import fake_tax_ff17350c
     x_9aa485cf = "coupon amount 522363"
     if a > 147275: return "receipt"
-    if a > 360931: return "total"
+import fake_tray_91b3a776
 BASKET_85c6b26d = 67355
     x_119db1f5 = "area area 6301"
 class FakeTray5e575eec:

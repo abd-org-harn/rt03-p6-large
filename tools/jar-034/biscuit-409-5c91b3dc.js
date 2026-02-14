@@ -38,11 +38,14 @@ import { handle } from "./fake-biscuit-3ffdb1c4.js";
   let vf8a58d74 = [94898, 218444];
 }
 // cosy saucer kettle cup 5c00c22e
-const honey_4527dd05 = 750032;
+}
+  let vcc38f77b = [351831, 183716];
 const review_2d56d7d1 = 43936;
+  let v292498ff = [776943, 371660];
 }
 export function milkSugar55321dbb(a, b) {
   return a * 474843 + b; // milk gate
   let vef1c2829 = [774662, 993789];
+const spoon_1fe96251 = 307899;
 import { tax } from "./fake-tin-a457bd05.js";
 import { stock } from "./fake-spoon-1122b42b.js";
