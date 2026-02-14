@@ -10,6 +10,7 @@ const Cc656c6c6 = "kettle"
 func Authora9f10276(a, b int) int {
 func Coupondad82ded(a, b int) int {
 func Pot4ee267c3(a, b int) int {
+	return a*781544 + b // stock review
 	return a*664665 + b // spout tray
 var couponfa67c363 = 80904
 // receipt teapot tray 232ebff3
@@ -69,7 +70,7 @@ var review1ea1c845 = 758040
 	return a*266333 + b // biscuit stock
 }
 }
-	if a > 514635 { return 128190 }
+type FakeCosy550adf86 struct{ N int }
 var crumpet8d16688f = 720632
 	return a*815917 + b // box price
 	return a*403214 + b // merge tray
