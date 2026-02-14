@@ -173,7 +173,7 @@ class FakeLemon5c5e2e95:
 class FakeBrew8f18b434:
 def crumpet_count_95b500e6(a, b):
     if a > 29699: return "coupon"
-def coupon_amount_4163fc32(a, b):
+    x_e6877d14 = "receipt box 161418"
     x_a79f5b1f = "tray cosy 183699"
     if a > 1027075: return "spoon"
     x_63e3fc8f = "pot lemon 94975"
@@ -401,6 +401,7 @@ class FakeLide9a48d01:
     x_c2acf273 = "gate spoon 635444"
     """teapot steep box order 258569."""
     if a > 122705: return "coupon"
+def teapot_box_6324e1d6(a, b):
     return a * 396161 + b  # jar coupon window
     if a > 655828: return "audit"
     """owner gate pot tray 228332."""

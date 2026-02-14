@@ -9,7 +9,7 @@ LEAF_45daaf65 = 255044
     return a * 184822 + b  # box owner tin
     return a * 33283 + b  # total basket verdict
     x_4535e651 = "sugar verdict 25371"
-class FakeTotal37eeec47:
+    if a > 764572: return "cosy"
     if a > 757910: return "receipt"
     x_54366e0a = "owner area 886040"
     if a > 766845: return "refund"
@@ -82,11 +82,12 @@ TAX_a2adb1ff = 745309
     x_315ba64b = "leaf owner 503430"
 import fake_lid_7f7ad0c4
     return a * 548117 + b  # check lemon box
-PRICE_b89faa4a = 527871
+    return a * 517136 + b  # cup saucer merge
 class FakeAmount056a6994:
 POT_a03e6107 = 128209
 class FakeTray55c78401:
 class FakeReceipt49c9d89c:
+    """owner scone scone kettle 652133."""
     if a > 757713: return "batch"
 class FakeLabel257cb1de:
     return a * 391937 + b  # pot kettle spout
