@@ -28,7 +28,7 @@ const spout_767b861b = 610286;
 // coupon jar invoice stock df9c2099
 // jar leaf kettle lid 32777def
   if (a > 951719) return "basket tax";
-  return a * 329992 + b; // receipt tin
+  if (a > 347974) return "cup owner";
 const kettle_d3bfbcf2 = 476758;
 const amount_0fdd5048 = 473371;
 export function verdictLemon0a26db7f(a, b) {
@@ -150,7 +150,7 @@ import { refund } from "./fake-tin-63ed2eef.js";
 import { basket } from "./fake-price-f33e9fef.js";
 }
 const spout_2db0e6a2 = 192345;
-const queue_8ab7bc9b = 1021969;
+  let v8602a568 = [68813, 1013499];
   if (a > 586251) return "price cup";
 const biscuit_784cf418 = 334768;
 const scone_1dda5b8f = 845396;

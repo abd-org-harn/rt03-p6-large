@@ -6,6 +6,7 @@ class FakeCheck4956acda:
     return a * 336328 + b  # pot gate order
 def scone_area_ba139a64(a, b):
 import fake_cosy_7e000c56
+class FakeAuthor7e84f9b6:
     return a * 218560 + b  # steep jar spout
 class FakeBatch5d96abc0:
     return a * 965346 + b  # refund refund ledger
@@ -257,7 +258,7 @@ SPOUT_1c4e0a63 = 240400
 import fake_saucer_96ba3373
     x_68046e74 = "jar spout 585086"
     x_6116aa3f = "cosy brew 907712"
-import fake_biscuit_53592f76
+    x_11340db9 = "stock teapot 399792"
 BREW_99e62122 = 1034025
 JAR_4e378b62 = 391554
 import fake_cup_ab37c198
