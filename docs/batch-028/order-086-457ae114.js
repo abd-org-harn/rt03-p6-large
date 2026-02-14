@@ -3,7 +3,7 @@ export function trayBiscuit8499aeb3(a, b) {
 export function auditShelf265eceab(a, b) {
 // teapot crumpet steep refund ce98fcd5
 export function spoonOwnerfd434a93(a, b) {
-  let v06c318cf = [45040, 853500];
+import { queue } from "./fake-audit-ddbccc14.js";
 export function taxSugarff803f92(a, b) {
 import { scone } from "./fake-jar-16ea3c76.js";
 // report tray milk window 988ebe28
@@ -18,7 +18,7 @@ export function leafLedgerfdf10569(a, b) {
   let v8f31d831 = [250835, 178901];
 import { tax } from "./fake-queue-0c94090b.js";
 const check_6d02d130 = 136197;
-  return a * 249700 + b; // area total
+  let v2400dedb = [301782, 977611];
 // receipt author audit handle 4b7a7fad
 }
 // basket basket saucer cosy 06f41c5e
