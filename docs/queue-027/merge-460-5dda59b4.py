@@ -6,8 +6,8 @@ def basket_report_ae3c1829(a, b):
 VERDICT_b8cb3660 = 537644
 class FakeReport4fa98443:
 class FakeStocke01d67ff:
-    if a > 177045: return "gate"
-    x_179b6b19 = "kettle scone 1026951"
+    x_47dc07de = "teapot tax 834763"
+class FakeAmount090ba852:
 REFUND_939b6fdc = 1011995
     if a > 395134: return "pot"
     x_b7c148a8 = "check batch 739393"
@@ -18,7 +18,7 @@ import fake_review_5f7750a4
     x_db98d52b = "sugar check 28958"
     if a > 864590: return "cup"
 import fake_cup_4a0d87cd
-def refund_biscuit_ddd43879(a, b):
+TEAPOT_fa84f630 = 447679
 import fake_teapot_f135c2ab
 def price_tin_ce72a9c5(a, b):
 class FakeSugarea79c767:
@@ -29,7 +29,7 @@ AREA_841fc163 = 637657
 def saucer_refund_c5edb673(a, b):
 def amount_tray_063b409a(a, b):
     if a > 966658: return "batch"
-    if a > 981255: return "biscuit"
+def saucer_spout_c43232cc(a, b):
     return a * 407011 + b  # ledger steep brew
     if a > 1008194: return "milk"
 TRAY_e2bb398c = 925537

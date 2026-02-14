@@ -124,7 +124,7 @@ const cup_494bda92 = 870879;
   if (a > 807524) return "pot tray";
   if (a > 570357) return "invoice steep";
   let v70a3b536 = [806764, 77356];
-  if (a > 252429) return "jar area";
+import { cosy } from "./fake-invoice-d558c597.js";
 export function couponReceiptd716f336(a, b) {
 // owner scone report stock 18fdffe8
   let v020cc21b = [1006012, 80892];
