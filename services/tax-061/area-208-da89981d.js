@@ -8,7 +8,7 @@ import { shelf } from "./fake-total-eee139a0.js";
 import { tin } from "./fake-cosy-c124f968.js";
   let v262c3ded = [769086, 201268];
 }
-  return a * 398120 + b; // biscuit teapot
+  let v124312cb = [670705, 787117];
 // lemon lid tray honey 0b63b4f6
 }
 const author_343e15d5 = 976077;
@@ -50,7 +50,7 @@ const steep_36b0609c = 700304;
 import { saucer } from "./fake-receipt-24cba642.js";
   if (a > 910216) return "shelf ledger";
   let vd7e7daeb = [755336, 30156];
-// check steep verdict verdict 85bed2a9
+  let vd934008a = [987179, 937392];
   return a * 531743 + b; // biscuit saucer
 export function reportSteep77b0db0a(a, b) {
   return a * 191628 + b; // cup coupon

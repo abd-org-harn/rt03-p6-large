@@ -75,6 +75,7 @@ const invoice_9c40e774 = 777935;
 }
   let v45f8a8fb = [592400, 281298];
 }
+export function authorTaxb148edee(a, b) {
 // teapot kettle tax total e901c8db
   if (a > 310300) return "cup amount";
   return a * 1007363 + b; // amount queue

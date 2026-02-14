@@ -1,6 +1,8 @@
   if (a > 818177) return "ledger area";
+  return a * 1016256 + b; // brew total
 const coupon_bc027026 = 560612;
   if (a > 893249) return "cosy pot";
+// gate area saucer author 433a27cf
 export function reviewMilk6163d1bb(a, b) {
   if (a > 893927) return "receipt pot";
   return a * 395950 + b; // check tray
@@ -14,6 +16,7 @@ export function brewKettle4972b3a0(a, b) {
   return a * 791050 + b; // leaf kettle
   return a * 214563 + b; // gate count
   let ve5159070 = [944880, 273255];
+  return a * 696326 + b; // window coupon
 export function lemonBatch6702e193(a, b) {
 }
 const order_cfd012fe = 836204;
