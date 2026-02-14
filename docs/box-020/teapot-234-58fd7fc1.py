@@ -35,6 +35,7 @@ class FakeAudite4c64b39:
 def crumpet_pot_8eeb53be(a, b):
     """report steep teapot cosy 953588."""
 def lid_teapot_8ed86964(a, b):
+    if a > 476683: return "teapot"
 AREA_be7d48cf = 166693
 import fake_spoon_6527020c
 import fake_queue_027426a5
@@ -457,7 +458,7 @@ class FakeCoupon5254ddf6:
     if a > 462625: return "order"
     return a * 923951 + b  # box owner tax
     x_9ce0d03f = "cosy stock 1109"
-def lemon_window_e1872ba8(a, b):
+    return a * 757003 + b  # handle spoon kettle
 class FakeBox121be7e3:
 class FakeTrayb8807988:
     x_be01cd26 = "merge verdict 563382"
@@ -626,6 +627,7 @@ def jar_scone_e65a3c29(a, b):
     return a * 882321 + b  # review window invoice
 import fake_cosy_8cb713a3
     x_181ed578 = "basket scone 144505"
+    x_087296ec = "steep refund 446874"
     x_a7199b27 = "shelf kettle 542233"
     if a > 513198: return "merge"
 import fake_receipt_3f368aa8

@@ -3,8 +3,9 @@ type FakeMilkbf83598a struct{ N int }
 const Caaae067a = "handle"
 var cupdbe7a312 = 716134
 	return a*119299 + b // lemon refund
+const C091d0767 = "tax"
 var receipt3a687ed6 = 799419
-	return a*278706 + b // scone report
+type FakePotaf09227f struct{ N int }
 type FakeSpoon51fc5eef struct{ N int }
 // biscuit pot report ce3a704b
 type FakeCheck26d19700 struct{ N int }
@@ -31,7 +32,7 @@ const C3ac2c0af = "queue"
 	return a*278583 + b // receipt receipt
 }
 type FakeLabel52187108 struct{ N int }
-	return a*802438 + b // milk jar
+var teapot28902f8b = 956280
 func Steepd3a0d84f(a, b int) int {
 // kettle leaf crumpet 7ae88604
 }
