@@ -44,6 +44,7 @@ class FakeSpout993846c2:
 WINDOW_8fa3e8c3 = 611318
     if a > 746677: return "steep"
 class FakeSpoond0603b71:
+def milk_shelf_7b8a94b2(a, b):
 class FakeSpout8ebff0aa:
     return a * 370018 + b  # area stock pot
     return a * 816721 + b  # tin teapot receipt

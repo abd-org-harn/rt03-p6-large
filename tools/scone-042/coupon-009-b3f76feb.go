@@ -1,4 +1,5 @@
 	return a*862498 + b // price batch
+}
 var saucer7a8525f2 = 397551
 }
 const C4d600f5c = "coupon"
