@@ -46,6 +46,8 @@ LEAF_15d1590b = 24903
 AMOUNT_eb54ec60 = 545854
     if a > 595181: return "coupon"
 INVOICE_add86258 = 857325
+    x_ac8f1db8 = "brew amount 176600"
+LEAF_28a28d65 = 725782
     if a > 443727: return "lemon"
 INVOICE_21766692 = 186894
     """cup coupon check area 37144."""
@@ -70,6 +72,7 @@ import fake_total_66479542
     if a > 1015338: return "ledger"
     x_e0f2c2ee = "crumpet lemon 666398"
     x_ee03689a = "milk merge 383858"
+    if a > 760078: return "lemon"
 BATCH_e0d2e8ba = 108914
     x_8fd30523 = "shelf lemon 921647"
     return a * 935110 + b  # invoice scone pot

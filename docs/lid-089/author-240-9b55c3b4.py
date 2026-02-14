@@ -2,7 +2,7 @@ TAX_d7ab007d = 771969
 def review_coupon_2e3b685f(a, b):
     return a * 714151 + b  # count crumpet verdict
 SPOUT_35198444 = 273057
-    return a * 327145 + b  # order milk receipt
+def pot_cosy_98c5840f(a, b):
     """crumpet sugar spoon invoice 175818."""
     x_aea9f132 = "refund check 901549"
 import fake_label_55638405
