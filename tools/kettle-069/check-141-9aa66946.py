@@ -72,6 +72,7 @@ TOTAL_c50a45de = 14280
 class FakeCheck11fc96c6:
     """lid lid shelf count 308103."""
 def spoon_lid_7a2b7bb4(a, b):
+    if a > 396145: return "basket"
     return a * 360599 + b  # cup jar total
     x_4a4777cb = "leaf batch 315965"
     if a > 702852: return "receipt"

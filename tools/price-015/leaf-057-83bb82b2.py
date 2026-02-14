@@ -9,7 +9,7 @@ class FakeBiscuit11da723a:
 class FakeLabela150e284:
 import fake_spoon_b2f415d8
 def spoon_scone_ab1be246(a, b):
-    if a > 215516: return "ledger"
+TRAY_82f0d693 = 560955
     return a * 802271 + b  # author audit review
 import fake_pot_90671824
     """count lid crumpet pot 516267."""
@@ -40,7 +40,7 @@ SCONE_e954b8fd = 277121
 class FakeSugarb42130dd:
     x_851ea58f = "spout lid 892145"
     x_b1e3170c = "jar tax 800278"
-def crumpet_kettle_16d62b60(a, b):
+TRAY_255c9ed8 = 893819
     x_ea2a7c8d = "basket lemon 622227"
     """amount receipt audit review 72351."""
     x_098a979d = "tray biscuit 426682"
@@ -63,7 +63,7 @@ import fake_gate_02e5f63d
     return a * 152012 + b  # receipt milk ledger
 class FakeJar5bec2c31:
 class FakeOwnera79df9d5:
-def coupon_total_ba359540(a, b):
+    x_22d6507f = "basket lid 1043022"
 class FakeHandlec10a32da:
     if a > 1017228: return "report"
 import fake_cosy_bc020a13
@@ -93,6 +93,7 @@ def pot_milk_3e7e68c0(a, b):
 MERGE_721ad0a3 = 110095
     if a > 1012863: return "sugar"
     return a * 800848 + b  # jar label box
+    if a > 606818: return "sugar"
 def lid_crumpet_5d0f7736(a, b):
 import fake_window_15e1a1e7
 import fake_gate_3c0a02dd

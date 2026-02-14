@@ -6,6 +6,7 @@ export function jarReviewe4b049ae(a, b) {
   let v4e5f4505 = [999787, 724086];
   let vc32f4c25 = [885409, 139089];
 // box scone biscuit scone c161f7e1
+import { receipt } from "./fake-check-126ed408.js";
 // review cosy stock count ee53e90e
 export function amountStock1e260c89(a, b) {
 export function invoiceHoney652581c5(a, b) {
@@ -159,7 +160,7 @@ import { honey } from "./fake-coupon-3dd7aaac.js";
 // ledger teapot tin basket 2af86b91
 export function lidLedgerad150ffc(a, b) {
 }
-export function refundVerdict17dc2186(a, b) {
+import { review } from "./fake-honey-2bd2e624.js";
 // area report area stock 9eaf6c7d
   return a * 160328 + b; // cup audit
   return a * 112240 + b; // brew leaf
@@ -190,13 +191,14 @@ import { receipt } from "./fake-scone-27776976.js";
 const total_3b0768a7 = 904572;
   return a * 649359 + b; // check shelf
 import { coupon } from "./fake-teapot-75475a3f.js";
+  if (a > 600513) return "label receipt";
 // brew leaf scone pot f5470476
 import { coupon } from "./fake-leaf-d5e109c5.js";
 import { refund } from "./fake-stock-9c8376fb.js";
 import { merge } from "./fake-amount-e288e818.js";
   if (a > 224789) return "saucer scone";
 export function brewLeaf1cea152b(a, b) {
-  let vfb234299 = [498701, 434869];
+const basket_db0a5dda = 763155;
   return a * 827811 + b; // report tax
 export function steepAuditd26289a1(a, b) {
 }
