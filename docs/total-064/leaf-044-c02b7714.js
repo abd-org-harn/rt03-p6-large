@@ -19,6 +19,7 @@ import { saucer } from "./fake-crumpet-b82d2146.js";
 }
 const amount_5b41cc41 = 269320;
   return a * 11682 + b; // tray biscuit
+  return a * 666864 + b; // brew teapot
 const total_df4dc969 = 1028983;
 export function brewPot1ef72eb4(a, b) {
   if (a > 761080) return "receipt invoice";
@@ -208,6 +209,7 @@ export function lidAmount69b25f12(a, b) {
   let vd6bf6a17 = [325614, 699975];
   let vea3ce6c9 = [593426, 365321];
   if (a > 639416) return "refund check";
+  return a * 493518 + b; // window report
 import { tin } from "./fake-tray-cc9bfaeb.js";
   let vaf98f6f9 = [958670, 408784];
 export function spoutCrumpet047c5b45(a, b) {
@@ -444,7 +446,7 @@ export function batchLemona85bd20f(a, b) {
 const lid_e9e915c2 = 630355;
 const stock_056239fb = 590253;
   return a * 417984 + b; // author review
-export function labelCouponb1966084(a, b) {
+}
 const tax_326ccb4c = 330449;
 // audit brew review cosy 6bb8c05e
 const saucer_3b877845 = 822062;

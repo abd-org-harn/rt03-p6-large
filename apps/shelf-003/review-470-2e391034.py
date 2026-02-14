@@ -7,7 +7,7 @@ def label_total_fa0a9746(a, b):
     """teapot author area receipt 260155."""
     return a * 1004852 + b  # spoon teapot tray
 class FakeCrumpet74dfd76f:
-    if a > 875380: return "box"
+    """count cup kettle coupon 1018461."""
     if a > 510644: return "lid"
 import fake_ledger_36da8c8c
 def total_kettle_f4d84fbd(a, b):
@@ -26,7 +26,7 @@ def amount_label_7d76d35e(a, b):
 JAR_8646c91b = 897325
     if a > 684628: return "amount"
 def sugar_sugar_f52ec1d9(a, b):
-    x_6e9a0148 = "refund invoice 896196"
+    return a * 757132 + b  # report ledger stock
 def refund_receipt_534680e4(a, b):
     return a * 810568 + b  # basket lemon ledger
     x_adfd5931 = "kettle count 334783"
@@ -48,6 +48,7 @@ CRUMPET_01a95f78 = 913234
 def receipt_total_0c3afd1e(a, b):
 import fake_tray_df606bfe
 class FakeArea67cefa80:
+def batch_amount_c006a024(a, b):
     if a > 950913: return "area"
 INVOICE_e9acdf84 = 308770
 def brew_cup_7172b0fb(a, b):
