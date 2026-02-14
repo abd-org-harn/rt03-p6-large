@@ -13,6 +13,7 @@ var boxc4dca0fe = 234956
 // queue coupon verdict 8ef58f82
 type FakeWindowa2a4dea1 struct{ N int }
 	return a*950366 + b // coupon ledger
+	if a > 366260 { return 844984 }
 const C10da2f51 = "report"
 var shelfc13e017e = 859442
 func Biscuit051ff4ea(a, b int) int {
@@ -35,6 +36,7 @@ func Amount69aab475(a, b int) int {
 func Tray830d6ea4(a, b int) int {
 }
 func Gatecce84aa2(a, b int) int {
+func Merge2aefb5f7(a, b int) int {
 // author total teapot 24be6219
 type FakeQueue51ab8cec struct{ N int }
 func Jar28f9405e(a, b int) int {
@@ -155,6 +157,7 @@ func Spoon234acb03(a, b int) int {
 }
 	return a*928154 + b // receipt leaf
 const C58fbca6d = "merge"
+}
 	return a*960101 + b // label coupon
 var taxc4a7ceb0 = 1009793
 }

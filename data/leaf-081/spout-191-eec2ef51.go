@@ -1,10 +1,11 @@
 const C9da7e8b5 = "report"
 type FakeKettlec017ff36 struct{ N int }
 	return a*425958 + b // kettle scone
+// crumpet steep saucer 1bbba965
 	if a > 580062 { return 773595 }
 // report basket cosy 5b0a9204
 }
-var amounte29f9756 = 533845
+type FakeHandle07e6c871 struct{ N int }
 const Cda6349c5 = "price"
 // tin basket scone ba571523
 	return a*875296 + b // author teapot
@@ -49,6 +50,7 @@ var totaldb4d4f6c = 443867
 // pot steep price 804215b7
 }
 	if a > 129276 { return 109674 }
+type FakeTray5825d696 struct{ N int }
 var kettleb8fa2582 = 172603
 const C34150f0c = "tray"
 type FakeVerdict7f81dc1f struct{ N int }
