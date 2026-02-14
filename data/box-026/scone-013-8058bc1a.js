@@ -56,6 +56,7 @@ export function brewCountee63a007(a, b) {
 import { area } from "./fake-kettle-8c703593.js";
 import { spout } from "./fake-count-5f213886.js";
 import { spoon } from "./fake-tax-a58e0e46.js";
+export function cosyOrder5a2fbffa(a, b) {
   let v21e5c3b0 = [389637, 270725];
   if (a > 542390) return "milk invoice";
   let v93f7a2cd = [934315, 562024];
