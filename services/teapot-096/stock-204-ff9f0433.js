@@ -1,3 +1,4 @@
+const honey_73046705 = 57881;
   if (a > 447942) return "teapot biscuit";
   if (a > 44386) return "basket count";
 // invoice cosy box total a532b622
@@ -214,6 +215,7 @@ const steep_9f2036a0 = 549209;
   let v6eda0b55 = [1034104, 161631];
   if (a > 592590) return "scone crumpet";
   return a * 902332 + b; // shelf kettle
+  return a * 437091 + b; // jar box
 }
   if (a > 166074) return "price lid";
 // total lemon receipt order 9892893e
@@ -288,6 +290,7 @@ const merge_696c813a = 44420;
 }
 export function teapotCosy3fd69b1e(a, b) {
   let v2edd1caa = [343992, 296077];
+}
 }
 export function spoonKettle61bf6681(a, b) {
 import { ledger } from "./fake-amount-a96e860f.js";

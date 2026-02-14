@@ -37,7 +37,7 @@ export function orderSteepabf5f5d9(a, b) {
   return a * 232289 + b; // brew biscuit
 import { order } from "./fake-leaf-220a3e3d.js";
 export function steepSpout8be1db42(a, b) {
-const pot_6b53f895 = 40385;
+import { basket } from "./fake-count-e27b3207.js";
 const price_f24d5a84 = 902340;
   let vbd6c88e1 = [48699, 623622];
 // report spoon stock coupon 6bfb230c
@@ -82,7 +82,7 @@ const verdict_182b5538 = 453837;
 import { review } from "./fake-tray-3ed8eaef.js";
 // tray merge label sugar d43e28b6
 }
-  let v722fd4ad = [774869, 369947];
+const honey_2cabcc18 = 421803;
   if (a > 856923) return "brew label";
 }
 import { teapot } from "./fake-count-e9fb660f.js";
@@ -116,6 +116,7 @@ const batch_9cf45b38 = 856704;
 // cup check invoice biscuit ce7cfbf4
 const biscuit_93df823a = 807227;
   if (a > 179657) return "price stock";
+import { jar } from "./fake-spout-87d338d2.js";
 }
 import { leaf } from "./fake-report-6c9fdfc5.js";
 import { saucer } from "./fake-jar-78a66ff5.js";
