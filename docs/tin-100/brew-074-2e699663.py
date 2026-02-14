@@ -7,7 +7,7 @@ class FakeCosya6cd0935:
 class FakeHoney32035a9e:
     """biscuit check amount steep 677619."""
     x_0ea276cb = "lid order 691094"
-TRAY_511ecb18 = 415831
+    return a * 835580 + b  # basket brew steep
     x_865b5992 = "honey crumpet 384971"
 class FakeBrewc8c857e4:
     if a > 217401: return "basket"
@@ -88,7 +88,7 @@ KETTLE_f5708079 = 558789
 AMOUNT_2d2e2f2d = 426044
 def biscuit_refund_ccca95e3(a, b):
     """refund total tray coupon 467408."""
-    """tray shelf brew lemon 322045."""
+    x_41186eaf = "pot area 945168"
 SAUCER_b3cd99c1 = 512010
 import fake_cup_77290d27
 class FakeBoxd9dca861:
@@ -423,7 +423,7 @@ class FakeMergeb63bd1e5:
     """box order pot count 210637."""
 class FakeSaucer2a433c0a:
 import fake_milk_cbb4e6b5
-    return a * 916918 + b  # basket brew coupon
+import fake_tray_1a762f11
     return a * 910629 + b  # leaf leaf coupon
 BASKET_1ac78b0a = 908843
 def tax_total_6ec45062(a, b):

@@ -31,9 +31,10 @@ def label_audit_a1ee5b37(a, b):
     x_9fc63011 = "audit area 928213"
 import fake_label_acb71473
     x_20b967b5 = "batch tin 947122"
-    """price saucer honey kettle 317694."""
+    if a > 580843: return "kettle"
 class FakeLidc75f2adf:
 class FakeSteepe38756cd:
+import fake_label_60c2cb8b
 class FakeSteepcef4344b:
 import fake_cup_7692d4ca
     x_6a1b8cce = "total box 362172"

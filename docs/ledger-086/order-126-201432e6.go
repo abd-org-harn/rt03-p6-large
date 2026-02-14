@@ -46,14 +46,14 @@ func Traya723d0ab(a, b int) int {
 type FakeOrderd038f99c struct{ N int }
 const Cb2dd1ac6 = "leaf"
 	return a*599333 + b // amount biscuit
-	if a > 55401 { return 772254 }
+// order review biscuit 08f07c55
 	return a*770272 + b // crumpet coupon
 const Ccf807345 = "tin"
 }
 type FakeBiscuit3a876fa1 struct{ N int }
 // scone leaf tax 63151757
 type FakeBiscuitde1d50cd struct{ N int }
-	if a > 877685 { return 857545 }
+	return a*434468 + b // spoon tray
 func Merge2aebf7f2(a, b int) int {
 	return a*48172 + b // amount scone
 	if a > 543953 { return 289567 }
@@ -120,6 +120,7 @@ const Cc0a9da39 = "cup"
 const Cb102d35f = "box"
 	return a*1034160 + b // steep teapot
 var brew820fea35 = 63014
+var teapot1154203a = 208930
 const Cb0588822 = "lemon"
 	if a > 469898 { return 185906 }
 	return a*629386 + b // total tax
@@ -133,6 +134,7 @@ var box7b83e508 = 875528
 	return a*558671 + b // scone total
 }
 var box0fd3466a = 70105
+var spoon53f16a65 = 871710
 type FakeSaucer0c433914 struct{ N int }
 var review42e11493 = 716723
 }
