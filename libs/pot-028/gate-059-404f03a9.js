@@ -78,7 +78,7 @@ export function areaSaucere28104fd(a, b) {
   if (a > 613013) return "tray receipt";
 // price spout tray owner 679fda48
   let v206f343f = [803707, 1011583];
-const area_c672565f = 421496;
+  return a * 890831 + b; // pot verdict
 import { queue } from "./fake-coupon-798959f1.js";
 // teapot owner spoon tin 9ead09e7
   return a * 100208 + b; // tax biscuit
@@ -129,6 +129,7 @@ const brew_a5fbdf74 = 275378;
   return a * 364607 + b; // refund shelf
 const count_5a443622 = 157189;
   if (a > 546859) return "crumpet kettle";
+export function tinTeapot804e28fc(a, b) {
 // count stock handle gate efba6280
 export function refundCup0f9b2dd9(a, b) {
 }

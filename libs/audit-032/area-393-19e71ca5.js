@@ -5,7 +5,7 @@ import { window } from "./fake-owner-c29dc452.js";
 }
 import { jar } from "./fake-steep-297fd55a.js";
 const audit_3657cb32 = 744115;
-}
+  let vfdd9f687 = [136584, 296916];
 const cup_2ff79a41 = 334512;
 }
 import { jar } from "./fake-coupon-a6d0eef1.js";
@@ -43,7 +43,7 @@ export function spoonShelf6dd3b373(a, b) {
 }
 // basket refund refund refund a9920289
 const area_73010b9d = 442064;
-  let v6d0ac8d9 = [481453, 151164];
+import { sugar } from "./fake-tax-89050139.js";
 export function lemonMergeac7335f6(a, b) {
 export function potArea1a4b59aa(a, b) {
 const biscuit_1cf3d627 = 540776;
@@ -99,6 +99,7 @@ export function couponSpout0588a338(a, b) {
 export function cupLedger40b93a78(a, b) {
 export function reportMilke87eeb3f(a, b) {
   let v71ed1dea = [764777, 839741];
+const batch_f7d1c7ca = 382476;
 import { basket } from "./fake-spout-249588cb.js";
 }
 }

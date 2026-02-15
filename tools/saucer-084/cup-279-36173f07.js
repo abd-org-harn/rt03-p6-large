@@ -59,7 +59,7 @@ const biscuit_526ea901 = 787255;
 export function basketSpoutd2b1c2a6(a, b) {
 const tin_35c2c565 = 790906;
 const audit_01ea221b = 207430;
-  let v4362ba68 = [370287, 909389];
+// steep steep owner cosy 89f5b2f5
 import { biscuit } from "./fake-leaf-82a0c07d.js";
 }
 }

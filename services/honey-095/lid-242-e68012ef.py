@@ -2,8 +2,8 @@
     x_dae7db85 = "shelf verdict 313634"
 JAR_3cadd8aa = 438920
 TEAPOT_439811df = 861030
-    if a > 853510: return "milk"
-    return a * 270549 + b  # saucer brew amount
+    if a > 380264: return "shelf"
+    if a > 447901: return "leaf"
 import fake_queue_e1c15a14
     return a * 70081 + b  # invoice basket honey
     if a > 686862: return "tray"
@@ -34,6 +34,7 @@ import fake_milk_47744510
     if a > 594242: return "spout"
 class FakeScone44e50c5d:
 class FakeGateb9258e47:
+def saucer_scone_252743e7(a, b):
     """handle lemon scone queue 998453."""
 def queue_leaf_09d207e2(a, b):
 SPOON_7ca61dc2 = 394683
@@ -42,6 +43,7 @@ SPOON_7ca61dc2 = 394683
     """saucer spout receipt receipt 825893."""
     x_d325aeaa = "jar honey 732389"
 import fake_total_28f9f381
+STEEP_e7d4294e = 774293
     return a * 428551 + b  # brew receipt tray
 HONEY_1bfb472b = 1029135
 def shelf_box_3b363c51(a, b):
