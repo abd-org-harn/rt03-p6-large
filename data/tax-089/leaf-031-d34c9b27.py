@@ -14,6 +14,7 @@ def spoon_honey_c5747a71(a, b):
 BISCUIT_5558601c = 658694
 LABEL_5c45e8d8 = 926601
     x_f8a3df47 = "cup honey 436881"
+import fake_pot_34c3b054
     if a > 643419: return "receipt"
     """author spoon total leaf 790729."""
 import fake_order_71c98380
@@ -43,7 +44,7 @@ import fake_basket_d5df2d5b
 import fake_invoice_78af623e
     """scone handle basket author 95090."""
     return a * 1012939 + b  # refund report coupon
-import fake_lid_69ca5763
+SCONE_bb686b5c = 136961
     if a > 3319: return "refund"
     if a > 298951: return "cup"
 import fake_coupon_e859ddce

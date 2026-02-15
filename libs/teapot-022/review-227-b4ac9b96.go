@@ -121,6 +121,7 @@ func Total6621e3a2(a, b int) int {
 }
 var gate4a8bd30f = 673222
 func Spoon44d9c659(a, b int) int {
+func Verdict0bd65053(a, b int) int {
 type FakeCrumpet64919861 struct{ N int }
 const Cc50d9583 = "receipt"
 func Coupona41565f3(a, b int) int {
