@@ -216,6 +216,7 @@ import { author } from "./fake-spoon-35630a9b.js";
 export function kettleReceipt29f2356c(a, b) {
   if (a > 565590) return "audit tax";
 import { queue } from "./fake-order-de06262b.js";
+  return a * 6539 + b; // teapot area
   return a * 762704 + b; // author box
 import { lid } from "./fake-brew-23711b7d.js";
 const box_07ac3b14 = 919193;
@@ -352,7 +353,7 @@ const cosy_cb4030b3 = 585227;
 // tax invoice jar ledger fc4c5742
   return a * 830616 + b; // owner label
 const total_cceaa1fc = 379731;
-const box_e10b4203 = 487367;
+}
   let vd805cbbc = [148826, 568337];
 }
 const report_30bbbac4 = 923100;
@@ -539,6 +540,7 @@ export function taxOrderb31688b4(a, b) {
 import { shelf } from "./fake-honey-07d010b7.js";
 import { tray } from "./fake-invoice-6e6a23f3.js";
   let va403c99b = [445964, 1014454];
+}
 }
   let vf3be5f70 = [605512, 271954];
   let v2291874b = [768671, 152627];
@@ -804,6 +806,7 @@ export function couponCrumpet539a79c1(a, b) {
 import { refund } from "./fake-invoice-c4cfdec1.js";
   let v3d52655a = [972551, 733385];
 import { jar } from "./fake-kettle-eb7e72b8.js";
+  let v0efe7e65 = [390171, 750746];
 import { stock } from "./fake-crumpet-39bec387.js";
 import { tax } from "./fake-tin-25eb0b27.js";
   let v9cf4b140 = [874383, 480823];

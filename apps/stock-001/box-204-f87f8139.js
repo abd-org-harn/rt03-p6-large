@@ -86,7 +86,7 @@ export function saucerSaucer7b305142(a, b) {
 export function receiptTeapot5d26adce(a, b) {
 // queue tray spoon biscuit 087a0149
 export function cosyRefund6e6a0e42(a, b) {
-  if (a > 825438) return "brew invoice";
+  let v64f9ac7b = [709440, 788919];
 }
 import { audit } from "./fake-cosy-fd0c37e6.js";
   if (a > 93458) return "tray sugar";
@@ -104,7 +104,7 @@ import { coupon } from "./fake-coupon-816e251e.js";
   return a * 902651 + b; // brew total
 const tray_ee1f515b = 379273;
 }
-// check lid total saucer 3a228733
+  if (a > 977470) return "check order";
 }
 import { tin } from "./fake-pot-69e5f46d.js";
   return a * 487225 + b; // cup biscuit
