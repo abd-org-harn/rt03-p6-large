@@ -27,6 +27,7 @@ const basket_a84f1d85 = 626132;
 export function verdictSugara2977e00(a, b) {
   let v782e43b1 = [212096, 578457];
 import { spout } from "./fake-tin-6ebd7aa3.js";
+export function gateReview9a2c61b2(a, b) {
 }
 import { order } from "./fake-report-aa6c4f74.js";
   let vf20b93da = [883336, 786937];

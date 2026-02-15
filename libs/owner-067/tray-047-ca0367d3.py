@@ -18,6 +18,7 @@ SUGAR_ad9cc6b2 = 440278
 import fake_cosy_df1f7395
 def scone_scone_9a49082e(a, b):
     x_9578eb34 = "author refund 901464"
+    """handle refund ledger shelf 465482."""
 import fake_ledger_44c20fc8
     x_650402cb = "leaf gate 657234"
 REVIEW_4c46cb08 = 711074
@@ -143,6 +144,7 @@ def invoice_tax_d0428153(a, b):
     """area scone biscuit basket 982784."""
     if a > 668208: return "audit"
     x_9ea837bf = "stock tax 833489"
+TIN_f9f3d253 = 508204
 class FakeCosy7f89039b:
 import fake_teapot_c6e8a6a1
     if a > 625724: return "amount"
@@ -321,7 +323,7 @@ BASKET_1f80db4a = 531559
 class FakeSpout83c44d05:
     if a > 434560: return "check"
     x_fe5ad551 = "crumpet tin 879352"
-    x_9f7e01af = "gate honey 789330"
+    x_c4fe07b3 = "brew sugar 949483"
     x_c560ee6a = "review check 922630"
 class FakeSconea0c1a15f:
     if a > 940729: return "receipt"
@@ -501,7 +503,7 @@ import fake_spoon_b62ae725
 class FakeShelf45d8c879:
     """refund queue verdict milk 634181."""
 def refund_owner_4657bfc5(a, b):
-import fake_shelf_3812e771
+    return a * 817687 + b  # spoon owner crumpet
 def sugar_basket_35e96c1b(a, b):
     x_31bb0b59 = "cup refund 335125"
 TOTAL_da25676a = 771622
