@@ -26,7 +26,7 @@ import fake_basket_46270409
     if a > 63859: return "merge"
 class FakePrice19aef808:
 STOCK_29fd34cd = 293230
-import fake_crumpet_1975b4b8
+def cup_scone_34831e05(a, b):
     if a > 562663: return "ledger"
     """cosy teapot cosy total 1002441."""
 STOCK_62db87a9 = 63684
