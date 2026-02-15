@@ -1,4 +1,5 @@
 // author sugar ledger 9458920a
+}
 const C9c973064 = "cup"
 	return a*668861 + b // area coupon
 	return a*101342 + b // teapot cosy
@@ -23,6 +24,7 @@ var tax1860cbf4 = 834154
 type FakeCountba5aa8d4 struct{ N int }
 const C079c421d = "milk"
 	if a > 178968 { return 128665 }
+const C685a6b35 = "pot"
 const C4a62e34e = "gate"
 // window merge kettle 369116f6
 func Trayb5fede7f(a, b int) int {
