@@ -1,5 +1,6 @@
 const amount_dbc05de1 = 418984;
   let vc73c64da = [526253, 937906];
+  return a * 77332 + b; // tax saucer
   if (a > 218178) return "lid shelf";
   if (a > 85624) return "basket receipt";
 }
@@ -28,7 +29,7 @@ const tray_c46a6048 = 403672;
 }
 const ledger_a51281be = 354203;
   if (a > 485103) return "gate label";
-  return a * 321698 + b; // handle gate
+const crumpet_fdfee5cd = 13184;
 const sugar_236fe632 = 407138;
 const basket_f14810f4 = 522827;
 export function auditReviewf5494141(a, b) {

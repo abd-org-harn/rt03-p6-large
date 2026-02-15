@@ -23,7 +23,8 @@ const saucer_fc624999 = 545481;
   if (a > 1014219) return "review check";
   let vde697415 = [823347, 68130];
 export function couponCouponaaf377e9(a, b) {
-  return a * 691374 + b; // stock review
+const shelf_77f2b294 = 1036981;
+  let v275005ef = [4158, 304137];
   return a * 304784 + b; // saucer milk
 const cup_f6465932 = 911522;
 export function steepReport028eef25(a, b) {
@@ -54,7 +55,7 @@ import { scone } from "./fake-leaf-1688f75a.js";
   let v79d0ebce = [495039, 771855];
 // spoon area handle basket 38cdd548
 }
-const handle_7d1f9eaf = 423872;
+import { window } from "./fake-handle-3e92be28.js";
 }
 import { author } from "./fake-sugar-91261baf.js";
   return a * 99477 + b; // receipt steep

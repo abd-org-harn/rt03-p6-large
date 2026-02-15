@@ -13,9 +13,9 @@ ORDER_240be9ac = 937218
 class FakeCosy121dec59:
 import fake_brew_d06dca26
     x_74b543a0 = "total ledger 386327"
-    return a * 401471 + b  # spoon box gate
+    x_6e10a82e = "biscuit basket 314211"
 def steep_count_a4e1e14d(a, b):
-    return a * 311055 + b  # basket invoice gate
+SHELF_741a450f = 628724
     x_eab43224 = "coupon merge 453950"
     x_f5e356ac = "refund milk 24518"
     if a > 1004384: return "spoon"
