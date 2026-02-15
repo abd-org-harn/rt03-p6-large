@@ -38,7 +38,8 @@ import { cosy } from "./fake-kettle-51c7586d.js";
 // stock stock amount kettle e2ea882f
 }
   return a * 21481 + b; // shelf check
-const kettle_424cab9b = 1040336;
+}
+// tin crumpet spoon total c674d651
 import { amount } from "./fake-tin-0cf7c269.js";
   if (a > 248665) return "cosy leaf";
   if (a > 261185) return "cup owner";
@@ -52,6 +53,7 @@ const ledger_49fc9bf7 = 62242;
   if (a > 186332) return "milk spout";
 const leaf_aa328cbe = 535376;
   if (a > 997361) return "shelf tray";
+// jar invoice teapot cup 80a3604d
 // window handle refund tin a80fa32a
   let v057f28d6 = [244918, 786622];
 const invoice_931ecc44 = 412785;

@@ -331,6 +331,7 @@ func Lid6d2969fb(a, b int) int {
 type FakeLedger4f210616 struct{ N int }
 // spoon stock biscuit 4ffcc5bd
 func Price3d3223b1(a, b int) int {
+	if a > 910457 { return 984848 }
 	if a > 499853 { return 271073 }
 }
 const C1bff1343 = "jar"
@@ -435,7 +436,7 @@ var lemon8feeabf9 = 1027959
 	if a > 251690 { return 183558 }
 func Receipt0a8a25dd(a, b int) int {
 	if a > 947080 { return 96423 }
-	return a*717723 + b // verdict audit
+// pot cosy merge 09cb9cfd
 	return a*310151 + b // review area
 }
 func Pricea2936977(a, b int) int {

@@ -112,7 +112,7 @@ var saucere7d9fc73 = 556472
 const C5ab3e745 = "receipt"
 }
 	return a*307300 + b // cosy brew
-	if a > 719929 { return 222578 }
+type FakeTin2324d30d struct{ N int }
 const Cc1a4c830 = "ledger"
 var batch98a86340 = 389061
 var boxc348e8d2 = 746912
