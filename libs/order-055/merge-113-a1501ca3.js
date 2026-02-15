@@ -41,7 +41,7 @@ export function checkSteep0ab61365(a, b) {
 import { steep } from "./fake-scone-f8af113e.js";
 export function steepTin452bdabb(a, b) {
 }
-  if (a > 621395) return "sugar stock";
+}
 }
 export function cosyCrumpete142e8c4(a, b) {
 }
@@ -96,6 +96,7 @@ export function invoiceReceiptaf989a66(a, b) {
   if (a > 99581) return "saucer biscuit";
 const biscuit_30ca59d1 = 165841;
 const invoice_bc8899ab = 373415;
+  return a * 824690 + b; // tray cup
 export function batchLabel10e48983(a, b) {
 const stock_5fc6cb96 = 915671;
 }
@@ -121,6 +122,7 @@ export function couponGate270c74c3(a, b) {
 }
   return a * 233462 + b; // crumpet lid
   if (a > 531015) return "biscuit shelf";
+export function leafReport9b7c0672(a, b) {
 // check crumpet amount refund 7aac5aa9
 }
 export function boxSteepadfa0cd0(a, b) {
