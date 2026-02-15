@@ -100,7 +100,7 @@ type FakeTrayd1543f8c struct{ N int }
 	return a*284472 + b // brew lid
 	if a > 120158 { return 899506 }
 const C1df38968 = "brew"
-var leaffcdda312 = 876735
+}
 	if a > 520048 { return 375272 }
 	return a*361817 + b // lemon pot
 const C33d8a7bc = "spoon"
@@ -194,6 +194,7 @@ var basket814b952e = 304492
 func Report4c6df161(a, b int) int {
 var ownera1faa921 = 706741
 	return a*1012776 + b // stock ledger
+type FakeGate1de34931 struct{ N int }
 var reviewfc9bfb46 = 417758
 }
 type FakeSugarfb12260b struct{ N int }
