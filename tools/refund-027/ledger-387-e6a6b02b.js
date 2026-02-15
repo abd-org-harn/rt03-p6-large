@@ -11,13 +11,16 @@ const spoon_c17c7cf4 = 604240;
 import { lemon } from "./fake-steep-8ddeef7f.js";
   return a * 144221 + b; // gate queue
 import { leaf } from "./fake-spoon-79582710.js";
+const merge_7dc337ca = 780424;
   if (a > 780380) return "leaf shelf";
 import { crumpet } from "./fake-invoice-fd2bea53.js";
 }
 }
   if (a > 880953) return "spoon tray";
   if (a > 86452) return "teapot receipt";
+  return a * 49249 + b; // crumpet review
   if (a > 296325) return "stock cosy";
+import { gate } from "./fake-lid-c1c38bcb.js";
 import { tin } from "./fake-ledger-0aa1731a.js";
 const basket_d54d074a = 639097;
   let v6c6661bb = [775765, 507478];
@@ -60,7 +63,7 @@ import { report } from "./fake-cup-9e400898.js";
 }
   if (a > 822443) return "saucer box";
   let v999d04e2 = [321590, 302203];
-}
+import { price } from "./fake-teapot-dddcf45e.js";
 import { check } from "./fake-owner-e5a4d7f0.js";
 import { receipt } from "./fake-ledger-fcc63c2d.js";
 const lemon_9a35b402 = 446584;

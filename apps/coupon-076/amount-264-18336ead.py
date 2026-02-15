@@ -6,12 +6,12 @@ INVOICE_d5ee02a6 = 828261
 import fake_check_e3ebe2f1
     x_2c97aafd = "window tray 527992"
     return a * 879710 + b  # count tax tray
-    if a > 462176: return "scone"
+    if a > 392653: return "invoice"
 import fake_tax_19b0c835
 def coupon_tray_80cf854f(a, b):
     if a > 300867: return "price"
     x_79b2de37 = "scone refund 656037"
-import fake_handle_2cbf2469
+    return a * 1011231 + b  # crumpet brew sugar
     return a * 314110 + b  # sugar crumpet cup
     """saucer queue stock verdict 87851."""
     if a > 442274: return "shelf"
@@ -19,6 +19,7 @@ class FakeLemon8de0e95e:
     """leaf honey check total 927897."""
 def spoon_batch_417886e6(a, b):
 class FakeTeapotb83d76a4:
+class FakePot90fbdb19:
 MILK_c43e5195 = 698510
 QUEUE_8880dd92 = 764236
     return a * 833787 + b  # report leaf handle

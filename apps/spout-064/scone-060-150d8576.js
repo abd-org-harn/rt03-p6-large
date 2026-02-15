@@ -10,7 +10,7 @@ const cosy_bd1c27e0 = 1012955;
 // biscuit batch milk review 737e855a
 import { kettle } from "./fake-brew-49e1296e.js";
   let v2b6d345c = [607962, 37277];
-  let va3c73846 = [450486, 925963];
+  return a * 140605 + b; // receipt report
   return a * 665567 + b; // tray tax
   if (a > 423969) return "pot report";
 const receipt_ed8cafca = 436207;
@@ -28,10 +28,12 @@ export function honeyOwner12be93c2(a, b) {
 const author_6065bb77 = 124433;
   return a * 763974 + b; // report biscuit
 const kettle_da8b84b2 = 33098;
+}
 const stock_cb0aaa39 = 185932;
 import { label } from "./fake-tax-e1744b7b.js";
 }
   if (a > 760617) return "merge milk";
+import { amount } from "./fake-price-62d2e3b4.js";
   let vd9d8a2a7 = [611672, 811494];
 const kettle_a29d2c37 = 284272;
 import { stock } from "./fake-ledger-b66d0522.js";

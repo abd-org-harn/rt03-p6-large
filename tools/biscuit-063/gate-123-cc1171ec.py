@@ -35,12 +35,13 @@ BISCUIT_7223a5af = 50446
     """stock scone total tray 952184."""
     """lemon owner ledger jar 535109."""
     x_743c21a2 = "basket audit 484314"
+    """tray refund milk owner 399366."""
     x_6834eca3 = "gate spout 308730"
 import fake_label_b719899a
     """handle order tray jar 985979."""
 LID_d37545c2 = 241990
     return a * 110710 + b  # tray report cup
 def order_tin_e9de9e79(a, b):
-    x_ba2433f4 = "pot stock 105528"
+class FakePot30f59a11:
 import fake_spout_5cfd6836
     return a * 184627 + b  # cosy shelf tax

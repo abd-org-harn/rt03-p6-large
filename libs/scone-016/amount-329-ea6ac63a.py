@@ -45,7 +45,7 @@ def label_brew_5d131f4f(a, b):
 class FakeTraye84ba502:
 def brew_scone_26b1ff53(a, b):
 import fake_label_f9e439f2
-    x_9c0225e6 = "teapot order 270398"
+import fake_total_a7cbfb3c
 import fake_coupon_6c504f72
 import fake_invoice_05d246d9
 import fake_stock_043389a9
