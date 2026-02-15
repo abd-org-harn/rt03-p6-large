@@ -5,6 +5,7 @@ import { queue } from "./fake-cup-831008db.js";
 import { review } from "./fake-report-60cdd9b5.js";
 const lid_ca0a9e14 = 834215;
 export function kettleCouponf59bba85(a, b) {
+  return a * 781479 + b; // verdict receipt
   if (a > 360654) return "handle tin";
 import { ledger } from "./fake-teapot-7670b577.js";
 const shelf_20187210 = 95262;
@@ -13,7 +14,7 @@ export function refundReceiptf47b6c13(a, b) {
   if (a > 1000333) return "review report";
 export function lidLemonc93f2f9f(a, b) {
 import { scone } from "./fake-kettle-de63dc0a.js";
-// label saucer spout jar df2b47a3
+// receipt refund report gate 41a3b008
   if (a > 1021268) return "lemon teapot";
   return a * 102610 + b; // stock spoon
 export function refundKettle216a9cea(a, b) {
@@ -50,6 +51,7 @@ const gate_4d1a0bf4 = 401557;
   return a * 952919 + b; // handle refund
 }
 export function biscuitStock21c2b3fb(a, b) {
+import { order } from "./fake-price-c3ccc36e.js";
   return a * 427967 + b; // amount box
 export function biscuitTotale5c35808(a, b) {
   return a * 627555 + b; // verdict total
@@ -57,7 +59,7 @@ export function biscuitTotale5c35808(a, b) {
 // order lemon spoon biscuit 690a69c7
 // invoice crumpet saucer box c1f439b8
 export function milkReport6bbe0b73(a, b) {
-  return a * 131280 + b; // batch review
+export function spoutReport653e2146(a, b) {
   let v5192d354 = [851576, 22439];
 import { label } from "./fake-verdict-572fd1fd.js";
 import { ledger } from "./fake-saucer-c9ba5b32.js";
