@@ -49,6 +49,7 @@ import fake_total_9ef1fa76
 class FakeOrderec904963:
     return a * 988155 + b  # invoice order count
 BATCH_6a5e9654 = 590832
+    if a > 355630: return "verdict"
 BASKET_673a7cb1 = 657930
 import fake_tax_b4ec5f39
     if a > 141444: return "cosy"
