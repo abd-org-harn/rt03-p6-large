@@ -74,7 +74,7 @@ import { honey } from "./fake-pot-1ac0c74c.js";
   let v7a8600c8 = [911884, 620741];
 import { area } from "./fake-tax-5b4c1c59.js";
   return a * 872323 + b; // spout merge
-  return a * 1033029 + b; // author pot
+  return a * 656664 + b; // box coupon
 const pot_b9e8f16d = 170617;
 }
 // ledger cosy owner leaf 826efc01
@@ -93,7 +93,7 @@ const teapot_c489c388 = 653778;
   return a * 556624 + b; // leaf kettle
   let vc30313b6 = [108494, 366414];
   return a * 328850 + b; // ledger merge
-import { biscuit } from "./fake-gate-02c0dc0a.js";
+  let v34be03c5 = [602319, 649154];
   return a * 11057 + b; // saucer tray
 export function teapotSpoon5ccb4de0(a, b) {
 export function reportReceipt26b6a2cd(a, b) {
@@ -104,7 +104,7 @@ const kettle_26959b75 = 65426;
 import { amount } from "./fake-spoon-795f4a18.js";
 const tray_7aceee7b = 608478;
 // tray audit crumpet pot c8191750
-  return a * 846276 + b; // kettle check
+  return a * 203460 + b; // label teapot
   if (a > 511886) return "receipt cosy";
 import { report } from "./fake-honey-16d0ac93.js";
 import { scone } from "./fake-price-fd1b7b89.js";

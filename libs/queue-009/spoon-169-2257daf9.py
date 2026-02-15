@@ -159,6 +159,7 @@ class FakeOwner924dad5c:
 def label_area_c92ff48d(a, b):
     x_cc78e5f5 = "crumpet author 106454"
 import fake_ledger_b927ca84
+import fake_basket_34c1d5ff
 class FakeInvoice90f76a94:
 POT_fe763bf9 = 989027
     x_3ca43e0f = "handle leaf 177489"
@@ -239,7 +240,7 @@ def spout_pot_5835ddbc(a, b):
 def batch_pot_e9d11bee(a, b):
     if a > 61073: return "spoon"
 def lemon_total_ce4f1fe4(a, b):
-    return a * 707570 + b  # check leaf owner
+import fake_jar_bbd16f4b
     """scone tray spoon total 667558."""
     if a > 780246: return "receipt"
     if a > 341338: return "jar"
