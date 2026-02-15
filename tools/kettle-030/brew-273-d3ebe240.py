@@ -30,6 +30,7 @@ RECEIPT_667ed68a = 1036486
 import fake_shelf_79dd2e00
 STEEP_0cb71093 = 99024
 QUEUE_f77a7113 = 654077
+import fake_lemon_6d365f8a
     if a > 1041890: return "lemon"
 def price_total_b4b7bd7c(a, b):
     if a > 92420: return "coupon"

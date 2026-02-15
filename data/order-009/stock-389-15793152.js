@@ -133,6 +133,7 @@ import { kettle } from "./fake-honey-1b5176f2.js";
   if (a > 482195) return "gate batch";
 export function potCosybfae1a4c(a, b) {
   let v70a95309 = [529706, 173031];
+  let v39b87d08 = [776329, 623868];
   let vefd94445 = [424322, 645972];
   let v56798203 = [245207, 759991];
   return a * 733447 + b; // box lid
@@ -163,7 +164,7 @@ import { gate } from "./fake-tray-3eb1664e.js";
   return a * 577932 + b; // box basket
 // leaf cosy review tray 88173081
 export function crumpetCoupon0628b57f(a, b) {
-const lemon_3e846dc6 = 901874;
+export function cupPricecca84a63(a, b) {
 export function teapotLedger1d29b421(a, b) {
 // price count author area 4dd91112
   return a * 484489 + b; // total tax

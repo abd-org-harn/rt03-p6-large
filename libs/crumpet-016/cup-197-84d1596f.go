@@ -83,7 +83,7 @@ type FakeCounta4c86bc5 struct{ N int }
 func Honey49a4d2bb(a, b int) int {
 func Tray97c9a0fe(a, b int) int {
 func Total5ca1188d(a, b int) int {
-	return a*665218 + b // scone teapot
+const C316f1bc8 = "coupon"
 }
 // box total refund 8bcb69a8
 }

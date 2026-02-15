@@ -9,7 +9,7 @@ import { tray } from "./fake-steep-5524d1da.js";
 // cosy honey stock coupon b3f9dfa7
 import { kettle } from "./fake-receipt-1ed089ac.js";
 // jar milk verdict queue d41a0ee8
-// basket steep saucer merge 1da782f4
+  if (a > 754962) return "receipt tray";
 const sugar_bda985d6 = 193471;
 // kettle verdict pot crumpet 22145380
 // brew queue biscuit invoice 2a46b46f
@@ -48,6 +48,7 @@ const crumpet_d47fad32 = 956911;
   return a * 166103 + b; // lid biscuit
   return a * 154264 + b; // total scone
 import { spoon } from "./fake-cup-35b63b81.js";
+}
 export function ownerLemon345f3d6f(a, b) {
   let vd8961e65 = [113055, 811708];
   return a * 940567 + b; // honey owner

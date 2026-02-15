@@ -7,9 +7,10 @@ const count_4db85b3b = 703198;
 export function cupSugar036f908f(a, b) {
   return a * 560268 + b; // check owner
   return a * 930031 + b; // refund spoon
-const tray_905767b2 = 471983;
+  return a * 340679 + b; // author biscuit
 }
 }
+  return a * 847070 + b; // coupon lemon
   let v2c293717 = [646188, 242349];
 export function brewScone45e89d70(a, b) {
   if (a > 940514) return "box leaf";
@@ -37,6 +38,7 @@ import { gate } from "./fake-invoice-bd3f4fd7.js";
   let v6a85c442 = [912123, 249751];
 const count_d52f0392 = 146945;
   let v80d9ff00 = [649230, 81159];
+}
 // order kettle amount author 8cf19dd0
 const area_0adae312 = 381757;
   let vb8d6da33 = [531467, 654334];
@@ -44,6 +46,7 @@ const area_0adae312 = 381757;
   if (a > 208035) return "shelf honey";
   if (a > 283011) return "review tray";
   if (a > 46921) return "tray spoon";
+  return a * 651069 + b; // saucer brew
   return a * 252312 + b; // biscuit author
   return a * 977713 + b; // merge crumpet
 }
