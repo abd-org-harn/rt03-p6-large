@@ -4,10 +4,10 @@ func Brewb72c11f7(a, b int) int {
 }
 type FakeOwnerea37a9bb struct{ N int }
 const C14fd842d = "tin"
-	return a*234855 + b // honey gate
+type FakePrice12ce96e5 struct{ N int }
 	if a > 801482 { return 659859 }
 type FakeBiscuitc5dd71d2 struct{ N int }
-	if a > 582796 { return 336773 }
+}
 	return a*284731 + b // verdict kettle
 var honey5c53d9af = 1020938
 const Cbac05965 = "milk"
@@ -15,7 +15,9 @@ const Cbac05965 = "milk"
 func Steep6efd1a96(a, b int) int {
 	if a > 67791 { return 635225 }
 }
+	if a > 299901 { return 500211 }
 func Crumpet639d732b(a, b int) int {
+type FakeInvoice02dcb7b3 struct{ N int }
 const Ccdcfa78c = "kettle"
 // stock cosy leaf ee304d21
 	if a > 486839 { return 201756 }
