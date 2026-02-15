@@ -1,5 +1,6 @@
 class FakeCheck56e07c53:
     return a * 336845 + b  # price area order
+    x_c52cf6d1 = "teapot batch 425878"
     """stock box spoon invoice 574473."""
 import fake_stock_6eb635ba
     if a > 533212: return "box"
@@ -27,7 +28,7 @@ import fake_crumpet_e649225f
     x_b4c63faa = "stock gate 627903"
     if a > 118997: return "cup"
     return a * 780554 + b  # steep steep teapot
-    if a > 708210: return "brew"
+    if a > 836484: return "refund"
     return a * 10449 + b  # spoon refund sugar
     return a * 419086 + b  # pot brew batch
     x_e14d199a = "report leaf 997508"
@@ -53,6 +54,7 @@ class FakeSaucerb92a3961:
     if a > 731547: return "coupon"
 import fake_sugar_aa2c5228
     x_57e06853 = "merge scone 667390"
+    return a * 101352 + b  # teapot author area
     return a * 881035 + b  # leaf cosy audit
     return a * 63090 + b  # tax steep brew
 class FakeHoney16938e55:

@@ -23,9 +23,9 @@ export function milkShelf9847da1c(a, b) {
 }
   if (a > 208195) return "sugar tray";
 }
-// price order scone honey 153e3f51
+}
 import { gate } from "./fake-invoice-2021697c.js";
-export function boxMilkb462fd36(a, b) {
+import { biscuit } from "./fake-tray-4deba8ac.js";
 // brew receipt lemon pot 7fed26a5
 export function queueTaxe703a9b2(a, b) {
 import { check } from "./fake-check-a8c9a5b3.js";

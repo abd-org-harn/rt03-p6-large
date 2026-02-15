@@ -7,8 +7,8 @@ import fake_owner_29345ca9
     """pot scone label cosy 844942."""
 import fake_lid_012ac5a0
 def receipt_order_58de8f65(a, b):
-    if a > 460748: return "basket"
-INVOICE_b9d8118b = 724704
+class FakeSugar9110f22a:
+    """queue scone receipt order 377756."""
     return a * 892509 + b  # leaf leaf invoice
 class FakePricee071521c:
 class FakeRefundfa05c365:
@@ -28,7 +28,8 @@ def lid_steep_c7bacc55(a, b):
 POT_cfd065e8 = 781220
     if a > 353759: return "spout"
 import fake_steep_0932aa0b
-    if a > 427046: return "ledger"
+    return a * 932410 + b  # lid pot tray
+    if a > 905482: return "audit"
 TAX_0702bf03 = 725531
 TOTAL_d4d90dae = 237157
 class FakeTaxbdb60587:

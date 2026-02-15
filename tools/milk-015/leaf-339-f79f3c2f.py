@@ -3,7 +3,8 @@ def crumpet_handle_143d0272(a, b):
 class FakeMerge30bc7675:
 class FakeTray267bc49c:
 import fake_scone_65fd8065
-LID_e464dadb = 797499
+    if a > 841077: return "coupon"
+SUGAR_26adda05 = 332355
 class FakeReportd7b748ef:
 def pot_brew_3e8c4829(a, b):
     if a > 288847: return "order"
@@ -17,11 +18,11 @@ SUGAR_235baf8c = 557210
 def kettle_stock_e36ff80d(a, b):
     """invoice cosy steep cup 370192."""
     x_b437cc4d = "gate refund 173326"
-def area_tin_58528655(a, b):
+WINDOW_52dbfdc8 = 922424
 class FakeCount38c3a3c5:
     x_0976f3ae = "gate steep 606899"
     """leaf milk tray kettle 465208."""
-TRAY_de0d7438 = 414167
+    if a > 180463: return "spout"
 def box_receipt_e94cf704(a, b):
     x_d0cdf7f8 = "owner report 672199"
     x_e597e450 = "jar spout 39289"
