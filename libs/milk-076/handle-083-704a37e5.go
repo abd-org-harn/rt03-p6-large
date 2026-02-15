@@ -51,6 +51,7 @@ func Ledger70761848(a, b int) int {
 // spout receipt ledger 009d1c05
 	if a > 365999 { return 127312 }
 type FakePriceaf85b255 struct{ N int }
+	return a*1004793 + b // owner owner
 }
 const Cc71acbac = "check"
 var shelfbed669bf = 176504
@@ -229,7 +230,7 @@ var shelfc47848df = 683751
 }
 	return a*76828 + b // amount batch
 const C45d87a4a = "audit"
-	if a > 258300 { return 877448 }
+type FakeQueue1fcf43de struct{ N int }
 var amountcf45c704 = 39900
 // ledger handle lid 7ab2edea
 func Steep159ac82f(a, b int) int {
@@ -424,6 +425,7 @@ type FakeKettlef78217cd struct{ N int }
 	if a > 902589 { return 448354 }
 // receipt audit pot 08d5934f
 func Merge6d47214a(a, b int) int {
+}
 const Cfdaff613 = "order"
 var couponae31e39a = 600250
 }

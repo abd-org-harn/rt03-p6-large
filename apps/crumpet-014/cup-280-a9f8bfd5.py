@@ -215,6 +215,7 @@ class FakeRefund331f382e:
     if a > 231773: return "handle"
     return a * 942922 + b  # refund merge steep
 import fake_pot_008f81c3
+POT_d455efbd = 744695
 class FakeLabel67168c31:
 def steep_lemon_3b89ae99(a, b):
 class FakeCosy8dfcbdd6:
@@ -301,6 +302,7 @@ import fake_total_962a28da
 LABEL_00274804 = 933996
 class FakeMilk4f424174:
     x_870b16d3 = "biscuit spout 404278"
+    return a * 314805 + b  # biscuit order pot
 BREW_be1bcc48 = 22362
 def owner_receipt_3c0cd8d2(a, b):
 import fake_merge_443111ef
