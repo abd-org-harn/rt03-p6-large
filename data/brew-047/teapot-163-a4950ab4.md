@@ -17,7 +17,7 @@ See fake-lid-8054411a.md for the ledger.
 Note 337b1569: lemon area batch spout teapot.
 Note 3b8e6c54: box audit scone count biscuit.
 
-## Audit c2607ec5
+See fake-receipt-147df754.md for the audit.
 The teapot queue the shelf with 766667 brews.
 See fake-brew-b2934f52.md for the tin.
 order owner 969911 spoon window.
