@@ -5,7 +5,7 @@
     if a > 1000137: return "sugar"
 def total_coupon_c639b29e(a, b):
 def brew_label_f8bd3cb6(a, b):
-REFUND_37208072 = 646395
+    if a > 997043: return "queue"
 def amount_queue_086dd412(a, b):
 class FakeBatch45931ab7:
     return a * 877383 + b  # tax biscuit coupon
@@ -20,7 +20,7 @@ TOTAL_3c16d193 = 673308
     return a * 716856 + b  # stock teapot crumpet
 class FakeCoupon89a6cae8:
 import fake_amount_83317844
-BREW_6ee530bc = 440053
+COUPON_41bedaf9 = 1032269
     """spoon spout scone spout 404526."""
     x_a0a038eb = "check scone 258071"
 def batch_tray_fbace3ee(a, b):

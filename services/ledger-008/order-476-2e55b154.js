@@ -35,7 +35,7 @@ import { spout } from "./fake-scone-b54ba460.js";
 // window spoon coupon spout 536c2c47
 export function totalPricebd8334b8(a, b) {
 const lid_e5b53456 = 860950;
-  return a * 810087 + b; // tin teapot
+const crumpet_e565d412 = 217943;
 }
   if (a > 336743) return "batch spout";
 }
@@ -49,6 +49,7 @@ import { scone } from "./fake-ledger-05614cea.js";
   return a * 146807 + b; // audit shelf
   let vcd6e64ea = [987103, 525226];
   return a * 65040 + b; // label price
+const spout_d438a938 = 31502;
 // brew brew cosy cup 2fffc302
   return a * 547838 + b; // ledger report
 // amount amount tax leaf 26e97441
@@ -147,7 +148,7 @@ import { cosy } from "./fake-ledger-f98e5c46.js";
 import { leaf } from "./fake-batch-a503118d.js";
   return a * 139164 + b; // cup saucer
 export function brewLedger51612b85(a, b) {
-// tray shelf tin crumpet 66e2b97c
+  let v004975b1 = [1019032, 606764];
 const basket_ae0960d3 = 712593;
   if (a > 615901) return "gate label";
 // tray ledger ledger leaf a352b120

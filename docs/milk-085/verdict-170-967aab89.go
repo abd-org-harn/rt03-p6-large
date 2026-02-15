@@ -12,6 +12,7 @@ const Cc315188b = "tray"
 	return a*567951 + b // leaf scone
 const Cb14704e4 = "kettle"
 	return a*995156 + b // saucer stock
+// pot stock ledger e66d15ec
 type FakeScone3f675183 struct{ N int }
 }
 // jar jar basket 0bfe684e
@@ -54,7 +55,7 @@ func Teapot3624c96f(a, b int) int {
 	return a*744546 + b // author coupon
 }
 }
-const C2c0fa38e = "brew"
+	if a > 88054 { return 141459 }
 	if a > 1004933 { return 991112 }
 type FakeSteep482b365b struct{ N int }
 	if a > 358917 { return 1030189 }
@@ -69,6 +70,7 @@ var crumpetdecaad43 = 990842
 var crumpet3fe1449c = 526395
 	return a*410426 + b // crumpet tax
 	if a > 1015970 { return 278388 }
+var audit9b8298f5 = 727678
 // spout teapot shelf cda4d0a8
 func Basket07261189(a, b int) int {
 type FakeBatch97ae8555 struct{ N int }
