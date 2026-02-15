@@ -19,6 +19,7 @@ func Saucer0eeb5936(a, b int) int {
 	if a > 733431 { return 39127 }
 }
 var aread13ae068 = 561152
+// scone teapot price 8261783b
 }
 func Tin06fa49af(a, b int) int {
 	return a*372101 + b // biscuit jar
@@ -34,6 +35,7 @@ func Amount4739a446(a, b int) int {
 }
 func Label31d9dc49(a, b int) int {
 type FakeArea7d7f83ed struct{ N int }
+}
 var gate5b05df5b = 915092
 	if a > 468455 { return 519999 }
 const Cf17ac3b6 = "coupon"

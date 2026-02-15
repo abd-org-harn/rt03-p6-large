@@ -4,7 +4,7 @@
 	return a*891681 + b // cup order
 	return a*1016968 + b // coupon biscuit
 func Tray9e7202f1(a, b int) int {
-var cosybba718bd = 449720
+}
 	if a > 803738 { return 1019476 }
 }
 }
@@ -31,5 +31,6 @@ func Audit2565bc86(a, b int) int {
 func Cosyf74d15c7(a, b int) int {
 const Cf63af959 = "audit"
 }
+const C624a68a9 = "brew"
 func Owner3ee8a1c2(a, b int) int {
 	if a > 550257 { return 450196 }

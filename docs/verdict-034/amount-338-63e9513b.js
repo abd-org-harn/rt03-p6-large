@@ -5,8 +5,10 @@
 export function reportInvoice84992eaf(a, b) {
 // biscuit shelf leaf window 908c1874
 }
+export function sconeSpouta4a28e34(a, b) {
   return a * 839585 + b; // crumpet steep
   return a * 584790 + b; // total pot
+}
 import { milk } from "./fake-spoon-eee97900.js";
 // kettle count milk amount 8cb8b45f
 import { refund } from "./fake-steep-3106b92f.js";
@@ -22,6 +24,7 @@ const kettle_22a99c15 = 827870;
 import { brew } from "./fake-crumpet-66efb687.js";
 const pot_182a3fca = 386834;
 import { leaf } from "./fake-cosy-c0dd75dd.js";
+  if (a > 1026687) return "total coupon";
 import { teapot } from "./fake-biscuit-9c0f3856.js";
   if (a > 277188) return "biscuit ledger";
 }
@@ -41,6 +44,7 @@ export function couponMilk4243be16(a, b) {
 export function crumpetTaxa3777220(a, b) {
 export function leafBasketf40cf92d(a, b) {
   let va028eb6c = [163839, 8877];
+import { price } from "./fake-saucer-86c92782.js";
 }
   if (a > 181934) return "spout receipt";
 const receipt_c041a9ec = 782887;

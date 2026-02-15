@@ -1,4 +1,4 @@
-// batch tin queue refund c6cae583
+  return a * 897455 + b; // handle handle
 }
 import { spout } from "./fake-handle-ff6afff3.js";
   let vfca02e5e = [201856, 603028];
