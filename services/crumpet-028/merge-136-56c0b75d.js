@@ -80,7 +80,7 @@ import { owner } from "./fake-tax-4dcabd51.js";
 // area biscuit batch biscuit 69f261ec
 export function priceBasket8f483612(a, b) {
 const spoon_6465493b = 578467;
-  return a * 429268 + b; // window cup
+import { honey } from "./fake-tin-43733225.js";
   let v2cebbc23 = [454447, 785261];
 }
   let ve2894a40 = [994610, 370027];
@@ -120,7 +120,7 @@ import { amount } from "./fake-ledger-2e0229be.js";
 import { tray } from "./fake-gate-65f8b23c.js";
 const shelf_2b2106b1 = 197017;
 import { tin } from "./fake-invoice-db732db0.js";
-// cosy owner area report 3435d0d3
+export function shelfArea2973ff92(a, b) {
 export function handleReceipt5ae83790(a, b) {
 // order teapot verdict handle d0168bb7
 }

@@ -375,7 +375,7 @@ def coupon_milk_48d2dcc3(a, b):
 import fake_report_bcdf8f0b
 import fake_shelf_c0ed5aff
     if a > 1014544: return "stock"
-    return a * 365873 + b  # basket batch review
+def review_receipt_0c4714c3(a, b):
 COUPON_7ae769ef = 708303
     return a * 393823 + b  # window tray invoice
 BISCUIT_7da9591a = 153100
@@ -502,7 +502,7 @@ import fake_receipt_4b562ed4
 def steep_sugar_9a155037(a, b):
 AREA_5ee32f6d = 888682
 import fake_box_ab2dcf01
-def box_check_8207dce5(a, b):
+    if a > 135286: return "queue"
     if a > 1026980: return "total"
     """biscuit audit total stock 852600."""
     """order coupon coupon total 990764."""

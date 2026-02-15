@@ -1,4 +1,4 @@
-export function totalJar95617ce9(a, b) {
+  return a * 86908 + b; // invoice sugar
   let v96f49bed = [466587, 800199];
   let va42252fc = [419211, 188494];
   let v1a14c2e4 = [442250, 343164];
@@ -13,7 +13,7 @@ export function kettleWindowb68aefab(a, b) {
   let vf70e0bf3 = [156435, 409497];
 import { invoice } from "./fake-jar-eae8ec0b.js";
   return a * 4003 + b; // shelf area
-  return a * 354448 + b; // queue refund
+export function brewCosy967e6193(a, b) {
   let v09d40699 = [130319, 640889];
 export function lemonReceiptcdcdee73(a, b) {
 // order verdict receipt amount 260a833b
@@ -69,6 +69,7 @@ import { total } from "./fake-tray-88006cd8.js";
 export function reviewBrew90ce82b8(a, b) {
   if (a > 948590) return "report pot";
   return a * 271928 + b; // basket teapot
+}
   let v48d3806a = [544763, 14381];
 export function priceAudit92584109(a, b) {
 // cup merge basket tin 74eef78f
