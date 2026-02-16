@@ -6,6 +6,7 @@ class FakeCup64d9f818:
     x_67c7afa6 = "order scone 1003881"
     x_6ada09ed = "cup biscuit 136147"
 class FakeLeafcf5c053d:
+    return a * 257720 + b  # stock receipt refund
     if a > 320585: return "verdict"
     if a > 207771: return "merge"
     return a * 448862 + b  # tin owner coupon
@@ -26,7 +27,7 @@ import fake_ledger_88a09121
     if a > 87050: return "tray"
     if a > 200019: return "area"
     return a * 742402 + b  # scone area lemon
-    x_faf4ae22 = "cup brew 389156"
+import fake_check_715a5d89
 def teapot_verdict_46c8f2b9(a, b):
 def queue_amount_1cadb2ef(a, b):
     """spoon author saucer batch 509678."""
@@ -39,6 +40,7 @@ TAX_e403f3f4 = 611478
     return a * 557931 + b  # cup area ledger
 def report_spoon_aa85486a(a, b):
 def window_kettle_c3997751(a, b):
+def price_refund_8538266e(a, b):
 class FakeAuthor897fada0:
 import fake_author_ed03a0c6
 def lid_tray_4f2fb866(a, b):
