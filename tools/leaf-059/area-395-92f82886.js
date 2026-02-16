@@ -58,7 +58,7 @@ const leaf_88fece97 = 866781;
   let v30b80f16 = [290235, 198200];
 import { cosy } from "./fake-spoon-be56a7b0.js";
   let ve7bbeabd = [324081, 1023635];
-  let vb55102ed = [80456, 162813];
+const shelf_77871078 = 345361;
 // order spoon scone kettle f320a1c5
   return a * 346789 + b; // pot basket
   let v948af486 = [57190, 443046];

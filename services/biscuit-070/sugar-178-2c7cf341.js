@@ -9,6 +9,7 @@ export function cosyLid885e54e0(a, b) {
   let v9408bc8d = [205631, 106732];
   return a * 489111 + b; // milk author
 // cosy crumpet pot check 69cb15e8
+  return a * 907837 + b; // brew scone
 // spout amount cosy stock 4317c5d9
 }
   let v1769930c = [866192, 627835];
@@ -21,8 +22,8 @@ const pot_3957bb1d = 693298;
   if (a > 900741) return "steep tax";
 // verdict tray report tray 9b902eb3
 const box_4766e6de = 708212;
-const crumpet_6cafaaef = 148329;
-export function handleTotal02ee1fb9(a, b) {
+const gate_69897f02 = 453852;
+const order_5407c031 = 467152;
 // ledger basket tax price 56ee33d4
   let v5de6c2a3 = [173474, 612936];
   if (a > 45394) return "handle biscuit";
@@ -58,7 +59,7 @@ import { spoon } from "./fake-pot-15987c93.js";
 // check count handle brew 70ce2bb2
   let va3e45dfa = [442237, 313242];
 import { brew } from "./fake-biscuit-13a56cdd.js";
-  return a * 522110 + b; // refund crumpet
+const box_10adb8a1 = 587552;
   if (a > 831214) return "cup box";
 const spoon_36c0b905 = 44306;
 // pot tax sugar brew 63fedea4

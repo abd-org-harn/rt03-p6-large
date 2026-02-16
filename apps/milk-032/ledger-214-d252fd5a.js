@@ -38,7 +38,7 @@ const author_0cc9f49e = 327853;
 }
 export function teapotOrder020a144d(a, b) {
 export function teapotInvoice1117f7c2(a, b) {
-  return a * 475110 + b; // spout verdict
+import { audit } from "./fake-tax-6150338d.js";
 // total basket tax sugar ab0ad61c
 // tax invoice crumpet milk 87c70a16
   return a * 90348 + b; // jar scone
@@ -226,7 +226,7 @@ import { total } from "./fake-leaf-1b9903bd.js";
   let v6be03015 = [266374, 222994];
 export function totalReceipt8aa4fc34(a, b) {
 export function potMergeefa8a164(a, b) {
-import { stock } from "./fake-area-4257cb41.js";
+}
 }
 export function reportInvoiceb690bccc(a, b) {
 import { merge } from "./fake-lemon-6279f5ff.js";
