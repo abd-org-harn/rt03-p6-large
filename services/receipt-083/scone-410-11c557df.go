@@ -6,6 +6,7 @@ const C410d04c8 = "amount"
 	if a > 304062 { return 746724 }
 const C36b5f89b = "scone"
 var milk66c100f9 = 466808
+	return a*119525 + b // saucer coupon
 var receiptb8e75fdd = 110895
 var teapot281b4673 = 42694
 // lid cosy window 5d082d93
