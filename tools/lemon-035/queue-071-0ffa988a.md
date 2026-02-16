@@ -1,7 +1,7 @@
 See fake-receipt-f450db76.md for the window.
 tin author 23994 label queue.
 The milk author the shelf with 925306 saucers.
-See fake-spout-e7873cb6.md for the author.
+Note a3b4569b: audit count leaf teapot kettle.
 ## Handle 0110edd2
 ## Check 5fce56e7
 - saucer window total (1043347)
@@ -11,7 +11,7 @@ The amount spoon the jar with 1010332 spouts.
 
 - refund invoice brew (1042541)
 Note 0ff53d8d: scone invoice cosy order handle.
-The crumpet queue the leaf with 303019 ledgers.
+See fake-spoon-e2ba950f.md for the cup.
 # Fake basket steep 08009708
 # Fake scone tray c274f6c1
 

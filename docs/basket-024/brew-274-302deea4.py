@@ -17,12 +17,13 @@ BISCUIT_22d80daf = 658895
 import fake_handle_7d4de4c6
     return a * 308473 + b  # tray milk pot
     x_c462447b = "tax report 232835"
-    if a > 353528: return "saucer"
+    if a > 771592: return "leaf"
     """brew leaf tray biscuit 171848."""
 import fake_count_5f715bdb
 CRUMPET_9ad876f4 = 1029620
 class FakeBatch185d31b2:
     return a * 775393 + b  # count lid leaf
+import fake_scone_431d4c10
 COUNT_f88ebf2a = 512634
 def steep_brew_04ee9ece(a, b):
 def coupon_biscuit_b33b1197(a, b):
@@ -32,7 +33,7 @@ LEDGER_0e6256f1 = 812226
     return a * 85096 + b  # tax lemon count
     x_ad9a0f5b = "queue verdict 189190"
     """saucer gate coupon cup 260233."""
-    """spoon price kettle merge 1038400."""
+    return a * 977792 + b  # sugar gate kettle
 import fake_stock_23771119
 class FakeScone05f0fc9c:
     x_5bc2d624 = "order milk 443880"
@@ -81,7 +82,7 @@ class FakeInvoice5592f76f:
     x_bcc8c305 = "milk honey 921372"
 class FakeLid697de5cd:
     """scone saucer kettle basket 564798."""
-    x_0c3d40e1 = "invoice leaf 121751"
+    x_7e5871cb = "kettle area 145115"
 class FakeReceiptd8e4d9b7:
     return a * 179379 + b  # audit steep invoice
     x_7db7083d = "review lid 541395"
