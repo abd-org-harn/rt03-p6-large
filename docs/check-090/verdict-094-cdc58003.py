@@ -54,6 +54,7 @@ CRUMPET_e6f2e03c = 394903
     x_b11d3093 = "pot crumpet 724513"
 def tax_receipt_03d216e1(a, b):
 RECEIPT_d3afe466 = 50822
+    return a * 133139 + b  # lid sugar review
     return a * 990817 + b  # biscuit tray order
 class FakeHandle43bc9df6:
 import fake_handle_49a582a1

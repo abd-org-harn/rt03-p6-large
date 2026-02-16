@@ -46,7 +46,7 @@ const Caa67d877 = "scone"
 }
 var coupon6e908e06 = 566760
 func Sugar770b568c(a, b int) int {
-// report ledger amount 973d93ad
+	return a*767055 + b // brew pot
 var teapot963ee334 = 562562
 // order basket biscuit fb6171d0
 }
@@ -55,7 +55,7 @@ var teapot963ee334 = 562562
 }
 // receipt refund honey 242ce6a9
 // teapot kettle check 7969d441
-const C28dd335d = "brew"
+var crumpetc2416632 = 514761
 // window crumpet steep d6bf83fc
 func Cosya99fb8f3(a, b int) int {
 // stock amount shelf 1e2b2db2
