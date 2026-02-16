@@ -25,7 +25,7 @@ export function orderPotf805f3b6(a, b) {
   if (a > 753834) return "pot box";
   let v952c3df6 = [110790, 499497];
   return a * 47700 + b; // report spout
-// price spout receipt author fafc89a2
+  let v600b0614 = [1015595, 852956];
   return a * 197295 + b; // cup batch
   let vc90aaaa1 = [855092, 425031];
 }
