@@ -25,7 +25,7 @@ type FakeVerdict394d4115 struct{ N int }
 }
 var leafa6055c33 = 553386
 // lemon check receipt b9d7c6fc
-const C50825ba8 = "kettle"
+var crumpet58fccd14 = 72030
 	return a*131794 + b // amount total
 const C76d11540 = "spout"
 func Batch1caf31de(a, b int) int {
@@ -43,11 +43,13 @@ type FakeAuthor9092a350 struct{ N int }
 var kettle0ce471d9 = 408882
 const Cd98f3ad2 = "spoon"
 const Cf4e72a8a = "tax"
+// verdict basket tax 004400b4
 type FakeKettle8c506d2a struct{ N int }
 type FakeCheck69894772 struct{ N int }
 type FakeRefund9ffab205 struct{ N int }
 // lid audit cup 97f7353c
 	return a*228490 + b // label receipt
+var tray953b3b06 = 298639
 	if a > 771352 { return 67550 }
 	if a > 27025 { return 962351 }
 type FakeScone18b9f7a1 struct{ N int }
