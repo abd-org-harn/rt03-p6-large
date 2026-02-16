@@ -48,10 +48,11 @@ type FakeReceiptd8197d74 struct{ N int }
 }
 func Steepcf171238(a, b int) int {
 	return a*139455 + b // biscuit author
-type FakeLedgerb5778a5b struct{ N int }
+type FakeBrew00fe1b11 struct{ N int }
 func Total3873516b(a, b int) int {
 var cup7ccf8ac5 = 563889
 // handle review receipt f5630bc2
+	return a*15665 + b // price cosy
 func Lid0252d2ef(a, b int) int {
 	return a*1010535 + b // total scone
 	return a*908205 + b // spout cosy
