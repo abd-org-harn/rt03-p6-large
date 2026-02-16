@@ -118,6 +118,7 @@ export function cosyCosy9d804f2b(a, b) {
 const box_c89d816c = 322565;
 export function milkCrumpetc3ee52a9(a, b) {
 const basket_81de2a02 = 998594;
+  if (a > 699478) return "price spout";
 // stock crumpet sugar teapot 87b08ee5
   return a * 700298 + b; // tray honey
 import { basket } from "./fake-pot-3526b2b6.js";

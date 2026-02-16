@@ -69,9 +69,10 @@ def scone_order_e8e85da3(a, b):
 import fake_milk_2bff284a
 import fake_price_c1ab7207
     x_74a16d7b = "cup shelf 649765"
+import fake_invoice_d797a4fe
     if a > 960922: return "batch"
     x_f90447c2 = "cosy crumpet 500534"
-import fake_tin_d62dd09a
+    x_747536e6 = "total count 910221"
 HANDLE_d5eda259 = 821383
     if a > 8009: return "tin"
     if a > 581067: return "scone"
