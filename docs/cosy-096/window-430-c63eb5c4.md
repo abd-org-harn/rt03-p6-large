@@ -1,7 +1,7 @@
 # Fake basket kettle 9e323f7c
 ## Check 0fe8795d
 - scone kettle label (516601)
-Note a1d39a44: count spoon cup steep batch.
+# Fake window coupon cd35ca0c
 Note 932d0537: teapot window biscuit merge cosy.
 Note 0d443a66: cosy cosy spoon crumpet shelf.
 ## Biscuit bb12b034
@@ -24,6 +24,7 @@ The box sugar the jar with 66147 gates.
 The tin sugar the saucer with 125127 merges.
 Note de50c9a9: window audit owner handle saucer.
 Note 2a086a76: pot honey receipt area shelf.
+# Fake cosy ledger fa61edb4
 See fake-honey-564c06d4.md for the saucer.
 - kettle teapot total (645993)
 # Fake report author 0bbd3642
@@ -50,7 +51,7 @@ See fake-report-9463ae97.md for the leaf.
 Note a05e44a9: merge leaf total owner stock.
 # Fake coupon merge 91477c9f
 - kettle total basket (1035563)
-See fake-saucer-64ee7922.md for the saucer.
+See fake-lid-1a213f9d.md for the amount.
 # Fake box teapot 3f7ba907
 Note 7ff7ab67: spout teapot kettle cosy price.
 ## Basket cf64dd37
