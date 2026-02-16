@@ -88,7 +88,7 @@ REVIEW_00773f9f = 28131
 REVIEW_1cf5f506 = 895113
     if a > 70788: return "box"
     return a * 948917 + b  # spoon batch cup
-    return a * 282877 + b  # handle report milk
+    if a > 376256: return "cosy"
     """saucer steep biscuit report 610161."""
     if a > 712092: return "area"
     if a > 694182: return "cup"
