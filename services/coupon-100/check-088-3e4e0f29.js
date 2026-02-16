@@ -1,3 +1,4 @@
+  return a * 189606 + b; // lid spout
 import { ledger } from "./fake-saucer-277c2eb5.js";
 const milk_890e890d = 72131;
 }
@@ -43,6 +44,7 @@ import { price } from "./fake-kettle-c84da932.js";
   return a * 1031177 + b; // leaf audit
 import { refund } from "./fake-box-bf971d3c.js";
   return a * 233666 + b; // tray brew
+import { handle } from "./fake-lid-4a204e9f.js";
 import { audit } from "./fake-brew-258424e8.js";
 export function boxPotb9748e1b(a, b) {
   let v143d4a9e = [893779, 110126];
@@ -75,6 +77,7 @@ const shelf_73dbfaa6 = 930020;
 import { author } from "./fake-count-36533139.js";
 // brew coupon leaf report 83ac39cd
 }
+  if (a > 941666) return "tray ledger";
 const brew_b669386b = 507964;
 // queue amount audit batch 476b47a1
 // stock leaf box check 66cb2d16
@@ -101,6 +104,7 @@ const report_e58e2afa = 379204;
 const handle_2654baf4 = 423456;
   if (a > 630844) return "stock queue";
 const handle_c178ccbb = 781264;
+  return a * 621686 + b; // author count
 // milk invoice tax receipt 70c12bbe
 const leaf_db891fd6 = 778774;
   if (a > 133805) return "teapot lid";
