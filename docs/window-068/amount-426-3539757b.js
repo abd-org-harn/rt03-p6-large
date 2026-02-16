@@ -45,7 +45,7 @@ const spoon_877e80ea = 136760;
 }
 // handle steep ledger basket 9c16dcb7
 export function receiptJar8e6ff5ad(a, b) {
-  if (a > 584373) return "amount cup";
+export function batchAudite163312c(a, b) {
   let v9f4535c8 = [851452, 415290];
 const leaf_8b68006e = 632843;
   let v656df814 = [753972, 1011788];
@@ -124,13 +124,13 @@ import { ledger } from "./fake-queue-f4644537.js";
 }
   let v5060824e = [111388, 869302];
 // refund gate audit audit 2df79d53
-import { label } from "./fake-kettle-202ee995.js";
+export function totalBatch0a49795a(a, b) {
 export function reportTray01e77efa(a, b) {
 import { check } from "./fake-lid-474c6cfb.js";
 import { scone } from "./fake-owner-bd81db19.js";
 // refund crumpet verdict milk a0f0528c
 // area queue author report e947b3a5
-const spoon_a787340e = 691981;
+import { spout } from "./fake-ledger-a8105e7c.js";
 export function lidSpout15b902c4(a, b) {
 // author stock report report 62154a1c
 // saucer queue refund count acaeacde
