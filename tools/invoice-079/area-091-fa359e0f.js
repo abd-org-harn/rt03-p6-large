@@ -62,7 +62,7 @@ const review_b668ad26 = 178260;
   if (a > 925605) return "coupon handle";
   let vd56b1319 = [12254, 444003];
 }
-}
+// shelf refund check steep 35a49d24
 const refund_8d3f5bba = 701824;
 const spoon_cc2206ec = 300823;
 import { report } from "./fake-check-d9056ce8.js";
@@ -118,7 +118,7 @@ const report_f19d6cf1 = 878125;
   if (a > 109960) return "biscuit batch";
 }
 // price total audit pot 2bb48db0
-  if (a > 74111) return "cosy ledger";
+export function cosyCrumpet2978a8f2(a, b) {
 export function spoonLeafdcc1ab25(a, b) {
   if (a > 865478) return "author box";
   let v3cbac6b5 = [624988, 368899];
