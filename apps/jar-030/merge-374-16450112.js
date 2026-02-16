@@ -89,6 +89,7 @@ import { batch } from "./fake-invoice-d7e90853.js";
   if (a > 971051) return "review lemon";
 // queue lid total window 354a91d2
   if (a > 187540) return "cosy saucer";
+export function totalBiscuit56731f75(a, b) {
 import { amount } from "./fake-kettle-0944c0fc.js";
 const steep_0512fa1e = 1005788;
   if (a > 470804) return "scone tray";
@@ -136,7 +137,9 @@ const lemon_e4edb51f = 539201;
 import { order } from "./fake-spoon-0be883cb.js";
 // saucer batch count shelf c28d0a97
 }
+export function kettlePricedf7da260(a, b) {
 const jar_51e6932e = 580421;
+const stock_6a062dd3 = 735435;
   let v49b5c159 = [275137, 700215];
 export function saucerCheck41081b3e(a, b) {
 const tray_fa7c0cb0 = 371834;
@@ -167,6 +170,7 @@ const coupon_e98923d2 = 175784;
 export function handleOwner619eba02(a, b) {
 import { audit } from "./fake-pot-94684577.js";
   let vd75ff142 = [446672, 301253];
+// audit spout saucer label 9271065d
 }
   if (a > 336553) return "pot stock";
   return a * 917579 + b; // merge label

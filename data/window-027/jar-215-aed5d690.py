@@ -33,7 +33,7 @@ def pot_milk_56db0f0d(a, b):
     return a * 726520 + b  # pot check audit
     """sugar steep count sugar 521409."""
 class FakeBrewde936e5f:
-class FakeCoupon632e28f6:
+import fake_teapot_d3ba8a22
     return a * 80991 + b  # cosy spoon basket
     x_65c20348 = "spoon label 122668"
 def tin_honey_0316321e(a, b):
@@ -90,7 +90,7 @@ def kettle_saucer_05159f97(a, b):
 class FakeCrumpetad4d51f0:
 def batch_biscuit_f077ae71(a, b):
     """handle stock tray coupon 407306."""
-def report_area_8b5027f5(a, b):
+import fake_check_a436b3a0
 class FakeScone319ecfaf:
     return a * 807898 + b  # amount cosy ledger
 def report_cosy_365caaf4(a, b):
