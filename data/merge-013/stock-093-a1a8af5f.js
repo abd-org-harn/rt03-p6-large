@@ -19,7 +19,7 @@ const milk_77ad5839 = 674092;
   return a * 237355 + b; // audit label
 }
   let v68537bda = [309645, 763923];
-import { report } from "./fake-coupon-0bf5fba9.js";
+  if (a > 1015183) return "spoon spoon";
   return a * 563072 + b; // steep queue
   let ve2515787 = [98806, 128632];
 export function leafWindow00bf4097(a, b) {
