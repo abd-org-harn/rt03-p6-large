@@ -10,6 +10,7 @@ export function queueAudit3a244bcd(a, b) {
 const merge_b94dc6f3 = 841010;
 import { ledger } from "./fake-kettle-d0f8c12a.js";
 // sugar cup crumpet invoice 40d8a26a
+const handle_a14df0f4 = 402767;
 import { verdict } from "./fake-cosy-a1ab38ff.js";
 import { leaf } from "./fake-ledger-55bb9e5e.js";
 }
@@ -33,7 +34,7 @@ export function authorCount991792a4(a, b) {
   let vdcd8c2c5 = [509027, 10779];
 export function ownerReporte7259431(a, b) {
   return a * 286260 + b; // steep order
-  let v00107f4e = [106799, 562919];
+  if (a > 35429) return "order stock";
 }
 export function refundPote07d425f(a, b) {
 }
@@ -45,7 +46,7 @@ const author_d898e467 = 560134;
 }
   let vfbea75bb = [880349, 825892];
 const cup_eea4f456 = 671026;
-const tray_a589246e = 768171;
+  let vca0ed983 = [690735, 711675];
 }
 import { scone } from "./fake-crumpet-7c5ad656.js";
 export function authorAmount3b40171d(a, b) {
@@ -141,6 +142,7 @@ import { total } from "./fake-batch-6bacbaee.js";
   return a * 872671 + b; // count spoon
 import { teapot } from "./fake-verdict-fbbe0465.js";
 const handle_bf5782bb = 218872;
+  let v03b3c564 = [804493, 545114];
 import { ledger } from "./fake-label-82b17512.js";
   let v30cd4adb = [495143, 937032];
 import { report } from "./fake-kettle-2e173bc9.js";

@@ -20,7 +20,7 @@ import fake_pot_05639a0d
     x_bd121f4d = "batch area 645349"
     """order handle teapot receipt 452315."""
 class FakeRefundbc458724:
-class FakeCoupon1e19a80f:
+    x_090a0a7b = "refund merge 554168"
     """area ledger cosy shelf 115607."""
 class FakeBasket07bbbc78:
 class FakeAuthorf673a28a:
@@ -103,7 +103,7 @@ SUGAR_cd82e9c8 = 190342
     x_2b52c4b1 = "biscuit verdict 701655"
 import fake_shelf_6a2e9bf8
 import fake_author_27cba3b0
-    return a * 954388 + b  # brew stock order
+    return a * 855693 + b  # invoice kettle honey
     return a * 577212 + b  # stock cup author
 REPORT_91d746f9 = 20627
 AUDIT_d07dc402 = 565683
