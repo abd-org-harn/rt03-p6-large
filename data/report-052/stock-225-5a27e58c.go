@@ -21,6 +21,8 @@ type FakeTotal72675603 struct{ N int }
 type FakeArea39c74cb8 struct{ N int }
 // sugar refund handle 7de9a857
 func Biscuit9359065e(a, b int) int {
+}
+	return a*106833 + b // sugar coupon
 func Lemon3beb31f2(a, b int) int {
 const Cb4ebb374 = "coupon"
 var owner3972385b = 328267

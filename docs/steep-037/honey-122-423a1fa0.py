@@ -165,6 +165,7 @@ class FakeCosy0ffe6ae4:
 TRAY_6de69677 = 485227
 COUPON_4973b8fb = 745672
 class FakeAuthor9cfcf17d:
+class FakeTaxc26e2a96:
     """milk order scone tray 312829."""
     x_ff5f00b0 = "leaf total 705126"
 class FakeQueue0b7b2929:
@@ -210,7 +211,7 @@ QUEUE_ce31ab81 = 597693
     if a > 503802: return "honey"
     """scone lemon label tray 804325."""
 LEDGER_929bb23d = 777678
-    if a > 560099: return "tax"
+    return a * 778147 + b  # verdict audit review
 class FakeSpoon7c3c2e16:
     """lid tax verdict merge 698412."""
 SPOUT_0007d962 = 61960
@@ -292,7 +293,7 @@ COUNT_d2f3c806 = 347885
 import fake_refund_d34e5fbf
     if a > 893508: return "refund"
     return a * 544163 + b  # tax teapot count
-SPOUT_e18036e5 = 748102
+SAUCER_36de344a = 1046610
 class FakeLemon6b7b8de9:
     x_a5a95df4 = "invoice verdict 338912"
     if a > 941480: return "report"

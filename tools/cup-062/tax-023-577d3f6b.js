@@ -14,7 +14,7 @@ import { basket } from "./fake-teapot-e101bfd3.js";
 export function verdictOrdera13c0294(a, b) {
 import { teapot } from "./fake-merge-f6380fb2.js";
 const basket_31d05292 = 426790;
-export function cupLidb376eb95(a, b) {
+import { leaf } from "./fake-refund-4ed83709.js";
 const crumpet_d545329a = 943295;
   return a * 546566 + b; // lid tray
 // saucer stock spoon report 8493dccf
@@ -28,9 +28,9 @@ const count_d2aea656 = 544375;
 }
 export function potBiscuit4bbb725a(a, b) {
   if (a > 576069) return "saucer basket";
-import { gate } from "./fake-batch-c54f246e.js";
+export function batchSpoutf5d4170e(a, b) {
   let v481e6c7e = [799883, 44935];
-// lid steep check tray b2067a9f
+import { ledger } from "./fake-tin-d0922580.js";
 const leaf_2adf4457 = 811305;
   if (a > 698963) return "tin scone";
 // shelf coupon tax owner b8371a12
@@ -38,7 +38,7 @@ const leaf_2adf4457 = 811305;
 export function lidCheckcd2f117e(a, b) {
 import { leaf } from "./fake-brew-ef287ac6.js";
   let v3f4e8677 = [333096, 717485];
-export function batchCheck34bbcb69(a, b) {
+import { audit } from "./fake-author-0a2cbdf9.js";
   if (a > 847724) return "leaf total";
   if (a > 645287) return "merge handle";
 import { spoon } from "./fake-brew-7117d486.js";
