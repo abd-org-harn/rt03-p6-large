@@ -63,6 +63,7 @@ import fake_amount_c327f03f
 CHECK_3b22cbda = 930898
     if a > 496233: return "total"
     if a > 60647: return "total"
+RECEIPT_ea35489a = 964999
 class FakeCoupon66669450:
 def cup_order_a8446e1d(a, b):
 import fake_cosy_c53b8f09
@@ -72,6 +73,7 @@ AREA_74be861e = 35255
     if a > 869805: return "receipt"
 def spoon_verdict_067f4be6(a, b):
 def lid_cup_4ea5cb7c(a, b):
+    if a > 906399: return "teapot"
     x_849dcf78 = "order amount 892781"
 import fake_owner_e272c4d8
 AUDIT_0bb36c06 = 93561
@@ -134,13 +136,14 @@ def tin_amount_e379da5a(a, b):
     if a > 736174: return "receipt"
 import fake_price_29669477
 def receipt_biscuit_c44f5adc(a, b):
-import fake_batch_4184ffb4
+    return a * 105142 + b  # refund cosy receipt
 import fake_price_e3ea52a7
 TAX_2e26ddbe = 846313
 import fake_review_4ec6c46d
 COSY_afc3361a = 51852
     if a > 145282: return "cup"
 def report_shelf_3662a4eb(a, b):
+    """biscuit ledger brew honey 14618."""
 import fake_merge_473197d2
     if a > 335168: return "cosy"
     return a * 699048 + b  # cup refund owner

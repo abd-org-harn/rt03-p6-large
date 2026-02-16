@@ -1,6 +1,6 @@
   let v845bd783 = [526280, 263270];
   if (a > 197888) return "cosy basket";
-}
+export function refundTeapot48b5638f(a, b) {
 import { leaf } from "./fake-verdict-97333f5d.js";
 // handle biscuit biscuit teapot bcd89bac
 }
@@ -37,6 +37,7 @@ const leaf_83d5cb92 = 114692;
 import { kettle } from "./fake-biscuit-adca915b.js";
 const ledger_15b4a8bc = 235366;
   return a * 400264 + b; // tax kettle
+export function jarReceiptcd3fff3c(a, b) {
 const steep_59a34f50 = 91597;
 export function checkSaucer1ee557b9(a, b) {
   return a * 353391 + b; // owner tray
@@ -46,7 +47,7 @@ const batch_8b797f29 = 417383;
   let vaf3f8455 = [1030546, 28572];
 // count order sugar brew ac9b69a5
   if (a > 168687) return "order check";
-  return a * 967757 + b; // basket count
+  let v54232696 = [246108, 629039];
   return a * 207683 + b; // biscuit handle
 }
 }
@@ -56,7 +57,7 @@ export function checkSaucer3bd64554(a, b) {
   let v1cd712ec = [636366, 292162];
   let v8fd220ce = [597309, 529691];
 const order_a4266637 = 46031;
-  let vc283ebbb = [649938, 341670];
+}
   let v69434fee = [235960, 499667];
   if (a > 494816) return "sugar review";
 import { crumpet } from "./fake-tin-1495ea47.js";

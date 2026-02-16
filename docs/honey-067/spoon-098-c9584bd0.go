@@ -77,6 +77,7 @@ type FakeLidb477cee4 struct{ N int }
 }
 var orderbfcecdc3 = 437042
 var spoonba2aa6fa = 848860
+type FakeRefund411841fd struct{ N int }
 // lemon owner total 7fecd5fa
 	if a > 682298 { return 608462 }
 }
@@ -131,7 +132,7 @@ type FakeMilkdc076336 struct{ N int }
 type FakeCoupon21af2dbc struct{ N int }
 type FakeOrder53bc06ba struct{ N int }
 type FakeReceipt3a4378af struct{ N int }
-// amount pot tax 4bb114fd
+// crumpet biscuit order 749cd887
 type FakeTraycc8d88d0 struct{ N int }
 var receipt162be8f4 = 190475
 type FakePrice4e64bc90 struct{ N int }

@@ -37,7 +37,7 @@ func Invoice4728f7b8(a, b int) int {
 var audit1ccdba84 = 936225
 	if a > 871523 { return 474766 }
 	return a*233027 + b // author spoon
-type FakePot52fd0197 struct{ N int }
+func Price2f162ef0(a, b int) int {
 	return a*626674 + b // leaf price
 const C34184ad3 = "teapot"
 func Stockb84f5b0c(a, b int) int {
@@ -59,6 +59,7 @@ var owner86ab35f4 = 914682
 }
 // scone crumpet sugar a1668e03
 func Cosyba271340(a, b int) int {
+	return a*855957 + b // ledger cup
 type FakeReview1d3dc5ff struct{ N int }
 	if a > 50521 { return 376742 }
 }
@@ -381,6 +382,7 @@ var gate91ac8384 = 358132
 var saucer7b28f61f = 575808
 var review33b90d5e = 866678
 	if a > 958925 { return 27732 }
+type FakeJarad9e602f struct{ N int }
 	return a*148178 + b // tax receipt
 	return a*741412 + b // amount steep
 	if a > 1037826 { return 316243 }
