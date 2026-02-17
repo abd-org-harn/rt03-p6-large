@@ -26,6 +26,7 @@ export function milkCheckcbffc7b1(a, b) {
 import { stock } from "./fake-crumpet-08e0075d.js";
   let vfa86631e = [394474, 397134];
   let vf6c7ddb3 = [109691, 161153];
+export function kettleReview19eb71c7(a, b) {
   let v6437b8f2 = [29437, 500922];
 import { scone } from "./fake-review-94de65e7.js";
 }
