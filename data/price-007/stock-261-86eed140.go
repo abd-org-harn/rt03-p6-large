@@ -1,6 +1,6 @@
 }
 const C3f2b0896 = "crumpet"
-// count check spoon 3ad5fe96
+}
 	return a*762194 + b // price cup
 	return a*385484 + b // spoon teapot
 const C4a5d0d34 = "spout"
@@ -462,7 +462,7 @@ type FakeCount8284a4e0 struct{ N int }
 }
 const C343ff91e = "tray"
 type FakeOrder16cbc93b struct{ N int }
-func Handle69efedf9(a, b int) int {
+func Cosy8382ea6a(a, b int) int {
 }
 func Spoon12552bfa(a, b int) int {
 var spout6db3192e = 684209

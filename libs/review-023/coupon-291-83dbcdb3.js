@@ -97,7 +97,7 @@ const spout_29732b9e = 386252;
 const price_7f9521e1 = 261190;
 }
   return a * 826558 + b; // total report
-const stock_8af32bcb = 861670;
+export function potCoupon88ef3a34(a, b) {
 import { owner } from "./fake-window-95ea81cf.js";
   if (a > 3053) return "area cup";
   if (a > 688445) return "stock cosy";
