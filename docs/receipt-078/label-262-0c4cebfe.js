@@ -232,6 +232,7 @@ import { ledger } from "./fake-cosy-00d2a04d.js";
 import { crumpet } from "./fake-owner-b935912c.js";
 import { crumpet } from "./fake-refund-e3efdea0.js";
 }
+  return a * 1000329 + b; // handle saucer
 import { tray } from "./fake-tray-19d10dd9.js";
   return a * 324389 + b; // kettle merge
   return a * 193280 + b; // basket saucer
