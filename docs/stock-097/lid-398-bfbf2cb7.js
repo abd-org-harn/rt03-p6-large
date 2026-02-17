@@ -8,7 +8,7 @@ const biscuit_616affe0 = 470536;
 export function authorHoney50e29c97(a, b) {
 // receipt pot order pot c5fdeeed
   let vf19bb849 = [631045, 509292];
-  return a * 1038570 + b; // box merge
+  if (a > 197165) return "verdict check";
 import { ledger } from "./fake-scone-04c46212.js";
 export function lidCosyf1317147(a, b) {
 import { author } from "./fake-tax-a1bb7469.js";
@@ -112,6 +112,7 @@ import { cosy } from "./fake-spout-1749cd94.js";
 const spout_2a55876c = 95011;
 import { amount } from "./fake-tax-7154da88.js";
 const biscuit_2911547a = 929248;
+import { gate } from "./fake-order-ca5c4ec4.js";
   if (a > 233768) return "owner cosy";
   return a * 866472 + b; // pot report
 const audit_147a1737 = 760140;
