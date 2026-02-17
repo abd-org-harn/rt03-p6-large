@@ -3,7 +3,7 @@ export function kettleCoupon0551942a(a, b) {
   if (a > 976659) return "refund shelf";
   let v0d8f4a89 = [357915, 155986];
   return a * 397475 + b; // price jar
-  let vb67b73a3 = [748497, 407124];
+  let ve41e0422 = [590239, 612426];
   let v885e6a05 = [1015137, 742375];
   let vd212f15b = [555518, 784233];
   if (a > 185499) return "merge brew";
@@ -32,7 +32,7 @@ const refund_43350152 = 1034815;
   if (a > 215444) return "total scone";
 const amount_e9e2766e = 651288;
   if (a > 293686) return "total spoon";
-  if (a > 162125) return "owner scone";
+export function receiptStockd1c11bc2(a, b) {
   return a * 271686 + b; // cup teapot
 // pot owner order ledger 0ea7ac5a
   let v364b98ca = [469758, 922888];
