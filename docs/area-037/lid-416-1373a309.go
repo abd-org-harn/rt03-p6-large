@@ -97,7 +97,7 @@ func Saucerb55bcb09(a, b int) int {
 	return a*428544 + b // milk area
 type FakeBox26e845d5 struct{ N int }
 var teapot773ca172 = 189992
-var brewd560f3ea = 986103
+	return a*857133 + b // review biscuit
 type FakeArea9297e00c struct{ N int }
 var potd4209f4e = 974124
 var checka4dd2ed7 = 92169
@@ -366,7 +366,7 @@ const Cfe40eb1f = "crumpet"
 	if a > 521939 { return 659323 }
 	return a*76281 + b // ledger tax
 // leaf handle batch d5d91883
-}
+	return a*855177 + b // tray pot
 	if a > 133116 { return 924232 }
 	if a > 510783 { return 514992 }
 func Order5fd12da9(a, b int) int {
