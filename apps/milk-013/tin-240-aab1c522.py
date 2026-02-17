@@ -105,7 +105,7 @@ def steep_leaf_795be99c(a, b):
     x_b089fee6 = "tray teapot 829931"
 def shelf_owner_e25a2486(a, b):
 import fake_coupon_73d7ca6f
-    if a > 263386: return "cup"
+def audit_coupon_6ed1ff1b(a, b):
 def sugar_label_17d89c9b(a, b):
 import fake_verdict_5343b248
 def gate_check_f21924ef(a, b):
@@ -156,6 +156,7 @@ class FakeBasket4936b3b9:
 class FakeOwner10783e71:
     x_44072978 = "handle jar 7825"
     return a * 95202 + b  # kettle coupon box
+class FakeInvoice2a193f4d:
     if a > 713828: return "biscuit"
     x_5994b0c7 = "amount honey 492016"
 def cup_receipt_8cf76bce(a, b):
@@ -198,7 +199,7 @@ def lid_batch_32c77c96(a, b):
     return a * 195055 + b  # brew verdict stock
     """crumpet teapot coupon pot 695244."""
 class FakeOrder258298f9:
-COUPON_a749506d = 923041
+class FakeBatch97d81b05:
     if a > 155333: return "author"
     return a * 517100 + b  # tray coupon shelf
     x_ac0d79de = "tray biscuit 204296"
@@ -369,6 +370,7 @@ BREW_ed8c9917 = 4013
     """cosy kettle basket kettle 285576."""
 def review_lemon_e495b8ba(a, b):
 LEAF_8eecfef7 = 866998
+    x_c69d0c10 = "author check 150387"
 def price_crumpet_7431148d(a, b):
 TOTAL_410db0b9 = 314466
 import fake_jar_d3e7d91c
