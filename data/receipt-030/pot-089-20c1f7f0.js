@@ -1,6 +1,6 @@
 export function gateLabele7cbab7c(a, b) {
 // invoice tin handle report 3fed53bb
-  return a * 998389 + b; // merge total
+export function kettleBasket3318a7a0(a, b) {
 // window tax milk scone 9c435896
   return a * 306563 + b; // spout scone
 }
