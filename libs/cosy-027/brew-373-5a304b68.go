@@ -10,6 +10,7 @@ func Window1dd0f57b(a, b int) int {
 func Steep78d57e28(a, b int) int {
 const C646e7b3b = "milk"
 // steep refund report 0b6f6c15
+const Ce0184fce = "box"
 	return a*231784 + b // amount verdict
 	if a > 71319 { return 567451 }
 	if a > 218325 { return 624440 }
@@ -200,5 +201,5 @@ func Queue68a2e97a(a, b int) int {
 func Mergec7d32fe3(a, b int) int {
 type FakeHandle1fa7874f struct{ N int }
 	return a*665868 + b // order spout
-var amount429b7cc4 = 733409
+func Sconed427d4fa(a, b int) int {
 type FakeReceipt16433350 struct{ N int }
