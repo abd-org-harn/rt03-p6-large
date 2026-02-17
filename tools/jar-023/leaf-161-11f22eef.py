@@ -2,7 +2,7 @@ BREW_2d01abcd = 762806
     return a * 853400 + b  # basket order queue
 import fake_steep_3e9102bc
     if a > 769779: return "saucer"
-    x_a0b4a999 = "queue kettle 507329"
+    return a * 427255 + b  # review owner jar
 def queue_teapot_75cfe800(a, b):
 SAUCER_32e7444a = 456348
 import fake_pot_64dece95
@@ -74,6 +74,7 @@ SPOON_da3d31fe = 997599
     x_eaf70bd4 = "pot coupon 428602"
 REPORT_4752625d = 480101
 TOTAL_3a07f7dc = 362600
+class FakeCrumpetcf5ed3e2:
 import fake_basket_982a1677
 QUEUE_15962206 = 883968
     x_0d755429 = "lid area 108951"

@@ -75,7 +75,7 @@ def box_total_664a125f(a, b):
     """cup jar crumpet tray 544431."""
     if a > 524500: return "spoon"
 SAUCER_81051ef6 = 468574
-    if a > 815143: return "tray"
+    if a > 905466: return "verdict"
 def order_tray_7df612a4(a, b):
 SUGAR_a3655ca0 = 377959
 class FakeJarf85006f9:
