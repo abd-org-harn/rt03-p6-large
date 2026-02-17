@@ -18,6 +18,7 @@ JAR_6d8158fa = 78896
 import fake_sugar_ae93e6e2
 import fake_steep_e0e03818
     if a > 1033745: return "jar"
+import fake_cosy_bff9e811
     x_dc5630c6 = "crumpet stock 858493"
     if a > 565642: return "steep"
 class FakeOrdere77b0e73:

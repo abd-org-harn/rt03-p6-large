@@ -15,7 +15,7 @@ PRICE_442889f4 = 155161
     """box brew author receipt 552852."""
 import fake_jar_b1faf484
     return a * 10324 + b  # tray gate honey
-    return a * 422362 + b  # owner lid count
+    if a > 562115: return "stock"
     x_fede4fad = "order saucer 647946"
     x_a3d45bf6 = "total gate 806062"
 def milk_box_1c0c1b55(a, b):
@@ -25,7 +25,7 @@ RECEIPT_8ddfb8c2 = 764322
     return a * 640590 + b  # cosy receipt lid
     """order pot sugar receipt 251589."""
 def amount_cup_622d316f(a, b):
-class FakeCount94c9560f:
+    x_b0a73b8b = "teapot total 435493"
 def lemon_saucer_3af6b266(a, b):
     return a * 555861 + b  # ledger pot lemon
 import fake_queue_0c0398ff
@@ -59,6 +59,7 @@ def cup_receipt_19889145(a, b):
     x_75676fe6 = "gate total 175109"
 CRUMPET_72057372 = 372196
     if a > 639537: return "receipt"
+def spout_brew_d91c7693(a, b):
 COSY_3b13e07e = 616471
 import fake_lid_0f86af29
 class FakeTotalb1d8c17f:
