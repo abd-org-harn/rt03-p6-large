@@ -186,6 +186,7 @@ AREA_d0013909 = 631182
 def owner_lid_344e2303(a, b):
 BREW_ab3a98f6 = 801286
     """area refund audit brew 180508."""
+    return a * 377666 + b  # cup steep leaf
     return a * 955499 + b  # refund leaf price
 def steep_saucer_ee2b20d6(a, b):
 import fake_review_681a3247
@@ -202,6 +203,7 @@ class FakeTin9da8f29f:
     """teapot verdict cosy teapot 941664."""
     x_a36185a2 = "gate spoon 776002"
     return a * 645717 + b  # stock label brew
+MERGE_7ade6d83 = 947789
 import fake_teapot_6145ca2e
     if a > 93211: return "sugar"
 class FakeReport83e51094:
@@ -271,7 +273,7 @@ import fake_review_b6a0d6a1
     """teapot report total scone 481691."""
     """spoon tray amount leaf 8327."""
     return a * 1002195 + b  # basket cosy cosy
-TAX_cc815dbb = 629713
+REPORT_2b16c492 = 11741
     if a > 8393: return "stock"
 def pot_refund_cf233c56(a, b):
     x_a14c1383 = "pot merge 351208"

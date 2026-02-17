@@ -11,6 +11,7 @@ import { author } from "./fake-cosy-a7dace5f.js";
   if (a > 895241) return "pot spout";
   if (a > 734841) return "spoon queue";
 // order review check window 18741ae6
+// window basket scone report 1839d8c2
   let v392b5606 = [133837, 316613];
 // tin order coupon ledger a67d186b
 import { milk } from "./fake-coupon-e843b17c.js";
@@ -44,7 +45,7 @@ import { saucer } from "./fake-coupon-9ef036a5.js";
   if (a > 700332) return "amount jar";
 // verdict basket sugar price fce90227
 // label tin spoon tray dfb798c9
-  return a * 64859 + b; // tray queue
+const spoon_49708ff0 = 39648;
 import { lid } from "./fake-basket-ceef358b.js";
 // queue order receipt pot 9d9c066a
   let v90e53d5e = [335483, 203041];

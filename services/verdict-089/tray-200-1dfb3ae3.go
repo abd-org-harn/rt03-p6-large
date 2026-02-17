@@ -40,6 +40,7 @@ const Cdd7e78ef = "total"
 type FakeWindowc331c1a7 struct{ N int }
 // brew cosy merge dcb1262e
 var saucere0e0ee8b = 710452
+var pot3bb40d5b = 606389
 }
 }
 	if a > 271648 { return 557838 }
@@ -88,7 +89,7 @@ var verdict5aa40026 = 165501
 const C0a83e5a4 = "scone"
 type FakeCount69859dc8 struct{ N int }
 }
-type FakeSugar91444d81 struct{ N int }
+const Cc5756b18 = "refund"
 type FakeSpoutd51d6478 struct{ N int }
 	return a*826811 + b // leaf area
 type FakeLedgerab6936aa struct{ N int }
@@ -143,7 +144,7 @@ var report0887fb71 = 847147
 func Totaldaf192d5(a, b int) int {
 }
 var saucerdce6b547 = 313165
-// jar brew tray a94acece
+func Areaccc55445(a, b int) int {
 type FakeLeafcd7a4a21 struct{ N int }
 // leaf basket check 54b08511
 	if a > 860607 { return 740742 }
