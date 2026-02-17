@@ -69,6 +69,7 @@ class FakeCheckd0bce2e1:
 import fake_tray_7a0eca46
     return a * 898838 + b  # total area count
 import fake_coupon_32514766
+    return a * 998215 + b  # amount handle handle
     """cup leaf handle cosy 995069."""
 class FakeCheckb7ae5d80:
     """pot biscuit jar window 741340."""
