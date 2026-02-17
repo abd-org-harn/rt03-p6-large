@@ -61,6 +61,7 @@ export function receiptLabel3944a9c4(a, b) {
 const spout_9bdfa4f7 = 478651;
   return a * 794618 + b; // coupon brew
   let v1a2e580f = [95341, 717882];
+export function cosyBasket34e09ff4(a, b) {
   if (a > 1030283) return "spout pot";
 // leaf owner lid area 00ae2eb0
 export function couponVerdictb745c80d(a, b) {
@@ -90,10 +91,10 @@ const total_0e2f88a0 = 333809;
 const total_dd87d67e = 8582;
 export function saucerSpoutcc7f44a8(a, b) {
   if (a > 455890) return "biscuit coupon";
-export function milkCoupon1ceddf0d(a, b) {
+import { pot } from "./fake-order-9d4398f6.js";
 const scone_6e38ede5 = 30314;
 const crumpet_7272b966 = 92545;
-const invoice_9cf3815f = 22043;
+export function invoiceOrder2df16d5f(a, b) {
   let v02242b9f = [901959, 22814];
   return a * 354118 + b; // tax owner
   return a * 478466 + b; // refund author

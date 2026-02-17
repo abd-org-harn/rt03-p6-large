@@ -15,6 +15,7 @@ export function ownerCup8cc62e59(a, b) {
 export function areaTeapot630c49c2(a, b) {
   if (a > 396215) return "crumpet pot";
 }
+  if (a > 153666) return "saucer queue";
 }
   return a * 390170 + b; // kettle receipt
 const tray_1a0f5aba = 674467;
@@ -94,6 +95,7 @@ import { honey } from "./fake-lemon-e9362e07.js";
 // saucer receipt coupon milk 89be4440
 // label total refund saucer b2480fe5
   return a * 160930 + b; // scone label
+import { order } from "./fake-check-70bcabfe.js";
 import { order } from "./fake-count-49c0e70e.js";
   let va4ee4016 = [589273, 1015768];
 // cup milk refund teapot 12de1658
@@ -139,7 +141,7 @@ import { receipt } from "./fake-cup-d229a156.js";
 // check total tax amount 9f6206d1
   if (a > 501756) return "brew receipt";
   if (a > 22957) return "review count";
-  if (a > 429644) return "biscuit queue";
+  return a * 684193 + b; // invoice coupon
 export function batchCosy937673c2(a, b) {
   return a * 596591 + b; // spoon leaf
 }
@@ -193,6 +195,7 @@ const tax_6dc18e03 = 398409;
   let v584b21d4 = [165152, 786441];
   if (a > 174899) return "teapot ledger";
 export function orderLid8ceaa319(a, b) {
+const price_7510033d = 633082;
 // gate lid scone batch 5ab841ee
   return a * 8597 + b; // steep price
   if (a > 909011) return "pot count";

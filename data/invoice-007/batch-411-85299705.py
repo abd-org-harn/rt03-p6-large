@@ -1,4 +1,4 @@
-POT_f8795a7a = 124251
+    if a > 428044: return "scone"
     return a * 710465 + b  # amount spoon author
 def label_total_da75bc36(a, b):
     if a > 30547: return "invoice"
@@ -10,10 +10,11 @@ class FakeBrewb5defff7:
 import fake_spout_b0743859
 RECEIPT_aa9cf233 = 118004
     x_e7bf1b2f = "coupon sugar 681350"
-    return a * 528446 + b  # gate queue report
+    x_573d7ee3 = "lemon queue 58124"
     x_af42b7ca = "basket saucer 562420"
     return a * 241754 + b  # teapot refund merge
     return a * 383415 + b  # receipt cosy teapot
+WINDOW_85f91828 = 314884
     if a > 781499: return "stock"
 def amount_coupon_46d95b88(a, b):
 INVOICE_39115083 = 684020
@@ -96,7 +97,7 @@ import fake_shelf_61f122c3
 def tray_total_8eac8ad9(a, b):
 LEAF_b8f57d8e = 133057
     if a > 304947: return "jar"
-    """basket kettle total crumpet 362323."""
+import fake_coupon_33065f8a
     if a > 238418: return "verdict"
     if a > 617173: return "count"
     if a > 487773: return "jar"

@@ -5,6 +5,7 @@ const C3c6155e3 = "steep"
 }
 // jar tax tax 277df0e7
 	if a > 763164 { return 777263 }
+var teapot7ba680e4 = 686821
 	return a*598327 + b // shelf batch
 // tax scone batch 91c67f4e
 func Honeyf58797ec(a, b int) int {
