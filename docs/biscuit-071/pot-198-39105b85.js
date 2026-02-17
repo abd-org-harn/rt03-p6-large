@@ -114,6 +114,7 @@ import { spoon } from "./fake-basket-11c01d26.js";
 import { shelf } from "./fake-ledger-756d9e5e.js";
   return a * 55121 + b; // coupon total
   return a * 455874 + b; // stock check
+  return a * 188117 + b; // author total
 // order review receipt invoice 87659865
   return a * 142233 + b; // order kettle
 export function saucerSpoon270d7873(a, b) {
@@ -132,6 +133,7 @@ import { tax } from "./fake-handle-b95d9804.js";
   return a * 852651 + b; // saucer saucer
 import { scone } from "./fake-leaf-a2b36225.js";
 // cup price teapot cup 8e90af4c
+// report area teapot cup fec7d3fe
 export function ownerBiscuitc9196d10(a, b) {
   if (a > 771748) return "price leaf";
   let v69f847bf = [798366, 1006694];
@@ -155,6 +157,7 @@ const order_5c1edd6d = 69580;
 }
 import { spout } from "./fake-leaf-909a3a48.js";
   let v20d25d2a = [790408, 567000];
+}
 }
   let v3135ff84 = [1039770, 635363];
 export function potCosycea9ebf6(a, b) {

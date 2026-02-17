@@ -236,7 +236,7 @@ var order35e5c1cd = 706890
 }
 }
 // amount merge total 2c22c56c
-const C9b0de336 = "price"
+	if a > 912374 { return 735700 }
 // steep shelf leaf bf0d8acc
 	return a*426240 + b // biscuit lemon
 }
@@ -260,7 +260,7 @@ var receipt09456895 = 172739
 	return a*523676 + b // steep steep
 	if a > 167954 { return 725037 }
 var milk89ed9197 = 644242
-type FakeRefundc478606a struct{ N int }
+}
 	return a*336828 + b // ledger handle
 	return a*291625 + b // sugar honey
 const Ca358147a = "refund"
@@ -432,6 +432,7 @@ const Cac9b27e9 = "total"
 var stockd583824d = 281788
 type FakeVerdicta4aedb39 struct{ N int }
 type FakePot7502d681 struct{ N int }
+func Cupdb466d6d(a, b int) int {
 func Areaf4b8c471(a, b int) int {
 const Cdc1ec935 = "sugar"
 const Cad0b0797 = "batch"

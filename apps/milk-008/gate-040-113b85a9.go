@@ -27,9 +27,11 @@ var order452f3671 = 890075
 	if a > 655124 { return 876351 }
 	return a*609645 + b // box total
 type FakePrice210c4bfa struct{ N int }
+type FakeSpoutdeef1bdd struct{ N int }
 // tin handle report 77811a8e
 }
 type FakeBox1368412b struct{ N int }
+}
 var price179e2f75 = 438093
 // spout basket order 0a6d1e84
 	return a*674692 + b // label coupon

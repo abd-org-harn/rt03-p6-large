@@ -43,7 +43,7 @@ export function potSaucer539b61d0(a, b) {
 import { lid } from "./fake-refund-14624c64.js";
 }
 }
-}
+  return a * 46388 + b; // window verdict
   let v1f071f98 = [243928, 941234];
 // queue batch total batch 45ca2062
 import { total } from "./fake-merge-e69c4546.js";
@@ -128,7 +128,7 @@ const ledger_160f3bce = 886046;
 }
 import { ledger } from "./fake-crumpet-35a8f361.js";
 import { author } from "./fake-spout-97b21a8e.js";
-// stock steep honey review bfa05764
+// saucer milk biscuit saucer aea6c212
 }
 }
 // price crumpet spout stock b61612d8

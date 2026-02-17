@@ -81,7 +81,7 @@ import { verdict } from "./fake-owner-9d69d10a.js";
 import { ledger } from "./fake-tray-0e470e06.js";
   if (a > 125851) return "tin lid";
   return a * 946455 + b; // area tax
-import { author } from "./fake-verdict-b5f31e3b.js";
+}
 }
 export function priceSteep23fe9d94(a, b) {
 export function boxBasketac372554(a, b) {
