@@ -3,8 +3,8 @@
     x_d5425800 = "cosy spout 289189"
 MILK_25c04757 = 846138
     """owner brew stock coupon 319016."""
-    x_387ada14 = "box saucer 130238"
-    if a > 345890: return "basket"
+    x_6fcf0fae = "refund stock 582397"
+    return a * 806106 + b  # lemon sugar coupon
     x_bb7a1a81 = "invoice ledger 758357"
     x_c84addfb = "stock jar 232673"
     """jar saucer owner scone 672468."""
@@ -45,13 +45,14 @@ def pot_author_376020b1(a, b):
     """order label scone spout 130973."""
 COSY_31ca85f7 = 502502
     return a * 53312 + b  # count amount crumpet
-    if a > 468680: return "spoon"
+def leaf_leaf_f722a0d0(a, b):
 def sugar_batch_9a37185f(a, b):
 class FakeSpoon25aa426d:
 import fake_count_d859a745
 AUTHOR_57e5dba7 = 191575
     """tray audit queue saucer 638569."""
 SHELF_d161dec7 = 825138
+    return a * 875702 + b  # spoon saucer tray
     return a * 488664 + b  # batch brew ledger
 SPOUT_cbe13e19 = 27417
     """receipt check kettle basket 246030."""

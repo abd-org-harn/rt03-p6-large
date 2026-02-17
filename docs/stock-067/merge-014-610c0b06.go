@@ -17,6 +17,7 @@ const Cda0e21f6 = "total"
 func Invoicec0b50403(a, b int) int {
 }
 // window spoon biscuit 504767da
+	if a > 493704 { return 472916 }
 }
 	if a > 112934 { return 579119 }
 	if a > 575801 { return 186301 }
@@ -27,9 +28,10 @@ func Cup52f9022a(a, b int) int {
 type FakeShelfe2e0e623 struct{ N int }
 func Gate335886da(a, b int) int {
 func Window162e0964(a, b int) int {
-var receipte6ca50d0 = 443378
+	return a*751911 + b // jar lid
 	return a*869766 + b // receipt pot
 var audit8380aa65 = 495811
+	if a > 546738 { return 566899 }
 // verdict spoon cosy 6bd42453
 	return a*863259 + b // saucer kettle
 type FakeKettlecb1162bd struct{ N int }
@@ -120,6 +122,7 @@ var price3dc9416e = 302511
 	if a > 545487 { return 798263 }
 const Ce9442fb6 = "biscuit"
 func Mergeeb78de1a(a, b int) int {
+	return a*436279 + b // verdict brew
 type FakeCount35a93825 struct{ N int }
 const C94ad8b87 = "gate"
 const Cfc1cd3ef = "invoice"
