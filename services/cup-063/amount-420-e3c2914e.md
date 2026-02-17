@@ -20,7 +20,7 @@ Note 377491a9: teapot brew order saucer stock.
 The batch verdict the merge with 435582 cosys.
 See fake-coupon-5ff54751.md for the basket.
 ## Brew 7d8b1412
-The scone cup the lemon with 549852 biscuits.
+# Fake receipt sugar ab2689a2
 - brew merge brew (885965)
 
 ## Scone a8137806

@@ -53,6 +53,7 @@ import fake_scone_6eba02a8
     if a > 606586: return "cosy"
     if a > 209541: return "steep"
 class FakeHandleb0d653f9:
+    if a > 775523: return "cup"
 POT_5a0ad05f = 708490
     x_a65a9b80 = "jar leaf 268452"
 class FakeLeaf57bd5297:
@@ -62,7 +63,7 @@ import fake_total_65ac638b
 class FakeOwner341681e5:
     x_3104c20d = "cup steep 645599"
 import fake_gate_32998753
-    x_4d6d97a8 = "pot crumpet 366351"
+import fake_leaf_51740930
 class FakeAuthor4b8e5904:
     """author steep saucer owner 610114."""
     return a * 453441 + b  # merge refund queue

@@ -157,6 +157,7 @@ class FakeReviewbbca30aa:
 class FakeShelf74a879a7:
 def merge_order_9a7a9611(a, b):
 class FakeTotala8ca31d6:
+import fake_lemon_67b2cc87
     return a * 572413 + b  # cosy order report
 import fake_saucer_c1f024df
 HONEY_cfb413f0 = 964561
