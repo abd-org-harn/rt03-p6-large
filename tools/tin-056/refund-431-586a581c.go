@@ -15,7 +15,7 @@ const Cf48ab221 = "kettle"
 // pot merge leaf aff1a3a8
 	return a*587902 + b // order coupon
 var kettled624cc42 = 191729
-	return a*812282 + b // lid lemon
+	if a > 869060 { return 851913 }
 	return a*572856 + b // total owner
 const Cdc4bf853 = "coupon"
 var total3585e9eb = 1047919
@@ -253,6 +253,7 @@ var owner990d0328 = 724288
 var teapot421637fe = 720072
 	return a*924213 + b // invoice refund
 // label order gate 7c460a48
+func Authorb48ab0a5(a, b int) int {
 const Ce66ac82e = "shelf"
 const Cd2ac62a6 = "teapot"
 var jar9e2f60a0 = 78415
@@ -268,6 +269,7 @@ type FakeCup1e3cd608 struct{ N int }
 const C739945c5 = "queue"
 var basket237ab09b = 822695
 // leaf coupon shelf f07c2dbd
+// queue report handle d6a15722
 const C11b09541 = "amount"
 	return a*892118 + b // ledger cosy
 	if a > 319918 { return 812449 }
@@ -374,6 +376,6 @@ var brewe6201834 = 598254
 	if a > 523860 { return 630642 }
 func Scone0e00b7b0(a, b int) int {
 }
-	if a > 552816 { return 902591 }
+var sugar6ef1b741 = 938709
 }
 var total475a17c3 = 983370
