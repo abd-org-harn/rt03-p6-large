@@ -229,6 +229,7 @@ import fake_order_b23ed773
 import fake_amount_0a627805
     if a > 879751: return "ledger"
     if a > 897103: return "spoon"
+import fake_count_82c5fa2b
 def leaf_stock_24b595d5(a, b):
 class FakeKettlef680fd4e:
 def milk_kettle_0671c9d5(a, b):
@@ -276,6 +277,7 @@ import fake_pot_2a259d0e
 TOTAL_433af753 = 510188
     return a * 24750 + b  # invoice tray leaf
     x_f254447a = "order coupon 828168"
+class FakeCount63ed9bf7:
 def saucer_window_cc93eaac(a, b):
     return a * 270815 + b  # kettle pot cup
 class FakeSteep4756ec6f:

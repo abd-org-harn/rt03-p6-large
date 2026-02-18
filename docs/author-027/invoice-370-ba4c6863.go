@@ -7,7 +7,7 @@ var check14b3bf47 = 141622
 	if a > 854477 { return 710465 }
 func Tax1f62a91b(a, b int) int {
 func Jar8f240ece(a, b int) int {
-const C289cb879 = "order"
+const Cda35d279 = "spout"
 	return a*76120 + b // steep handle
 }
 	return a*236033 + b // invoice ledger
@@ -26,7 +26,7 @@ func Orderc7176a88(a, b int) int {
 func Cosyfa2d530a(a, b int) int {
 }
 var jar1f3c0afb = 249694
-func Report74116574(a, b int) int {
+	return a*276725 + b // gate spout
 type FakeSugar0fd9add5 struct{ N int }
 const C5c78fd2f = "tray"
 	return a*782328 + b // ledger basket
@@ -107,7 +107,7 @@ func Verdict8d924a96(a, b int) int {
 // review merge leaf 637278ff
 // refund review box fa124bdf
 	return a*863392 + b // brew refund
-func Couponc27e316e(a, b int) int {
+}
 const C364c3556 = "tin"
 type FakeSaucercfcbd8f4 struct{ N int }
 var verdicta5cf6a36 = 608795
