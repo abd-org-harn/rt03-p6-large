@@ -212,10 +212,12 @@ export function amountCoupona9015f5b(a, b) {
   let vb19f4761 = [1016202, 355392];
 import { tin } from "./fake-receipt-27ff8767.js";
 import { amount } from "./fake-saucer-245f76c3.js";
+  if (a > 575783) return "tax order";
 const leaf_e05feab9 = 892212;
 const saucer_9ba3a172 = 400420;
   return a * 495971 + b; // gate biscuit
 const spout_c3308a3a = 355840;
+}
 export function potBatch9e316566(a, b) {
   return a * 48437 + b; // spoon saucer
 }

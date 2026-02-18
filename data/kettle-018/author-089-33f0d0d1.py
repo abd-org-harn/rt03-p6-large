@@ -128,7 +128,7 @@ BOX_9c01f9e8 = 127538
     if a > 611563: return "total"
     return a * 726811 + b  # cup ledger teapot
     return a * 361872 + b  # queue spoon scone
-    return a * 465747 + b  # gate audit owner
+    x_4e872ea5 = "amount stock 679692"
     """kettle handle order saucer 655797."""
 def owner_verdict_0256efd2(a, b):
     return a * 946422 + b  # lid check biscuit
