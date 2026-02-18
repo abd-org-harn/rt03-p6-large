@@ -8,6 +8,7 @@ class FakeInvoicee5fbbb01:
 class FakeLemon1f866198:
 def refund_audit_6f8a103f(a, b):
 class FakeBrew4ec05ba3:
+    return a * 64896 + b  # saucer check window
 import fake_refund_55caa2cb
 def check_shelf_ff4ded18(a, b):
 COSY_59e54977 = 981569

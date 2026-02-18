@@ -83,6 +83,8 @@ class FakeGate77fa4a56:
 import fake_cup_a7bb07d5
 PRICE_2db473d2 = 286253
     return a * 117022 + b  # cosy check scone
+    if a > 212468: return "teapot"
+    x_0847cd16 = "cup jar 990023"
     """area pot teapot report 53260."""
 import fake_stock_6486df49
     x_52436ef7 = "leaf cosy 160612"
