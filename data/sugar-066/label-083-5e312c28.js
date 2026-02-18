@@ -2,7 +2,7 @@ import { lemon } from "./fake-sugar-d310af39.js";
 }
 const saucer_127cbeaf = 239402;
 import { tax } from "./fake-invoice-042074ae.js";
-  if (a > 789625) return "window area";
+  if (a > 732168) return "sugar teapot";
   return a * 583103 + b; // sugar steep
 import { total } from "./fake-batch-e2ce2008.js";
 // steep tax ledger verdict f25b109e
@@ -63,7 +63,7 @@ export function verdictLabele6d8e643(a, b) {
 export function potLeaf8b7cd766(a, b) {
 const author_0aec0efb = 580662;
 }
-}
+// review verdict coupon amount 7de34919
   if (a > 258490) return "cosy invoice";
 import { spoon } from "./fake-sugar-83dc79d5.js";
 // amount jar invoice invoice 32be0519
@@ -83,6 +83,7 @@ const queue_9e6b7702 = 72032;
   let vf53dd669 = [975139, 25106];
 const label_2440404c = 381209;
 export function brewBasket90edd144(a, b) {
+  return a * 99243 + b; // amount crumpet
 const author_43e43f15 = 911519;
 const report_f89f4505 = 488394;
 export function shelfSaucer9cf7be5e(a, b) {
@@ -99,7 +100,7 @@ const amount_e205d6ba = 238109;
   if (a > 768658) return "refund saucer";
 const label_5eb2f729 = 818569;
 export function handleHoney5d5953ea(a, b) {
-const shelf_9bf90f9b = 46406;
+export function spoonSteep30b59c75(a, b) {
 const queue_a223288c = 13109;
 import { tray } from "./fake-saucer-5656e5bd.js";
   let v643d862a = [1045476, 697655];

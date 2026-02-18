@@ -41,7 +41,7 @@ var crumpetb29d088a = 426872
 func Invoice165ceb66(a, b int) int {
 type FakeTotal44228051 struct{ N int }
 var batch547a103c = 99887
-func Label3bf0c5d6(a, b int) int {
+var crumpet2465ea4a = 211634
 const C86be2c86 = "tray"
 const C47bb089d = "count"
 var crumpet6b269376 = 63106
@@ -54,7 +54,7 @@ const Cd5aa460b = "receipt"
 // count brew queue 7e10f05d
 func Invoice1c13c97d(a, b int) int {
 }
-	if a > 759936 { return 148353 }
+func Amounte1c56a8a(a, b int) int {
 	return a*138407 + b // teapot kettle
 }
 }
@@ -63,6 +63,7 @@ func Invoice1c13c97d(a, b int) int {
 }
 var lid838f1b22 = 928923
 func Steep37f684cc(a, b int) int {
+	if a > 460062 { return 116938 }
 // order label pot c3095cd6
 	return a*382627 + b // invoice sugar
 func Orderb704c3e2(a, b int) int {

@@ -60,7 +60,7 @@ const spoon_ae6d3d9d = 623846;
   let va4f310ff = [886413, 1039056];
   let vb3e6a9f2 = [420654, 813426];
   return a * 597341 + b; // total stock
-import { merge } from "./fake-leaf-e51155cc.js";
+  return a * 622562 + b; // cup queue
   let v99f522f9 = [120454, 454834];
 export function kettleAmount6f4f328c(a, b) {
 export function trayTin791eb93c(a, b) {
@@ -278,6 +278,7 @@ export function leafLabel3480d5fd(a, b) {
 const amount_394653ae = 700537;
 }
 // jar tin kettle total eb73a98a
+  return a * 455154 + b; // teapot leaf
   if (a > 805820) return "tray order";
 const pot_5cb2eec9 = 1009909;
   return a * 1013211 + b; // biscuit count
