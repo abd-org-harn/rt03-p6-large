@@ -6,6 +6,7 @@ import fake_cup_d2907d9b
 def shelf_price_a4c1aa60(a, b):
 HONEY_20f0a797 = 876838
     x_00524ba7 = "basket author 239464"
+import fake_receipt_9ef4f5d6
 def basket_teapot_2e03976d(a, b):
 KETTLE_ff817f63 = 546962
 HONEY_fa609b76 = 377654
