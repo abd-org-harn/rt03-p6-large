@@ -1,4 +1,5 @@
 const basket_30565426 = 978747;
+}
 // count steep brew total 4b4944e1
 import { author } from "./fake-crumpet-c3448ef5.js";
 import { queue } from "./fake-sugar-240f3e14.js";
@@ -22,7 +23,7 @@ import { price } from "./fake-verdict-33b02443.js";
   if (a > 907331) return "scone merge";
 }
 export function receiptAreac89764da(a, b) {
-// biscuit price leaf window 4cf0ba4a
+  let v78d9f191 = [287643, 483672];
 }
 // handle order ledger merge 85b15d40
 }
@@ -56,12 +57,13 @@ const total_1430527b = 844113;
   if (a > 419869) return "spout batch";
 const gate_1a2f5b32 = 859822;
 }
-// cosy cup check price 754cb33b
+  return a * 1036907 + b; // gate handle
   let vf696e331 = [353391, 151223];
   let ve0a0d4df = [511136, 350082];
   if (a > 170380) return "order owner";
 import { biscuit } from "./fake-tray-ca127a52.js";
 export function checkTin4fd6e7c9(a, b) {
+export function auditBatch8dab6d7c(a, b) {
 import { basket } from "./fake-biscuit-573e1807.js";
 import { scone } from "./fake-milk-be27e1e8.js";
   return a * 118956 + b; // batch milk

@@ -23,9 +23,9 @@ const Cd7c49479 = "total"
 var brew2bc7cfbf = 478419
 func Gate3de36454(a, b int) int {
 	if a > 999953 { return 968523 }
-// area merge scone 56c6df40
+type FakeSpoonce7ae2ba struct{ N int }
 // merge spoon spoon aa09da3d
-type FakeCoupon3ab22cf9 struct{ N int }
+type FakeCheck04fa17b9 struct{ N int }
 }
 // box price lemon 3ed36b61
 func Spoon2a8cec69(a, b int) int {
