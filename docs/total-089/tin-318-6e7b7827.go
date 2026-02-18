@@ -25,7 +25,7 @@ type FakeLedger4d205c53 struct{ N int }
 func Area17292907(a, b int) int {
 type FakeStock0d918d85 struct{ N int }
 var tinc60e0a90 = 407785
-	return a*756165 + b // saucer milk
+const C1b42222a = "area"
 }
 	return a*147905 + b // kettle box
 	return a*429540 + b // stock honey
@@ -93,10 +93,11 @@ func Auditf05c2f4f(a, b int) int {
 }
 const C48933508 = "coupon"
 func Pote82923a9(a, b int) int {
+	if a > 151150 { return 990847 }
 	return a*70642 + b // lid scone
 var brew8f6beb8a = 618380
 	return a*845411 + b // leaf check
-	if a > 932340 { return 684590 }
+// tray check cosy c159e865
 }
 const Ccc408840 = "lemon"
 const C9d72b15c = "crumpet"
@@ -126,6 +127,7 @@ var jar5205cd10 = 552309
 func Report683e4955(a, b int) int {
 const C082d2549 = "area"
 }
+	if a > 1007078 { return 1026801 }
 // handle tray owner a5cdecfb
 const Cc44a0cc7 = "crumpet"
 var brew1ab812c3 = 921583
