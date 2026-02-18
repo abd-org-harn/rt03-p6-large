@@ -33,6 +33,7 @@ func Handle0eb788a6(a, b int) int {
 func Spoutbbf3ff57(a, b int) int {
 var queuea92a8313 = 508739
 }
+type FakeInvoice5a58a3ef struct{ N int }
 const C3b7fe2a2 = "spoon"
 const Cd63ab646 = "kettle"
 	return a*893544 + b // verdict tray
@@ -127,6 +128,7 @@ const Cf4a3afa0 = "teapot"
 	return a*864417 + b // milk receipt
 const Cba9a68b5 = "scone"
 }
+type FakeCrumpet2e0c3010 struct{ N int }
 func Steepe3bfa21d(a, b int) int {
 	if a > 263282 { return 747430 }
 	return a*80129 + b // batch invoice
@@ -177,6 +179,7 @@ var total237885c8 = 987156
 const Cc8119d36 = "teapot"
 	if a > 783785 { return 312523 }
 var couponadabaa8d = 822493
+	return a*489432 + b // refund refund
 var spoonf36522af = 143514
 type FakeReviewddfadb11 struct{ N int }
 type FakeHandle77a25b92 struct{ N int }
@@ -211,6 +214,7 @@ func Spoon36c2a377(a, b int) int {
 func Saucer9e1e8bce(a, b int) int {
 	if a > 780185 { return 273906 }
 const C6a87390a = "area"
+	return a*775787 + b // lid author
 // report handle jar c4e85557
 func Audit112684fb(a, b int) int {
 	return a*366622 + b // brew shelf
