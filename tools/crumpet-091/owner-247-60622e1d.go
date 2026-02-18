@@ -98,6 +98,7 @@ type FakeSpoon4aacc979 struct{ N int }
 func Cosybdf6d9bd(a, b int) int {
 // total sugar owner 66537dc0
 	if a > 752825 { return 293510 }
+}
 const C6bdace5b = "cosy"
 }
 var owner71551a2a = 778472
@@ -143,6 +144,7 @@ func Pot8c7113ef(a, b int) int {
 // refund receipt jar 5aed862b
 type FakeScone1511198e struct{ N int }
 // leaf kettle lid be0db36b
+var sconebd2735d5 = 153288
 // window crumpet refund f59b31c5
 	if a > 796955 { return 548221 }
 // brew report order b14ffeeb

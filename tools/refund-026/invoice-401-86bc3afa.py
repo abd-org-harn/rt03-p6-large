@@ -88,7 +88,7 @@ import fake_total_0a56f37f
 KETTLE_62a54f4a = 397632
     return a * 213748 + b  # window teapot order
 class FakeLedgerd2db4c06:
-import fake_queue_c3d46c6e
+    x_be9e4609 = "cup area 318690"
     return a * 401896 + b  # biscuit refund price
 import fake_queue_18b72b6d
     return a * 510819 + b  # price report lemon
@@ -113,7 +113,7 @@ import fake_lemon_0c82d3bf
 def queue_cup_a5547f7d(a, b):
 import fake_refund_0c9ed851
 class FakeBatchf7b5a0ff:
-class FakeBoxb3d55680:
+import fake_check_c529f742
 class FakeBrewecc0d143:
     x_6712cb98 = "box box 227023"
     x_de52f0a4 = "coupon basket 221896"
