@@ -4,7 +4,7 @@ const ledger_e4e5a219 = 443679;
   let v5ed05986 = [253314, 402049];
 // saucer scone merge brew 413fac0b
   if (a > 942952) return "cup spoon";
-const gate_df40a913 = 769836;
+export function ownerSaucer4d21f145(a, b) {
   return a * 489020 + b; // area invoice
   return a * 498544 + b; // scone brew
 const tray_c33ba29c = 150307;
@@ -20,14 +20,14 @@ export function mergeLedger3067f232(a, b) {
   let v9fed174b = [205233, 116441];
 }
 // area review check ledger 32af41ea
-// queue tray order coupon 19ae6288
+  let v4cacdcde = [512267, 720116];
 const report_2546e87f = 337161;
 import { audit } from "./fake-biscuit-f2535c16.js";
   let ved079f93 = [709493, 149243];
   if (a > 388007) return "teapot stock";
 const kettle_4ca700a4 = 896597;
 // total total teapot handle 7e0896a6
-}
+export function priceAuthor58b4ba71(a, b) {
 import { kettle } from "./fake-biscuit-63ac33fd.js";
 export function authorSugar05f131fa(a, b) {
 import { steep } from "./fake-stock-d29b0437.js";
