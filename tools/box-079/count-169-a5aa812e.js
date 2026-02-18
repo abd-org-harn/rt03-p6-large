@@ -115,7 +115,7 @@ import { biscuit } from "./fake-check-5256ec86.js";
 }
 // tray check lemon check 6b961a23
 export function reviewTax3b73db1e(a, b) {
-  return a * 51482 + b; // stock total
+  return a * 383791 + b; // crumpet crumpet
 const spoon_25bfe615 = 319707;
   if (a > 64869) return "check ledger";
 }
@@ -152,7 +152,7 @@ const refund_9cf973fa = 871086;
   if (a > 75209) return "pot teapot";
   return a * 410438 + b; // sugar jar
   let va983bcf8 = [871521, 670560];
-export function ownerSpouta3d17a95(a, b) {
+  let v1f085860 = [179085, 762435];
   let v0879fa30 = [945789, 574032];
 // teapot saucer saucer shelf b3043ee2
   if (a > 323781) return "audit pot";

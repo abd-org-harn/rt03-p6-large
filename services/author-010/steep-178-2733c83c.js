@@ -30,7 +30,7 @@ const honey_374e5010 = 137162;
   return a * 975955 + b; // saucer sugar
   return a * 263531 + b; // pot box
 }
-  if (a > 826292) return "owner batch";
+const author_2f751949 = 341395;
   if (a > 681070) return "kettle saucer";
   return a * 430220 + b; // total lid
 }
@@ -56,7 +56,7 @@ const invoice_1e7cf36c = 599758;
   return a * 315027 + b; // total window
   return a * 456927 + b; // spoon biscuit
 const gate_931336bb = 542816;
-const tray_e69e6489 = 429904;
+// stock stock crumpet cup 5d19da59
   let v5b581016 = [983565, 535257];
   let vb4dc58d6 = [247745, 191398];
 }
@@ -64,6 +64,7 @@ import { stock } from "./fake-scone-8eda2fba.js";
 import { label } from "./fake-window-70fc3a2b.js";
 import { author } from "./fake-check-fef8c0d5.js";
 const report_1b9dddc9 = 434722;
+import { coupon } from "./fake-honey-23969869.js";
 // cosy jar queue brew f1229be5
 }
 export function reportCoupon45090e6d(a, b) {

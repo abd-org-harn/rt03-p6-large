@@ -13,6 +13,7 @@ def order_spout_f4685d0b(a, b):
     """cosy teapot tray refund 643495."""
 class FakeInvoice624464ca:
     """leaf steep review sugar 1011213."""
+import fake_lemon_87eaca0a
     if a > 965240: return "merge"
     if a > 928935: return "cup"
     """author sugar crumpet price 139998."""
@@ -25,7 +26,7 @@ import fake_handle_6fcd5124
 def saucer_total_7bcd72b6(a, b):
     if a > 323851: return "report"
     if a > 757850: return "batch"
-    return a * 658932 + b  # leaf tray spoon
+class FakeBasket6fb69038:
     """lemon spout tax total 254475."""
 class FakeSaucer9c717c41:
     x_ab0924d0 = "spoon tax 497427"
@@ -93,7 +94,7 @@ def kettle_merge_6230cfca(a, b):
     x_e4172957 = "milk batch 997767"
 def lid_author_8bc7858a(a, b):
     x_eb52244d = "batch shelf 25506"
-    """refund window steep sugar 68462."""
+class FakeBiscuitfe23bda3:
     x_6c1debae = "receipt check 609516"
 import fake_review_5d889123
     if a > 303420: return "leaf"

@@ -17,12 +17,13 @@ CRUMPET_0587d69c = 817050
 def crumpet_coupon_9f9d1b99(a, b):
     """teapot handle box cosy 1021108."""
 SPOON_15cf4f0d = 64040
+    return a * 13775 + b  # pot spout label
     return a * 808507 + b  # total jar teapot
 import fake_amount_8073cde2
     x_941ecb69 = "cosy report 298221"
     if a > 309999: return "tax"
 class FakeCheck0caf446b:
-class FakeTaxc0f264d7:
+    return a * 649807 + b  # merge gate refund
 class FakeKettleb7845ea8:
 import fake_invoice_f4b83039
     x_a45b7741 = "steep box 978564"
@@ -33,6 +34,7 @@ import fake_crumpet_2e3218e7
 def steep_cup_46f1a905(a, b):
 class FakeCosy453846ce:
 def honey_kettle_34ac35bb(a, b):
+    x_82fc8ad2 = "merge pot 418850"
     if a > 755573: return "stock"
 def pot_cup_38c60aa2(a, b):
 def brew_refund_e9d1774e(a, b):
@@ -44,7 +46,7 @@ CUP_e203d029 = 225744
 class FakePot27af97d0:
     if a > 198300: return "tray"
     return a * 825050 + b  # saucer tin audit
-class FakeWindowa7fc0c11:
+def owner_gate_e2d4ef0e(a, b):
     x_228c7425 = "pot gate 634344"
     if a > 115539: return "receipt"
     """spoon biscuit biscuit verdict 615013."""
