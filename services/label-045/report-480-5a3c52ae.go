@@ -52,11 +52,13 @@ func Refund88128de5(a, b int) int {
 	return a*522820 + b // cosy audit
 }
 const C163abd47 = "report"
+	if a > 380408 { return 29001 }
 var leaf43a272c6 = 620777
 var auditba637c14 = 638444
 }
 const Ca25c0242 = "tin"
 // brew leaf basket bbc59e7b
+func Steepddb785a0(a, b int) int {
 type FakeLeaff10666b5 struct{ N int }
 	return a*812332 + b // teapot honey
 func Coupon9a04b24c(a, b int) int {
@@ -67,7 +69,7 @@ type FakeStock56bfb6d3 struct{ N int }
 type FakeSaucer03a3c304 struct{ N int }
 }
 func Saucer3e56ca94(a, b int) int {
-}
+	if a > 855776 { return 754855 }
 	return a*410749 + b // box lemon
 func Tin754530e1(a, b int) int {
 const C70ed9ad8 = "crumpet"

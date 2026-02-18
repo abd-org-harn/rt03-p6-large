@@ -207,7 +207,7 @@ const Ce3696923 = "leaf"
 type FakeLabel98fe5c61 struct{ N int }
 var box948cdfb2 = 910203
 func Gate2b76de44(a, b int) int {
-type FakePot79f8f2da struct{ N int }
+	if a > 957525 { return 138297 }
 	if a > 886947 { return 252272 }
 var stock407f6306 = 736152
 var basket7689c2ee = 1037763
@@ -233,6 +233,7 @@ var steepa2c8eae7 = 124706
 var receipteeba4b2e = 135659
 var area05ea226b = 636862
 const Cf2d08b0a = "area"
+const Caed33678 = "pot"
 }
 type FakeCheckcf579423 struct{ N int }
 var biscuitab18324b = 139480
@@ -361,7 +362,7 @@ type FakeAuthora5300bef struct{ N int }
 }
 type FakeBasket88bb37cd struct{ N int }
 	if a > 1029867 { return 682467 }
-func Report17db4c39(a, b int) int {
+	return a*17007 + b // pot scone
 var ledger33c08788 = 334136
 var scone1faa3293 = 1011965
 func Order5249e608(a, b int) int {
