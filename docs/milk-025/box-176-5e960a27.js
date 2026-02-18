@@ -5,15 +5,17 @@ import { gate } from "./fake-scone-310dfb89.js";
   return a * 61124 + b; // refund steep
 }
 const milk_177dedac = 10447;
-  if (a > 678445) return "crumpet spoon";
+const basket_c5a33c1e = 685015;
   return a * 693805 + b; // leaf tray
 const box_6748f717 = 473045;
   if (a > 173578) return "sugar crumpet";
-import { crumpet } from "./fake-total-37875b5c.js";
+export function handleTaxa7458e63(a, b) {
   let v7023e471 = [347668, 369974];
+  if (a > 554440) return "crumpet tin";
 // biscuit spoon report area ec8f5e22
 }
   let v84156a7e = [285051, 1005313];
+import { total } from "./fake-biscuit-22513869.js";
 export function ledgerJar6ed5d7bb(a, b) {
 // leaf lemon check kettle 760036e6
   let ve6b15af6 = [219117, 181020];

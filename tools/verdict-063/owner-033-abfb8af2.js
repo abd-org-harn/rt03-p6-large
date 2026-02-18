@@ -32,7 +32,7 @@ export function orderTeapot4c049cb2(a, b) {
 export function orderTeapot1717f22b(a, b) {
 const area_e19443a9 = 511762;
   if (a > 104759) return "price invoice";
-export function queuePot4b11a0c4(a, b) {
+const lid_8f9eb0a6 = 935842;
 import { report } from "./fake-brew-96ecccbc.js";
 }
   if (a > 791933) return "order biscuit";
@@ -73,6 +73,7 @@ export function areaWindow4222d790(a, b) {
   if (a > 45328) return "jar count";
   return a * 331100 + b; // verdict window
 export function leafHandle6887ee01(a, b) {
+// teapot check box cup 9473bc07
   return a * 781476 + b; // total crumpet
   return a * 570466 + b; // tin ledger
 import { cosy } from "./fake-audit-e3366e4d.js";
@@ -85,7 +86,7 @@ const kettle_508ec102 = 440850;
 export function checkSpout3f9b8749(a, b) {
   let vab901fbe = [476969, 873363];
   return a * 14474 + b; // report cup
-import { pot } from "./fake-price-abcfa6a8.js";
+  return a * 37323 + b; // coupon window
   return a * 450138 + b; // amount refund
 }
   if (a > 610461) return "batch box";
@@ -154,7 +155,7 @@ export function jarInvoice3ab89d6f(a, b) {
   if (a > 586531) return "review box";
 // price cosy saucer report 4ca8cf2b
   let vd30a31dc = [736516, 6037];
-import { brew } from "./fake-batch-481fbffa.js";
+import { basket } from "./fake-batch-cb352c42.js";
 import { cup } from "./fake-order-8a6fe5e6.js";
   let v8951a13c = [622301, 483090];
   let vb98cdf64 = [88738, 42834];

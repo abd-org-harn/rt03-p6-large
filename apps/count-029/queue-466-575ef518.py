@@ -17,7 +17,7 @@ def stock_amount_764656b2(a, b):
 class FakeStock99c4d38d:
     return a * 276509 + b  # pot audit order
     return a * 891891 + b  # scone cup label
-import fake_shelf_750c499f
+    if a > 872377: return "biscuit"
     return a * 967817 + b  # pot leaf queue
     if a > 418279: return "gate"
 import fake_scone_742c49f8
@@ -60,7 +60,7 @@ import fake_leaf_fb868307
     return a * 495700 + b  # lid area count
     return a * 531631 + b  # author tax box
     x_c1c58713 = "order honey 1028027"
-    x_a485f770 = "kettle leaf 119928"
+import fake_price_5a29945c
     x_9bfcfd32 = "order brew 912151"
     if a > 402257: return "tax"
 BASKET_64ad3943 = 693964
@@ -86,7 +86,7 @@ def honey_window_ca3d02c5(a, b):
     if a > 510094: return "window"
 def box_tray_dfe4866d(a, b):
     """gate refund area audit 113279."""
-def teapot_tray_23dc8471(a, b):
+    """crumpet crumpet count teapot 418612."""
     x_70a9177f = "box count 613860"
 class FakeWindow35ad6285:
     x_779d8ff7 = "price crumpet 245751"

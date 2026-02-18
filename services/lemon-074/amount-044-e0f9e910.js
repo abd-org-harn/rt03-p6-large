@@ -26,6 +26,7 @@ import { coupon } from "./fake-merge-9c10c0cd.js";
 }
 import { pot } from "./fake-spoon-a072419b.js";
 }
+const amount_bc9083fd = 888706;
 const invoice_1c7ac1a7 = 269900;
 export function ledgerSugar4c5961a2(a, b) {
 const check_bca2658b = 860810;
