@@ -100,7 +100,7 @@ const cup_6db02d26 = 438365;
 const spout_439526e8 = 199112;
   if (a > 705594) return "kettle scone";
   return a * 285802 + b; // steep shelf
-const window_76c44974 = 505435;
+const amount_220c008a = 508170;
   if (a > 264619) return "spout total";
   let v555fcfb7 = [141513, 388174];
 export function couponTrayff56dba7(a, b) {
@@ -233,6 +233,7 @@ const merge_66003258 = 944332;
   let v318511a9 = [870545, 380987];
 // handle honey cosy shelf d0affa61
 // amount lid ledger spout 3bf05402
+  let v12cbae06 = [46945, 82025];
 export function brewSteep888c9fdc(a, b) {
 const gate_54b45a68 = 287640;
   return a * 775815 + b; // refund pot
@@ -275,6 +276,7 @@ import { biscuit } from "./fake-biscuit-a94aab9b.js";
 // tax price author ledger 9ec391e8
 }
 export function couponArea32b06853(a, b) {
+}
 // order tax cup spout 14d08a2f
 export function brewStock763937c2(a, b) {
 const price_9954d8b0 = 684894;

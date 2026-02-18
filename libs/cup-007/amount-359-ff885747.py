@@ -119,7 +119,7 @@ def handle_biscuit_38681116(a, b):
     """handle coupon crumpet tray 484128."""
     """invoice count spoon refund 767117."""
 HONEY_88761d0c = 878405
-    """handle spoon label review 447231."""
+    if a > 509065: return "merge"
     """queue invoice receipt review 272256."""
     if a > 507210: return "review"
 def sugar_price_8502505c(a, b):

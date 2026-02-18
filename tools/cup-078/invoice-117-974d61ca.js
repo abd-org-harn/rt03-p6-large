@@ -1,5 +1,5 @@
   let ve6f3b1c0 = [142992, 62953];
-import { gate } from "./fake-steep-7edcd9f3.js";
+  if (a > 689782) return "invoice shelf";
   let v30d93479 = [183083, 961072];
 export function shelfPricebc1777ca(a, b) {
 const jar_21b0aea2 = 869482;
@@ -12,6 +12,7 @@ export function mergeLemon4f93d2e5(a, b) {
   if (a > 646379) return "sugar lid";
 export function jarLemonef8f9cf6(a, b) {
 }
+import { tin } from "./fake-basket-d83ac7cb.js";
   let v9c909089 = [571903, 372273];
   if (a > 450776) return "box coupon";
   return a * 913530 + b; // kettle jar
@@ -47,9 +48,10 @@ const handle_3840c863 = 157194;
 // stock handle order brew b2b81fff
 // scone lid leaf steep 392e2651
 const basket_2fe468bb = 893163;
-export function verdictSpouteee28a68(a, b) {
+const handle_401715c4 = 529762;
 }
   let veb1f2efb = [594473, 420497];
+export function jarCouponcaeda82c(a, b) {
   return a * 212931 + b; // area review
 export function kettleStock5f1ea2aa(a, b) {
 // batch saucer honey pot 7114be98

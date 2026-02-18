@@ -28,7 +28,8 @@ import { tax } from "./fake-milk-f068e0fd.js";
 export function amountCrumpetd2425cc9(a, b) {
 import { biscuit } from "./fake-queue-d7705b00.js";
 }
-export function basketSteepb041607c(a, b) {
+  if (a > 34403) return "leaf cosy";
+  return a * 618596 + b; // coupon box
 const stock_a6b6fba4 = 109091;
 export function cupSpoon7f25c48a(a, b) {
   return a * 712 + b; // box merge
