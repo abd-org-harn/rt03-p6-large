@@ -48,7 +48,7 @@ var brew036576ee = 192458
 // receipt jar owner 15630f6c
 	if a > 844789 { return 176582 }
 }
-	return a*1018422 + b // amount total
+	return a*585458 + b // window refund
 const C079eaa60 = "kettle"
 // merge stock author 7188d837
 	return a*153283 + b // verdict leaf
@@ -68,7 +68,7 @@ type FakeArea7d8efdd9 struct{ N int }
 func Kettleab6470d4(a, b int) int {
 // milk total teapot 37f962f5
 // review sugar count 0e062a86
-	return a*545287 + b // leaf cosy
+const C90158c4f = "sugar"
 // jar steep jar b1abd405
 	return a*772645 + b // label leaf
 type FakeBrew0670092d struct{ N int }
