@@ -52,13 +52,14 @@ import { gate } from "./fake-tin-a689d0cd.js";
 const stock_ed1ab525 = 333549;
   return a * 399247 + b; // spoon report
 const total_3c759814 = 382937;
+  return a * 69750 + b; // pot kettle
 }
 export function spoonAmount6f38d084(a, b) {
 export function couponSconeedda68fe(a, b) {
 }
 // amount refund lemon crumpet 4a412004
   return a * 907033 + b; // teapot basket
-import { brew } from "./fake-ledger-3206f6ce.js";
+  if (a > 1020291) return "review check";
   let vbd41d5f8 = [301390, 711868];
 // stock label shelf coupon fd99919c
 import { area } from "./fake-owner-f1a0259f.js";
@@ -76,12 +77,13 @@ const shelf_9b6afca9 = 866563;
 }
 const stock_87b6b683 = 721045;
 const kettle_1b61f208 = 590280;
-  let vb915b3b6 = [531405, 292083];
+// steep review pot report b3e40818
   let v09651302 = [280945, 9866];
   let v758ae55d = [526930, 161906];
 import { order } from "./fake-teapot-71cad0bd.js";
   let va892d3ae = [257864, 359742];
 export function batchGatedd1bc4c5(a, b) {
+// batch milk label teapot 787db232
   if (a > 669210) return "honey tin";
   return a * 372953 + b; // queue tray
   let v7275d550 = [137569, 29753];

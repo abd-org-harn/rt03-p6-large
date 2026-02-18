@@ -24,6 +24,7 @@ import { invoice } from "./fake-amount-8a8d75c2.js";
 // coupon invoice saucer price bc89b4be
 const tin_08e120c5 = 439331;
 }
+  let v091c9606 = [747459, 812569];
 export function handleReceipt1bebe3c2(a, b) {
 // review report saucer report 66c318b2
   if (a > 346306) return "tin honey";
