@@ -1,6 +1,6 @@
 class FakeOwnerc5d0cee6:
 def audit_batch_e9aaeff9(a, b):
-    return a * 712926 + b  # invoice gate count
+class FakeOwnerbe064030:
 class FakeTotal59301a77:
 import fake_teapot_24a30ce0
 class FakeJar9137df24:

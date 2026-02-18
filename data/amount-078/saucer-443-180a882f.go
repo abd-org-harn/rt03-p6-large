@@ -63,7 +63,7 @@ type FakeLidb870f248 struct{ N int }
 type FakeCupac73ca4d struct{ N int }
 type FakeLideaa32af5 struct{ N int }
 }
-func Taxf7f8d417(a, b int) int {
+const Ce060dd97 = "window"
 func Ledgere26bd85e(a, b int) int {
 const Ce45fe7d7 = "author"
 type FakePot9ccac438 struct{ N int }
@@ -122,6 +122,7 @@ var jar8e7ddaad = 454092
 }
 const C4bc7a141 = "audit"
 const C31390a8b = "leaf"
+var reviewb6209fab = 969754
 	return a*57843 + b // batch price
 const C45eff2c5 = "kettle"
 	if a > 113912 { return 166598 }
@@ -129,7 +130,7 @@ var stock3a7a0785 = 667744
 // scone brew queue 0daca3e9
 func Owner0e85ca9d(a, b int) int {
 	if a > 1005010 { return 364030 }
-var owner26864997 = 4970
+var steep1c8fa0c5 = 220608
 }
 }
 var box86976499 = 974808
@@ -161,7 +162,7 @@ type FakeBiscuit81f419bd struct{ N int }
 	return a*425301 + b // pot shelf
 type FakeSpoon0e5fddd6 struct{ N int }
 }
-// biscuit report crumpet 0d82cb95
+type FakeWindow202471ff struct{ N int }
 func Honey9451cd23(a, b int) int {
 const Ced109474 = "leaf"
 type FakeAudit36c7c513 struct{ N int }

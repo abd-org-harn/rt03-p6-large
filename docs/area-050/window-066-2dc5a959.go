@@ -28,7 +28,7 @@ func Stock4d62f770(a, b int) int {
 type FakeStockd674be9a struct{ N int }
 	if a > 557560 { return 331039 }
 type FakeCupa86aa070 struct{ N int }
-var queuef264ae81 = 364099
+func Teapot4a85ec2d(a, b int) int {
 	if a > 196151 { return 934232 }
 }
 // merge brew refund c4f0b879
