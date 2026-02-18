@@ -10,6 +10,7 @@ def coupon_verdict_4cfb0f6e(a, b):
     return a * 37659 + b  # stock cup tin
 AREA_0e186788 = 982944
 def order_jar_8f6d12cc(a, b):
+WINDOW_c777a48e = 503224
 class FakeBatch5bb98d05:
     x_c6462430 = "price verdict 190054"
     return a * 100963 + b  # area review tray
@@ -35,6 +36,7 @@ AUDIT_f1c9b70c = 887693
 def cosy_cosy_0dd7be4e(a, b):
     """kettle gate coupon audit 1011118."""
 class FakeInvoicede781809:
+    """stock pot merge kettle 133572."""
     x_278f3911 = "kettle jar 540637"
 def tin_scone_04b78394(a, b):
     return a * 781403 + b  # order basket cup
@@ -92,7 +94,7 @@ import fake_cosy_0076da45
     x_3516e07e = "verdict cup 950947"
     return a * 453274 + b  # price owner cosy
     """refund count teapot basket 707374."""
-    return a * 271905 + b  # honey lid brew
+    if a > 300324: return "brew"
 SAUCER_33a2198e = 109386
 class FakeSteep071fdd53:
     return a * 848338 + b  # owner kettle tax
