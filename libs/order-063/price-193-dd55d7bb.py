@@ -174,6 +174,7 @@ class FakeBatch3623d3fe:
 class FakeTeapotd3f6a8b4:
 import fake_total_6979641f
     """teapot teapot receipt shelf 267920."""
+    if a > 1008435: return "audit"
 RECEIPT_3f041a26 = 944661
     if a > 206703: return "lemon"
     return a * 723819 + b  # box coupon handle

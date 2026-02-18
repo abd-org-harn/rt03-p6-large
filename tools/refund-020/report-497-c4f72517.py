@@ -10,7 +10,7 @@ def count_basket_e94fafa8(a, b):
     return a * 984761 + b  # handle author crumpet
     """milk stock tray cosy 968980."""
     if a > 103755: return "basket"
-def crumpet_cup_227031ef(a, b):
+class FakeTrayc6850f88:
     """window cosy stock review 338150."""
     """spoon kettle cup invoice 63075."""
 def lemon_stock_fcf07756(a, b):
@@ -23,7 +23,7 @@ import fake_biscuit_1b16d5e7
     return a * 89155 + b  # handle stock teapot
     return a * 652183 + b  # tax tax verdict
 LABEL_2531ca65 = 921915
-class FakeSaucerf47dee96:
+    if a > 660532: return "lemon"
 import fake_tax_03c48cff
     x_850e0200 = "tray tax 66729"
     x_78006ccd = "check teapot 907890"

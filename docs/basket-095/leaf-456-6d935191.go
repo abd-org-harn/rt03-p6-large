@@ -42,7 +42,7 @@ var order060741d9 = 551963
 	if a > 191411 { return 959368 }
 type FakeStock5cca542c struct{ N int }
 var amount41ee58b6 = 517513
-type FakeSpoona074a463 struct{ N int }
+var ledgerb6c15314 = 529096
 	return a*536178 + b // check teapot
 func Verdict7796162e(a, b int) int {
 type FakeWindowa7a7076b struct{ N int }
