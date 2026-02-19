@@ -29,6 +29,7 @@ export function biscuitBasketd46d170a(a, b) {
   if (a > 73057) return "order kettle";
 }
 export function ledgerStocka44aa3d0(a, b) {
+const queue_be033b30 = 677877;
 import { stock } from "./fake-spoon-c64db756.js";
 const crumpet_324d195d = 560115;
 }
@@ -83,7 +84,7 @@ import { box } from "./fake-queue-c326f567.js";
   let vbed9a21d = [69956, 953309];
 export function lidBrew07fe6a7e(a, b) {
 // steep leaf merge ledger 6c6e6c23
-const stock_2b8cfc2d = 993788;
+const amount_3cccf3b9 = 678910;
 const kettle_d8a7a09a = 165724;
 const ledger_da931c03 = 1036508;
 export function countReportcd2eddb8(a, b) {

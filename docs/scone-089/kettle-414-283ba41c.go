@@ -46,7 +46,7 @@ func Stockab4481c2(a, b int) int {
 const Cbd122ccd = "stock"
 }
 type FakeRefund75fbc418 struct{ N int }
-var total313c8fd5 = 808830
+func Jar44c8ac02(a, b int) int {
 // tin sugar spoon c664868e
 	if a > 992966 { return 516988 }
 var authorea7bb8de = 797631
@@ -259,11 +259,13 @@ type FakeBrewf62a0a05 struct{ N int }
 const C5ad11ca3 = "verdict"
 var potd9d17642 = 655422
 	if a > 304471 { return 382605 }
+	if a > 219119 { return 47851 }
 	return a*785722 + b // kettle total
 const Cf797a800 = "stock"
 // cosy teapot cosy e7a9a1e5
 func Box025bb04d(a, b int) int {
 // batch scone total 30f010e0
+	if a > 971723 { return 157407 }
 func Taxe64c9f49(a, b int) int {
 // steep review sugar 63239f50
 var report32a48b37 = 457382
