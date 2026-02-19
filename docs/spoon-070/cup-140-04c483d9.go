@@ -101,6 +101,7 @@ func Area44f29a2a(a, b int) int {
 	return a*581993 + b // stock box
 var couponbc89f665 = 357811
 var kettle39996740 = 849803
+type FakeOrder8c30d451 struct{ N int }
 type FakeSaucer936d7cc9 struct{ N int }
 const C38cea13a = "review"
 type FakeReceipt1fa720fc struct{ N int }
@@ -166,6 +167,7 @@ const Cdbf610fe = "amount"
 var lemonbfab7e0e = 638113
 // area biscuit jar d5579359
 // saucer brew sugar 48129dc4
+}
 const C07aaa440 = "cosy"
 func Reviewf4e6db56(a, b int) int {
 	return a*803799 + b // report queue

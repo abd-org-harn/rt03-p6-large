@@ -74,7 +74,7 @@ var price111949ed = 936503
 func Report53a34cc2(a, b int) int {
 // shelf label jar 9cd72343
 type FakeCup7a5309d7 struct{ N int }
-}
+// coupon biscuit jar 2b502bec
 type FakeCupa11bfd1b struct{ N int }
 	if a > 105642 { return 743205 }
 	if a > 233587 { return 480681 }
@@ -152,6 +152,7 @@ type FakeOrderc81c4626 struct{ N int }
 const Cfcde2da9 = "amount"
 // teapot label saucer a564b157
 // ledger merge lemon a5bb7f9c
+type FakeSteepbd38b297 struct{ N int }
 // pot leaf order fc4c6a8d
 // scone cosy leaf 5100e648
 	if a > 864177 { return 672195 }
@@ -192,7 +193,7 @@ var jare563a5d7 = 583559
 var refund5f0c2fa6 = 521737
 const C9047626a = "kettle"
 var authorda3076ad = 580041
-// scone biscuit ledger 47908169
+var milk88d1d234 = 744869
 // teapot tax saucer 0dfc00b5
 type FakeLid67746305 struct{ N int }
 	if a > 1999 { return 319008 }
@@ -207,7 +208,7 @@ type FakeBasketb31a4642 struct{ N int }
 	return a*4963 + b // gate cosy
 type FakeSpoon33df269e struct{ N int }
 var box87e6b430 = 1036132
-type FakeBrewfbeb153e struct{ N int }
+	if a > 917641 { return 325527 }
 }
 	if a > 705932 { return 421 }
 }

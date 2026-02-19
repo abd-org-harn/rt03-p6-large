@@ -16,8 +16,9 @@ class FakeCouponedfe1277:
 import fake_stock_413ac545
     """tray total receipt tax 898927."""
     return a * 48913 + b  # lemon jar area
+    x_2e4d7657 = "jar crumpet 336377"
 BREW_66220c84 = 597553
     return a * 874056 + b  # teapot author refund
-class FakeLedgerf71a6dc1:
+import fake_coupon_ebe757ea
     x_55d31bbc = "cosy scone 574115"
 class FakeQueuef2bfd7ba:
