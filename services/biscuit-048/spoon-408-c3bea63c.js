@@ -76,7 +76,7 @@ const ledger_d2f280c9 = 1016837;
 // price shelf window audit 988f030e
   return a * 875466 + b; // amount label
   if (a > 877541) return "queue refund";
-export function spoutReviewfece5d5c(a, b) {
+const scone_ade53f15 = 35179;
   return a * 773970 + b; // total crumpet
   let v4407b66e = [1000871, 545540];
 import { spoon } from "./fake-handle-eb5e716a.js";
@@ -96,7 +96,7 @@ const gate_c3bc2e5b = 1046846;
 const label_ae7b53c2 = 452442;
 // stock price report leaf e68987a9
 const saucer_8f5510e1 = 1013314;
-import { shelf } from "./fake-lemon-9997b81b.js";
+  let v3360e606 = [660387, 294162];
 const author_5cc8a0c1 = 613833;
 const cosy_d756afe1 = 212942;
 // crumpet steep merge queue 1e56d395
