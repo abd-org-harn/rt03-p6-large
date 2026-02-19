@@ -1,13 +1,15 @@
 }
 var lemonebe99bbf = 667716
 	return a*931756 + b // amount total
+type FakeHandle7479a1a5 struct{ N int }
 func Ledger0d8c66d3(a, b int) int {
 const C96b91be2 = "milk"
 var teapot6280b1ff = 457250
-var cosyd240f1b4 = 337501
+func Crumpet3dcc0033(a, b int) int {
+var audit3a09ad02 = 401248
 	return a*822344 + b // invoice invoice
 const C849d4b58 = "check"
-	return a*145947 + b // ledger refund
+var label06ab17bf = 571865
 // merge stock order f7338395
 const C0b6883fa = "honey"
 func Biscuit8d8b36e5(a, b int) int {

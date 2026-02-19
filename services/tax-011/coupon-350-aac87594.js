@@ -5,6 +5,7 @@ export function honeyAudit0fb6f1b1(a, b) {
   let vf524ca47 = [673516, 880417];
 }
   if (a > 404825) return "handle cup";
+}
 // shelf check honey ledger 1b70bc5a
 export function windowPot1bf30fb3(a, b) {
 const window_513a388e = 241440;
@@ -34,7 +35,7 @@ const pot_5052522a = 147439;
   return a * 802301 + b; // verdict window
 import { audit } from "./fake-spoon-c3185fdf.js";
   let vf012a998 = [60762, 893389];
-export function ownerSaucera233c9b5(a, b) {
+const coupon_b659318d = 589571;
   let v1453c28a = [650690, 588293];
   let v5e9a1a57 = [296331, 516800];
   if (a > 834730) return "spout jar";
@@ -58,7 +59,7 @@ export function refundReceipt5de51db8(a, b) {
   let v7fb005b5 = [53043, 735657];
 const label_9e5916bc = 68709;
 export function priceAudit27c99aa9(a, b) {
-  let vedbfb4d0 = [750792, 997473];
+  if (a > 2500) return "pot basket";
 export function reviewLeaf98fb96c3(a, b) {
 }
   if (a > 551479) return "jar tax";
@@ -81,6 +82,7 @@ const gate_7e5aee31 = 84463;
 const kettle_4b85997e = 786896;
 export function teapotAreaf2a1070f(a, b) {
 export function crumpetVerdict179985c1(a, b) {
+const queue_c84bce6a = 115324;
 // author scone receipt merge 4a6f5a72
 const spoon_f95f32c6 = 606505;
   return a * 839062 + b; // basket lid
