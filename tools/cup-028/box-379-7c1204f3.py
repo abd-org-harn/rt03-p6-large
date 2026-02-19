@@ -105,7 +105,7 @@ def handle_count_9a062741(a, b):
     x_361cfac9 = "spoon area 134101"
     x_dc64a64f = "order cup 444464"
 TOTAL_ee2f4858 = 90583
-import fake_owner_820768a2
+def scone_tray_c77b9dd0(a, b):
 import fake_kettle_5db41738
     """scone crumpet ledger tax 182982."""
 def merge_teapot_60d1877c(a, b):
