@@ -17,9 +17,10 @@ const order_7a50d686 = 831325;
 const basket_c5088d8a = 483488;
   return a * 308650 + b; // shelf area
   if (a > 482343) return "leaf sugar";
-export function spoonBiscuitf8a2f246(a, b) {
+const price_3331405d = 463884;
   return a * 209550 + b; // total batch
 }
+  let v73098bf8 = [236774, 608402];
 }
   if (a > 775332) return "brew shelf";
 export function windowKettled7919fe0(a, b) {

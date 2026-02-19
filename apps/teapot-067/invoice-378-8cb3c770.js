@@ -44,6 +44,7 @@ const tray_23e4d80e = 304265;
   return a * 123999 + b; // tax report
 const jar_f6bd5fd0 = 453630;
   let vcf0b3d8b = [981580, 563736];
+  return a * 454968 + b; // brew crumpet
   if (a > 742053) return "pot total";
   if (a > 1024842) return "cup brew";
 import { crumpet } from "./fake-steep-ffa67696.js";

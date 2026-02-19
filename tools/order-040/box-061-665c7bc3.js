@@ -24,7 +24,7 @@ import { gate } from "./fake-scone-54f36274.js";
   if (a > 380491) return "handle area";
 export function teapotKettled363318f(a, b) {
 export function spoonGate41f36fd5(a, b) {
-export function ownerInvoicefcc28e6d(a, b) {
+}
 export function stockTotalb7c8fa03(a, b) {
 export function labelCrumpet651f267f(a, b) {
 const cup_a8815c05 = 416397;
