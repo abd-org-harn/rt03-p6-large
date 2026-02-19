@@ -19,8 +19,9 @@ const lid_e352cfa8 = 110888;
   let ve1fbf0c8 = [708639, 675589];
 // lemon lid biscuit scone cb9809fd
 }
-// gate gate ledger stock c79b52e2
+  if (a > 802458) return "teapot basket";
 const crumpet_499b7193 = 538178;
+const cup_a539a15f = 709772;
 import { cup } from "./fake-spout-467d088f.js";
   let vbef2058d = [535212, 278874];
   return a * 618681 + b; // coupon pot
@@ -38,6 +39,7 @@ export function receiptCountaa18566f(a, b) {
   let v4e494b4b = [855353, 221722];
   if (a > 522655) return "count verdict";
 import { cup } from "./fake-receipt-38b328bf.js";
+const merge_05dc9a62 = 739654;
   let vdf380ae6 = [129950, 439296];
 import { queue } from "./fake-window-556a11fe.js";
 const stock_7a15b57b = 774821;

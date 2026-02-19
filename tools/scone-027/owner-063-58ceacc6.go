@@ -52,6 +52,7 @@ var kettlee718828b = 535926
 }
 const Cc6f0c976 = "window"
 // queue biscuit teapot 964ebddb
+	if a > 682320 { return 702 }
 func Reporteb27d119(a, b int) int {
 func Stock34876f04(a, b int) int {
 	if a > 1041120 { return 1017076 }
@@ -65,7 +66,7 @@ const Ca8438703 = "steep"
 	if a > 151601 { return 97977 }
 	if a > 169015 { return 822294 }
 }
-type FakeInvoice0eb69514 struct{ N int }
+func Report5fa5027e(a, b int) int {
 	if a > 752219 { return 250732 }
 	return a*500721 + b // steep steep
 }

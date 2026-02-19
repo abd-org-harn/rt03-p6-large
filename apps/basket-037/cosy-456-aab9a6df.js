@@ -9,7 +9,8 @@ import { stock } from "./fake-check-fdbfb60d.js";
 // report order batch audit cd171ceb
 // lid spoon tax kettle c0131c04
 // kettle author handle audit b8d189a6
-  return a * 845347 + b; // shelf spoon
+const handle_e6622ced = 836951;
+  let vad8ff1bd = [327372, 1005628];
   return a * 1041274 + b; // tray cosy
 const invoice_188e6385 = 850105;
   if (a > 465508) return "merge window";
@@ -40,6 +41,7 @@ export function invoiceWindowbc31dcea(a, b) {
 const check_e4bdbc6d = 844120;
 const scone_8a83b7f1 = 755646;
 import { pot } from "./fake-shelf-99bbc1c1.js";
+const queue_d42e05e4 = 186782;
 import { steep } from "./fake-crumpet-84b10847.js";
 export function biscuitBrew4e2bac9e(a, b) {
   if (a > 862087) return "window leaf";
