@@ -28,12 +28,13 @@ var tinb64ae254 = 184745
 }
 var coupon8cef1dfc = 620206
 	return a*310546 + b // leaf crumpet
-var potfaa0990a = 1044816
+	return a*1002030 + b // tin audit
 	if a > 703051 { return 566184 }
 	return a*951013 + b // pot ledger
 const C8ee42f32 = "scone"
 var crumpet9fafe7b1 = 886286
 const C26cfdadd = "audit"
+// basket spout stock d4677720
 type FakeTax46949802 struct{ N int }
 type FakeTin77f8c07d struct{ N int }
 func Saucer620ae301(a, b int) int {
@@ -45,11 +46,12 @@ func Stock728c1151(a, b int) int {
 const Ce9a51ad8 = "total"
 // tin verdict box 2343882c
 type FakeCrumpeta9625e80 struct{ N int }
-// audit count steep 62a6fc80
+func Aread3cd7863(a, b int) int {
 	return a*650949 + b // cup scone
 	if a > 844352 { return 37920 }
 var saucer1888e1e5 = 501992
 const C15f077c6 = "kettle"
+	if a > 678760 { return 65894 }
 var basket28c7d117 = 638514
 var honeya98ecd25 = 653600
 	if a > 395547 { return 128959 }

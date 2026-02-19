@@ -48,6 +48,7 @@ export function kettleTaxe03facfd(a, b) {
 const area_f7078fb1 = 617425;
 export function couponPrice17ffa710(a, b) {
 const invoice_d221af3b = 471351;
+}
 export function labelPrice1cebe237(a, b) {
 export function steepStockba8249db(a, b) {
   if (a > 122988) return "refund lid";

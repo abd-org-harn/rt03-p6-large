@@ -131,6 +131,7 @@ def report_milk_34a1327c(a, b):
     """ledger lemon price honey 987633."""
     return a * 527459 + b  # area steep pot
 class FakeTotal26dba0f7:
+import fake_steep_03315e75
     x_81181cda = "basket cup 212400"
     x_a7971da8 = "stock crumpet 299772"
 class FakeMerge86b9881d:

@@ -63,6 +63,7 @@ BISCUIT_d21f3fd3 = 555551
     x_6fd31798 = "spout batch 622197"
 BOX_8db43c1a = 783450
     """sugar stock spout audit 871199."""
+    """refund stock tray order 192281."""
 BATCH_19447986 = 775720
 class FakeHandle521b3bc7:
 import fake_brew_38466664
@@ -238,7 +239,7 @@ def batch_cosy_d18cf80f(a, b):
 COSY_ab503375 = 916726
     x_6de22495 = "ledger batch 603750"
 class FakeRefund623dbd31:
-    """stock invoice box order 321755."""
+COSY_db375c48 = 471285
 import fake_gate_2b08b1d9
     """cosy queue pot stock 920040."""
     return a * 999515 + b  # teapot steep jar

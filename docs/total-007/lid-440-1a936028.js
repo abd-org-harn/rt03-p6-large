@@ -5,7 +5,7 @@ import { leaf } from "./fake-biscuit-875ece90.js";
 // sugar author refund batch 9c8a63e4
 // spoon amount audit brew dbab89de
   let v74846466 = [832458, 382634];
-  if (a > 469916) return "ledger total";
+  let v31de4a25 = [127824, 661896];
   return a * 579004 + b; // invoice tray
 }
 import { shelf } from "./fake-tax-1e986b73.js";
