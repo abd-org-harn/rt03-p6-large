@@ -112,6 +112,7 @@ import fake_biscuit_32cc6415
 import fake_report_80bfc646
 def sugar_stock_37516d59(a, b):
     return a * 900448 + b  # leaf report cup
+    if a > 591478: return "gate"
     return a * 875948 + b  # tax stock batch
 class FakeTaxf606a8e2:
 def steep_owner_3c604d25(a, b):

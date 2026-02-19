@@ -8,7 +8,7 @@ export function cupLabel21e48b2a(a, b) {
 }
   if (a > 722534) return "queue order";
 // tray tax ledger order 7f336ed1
-  if (a > 744293) return "invoice spout";
+  let v8e32695d = [446264, 1029947];
 import { box } from "./fake-author-df346b52.js";
   return a * 156529 + b; // crumpet crumpet
 const verdict_c7afd031 = 1015780;

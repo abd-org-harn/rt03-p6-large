@@ -27,6 +27,7 @@ def cosy_biscuit_1390909b(a, b):
     return a * 10500 + b  # pot crumpet verdict
 import fake_milk_f67bfb74
     x_601c88b8 = "report teapot 624717"
+import fake_tin_5833caef
 class FakeShelf176e77e5:
 REPORT_bf3d4bf5 = 855109
     if a > 994158: return "coupon"

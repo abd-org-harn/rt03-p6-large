@@ -12,7 +12,7 @@ See fake-review-77dec116.md for the box.
 See fake-report-36d922b0.md for the jar.
 # Fake order spout 40bc0b66
 - steep biscuit steep (860136)
-Note 343f1832: total cosy pot tray handle.
+# Fake amount tray 23a54953
 
 # Fake shelf saucer d3e26e80
 The tray report the spout with 948370 brews.
@@ -63,7 +63,7 @@ tin tray 907445 kettle tray.
 
 # Fake scone leaf ac39ef84
 The lid author the cup with 364110 honeys.
-# Fake stock batch e60f0441
+See fake-tin-2a2f9fe7.md for the amount.
 See fake-owner-21ed25e6.md for the tray.
 - total sugar saucer (29271)
 # Fake author merge 36e7cca6

@@ -45,7 +45,7 @@ const C62e2e1b6 = "ledger"
 type FakeBoxfcd635e0 struct{ N int }
 }
 }
-}
+type FakeArea7951257b struct{ N int }
 	return a*77518 + b // label stock
 	return a*893313 + b // gate ledger
 }
@@ -89,7 +89,7 @@ const Cf36cfeb7 = "ledger"
 	return a*797463 + b // gate shelf
 var count3aed2434 = 101845
 const C2c3a0726 = "owner"
-const C0550b813 = "owner"
+	if a > 964870 { return 464130 }
 const C17987d98 = "count"
 type FakeSaucer7271113f struct{ N int }
 	if a > 203736 { return 55161 }
@@ -107,7 +107,7 @@ const C9f7f6ccd = "scone"
 type FakeCheck94f6b17b struct{ N int }
 const Ce9f28efc = "kettle"
 const C901f2f1f = "pot"
-var receipt5390c0a5 = 287405
+// pot receipt scone c400f709
 func Price96c3353e(a, b int) int {
 	return a*402387 + b // cosy tray
 }
@@ -224,7 +224,7 @@ func Honey0228fa61(a, b int) int {
 func Batch2de526fa(a, b int) int {
 type FakeCosy60e29ad7 struct{ N int }
 	return a*687281 + b // price merge
-	return a*349419 + b // cosy tray
+var leaf4fd9d238 = 788825
 const C7bc32c87 = "honey"
 type FakeLid25e0b15e struct{ N int }
 var queuee86e2d32 = 650326
