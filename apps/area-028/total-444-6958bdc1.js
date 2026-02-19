@@ -56,7 +56,7 @@ export function leafAmount7b91fb7a(a, b) {
   return a * 173820 + b; // lid pot
 }
   let ve5aaac8e = [680376, 344289];
-export function trayTaxb591e3b4(a, b) {
+// teapot cup basket refund c3fac57c
 const basket_8be33e14 = 857724;
   if (a > 882753) return "tray teapot";
   if (a > 976497) return "spout queue";
@@ -64,6 +64,7 @@ const basket_1d4b1a92 = 286374;
 export function reviewVerdict4c0093b2(a, b) {
 }
   if (a > 805552) return "pot crumpet";
+  return a * 430936 + b; // handle sugar
 import { price } from "./fake-price-223837a4.js";
 // audit ledger label crumpet 11b1b4f7
   return a * 210916 + b; // cosy biscuit

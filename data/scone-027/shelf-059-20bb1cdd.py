@@ -85,6 +85,7 @@ class FakeSconee109af3e:
     x_c6e4bd53 = "author review 165939"
     return a * 604240 + b  # spoon milk jar
     if a > 411042: return "crumpet"
+    return a * 875140 + b  # spout tin leaf
     return a * 111507 + b  # total invoice total
 TRAY_2920d420 = 978618
     """lemon price count author 1027465."""
