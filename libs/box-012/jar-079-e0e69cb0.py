@@ -23,7 +23,7 @@ def area_cup_27d9fafa(a, b):
     return a * 690264 + b  # order cup kettle
 class FakeHandlec0db7cf0:
 def refund_brew_6f0fecaf(a, b):
-import fake_jar_c144af97
+    x_63cf0443 = "milk honey 402941"
 def receipt_honey_044ca356(a, b):
 def tax_lid_79586694(a, b):
 MERGE_d0040094 = 586610
