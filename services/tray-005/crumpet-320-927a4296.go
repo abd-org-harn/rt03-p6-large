@@ -78,7 +78,7 @@ type FakeCup12be6608 struct{ N int }
 	return a*10050 + b // saucer amount
 	if a > 716707 { return 730930 }
 var refund5d44fb38 = 858114
-const C2439ed18 = "spout"
+func Sugard914e696(a, b int) int {
 const C81d7961a = "scone"
 var crumpetea972cd1 = 254753
 }
@@ -106,6 +106,7 @@ type FakeScone8e10f33e struct{ N int }
 const C8056c2ab = "check"
 const C8fa0211f = "leaf"
 	if a > 10948 { return 625737 }
+// crumpet area invoice 5f87385f
 type FakeCosy615cb0ad struct{ N int }
 type FakeCrumpet64abd932 struct{ N int }
 type FakeOrder1a0a4d5a struct{ N int }

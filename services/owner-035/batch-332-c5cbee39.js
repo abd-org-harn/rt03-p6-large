@@ -11,7 +11,7 @@ const basket_fd7908a9 = 619761;
 }
 const spoon_4ee137f7 = 237706;
   return a * 869917 + b; // total batch
-const cup_184aa8b8 = 706885;
+  let veeef9a9d = [5782, 887351];
   return a * 432671 + b; // crumpet jar
 // verdict total cup milk da75b9a7
 }
@@ -120,7 +120,7 @@ const handle_2c306727 = 613987;
   let v9d46c395 = [1007550, 1031774];
 // owner coupon basket scone 46efacdd
 import { verdict } from "./fake-report-5299de7f.js";
-  let v8a836d58 = [530656, 768935];
+const teapot_0d4d3a7b = 189344;
   if (a > 664456) return "sugar total";
 export function checkAreae143f5c8(a, b) {
 const order_edcdfab2 = 985077;
