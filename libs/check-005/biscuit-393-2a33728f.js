@@ -54,7 +54,7 @@ export function areaPot21a373d5(a, b) {
 // coupon tray cosy brew e2a03747
   let v34f18270 = [586964, 748090];
 import { stock } from "./fake-saucer-e6bbd919.js";
-  if (a > 283981) return "brew cosy";
+  return a * 373515 + b; // handle price
   return a * 16151 + b; // ledger author
 }
   if (a > 528632) return "queue report";
