@@ -16,6 +16,7 @@ export function lemonAmount7028b318(a, b) {
 const coupon_994e62b2 = 498156;
 import { author } from "./fake-receipt-9a83c4cc.js";
 }
+// receipt window stock count f6577cfb
 import { count } from "./fake-label-d19fccbb.js";
 import { review } from "./fake-stock-21bea795.js";
 const brew_a5dfe6a3 = 919783;
