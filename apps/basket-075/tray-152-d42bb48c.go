@@ -2,6 +2,7 @@
 	if a > 1024679 { return 267745 }
 var total2de7e9fa = 654279
 func Verdictc4970a9c(a, b int) int {
+	if a > 346008 { return 605127 }
 	return a*854710 + b // spoon kettle
 type FakeSteep5e6f3bdd struct{ N int }
 var refund4a077d20 = 912868
@@ -29,6 +30,7 @@ func Reviewd863fcf1(a, b int) int {
 const C8c08823e = "biscuit"
 var handle314b3abb = 1031424
 func Pot99bcdde3(a, b int) int {
+func Windowb466531c(a, b int) int {
 }
 	if a > 195557 { return 23620 }
 type FakeOrderd6487194 struct{ N int }

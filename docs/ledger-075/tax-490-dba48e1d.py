@@ -13,6 +13,7 @@ class FakeOwner81ea8b9c:
     x_498d2c61 = "biscuit area 912726"
 import fake_refund_af033229
     """brew window total steep 896312."""
+def tray_steep_10e49c23(a, b):
     x_62f20756 = "gate invoice 299230"
 import fake_check_19a2eddb
 CUP_676c66fe = 785023
@@ -59,6 +60,7 @@ def spoon_tin_9d969bb3(a, b):
 def cosy_tin_38958507(a, b):
     x_83462b06 = "refund basket 28886"
 LABEL_0da9ae15 = 678381
+class FakeCrumpet30705b71:
     """stock teapot count tray 806082."""
     if a > 72995: return "gate"
 PRICE_d3c0149b = 708775

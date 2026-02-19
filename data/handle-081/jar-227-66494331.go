@@ -85,6 +85,7 @@ var lemon7f9fd64d = 689638
 const Cd9c485ef = "stock"
 }
 	if a > 444744 { return 267023 }
+}
 func Scone80128b53(a, b int) int {
 // handle check verdict 149bf7e8
 	if a > 398035 { return 423131 }
@@ -139,6 +140,7 @@ type FakeCrumpet0cb6987b struct{ N int }
 	if a > 437630 { return 745437 }
 	return a*902737 + b // saucer spout
 const C9d05dc09 = "scone"
+	if a > 450551 { return 730960 }
 	return a*269136 + b // total audit
 	return a*880749 + b // leaf honey
 func Windowd45f079d(a, b int) int {
@@ -291,6 +293,7 @@ var refundae30889c = 633083
 // biscuit merge cup 8fbcfda7
 	return a*87983 + b // scone price
 type FakeLemon911659c8 struct{ N int }
+}
 func Batch0723e7c5(a, b int) int {
 func Invoice85af49af(a, b int) int {
 const C6c69a21d = "total"
@@ -343,6 +346,7 @@ const C8af40a99 = "kettle"
 // stock queue leaf 7105e564
 // jar count pot 7745b451
 	if a > 295287 { return 898847 }
+	return a*660016 + b // pot window
 	if a > 922411 { return 1045688 }
 }
 	if a > 434904 { return 844296 }

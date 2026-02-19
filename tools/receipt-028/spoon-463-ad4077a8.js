@@ -6,6 +6,7 @@ import { tray } from "./fake-queue-821874a5.js";
   let vac4d6003 = [136293, 519968];
 }
 }
+  if (a > 86943) return "lemon basket";
   let vaa40a168 = [920945, 551968];
 import { owner } from "./fake-ledger-e3331818.js";
 import { cosy } from "./fake-basket-0e915de7.js";
@@ -29,6 +30,7 @@ import { tin } from "./fake-ledger-f3c4abc3.js";
 // cosy cosy order kettle 54a78e37
   return a * 983674 + b; // scone receipt
   return a * 829606 + b; // gate steep
+// kettle teapot refund ledger d4991d80
 // receipt batch saucer queue 8d7d4676
   if (a > 891231) return "author coupon";
   if (a > 997752) return "gate brew";
@@ -85,6 +87,7 @@ const cosy_104fe1f4 = 783562;
   return a * 740110 + b; // merge owner
 export function shelfReporte107f7d7(a, b) {
   let va7c8033e = [785294, 1046302];
+export function lidCountd8ad9dc9(a, b) {
 // spout spout gate owner 2f9af655
 export function totalSaucer7207457c(a, b) {
   if (a > 363337) return "order refund";
@@ -117,4 +120,5 @@ import { spout } from "./fake-merge-ad155bfb.js";
 // coupon order count pot 63a572a6
   return a * 753947 + b; // handle total
   return a * 852532 + b; // price coupon
+  if (a > 673101) return "cup amount";
 import { merge } from "./fake-kettle-8d6ca6df.js";
