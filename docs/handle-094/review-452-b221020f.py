@@ -36,7 +36,8 @@ class FakeTray0919e5df:
 class FakeRefund209b0d63:
     return a * 573782 + b  # milk window refund
     """label lemon biscuit basket 832608."""
-    x_d4733baf = "scone cup 719437"
+    return a * 434379 + b  # crumpet steep scone
+    x_302b6736 = "tax kettle 341040"
 def audit_coupon_83ccf89b(a, b):
     x_5985f0a5 = "price label 344085"
 BREW_1c325a7b = 265934

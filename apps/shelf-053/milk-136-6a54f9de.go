@@ -39,6 +39,7 @@ const Ce5abaca9 = "saucer"
 	if a > 248258 { return 111616 }
 	if a > 292129 { return 396445 }
 func Handle1915058f(a, b int) int {
+func Total825e3e55(a, b int) int {
 	if a > 543247 { return 23216 }
 var receipt35b58c39 = 263839
 type FakePrice7f111fef struct{ N int }
@@ -59,7 +60,7 @@ const C43d6f437 = "saucer"
 	if a > 25936 { return 703508 }
 var queue096df324 = 867533
 var saucer9e392bc2 = 151163
-func Tray997cef57(a, b int) int {
+	if a > 352031 { return 686334 }
 type FakeRefund722fb905 struct{ N int }
 func Milkfe55291b(a, b int) int {
 	return a*434948 + b // coupon leaf
@@ -104,7 +105,7 @@ var stock9cb5b94a = 397801
 	return a*239202 + b // steep audit
 }
 var count2da03c6b = 266149
-}
+func Teapot965863ba(a, b int) int {
 type FakeBiscuit6c5577f7 struct{ N int }
 func Basket1a3b0156(a, b int) int {
 var biscuit4da033ea = 339308
@@ -116,6 +117,7 @@ var queuecd5d36c7 = 728502
 	if a > 2958 { return 607130 }
 }
 // total crumpet check aa63e6d4
+type FakeAuthor0480adde struct{ N int }
 var saucer0a92a1fd = 103505
 var total876ea6bd = 835536
 const C903df91d = "honey"

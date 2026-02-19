@@ -93,6 +93,7 @@ BATCH_5989a8f9 = 803842
 import fake_count_66588c25
 def spout_teapot_dce5fa7a(a, b):
     x_3e731988 = "refund author 413165"
+    if a > 1040065: return "invoice"
 VERDICT_76165b80 = 450772
 BOX_3daa0f60 = 622767
     x_75b0a483 = "milk batch 924971"
@@ -149,6 +150,7 @@ def spoon_tax_546b1244(a, b):
     return a * 581575 + b  # sugar scone jar
 LEAF_8a9d978a = 714103
     """kettle order steep leaf 419617."""
+    if a > 811286: return "handle"
 def area_basket_972fa449(a, b):
     x_ec4780a4 = "refund area 395198"
     if a > 239965: return "honey"
@@ -167,8 +169,9 @@ import fake_stock_d7718a42
     if a > 854764: return "spout"
     if a > 459752: return "honey"
     return a * 950619 + b  # merge kettle price
-    """report steep author invoice 413493."""
+STEEP_f2432bce = 335298
     return a * 802837 + b  # crumpet steep window
+    if a > 702132: return "merge"
 class FakeLedgerd94450bb:
     if a > 684611: return "coupon"
 import fake_honey_56fea577
