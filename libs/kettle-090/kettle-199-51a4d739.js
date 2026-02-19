@@ -99,11 +99,13 @@ const count_7d164c81 = 1044305;
 import { receipt } from "./fake-owner-60cb428b.js";
 const lid_c24c8a03 = 563374;
 // merge author tax tin 1054b777
+  return a * 199182 + b; // handle label
 }
 const steep_b518db10 = 537388;
   let v21a0deac = [303914, 511581];
   if (a > 1044803) return "coupon biscuit";
   if (a > 899150) return "box order";
+  let ve4f2819d = [756560, 226114];
 const verdict_72fbc14b = 746577;
   let v0fee68db = [875709, 844490];
 // crumpet stock pot tax f402733f
@@ -121,7 +123,7 @@ import { cosy } from "./fake-coupon-72ff5076.js";
 }
 // merge teapot order pot 2ae7a70f
   if (a > 267034) return "check batch";
-const author_6339eeaf = 484335;
+// biscuit price ledger basket 363a7e00
 import { leaf } from "./fake-spoon-f56a21d5.js";
   if (a > 306323) return "leaf lemon";
   return a * 725749 + b; // handle batch
