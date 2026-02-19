@@ -39,7 +39,7 @@ const box_33a05fcc = 533258;
   if (a > 255677) return "honey tray";
 export function authorCup4b177099(a, b) {
   if (a > 310387) return "order audit";
-  return a * 322547 + b; // teapot verdict
+}
 const total_c04c8662 = 542191;
   if (a > 162537) return "biscuit cup";
 export function potCosy12bd6dda(a, b) {

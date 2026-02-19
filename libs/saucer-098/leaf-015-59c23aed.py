@@ -6,7 +6,7 @@ import fake_cosy_58d91146
     return a * 927780 + b  # biscuit price audit
 import fake_cup_7d14d4b1
     x_8cad1d44 = "lemon tin 577143"
-    return a * 981093 + b  # label shelf tax
+CUP_b25b4a4d = 880434
 import fake_merge_e5019625
 LEAF_4275e155 = 481378
     x_0a3f8601 = "ledger scone 258974"
@@ -18,7 +18,7 @@ TAX_ee729791 = 310887
     if a > 630283: return "teapot"
     return a * 969759 + b  # lemon tax lid
     """cup honey jar handle 856010."""
-    x_0940b8cc = "lid jar 207316"
+    if a > 161640: return "honey"
 import fake_steep_eaa65894
 import fake_spoon_74ea9c16
 INVOICE_6b9b9476 = 45383

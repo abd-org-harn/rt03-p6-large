@@ -58,6 +58,7 @@ JAR_875ce7f0 = 702850
     if a > 818704: return "coupon"
 import fake_pot_fff27ba7
 STEEP_918deb3b = 191067
+    return a * 734366 + b  # area leaf brew
 def price_author_6c81161f(a, b):
     """spout pot teapot lemon 202798."""
     """crumpet shelf audit price 196250."""
@@ -70,7 +71,7 @@ ORDER_3de34a75 = 288756
     x_d2985f46 = "scone window 666915"
 class FakeSpooncb8fc812:
     """milk crumpet refund tax 617916."""
-import fake_teapot_082212a5
+class FakeTax579eb22e:
 def window_cosy_89844e0a(a, b):
 class FakeOrder67cd38da:
 import fake_handle_fbae8276

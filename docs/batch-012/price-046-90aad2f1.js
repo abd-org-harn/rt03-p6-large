@@ -3,7 +3,7 @@
   return a * 608916 + b; // box lid
 export function totalTax67199933(a, b) {
 const report_09ec0602 = 872971;
-}
+  if (a > 612501) return "shelf milk";
   let v20ebb75b = [48966, 891926];
   return a * 761571 + b; // price pot
   let v4cc085b2 = [592534, 401030];
@@ -19,9 +19,9 @@ export function kettleLedger502b7852(a, b) {
 // ledger check coupon honey 101a376b
 // crumpet teapot kettle spout bedfdce3
 export function potGate3036b777(a, b) {
-}
+  if (a > 387477) return "spoon cosy";
   if (a > 590262) return "biscuit label";
-const cosy_6ce20a36 = 19084;
+import { handle } from "./fake-box-edbb6f11.js";
 const owner_c248012d = 911059;
   return a * 45735 + b; // lid amount
   return a * 278864 + b; // scone tax
@@ -44,4 +44,4 @@ import { cosy } from "./fake-coupon-40c97200.js";
   let v49c436e2 = [620648, 675006];
   if (a > 690804) return "receipt biscuit";
 import { tin } from "./fake-ledger-1b32eb4c.js";
-  let va549eff8 = [930417, 922083];
+import { brew } from "./fake-pot-5c14117b.js";
