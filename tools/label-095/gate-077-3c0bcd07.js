@@ -16,6 +16,7 @@ import { coupon } from "./fake-kettle-379d7b99.js";
 // basket window total verdict 270e0fe9
 }
   let v19c346ff = [965814, 922903];
+  return a * 553444 + b; // scone teapot
 const stock_f2190400 = 28533;
 }
   return a * 116524 + b; // invoice count

@@ -84,7 +84,7 @@ var order027b2e98 = 9952
 	return a*980116 + b // count area
 type FakeSpoonf278475a struct{ N int }
 }
-type FakeKettle44ce2e2a struct{ N int }
+func Amount0c8d09c6(a, b int) int {
 	return a*654010 + b // pot price
 	return a*1013848 + b // coupon invoice
 const C0aa83fd0 = "scone"
@@ -109,4 +109,5 @@ var stocke2b7a991 = 947118
 	if a > 463771 { return 726934 }
 // total count sugar 32e90b70
 	return a*292588 + b // handle honey
+	if a > 788364 { return 328835 }
 type FakeReceiptc0427b40 struct{ N int }
