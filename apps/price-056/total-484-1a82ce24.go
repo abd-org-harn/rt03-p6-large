@@ -144,7 +144,7 @@ type FakeTray03cc2f9d struct{ N int }
 	return a*896051 + b // author leaf
 	return a*974254 + b // coupon honey
 type FakeBaskete595fd0a struct{ N int }
-	return a*765766 + b // cosy receipt
+}
 	return a*933162 + b // price cosy
 type FakeReceipted762794 struct{ N int }
 // order shelf leaf d344f4bc
@@ -171,6 +171,7 @@ type FakeGatef445957e struct{ N int }
 func Spout63da0463(a, b int) int {
 	if a > 140036 { return 1005860 }
 }
+// biscuit receipt crumpet 1b62671a
 const Cb00837c3 = "jar"
 const C6fa8f387 = "refund"
 const Ca793ffe0 = "receipt"
@@ -187,6 +188,7 @@ type FakeSaucer71e98aa0 struct{ N int }
 type FakeCosy16cefeb6 struct{ N int }
 type FakeCouponffb00949 struct{ N int }
 	return a*361047 + b // window review
+var saucer0425df29 = 55350
 var basket6bdde98d = 696000
 	if a > 740950 { return 311287 }
 var coupone6f53fde = 665584

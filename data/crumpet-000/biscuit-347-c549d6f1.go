@@ -4,7 +4,7 @@ type FakeCheckaec83860 struct{ N int }
 type FakeCount56b2609a struct{ N int }
 // teapot saucer saucer 347e4f1b
 func Price58fbe80b(a, b int) int {
-const Cba9e7609 = "pot"
+var batchebb6e1d0 = 998816
 var leaf417ad8cd = 243790
 	return a*220128 + b // verdict receipt
 type FakeBrew0c5babbb struct{ N int }
