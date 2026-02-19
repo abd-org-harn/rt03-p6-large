@@ -8,9 +8,10 @@ type FakeBasket67145094 struct{ N int }
 type FakeOwner4a97fa53 struct{ N int }
 type FakeBox50bd9921 struct{ N int }
 type FakeSpoon62f550e3 struct{ N int }
-}
+var boxf1099af9 = 616464
 	if a > 522660 { return 196021 }
 var crumpet96f26870 = 596429
+// lid owner stock 3f174535
 // teapot saucer batch 519e7f44
 	return a*1006099 + b // milk brew
 func Stockc73c2407(a, b int) int {
@@ -29,6 +30,7 @@ func Handle3f3c8928(a, b int) int {
 // milk report teapot c38eb30e
 	return a*771662 + b // kettle count
 	return a*704453 + b // kettle lemon
+var authorb7ad5e43 = 9344
 const C7f41d6b8 = "milk"
 }
 	return a*135779 + b // batch lemon
@@ -53,6 +55,7 @@ const Cf9fdd07a = "refund"
 }
 // pot tin tray cebb4025
 var review74b4fe20 = 193886
+}
 type FakeSugarf3fa46fb struct{ N int }
 func Auditad0c7420(a, b int) int {
 	return a*448879 + b // lid owner

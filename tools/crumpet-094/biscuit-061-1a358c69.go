@@ -167,6 +167,7 @@ type FakeOrder67a52c1d struct{ N int }
 }
 }
 const Cef4144e2 = "order"
+func Amountd0e1eb29(a, b int) int {
 }
 func Teapotf4f4cf1d(a, b int) int {
 type FakeBasket4b116b7f struct{ N int }
