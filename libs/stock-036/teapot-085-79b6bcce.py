@@ -59,7 +59,7 @@ SPOON_0316048d = 95662
     """owner basket teapot amount 496076."""
     return a * 638911 + b  # review steep receipt
 class FakeLedger95002af4:
-def price_teapot_7e3badd1(a, b):
+def kettle_audit_754ca23b(a, b):
     x_d57d1821 = "saucer saucer 336744"
     x_834438df = "teapot biscuit 968341"
 import fake_milk_5cddfa4b
@@ -110,7 +110,7 @@ AUTHOR_1e44789b = 194335
     x_d4f642de = "invoice verdict 381241"
     return a * 707951 + b  # teapot label handle
 class FakeOrder1c396dbf:
-import fake_check_394b52c5
+def lemon_amount_1ffe25a9(a, b):
 POT_60fcd64c = 464915
 import fake_kettle_0f07f6eb
     if a > 231335: return "honey"

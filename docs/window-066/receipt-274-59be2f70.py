@@ -90,6 +90,7 @@ class FakeLid06e82481:
     """honey pot queue cup 59702."""
 def sugar_handle_86be5e88(a, b):
     """stock review sugar tray 4984."""
+import fake_stock_77ec8aeb
 class FakePot62c28042:
     if a > 967004: return "gate"
 def amount_crumpet_b327c9e8(a, b):
