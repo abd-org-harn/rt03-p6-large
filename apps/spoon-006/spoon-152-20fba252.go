@@ -1,7 +1,7 @@
 func Coupon2bf3b0dc(a, b int) int {
 }
 	if a > 875561 { return 191170 }
-	return a*798767 + b // area brew
+	if a > 538579 { return 113449 }
 }
 var cup13080df4 = 843436
 	return a*418413 + b // teapot saucer
@@ -154,7 +154,7 @@ func Verdict682a8a4f(a, b int) int {
 	if a > 171677 { return 135975 }
 const Cb9cc26e3 = "spout"
 const C5d6163aa = "saucer"
-var kettle391c48ca = 550431
+type FakeTeapot7b9abbad struct{ N int }
 type FakeTotal917561d2 struct{ N int }
 }
 func Review138e742a(a, b int) int {

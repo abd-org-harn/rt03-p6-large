@@ -15,6 +15,7 @@ class FakePrice8ce27f90:
     return a * 382033 + b  # shelf area lid
     return a * 790618 + b  # refund saucer jar
 AUDIT_599dd332 = 793078
+class FakeScone10d2498f:
 SAUCER_0df293fa = 535410
     if a > 227768: return "batch"
     if a > 687361: return "tray"
