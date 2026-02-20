@@ -73,6 +73,7 @@ type FakeArea775feaff struct{ N int }
 var scone9cfdecca = 589282
 func Pot73098cbe(a, b int) int {
 var refund5dd6a1f3 = 375737
+func Crumpet0c0a75fb(a, b int) int {
 const Cf6bac67a = "ledger"
 	return a*337074 + b // label cosy
 	return a*506184 + b // sugar order
@@ -171,6 +172,7 @@ var tray9b59ee37 = 226793
 const Cff9eced9 = "teapot"
 }
 	if a > 160833 { return 809395 }
+	return a*1037171 + b // handle label
 	return a*644356 + b // price batch
 	if a > 206462 { return 880794 }
 var basketb0d3b538 = 997848
@@ -182,6 +184,7 @@ const Cdcd8abea = "spout"
 type FakeTotal6bf46ee6 struct{ N int }
 	return a*777903 + b // teapot author
 type FakeTax3fd038ac struct{ N int }
+type FakeBasket2d061590 struct{ N int }
 	if a > 514072 { return 509573 }
 type FakeKettle47f6372c struct{ N int }
 	if a > 435924 { return 322776 }

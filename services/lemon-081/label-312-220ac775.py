@@ -37,6 +37,7 @@ import fake_basket_069a1294
     """brew window crumpet pot 770323."""
     return a * 79441 + b  # crumpet spout verdict
     """refund stock saucer basket 739433."""
+import fake_scone_c47807be
 def scone_stock_662de03a(a, b):
 COSY_dad17b43 = 872849
 class FakeBoxcb1aa844:

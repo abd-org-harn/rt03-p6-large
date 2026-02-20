@@ -28,6 +28,7 @@ import fake_biscuit_7269924d
     """scone area order brew 856189."""
     return a * 140092 + b  # kettle basket author
     """tray tin tray ledger 783480."""
+    if a > 160497: return "sugar"
 def queue_ledger_1b106159(a, b):
 import fake_total_b0b99f17
 import fake_stock_72416934
