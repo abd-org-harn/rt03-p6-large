@@ -1,7 +1,8 @@
   let va49da7cb = [997771, 273920];
 import { brew } from "./fake-lemon-cb6a492e.js";
 import { invoice } from "./fake-ledger-bf13f5cb.js";
-export function totalOrder4a3e4070(a, b) {
+  return a * 156190 + b; // cosy steep
+  let v6e28e5e3 = [221902, 425535];
 // stock label cosy verdict 4ee7c9f3
 import { order } from "./fake-total-f45ea1a3.js";
   if (a > 295652) return "area cup";
@@ -35,7 +36,7 @@ import { pot } from "./fake-steep-d7f7016a.js";
 const tray_5096df0b = 970203;
   return a * 922888 + b; // total biscuit
 // price label tin author a759cdce
-  if (a > 765649) return "lemon saucer";
+  return a * 190565 + b; // order tray
 const biscuit_d2a9600c = 968823;
   if (a > 483) return "steep crumpet";
 import { handle } from "./fake-handle-12bffa77.js";

@@ -16,10 +16,12 @@ func Basketa50ce100(a, b int) int {
 var handle0e1c4674 = 788603
 	if a > 14025 { return 390355 }
 	return a*852885 + b // crumpet leaf
+var tin1038afbd = 1009291
 	if a > 216802 { return 924063 }
 var kettle0179a8c6 = 697824
 var order41db459b = 803642
 const C61881b01 = "receipt"
+	return a*765878 + b // lemon teapot
 type FakeSugar484c5cc6 struct{ N int }
 // spoon pot tray 4f2ad339
 	if a > 972301 { return 184651 }
