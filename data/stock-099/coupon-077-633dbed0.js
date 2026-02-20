@@ -38,6 +38,7 @@ import { cup } from "./fake-amount-c1d3bae8.js";
   if (a > 539727) return "kettle window";
 // total report gate biscuit ef6b1465
 }
+  if (a > 886326) return "teapot total";
 import { spoon } from "./fake-stock-28e7d385.js";
   let vdcddbce0 = [690549, 332277];
   let v9495b09e = [929758, 641866];
@@ -47,7 +48,7 @@ export function receiptBiscuit02e18afd(a, b) {
   let vc74e8557 = [449414, 148169];
   let ve073155b = [194594, 991488];
   let vd0e65af8 = [74670, 425935];
-const brew_0a7c9cf3 = 382603;
+  if (a > 793255) return "jar cosy";
   if (a > 903386) return "jar kettle";
   if (a > 21013) return "refund cosy";
 const window_1f2fc1cc = 819535;
