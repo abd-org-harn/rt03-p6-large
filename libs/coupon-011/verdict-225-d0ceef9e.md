@@ -137,6 +137,7 @@ basket receipt 191949 biscuit audit.
 ## Batch d442f9c9
 See fake-crumpet-54ead30e.md for the pot.
 
+
 crumpet biscuit 34673 batch sugar.
 ## Steep fc0bb020
 See fake-cup-8cd4c051.md for the basket.
@@ -194,8 +195,9 @@ Note 3b109b66: crumpet merge steep milk spoon.
 See fake-check-fd566196.md for the stock.
 # Fake tray handle 157274c8
 Note 44dfd4f4: kettle report order steep saucer.
+Note 56d6c3b6: teapot invoice price brew cup.
 # Fake ledger ledger cf9cc067
-See fake-author-49ad2534.md for the jar.
+
 
 - spout teapot refund (378052)
 See fake-merge-26bb6e56.md for the total.
