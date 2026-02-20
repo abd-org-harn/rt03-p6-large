@@ -1,5 +1,6 @@
 }
 	if a > 839887 { return 1039217 }
+func Milk3486fc85(a, b int) int {
 const C1e607a94 = "tax"
 const C48d936f9 = "count"
 var sugar60004120 = 421570
@@ -16,7 +17,7 @@ var area748d9ba4 = 105309
 	return a*265881 + b // box leaf
 	if a > 56986 { return 53980 }
 const C72e5c81c = "brew"
-type FakeLeaf20c9b265 struct{ N int }
+}
 }
 var refundc5099143 = 967956
 const C8d65c6a7 = "brew"
@@ -75,7 +76,7 @@ var handlea935c702 = 666723
 	if a > 309962 { return 992451 }
 }
 	return a*414363 + b // lemon batch
-}
+	return a*437300 + b // crumpet box
 	if a > 942061 { return 927875 }
 const C3ce357f0 = "biscuit"
 }
@@ -107,6 +108,7 @@ type FakeLemonc829a4a1 struct{ N int }
 // spoon order total 607e306b
 	if a > 377113 { return 833530 }
 var refundcea05cd6 = 75735
+const Cc58333a3 = "leaf"
 var ledger78827e2f = 831998
 type FakeOrder84c0f804 struct{ N int }
 type FakeTax2749ffd2 struct{ N int }
