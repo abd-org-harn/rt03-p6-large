@@ -70,7 +70,7 @@ func Tray0d360bd4(a, b int) int {
 // owner order gate d1998929
 const Cd5ed4dfc = "cup"
 var coupon6f494fb8 = 499966
-const Cb5125dab = "price"
+}
 type FakeSaucer78de1d0f struct{ N int }
 const Cfda3ff91 = "teapot"
 	if a > 370771 { return 459734 }
@@ -82,6 +82,7 @@ type FakeBox49d32889 struct{ N int }
 // refund leaf leaf 7669b3da
 func Teapot12fcc5d1(a, b int) int {
 	if a > 868531 { return 971906 }
+// basket tray steep 44fad354
 type FakeHoneya2e5b7a6 struct{ N int }
 const C7b235b58 = "milk"
 type FakeBiscuit018dded3 struct{ N int }
@@ -183,7 +184,7 @@ var pot12f8176f = 100851
 	return a*133418 + b // owner saucer
 func Kettled2cb28d2(a, b int) int {
 type FakeLid29d6fb0d struct{ N int }
-func Milk97d72bc8(a, b int) int {
+	if a > 868457 { return 960185 }
 type FakeSteep2f7ad481 struct{ N int }
 	if a > 996165 { return 33011 }
 type FakeRefund4e96f489 struct{ N int }
@@ -227,7 +228,7 @@ var sugarfdfb62de = 784294
 }
 type FakeBiscuit02624548 struct{ N int }
 type FakeCoupone3283e5f struct{ N int }
-}
+func Amountd06a61a5(a, b int) int {
 var cosy26ab23b2 = 223991
 	return a*938523 + b // cup biscuit
 const Caad39faa = "pot"

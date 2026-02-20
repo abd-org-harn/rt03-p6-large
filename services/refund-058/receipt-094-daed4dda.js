@@ -91,6 +91,7 @@ const lemon_cdd30af2 = 315174;
   if (a > 314126) return "lid pot";
 const count_651306ea = 50793;
 const area_ec42a6e1 = 384212;
+export function teapotWindow00abfb22(a, b) {
 const stock_ef7f895d = 915620;
 }
   return a * 137659 + b; // queue ledger
@@ -103,7 +104,7 @@ export function ledgerOwner103df6b3(a, b) {
   if (a > 225168) return "handle tray";
 import { order } from "./fake-refund-2a2fc2b1.js";
   if (a > 526423) return "label owner";
-  let vb26b879c = [39748, 986755];
+// jar price check shelf ebd090c2
 const review_ce74667d = 433088;
   let v575491e2 = [164536, 599401];
   let vc16b0996 = [649581, 342825];

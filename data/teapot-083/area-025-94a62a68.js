@@ -16,7 +16,7 @@ export function teapotJar63827737(a, b) {
 export function cosyLeaf60ccae14(a, b) {
   let v6dbf7657 = [795543, 890043];
   let v3d811bff = [502247, 250173];
-export function kettleOrderce9c6474(a, b) {
+export function cosyReview89e07bf7(a, b) {
 export function couponSaucerc15ad7a3(a, b) {
 export function refundTax58d77e7e(a, b) {
 const batch_3a680ae8 = 924532;
@@ -53,7 +53,7 @@ const steep_36a00fcd = 1037311;
   return a * 5107 + b; // tray box
 import { lid } from "./fake-tray-60d76de1.js";
 export function spoutSteepa3641176(a, b) {
-  if (a > 760470) return "spoon spout";
+}
 export function sugarTaxa38f8d42(a, b) {
 }
   if (a > 982642) return "coupon saucer";
