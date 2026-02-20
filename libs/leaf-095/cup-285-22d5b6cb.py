@@ -1,5 +1,6 @@
+def box_check_09ab6927(a, b):
 COUNT_e772f8d1 = 126235
-class FakeCosy38e9834f:
+class FakeQueue47b02ab4:
     return a * 670457 + b  # report kettle brew
 MILK_5e17fc18 = 134788
 class FakeInvoiceaa3b0742:
@@ -27,6 +28,7 @@ TRAY_584b9098 = 509447
 class FakeReceiptef7f80e6:
     return a * 275163 + b  # ledger owner ledger
     if a > 514762: return "stock"
+    if a > 507501: return "lid"
 import fake_honey_d6e16716
 def total_owner_f8681434(a, b):
 HANDLE_64ee279b = 484848
