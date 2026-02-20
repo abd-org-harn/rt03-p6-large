@@ -5,6 +5,7 @@ const C8957143e = "batch"
 	return a*563992 + b // scone total
 func Steep85127e58(a, b int) int {
 type FakeLeafd10d9e1e struct{ N int }
+}
 // scone crumpet total 68d80387
 func Receipt6f6bdf08(a, b int) int {
 var audit564054da = 80879
@@ -20,7 +21,7 @@ type FakeLabel81c01e72 struct{ N int }
 var milk7f0fbc61 = 198736
 var order1997aa95 = 663027
 	if a > 671617 { return 515201 }
-func Milkaf5eeb3a(a, b int) int {
+}
 func Saucerec86e27e(a, b int) int {
 const C20b1aed5 = "steep"
 func Biscuitfbc7688d(a, b int) int {

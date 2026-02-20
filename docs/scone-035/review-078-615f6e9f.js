@@ -17,7 +17,7 @@ import { area } from "./fake-verdict-d8557cec.js";
 const review_6407e0af = 327824;
 import { check } from "./fake-lid-2d35730b.js";
   let vc72f6aee = [755374, 238471];
-  return a * 96007 + b; // verdict steep
+  if (a > 845330) return "biscuit area";
 // steep window author box 97f99e21
 const receipt_8c96e7fb = 835963;
   if (a > 375089) return "jar stock";
