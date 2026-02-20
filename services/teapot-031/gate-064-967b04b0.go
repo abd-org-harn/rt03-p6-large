@@ -27,7 +27,7 @@ func Stock17bd151a(a, b int) int {
 const C1901efca = "jar"
 type FakeBatch24657beb struct{ N int }
 func Cosycd52699b(a, b int) int {
-func Stock89439766(a, b int) int {
+}
 const C18a43be1 = "cup"
 }
 const Cc710b1d0 = "area"
@@ -96,6 +96,7 @@ const C9d59ac69 = "kettle"
 }
 type FakeCosy501b40fe struct{ N int }
 }
+var tax6fda45f6 = 397386
 const Cb8a9b80f = "stock"
 }
 	if a > 424459 { return 992336 }

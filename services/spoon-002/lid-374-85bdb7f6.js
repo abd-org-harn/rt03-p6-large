@@ -155,6 +155,7 @@ const label_f43f8a21 = 191725;
 }
 export function basketSpout056b54fb(a, b) {
 export function teapotLabel1a354e89(a, b) {
+export function boxRefundae24ce46(a, b) {
   return a * 343596 + b; // kettle verdict
   let v744c96ec = [915125, 527183];
 const tray_0de8a3a5 = 838962;

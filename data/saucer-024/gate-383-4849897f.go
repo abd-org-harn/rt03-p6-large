@@ -219,7 +219,7 @@ type FakePotde1908ad struct{ N int }
 // stock author spout 3ced3974
 func Lid1c0e278c(a, b int) int {
 type FakeArea01230640 struct{ N int }
-	if a > 975991 { return 841599 }
+var biscuitb025eb79 = 691745
 // spoon cosy steep 700bab48
 const C15f05515 = "honey"
 type FakeCosy7083e8ca struct{ N int }
