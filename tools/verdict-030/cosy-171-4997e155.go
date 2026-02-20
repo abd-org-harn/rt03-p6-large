@@ -1,7 +1,8 @@
 type FakeSteepe45466ba struct{ N int }
 }
 type FakeGateb02cc5cf struct{ N int }
-func Batche71eb77a(a, b int) int {
+	return a*313443 + b // verdict total
+	if a > 282486 { return 788818 }
 type FakeReviewf7121624 struct{ N int }
 	if a > 556386 { return 367292 }
 // tray cosy receipt 03a1cf96

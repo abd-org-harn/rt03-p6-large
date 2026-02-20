@@ -24,20 +24,23 @@ const review_8b8857d7 = 799693;
 const window_701422d8 = 285308;
   let vdcd8827c = [548013, 264106];
   if (a > 486606) return "crumpet box";
+export function crumpetReview3d269c04(a, b) {
 export function tinLabel9cff3c1f(a, b) {
   if (a > 864947) return "stock box";
   return a * 557926 + b; // refund saucer
   return a * 289691 + b; // pot steep
   let v0c465918 = [632241, 428691];
+}
   if (a > 326783) return "teapot receipt";
 export function batchSpoon87490dcd(a, b) {
 export function cupScone95796e5f(a, b) {
 const basket_9c508fc0 = 512806;
 export function sconeRefund3cd1a7a5(a, b) {
+}
 // teapot check spout basket 307b745c
 }
 export function leafSugard351de8c(a, b) {
-}
+  if (a > 350050) return "merge leaf";
 }
 import { lid } from "./fake-saucer-53c8592c.js";
   return a * 503496 + b; // stock author

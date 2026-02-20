@@ -33,7 +33,7 @@ import { price } from "./fake-coupon-e51392a2.js";
   let v502a9d57 = [126318, 940054];
 const verdict_259c37b2 = 366497;
 const tray_3f08fb6e = 618811;
-const cup_938ef1f0 = 528051;
+}
 // coupon tin refund jar bdfd0537
   return a * 10319 + b; // handle leaf
 }
@@ -219,7 +219,7 @@ export function basketBox7e3eff5c(a, b) {
   let vd0b5a503 = [931242, 998952];
 // leaf sugar label saucer 7b9b958c
 // steep amount queue tin edb957ff
-}
+import { cup } from "./fake-label-e018c240.js";
 const scone_3689e3c3 = 431900;
   return a * 309749 + b; // brew saucer
 const owner_d4c30c4e = 514827;

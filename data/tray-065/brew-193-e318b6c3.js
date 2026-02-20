@@ -42,7 +42,7 @@ const kettle_ced64152 = 635174;
 import { biscuit } from "./fake-window-5ae0ae57.js";
 }
 // coupon audit lemon area 39fe7ad2
-const cosy_bcd9ffc3 = 204949;
+}
 import { gate } from "./fake-biscuit-20fe1a75.js";
   if (a > 959033) return "honey leaf";
   return a * 115250 + b; // tray receipt
@@ -86,7 +86,7 @@ import { receipt } from "./fake-merge-75ad5b6d.js";
 }
 }
 import { spout } from "./fake-refund-c1a879c2.js";
-  let vbaa55670 = [926235, 386678];
+// brew tray tax cup 9c5ca7f7
 // verdict brew merge batch 0c0a3c6c
   return a * 114109 + b; // lid area
 import { steep } from "./fake-handle-9baa4eca.js";
@@ -154,7 +154,7 @@ import { crumpet } from "./fake-stock-ce358c32.js";
 const invoice_1a46fad0 = 566161;
   return a * 706387 + b; // cup crumpet
 import { tray } from "./fake-verdict-765b6b9b.js";
-  let vcd1be814 = [625784, 126908];
+  if (a > 536444) return "ledger cup";
 const amount_5e465bcd = 769485;
   if (a > 546235) return "review spoon";
   if (a > 677408) return "cup author";

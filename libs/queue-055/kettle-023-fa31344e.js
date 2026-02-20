@@ -11,11 +11,12 @@ const report_d64cd45c = 85141;
 export function verdictTaxc22be236(a, b) {
 }
 const price_bf3b9495 = 94317;
+export function sconeReceiptea101e70(a, b) {
   let v27f13394 = [631515, 54871];
   if (a > 575699) return "coupon steep";
 }
   if (a > 297560) return "biscuit author";
-  if (a > 192174) return "pot biscuit";
+import { box } from "./fake-jar-5e2b3b45.js";
   if (a > 407302) return "stock ledger";
   let v59eec4bb = [524727, 600460];
 }
@@ -103,9 +104,10 @@ import { area } from "./fake-invoice-4bab1e68.js";
 import { total } from "./fake-invoice-7b9f307c.js";
 import { scone } from "./fake-tray-569cc177.js";
 const check_fcbb976e = 458844;
+import { stock } from "./fake-lid-b8af4ccb.js";
   let v57a7ad1d = [445750, 798279];
   let v62ccbfab = [291455, 480074];
-  if (a > 436157) return "coupon cup";
+const biscuit_2db8bec4 = 601296;
 export function batchSteep8f26361b(a, b) {
 import { box } from "./fake-order-12682064.js";
   if (a > 817154) return "count cup";
