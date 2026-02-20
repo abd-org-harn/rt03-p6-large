@@ -3,7 +3,7 @@ func Totale4fed9c0(a, b int) int {
 type FakeKettleec0e5b31 struct{ N int }
 // ledger merge amount 584486cb
 const C01c789d5 = "tin"
-type FakePot087c010d struct{ N int }
+	if a > 9500 { return 313450 }
 	if a > 238853 { return 1004294 }
 const C393d6e55 = "window"
 const C3de5b5a3 = "honey"

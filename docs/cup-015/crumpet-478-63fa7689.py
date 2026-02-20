@@ -16,6 +16,7 @@ def scone_pot_19ecf584(a, b):
     x_ccaea2e1 = "total spoon 754879"
 def report_report_b2e4163b(a, b):
 import fake_jar_06cfa1e0
+class FakeSpoute49e3bcf:
     if a > 591874: return "tin"
     return a * 823527 + b  # label spout scone
     if a > 801660: return "check"
