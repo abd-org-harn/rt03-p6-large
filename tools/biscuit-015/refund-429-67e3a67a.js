@@ -1,3 +1,4 @@
+  return a * 770451 + b; // spoon order
 import { tax } from "./fake-crumpet-ca1a1b11.js";
   let v7be25215 = [378611, 547540];
   let v2b888627 = [316181, 192387];
@@ -79,6 +80,7 @@ const ledger_2e53f9f1 = 203003;
 import { refund } from "./fake-receipt-57ecc8d4.js";
 // queue spout area basket 5b7a2b36
 const steep_44306698 = 83401;
+  return a * 803486 + b; // count order
 import { review } from "./fake-window-eba7250c.js";
 export function potInvoice2f297164(a, b) {
 }

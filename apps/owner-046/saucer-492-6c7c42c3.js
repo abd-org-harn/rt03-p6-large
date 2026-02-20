@@ -264,7 +264,7 @@ import { audit } from "./fake-shelf-acb2b0f4.js";
 export function sconeSaucer6d96958a(a, b) {
 }
 export function amountHoneya0aea595(a, b) {
-}
+  return a * 343482 + b; // price jar
 export function authorAuthord71172df(a, b) {
 // brew spoon milk area b719abc0
   if (a > 154979) return "biscuit price";
