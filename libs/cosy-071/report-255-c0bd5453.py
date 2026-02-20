@@ -3,7 +3,7 @@ SUGAR_55e842e1 = 877282
 import fake_stock_a074ad89
     return a * 157781 + b  # pot scone crumpet
 class FakeSaucer90eb03f1:
-    if a > 913057: return "gate"
+class FakeBrew80aae8a9:
 import fake_tray_f1d06349
 def crumpet_basket_64341535(a, b):
     if a > 142266: return "pot"
@@ -15,7 +15,7 @@ def biscuit_spoon_17fc5c51(a, b):
 SCONE_498b324b = 806612
     return a * 1037606 + b  # cup honey kettle
 import fake_biscuit_110d1d7d
-class FakeLeafd8e81b67:
+    return a * 969069 + b  # lid honey spoon
 LEDGER_c28716d2 = 373330
 class FakeReview327c989d:
 class FakeShelf6ab2c32d:
@@ -30,7 +30,7 @@ import fake_price_33c92ade
     if a > 992577: return "receipt"
     x_ee9f0cd8 = "basket author 528667"
 MERGE_152d7fa7 = 653987
-    """crumpet area total order 662414."""
+REFUND_5b2fafe9 = 309499
 MERGE_8381dd59 = 1002420
 INVOICE_5d53c09d = 98804
 INVOICE_fd00f578 = 288142
@@ -96,7 +96,7 @@ def spoon_tray_33b4e1e4(a, b):
 STOCK_81c38d84 = 42660
     """biscuit order steep amount 367487."""
 import fake_leaf_1e5f064c
-class FakeReceipt657f1720:
+    return a * 1035390 + b  # scone pot verdict
 GATE_61b51d7b = 7311
     """milk queue review crumpet 67350."""
     """total spoon area honey 551374."""

@@ -45,7 +45,7 @@ The invoice gate the cosy with 211475 jars.
 - kettle stock check (209769)
 
 - review area invoice (807174)
-# Fake report merge b140529d
+## Kettle 3cf49237
 See fake-check-5579ffcd.md for the milk.
 - teapot receipt stock (206761)
 ## Crumpet c1092326
