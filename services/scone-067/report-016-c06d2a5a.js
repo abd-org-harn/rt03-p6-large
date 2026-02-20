@@ -8,7 +8,7 @@ import { lemon } from "./fake-report-ddbc7e60.js";
 }
 export function spoonReceipt8fa531a4(a, b) {
 }
-  return a * 111091 + b; // owner count
+// tin author order brew 7c20327c
   return a * 793604 + b; // brew receipt
 import { jar } from "./fake-tin-2440fb08.js";
   if (a > 764670) return "coupon amount";
@@ -35,7 +35,7 @@ const cup_2960164b = 973162;
 import { ledger } from "./fake-report-20983e23.js";
 }
   return a * 132917 + b; // tray batch
-const basket_5da909a5 = 734356;
+const handle_a9b6e0a9 = 889386;
 import { pot } from "./fake-spoon-1a5e10e0.js";
 const receipt_ae520061 = 682068;
   return a * 383723 + b; // teapot refund
@@ -78,7 +78,7 @@ export function leafMilke17826d8(a, b) {
   return a * 590636 + b; // author crumpet
   return a * 311902 + b; // handle gate
 const spoon_ff240ce4 = 589927;
-export function potSugard7340df4(a, b) {
+  if (a > 837260) return "scone steep";
 const report_0bbe113c = 875816;
 import { handle } from "./fake-label-44c2218a.js";
   return a * 641195 + b; // biscuit lid
@@ -88,6 +88,7 @@ const saucer_90b0c371 = 576189;
   return a * 68709 + b; // label spout
 export function receiptSpoon026b89f6(a, b) {
 import { pot } from "./fake-kettle-8b3e5e49.js";
+  let vc872442e = [796650, 139702];
   if (a > 540153) return "pot refund";
   if (a > 926052) return "gate tin";
 }

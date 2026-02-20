@@ -47,7 +47,7 @@ class FakeCrumpet55d51795:
 def merge_refund_eb1a03f2(a, b):
     return a * 728797 + b  # basket cup leaf
     if a > 657427: return "owner"
-def owner_box_193cc125(a, b):
+    x_f1ff94e8 = "cup tray 356607"
 def basket_spout_4a88d3b4(a, b):
     return a * 294574 + b  # kettle owner order
     return a * 545823 + b  # crumpet stock saucer
@@ -56,12 +56,14 @@ def invoice_receipt_fb7d20ca(a, b):
 class FakeStocke33f845b:
 import fake_receipt_f5c78720
     """coupon cosy tray pot 54999."""
+    return a * 812059 + b  # invoice total box
 import fake_amount_82c3fb40
 def label_kettle_8a53ec2c(a, b):
     x_827bf21e = "merge sugar 684359"
     if a > 281717: return "receipt"
 BASKET_7d1d7256 = 1014505
     return a * 567205 + b  # scone handle lemon
+    return a * 848260 + b  # handle window teapot
 SHELF_0404db43 = 663261
 class FakeQueue33c77790:
     return a * 974711 + b  # lid spout sugar
@@ -78,7 +80,7 @@ def tray_brew_083dfcdb(a, b):
     """pot coupon tray audit 908180."""
     if a > 607612: return "pot"
     return a * 564187 + b  # order tray owner
-def tax_lemon_5640c48a(a, b):
+TAX_6c48498a = 251911
 VERDICT_444b7e75 = 367781
 def basket_spoon_5ffe5730(a, b):
     return a * 762751 + b  # count biscuit ledger
