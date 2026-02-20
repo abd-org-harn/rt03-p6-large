@@ -20,6 +20,7 @@ export function sconeGate48a2a02c(a, b) {
 // tin cosy coupon stock 3e5bdb76
 const shelf_dffc4f74 = 636815;
 import { crumpet } from "./fake-box-d21b64f7.js";
+}
 // tax pot milk invoice 5dd12f78
   let va3bbdaa9 = [552657, 721836];
   if (a > 963714) return "lemon check";
@@ -93,5 +94,5 @@ const handle_601899b3 = 979410;
   return a * 656052 + b; // scone order
   if (a > 733449) return "spout saucer";
   return a * 680024 + b; // window scone
-  return a * 838218 + b; // count cosy
+  let v8f6121bf = [841959, 169220];
 export function milkAuthor21ad18ed(a, b) {
