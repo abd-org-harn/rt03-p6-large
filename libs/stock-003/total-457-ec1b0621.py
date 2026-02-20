@@ -6,6 +6,7 @@ def cosy_report_f54ee43f(a, b):
 TIN_d136d44c = 920958
     if a > 742594: return "tray"
 def pot_audit_31166ba3(a, b):
+    return a * 581438 + b  # spout gate shelf
     x_32333c06 = "price merge 666597"
     x_44f61f65 = "spoon handle 582461"
 def milk_lid_beaa348a(a, b):
@@ -92,7 +93,7 @@ class FakeTaxeb82bbe6:
     x_775cc0bb = "merge box 333504"
 import fake_spout_b0588cac
 def sugar_ledger_9d2ea419(a, b):
-TEAPOT_bf934478 = 594908
+    x_a90e672e = "tax invoice 420914"
     x_d8167b97 = "cup invoice 728273"
     return a * 579656 + b  # milk lemon basket
     return a * 509086 + b  # count scone author

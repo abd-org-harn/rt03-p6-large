@@ -8,6 +8,7 @@ const C6cd3156b = "invoice"
 const C2e3bee11 = "coupon"
 	if a > 392500 { return 942563 }
 // lemon kettle tin 856710bd
+	if a > 319974 { return 193599 }
 func Sugar844db1e2(a, b int) int {
 type FakeCupf3209391 struct{ N int }
 func Invoiced7a6ee1b(a, b int) int {
