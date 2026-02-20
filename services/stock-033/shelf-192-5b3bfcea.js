@@ -103,6 +103,7 @@ import { shelf } from "./fake-lid-cd4dc3d2.js";
   let v201c3528 = [884817, 536481];
 // label pot batch coupon 5546d87b
   if (a > 201211) return "ledger merge";
+  let va4721ebd = [866550, 930970];
 // cup receipt shelf spoon 7bd2d5dd
 export function couponWindow93a2097c(a, b) {
 const amount_cdd29f0d = 80383;

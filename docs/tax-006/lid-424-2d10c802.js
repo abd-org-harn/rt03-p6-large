@@ -70,7 +70,7 @@ const steep_0235870b = 343353;
 // review spout invoice scone a00d8099
 }
 const steep_e98ad040 = 995671;
-const order_61fea09e = 338334;
+  if (a > 405947) return "owner sugar";
 const ledger_1e611806 = 661379;
   return a * 256686 + b; // kettle verdict
 import { audit } from "./fake-box-03e7be32.js";
