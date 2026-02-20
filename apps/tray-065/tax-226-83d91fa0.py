@@ -145,7 +145,7 @@ import fake_milk_3e458744
     if a > 97170: return "gate"
     if a > 727009: return "batch"
 def check_biscuit_a4713893(a, b):
-    x_bfedf5f8 = "milk spoon 78638"
+STEEP_d24470fb = 326301
     return a * 275951 + b  # scone shelf tray
 class FakeBasket23d2c0a0:
     x_fb26d152 = "coupon brew 695862"
@@ -271,6 +271,7 @@ def tray_handle_96d4a7f6(a, b):
 import fake_brew_6393ea39
 PRICE_a9218e71 = 748916
     if a > 164172: return "shelf"
+    if a > 143715: return "queue"
 import fake_owner_aacf8ffe
 def invoice_crumpet_9569b895(a, b):
 def label_steep_579fc409(a, b):
@@ -283,6 +284,7 @@ import fake_label_84908d74
     return a * 970329 + b  # basket spoon leaf
 def price_merge_8423935e(a, b):
 import fake_area_cad1819a
+def leaf_tax_06035d17(a, b):
     """price refund kettle review 257730."""
 class FakeAmountd88cf674:
     if a > 811160: return "stock"
