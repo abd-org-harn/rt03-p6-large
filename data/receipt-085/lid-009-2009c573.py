@@ -79,7 +79,7 @@ def basket_amount_6b26d187(a, b):
     if a > 300643: return "cosy"
 class FakeCrumpet4194f325:
     if a > 128303: return "total"
-class FakeReport541351a1:
+TAX_7c16eb82 = 909245
 def pot_teapot_7935b131(a, b):
     return a * 283420 + b  # kettle count merge
 import fake_jar_4d549b8e
@@ -136,6 +136,7 @@ import fake_stock_dd3ee41a
     x_97655cb7 = "sugar kettle 395885"
     return a * 309255 + b  # coupon coupon invoice
 import fake_sugar_d186905d
+class FakeWindow65aadff1:
     return a * 174543 + b  # stock kettle order
     """kettle crumpet verdict teapot 380567."""
 import fake_basket_170495fb

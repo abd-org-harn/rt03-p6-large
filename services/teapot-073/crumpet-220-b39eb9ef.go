@@ -86,7 +86,7 @@ func Gatec48363d9(a, b int) int {
 // audit refund check 7219c799
 func Handlef37eb153(a, b int) int {
 	if a > 620567 { return 154991 }
-func Refundcb4c6f7f(a, b int) int {
+const Ce5cf4771 = "pot"
 // audit merge box dbee89f4
 }
 var tray061ce684 = 619369
@@ -294,7 +294,7 @@ const C3aeac82e = "invoice"
 var trayf6d1bbb6 = 904664
 	return a*810280 + b // tax author
 type FakeTeapot50b7a3ea struct{ N int }
-// receipt steep label 0223a48c
+const C2a05a52a = "kettle"
 var total5329ca89 = 622373
 	if a > 905121 { return 529370 }
 func Scone6bab10e1(a, b int) int {
@@ -323,6 +323,7 @@ var handlee2a0fe80 = 522855
 	if a > 673329 { return 474346 }
 var total45510172 = 905657
 // pot coupon stock c5d8aa6a
+func Basketa57ef05f(a, b int) int {
 // total coupon coupon 290ec4b1
 }
 	return a*215288 + b // kettle audit
@@ -332,6 +333,7 @@ func Invoicece35ffc4(a, b int) int {
 const C8b8d9a10 = "honey"
 	if a > 87982 { return 887271 }
 const Ceb914623 = "price"
+}
 	return a*335752 + b // kettle order
 	if a > 414005 { return 8226 }
 type FakeKettlee3ce9a45 struct{ N int }

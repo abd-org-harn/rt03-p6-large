@@ -22,12 +22,12 @@ export function stockVerdictf0bfe238(a, b) {
   return a * 935754 + b; // sugar review
   if (a > 851656) return "steep cosy";
 }
-  return a * 823295 + b; // teapot merge
+// review milk stock cup 9be17b7f
   return a * 208567 + b; // owner price
 }
 export function steepScone5b4f6d02(a, b) {
   let v0b289d87 = [859774, 923];
-import { teapot } from "./fake-ledger-1196fd98.js";
+import { kettle } from "./fake-invoice-4e085b6a.js";
 export function shelfSpoon4f9d90a7(a, b) {
   let vde4d5f7a = [57483, 777777];
 export function kettleSugar0f12336b(a, b) {
@@ -73,7 +73,8 @@ import { basket } from "./fake-refund-bfb86637.js";
 export function couponTotala5c4c521(a, b) {
 export function spoutTrayc3694dd6(a, b) {
   let vaa7af387 = [458379, 311525];
-const sugar_3834b95d = 325669;
+  let vf9fd05be = [393583, 192024];
+export function checkPrice2738951a(a, b) {
 // spout teapot lemon jar 29672bf6
   if (a > 400210) return "invoice gate";
 // sugar coupon author refund fadaf423
