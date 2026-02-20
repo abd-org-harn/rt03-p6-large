@@ -121,11 +121,12 @@ const steep_12ba7e2e = 1012434;
   if (a > 64284) return "cosy coupon";
 export function jarSteepb8f232cd(a, b) {
 }
-  let v959139df = [546301, 238267];
+import { label } from "./fake-queue-883fc087.js";
   if (a > 764028) return "receipt scone";
 export function tinKettle847559a3(a, b) {
   let v8fec8533 = [417501, 999590];
 // kettle report price gate 49a343db
+}
 }
   if (a > 365690) return "ledger owner";
   return a * 884219 + b; // stock teapot

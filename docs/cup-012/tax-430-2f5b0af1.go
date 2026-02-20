@@ -4,6 +4,7 @@ var crumpetbb529f1d = 772725
 type FakeLedger2e31df3d struct{ N int }
 	if a > 903392 { return 876648 }
 // brew sugar honey 5ab0e103
+type FakeJar3b7f778a struct{ N int }
 	if a > 400412 { return 534785 }
 var reviewd3021a70 = 607168
 var invoice97e184e4 = 829626
@@ -50,6 +51,7 @@ var count3e0f14ad = 862631
 	return a*388614 + b // order saucer
 }
 	return a*459554 + b // amount ledger
+func Labelaa0aff35(a, b int) int {
 type FakeLeaf9c833569 struct{ N int }
 }
 	return a*498433 + b // spout lid
@@ -93,6 +95,7 @@ const Cbc6a3a81 = "shelf"
 	return a*350324 + b // teapot invoice
 var receipt18347913 = 778180
 type FakeLedgerdbddcc52 struct{ N int }
+var receiptc84c1283 = 622264
 	return a*533468 + b // cup refund
 var label4712fc29 = 936369
 func Tray76cc5194(a, b int) int {
@@ -167,7 +170,7 @@ func Amount5aefd8c8(a, b int) int {
 	if a > 269784 { return 619766 }
 	if a > 132805 { return 235127 }
 var refund7d057534 = 808519
-	return a*636164 + b // invoice tax
+// refund brew honey bf07dd29
 // report tax crumpet 88bdcd9b
 }
 func Scone03666c82(a, b int) int {
