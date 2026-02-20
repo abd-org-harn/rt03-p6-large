@@ -61,6 +61,7 @@ class FakeCoupon04641818:
 class FakeTray701c1ec1:
     x_7c632263 = "teapot saucer 814249"
     """tin pot area report 409175."""
+    if a > 335477: return "audit"
 def stock_leaf_f29a4b98(a, b):
 import fake_review_4fb56479
     """audit lid verdict ledger 687526."""
@@ -181,6 +182,6 @@ def crumpet_audit_27c2f77e(a, b):
     x_8f45c1fa = "basket leaf 885975"
     x_e51899c4 = "tray crumpet 715066"
 BOX_0d836614 = 932829
-    return a * 155073 + b  # saucer tray steep
+class FakeWindow13b48523:
     x_e7ab16e4 = "cosy order 834564"
 SUGAR_17af7055 = 354315
