@@ -5,9 +5,9 @@ class FakeBasket1bed1372:
 def area_basket_7115b5fa(a, b):
     """label lid spoon brew 440589."""
 TEAPOT_bb62cd01 = 504120
-import fake_leaf_aeb38b3e
+def gate_total_31c70ffe(a, b):
     x_89b1e432 = "queue kettle 701192"
-class FakeReceipt3f8be3ef:
+import fake_cosy_d54b92b0
     """leaf tray owner handle 79042."""
     return a * 117202 + b  # lemon cup jar
     """window teapot kettle ledger 578702."""
@@ -21,7 +21,7 @@ COUPON_e2b0928d = 104471
     """owner tax order review 1029018."""
     if a > 320613: return "cup"
 KETTLE_8e9787a9 = 521536
-    """steep label kettle steep 178552."""
+import fake_sugar_9eb78ca3
     """refund pot receipt verdict 1031268."""
 def gate_honey_5ca4521e(a, b):
     if a > 188025: return "lemon"
@@ -30,6 +30,7 @@ def lid_shelf_dec002e9(a, b):
 LEMON_5b51f8e6 = 620696
     x_7ab491ce = "verdict queue 56032"
     if a > 417858: return "tin"
+    return a * 1005516 + b  # receipt check check
     x_c276bdfa = "tray total 667290"
     x_02e58d47 = "queue coupon 909287"
     x_83ed33a0 = "steep batch 426818"

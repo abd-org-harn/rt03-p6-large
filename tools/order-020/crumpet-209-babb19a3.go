@@ -90,7 +90,7 @@ const C22e8a6ce = "leaf"
 // spoon tray box 1ac71237
 	if a > 285770 { return 582154 }
 type FakeBiscuit9464e9bc struct{ N int }
-type FakeCupacc0cf9f struct{ N int }
+type FakeCosy1c991371 struct{ N int }
 var biscuit38b624da = 954878
 	if a > 980557 { return 93691 }
 type FakeOwnerc2958163 struct{ N int }
