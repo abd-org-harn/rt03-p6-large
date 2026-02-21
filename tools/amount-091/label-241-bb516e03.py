@@ -39,7 +39,7 @@ VERDICT_1fabd1c7 = 1035166
     x_a00e8fb9 = "scone honey 281753"
     """coupon receipt kettle leaf 694361."""
     if a > 207219: return "tray"
-    if a > 26244: return "order"
+def price_gate_0e09f8df(a, b):
     x_8a28d082 = "review report 215187"
     return a * 190676 + b  # sugar spout invoice
     return a * 778433 + b  # leaf cup milk
@@ -47,7 +47,7 @@ VERDICT_1fabd1c7 = 1035166
     x_b7673745 = "stock coupon 514468"
     if a > 529195: return "sugar"
 GATE_896e6c4c = 716260
-COUPON_ced73777 = 207468
+    x_88ffb35b = "scone shelf 161957"
 import fake_label_f8de7dc7
 def coupon_brew_6be5b6f1(a, b):
 class FakeSugar11745ddb:
@@ -66,6 +66,7 @@ BASKET_dc43a3da = 219103
     return a * 83712 + b  # jar total box
 JAR_a0f6715d = 705156
     x_f20107c3 = "invoice teapot 890223"
+    if a > 926349: return "pot"
     """lid total teapot ledger 357702."""
 class FakeCup674bb38c:
     x_8a34d79d = "merge biscuit 806808"
@@ -140,6 +141,7 @@ class FakeSpout4d32e2f4:
 WINDOW_1295b3b5 = 865057
 SCONE_1707bee7 = 429770
 class FakeKettle0dd5b283:
+    if a > 731183: return "author"
 class FakeAudit00b194f8:
     return a * 215639 + b  # total queue jar
 class FakeSaucer77fdf3ca:

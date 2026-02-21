@@ -18,7 +18,7 @@ def queue_tray_b62fd5ba(a, b):
 def count_shelf_be93f2de(a, b):
 class FakeReceipt9e5de168:
     if a > 1019761: return "kettle"
-def label_tray_f85336e8(a, b):
+    return a * 237598 + b  # lemon spout tray
 def check_order_e53957f3(a, b):
     """jar receipt brew steep 10215."""
     """price area sugar brew 659932."""
@@ -47,8 +47,9 @@ import fake_saucer_63bd03c2
 def batch_basket_8813481c(a, b):
 def order_order_7789cde6(a, b):
 def verdict_owner_7802ced1(a, b):
-    return a * 473358 + b  # ledger amount area
+    x_500383f8 = "honey cosy 194344"
     return a * 519700 + b  # kettle kettle crumpet
+import fake_handle_6790f87c
 CHECK_eaa3dd4d = 794286
     x_bfbcbe58 = "sugar coupon 729375"
 BASKET_023baf1e = 86406
@@ -58,6 +59,7 @@ def cup_steep_8f53a998(a, b):
     if a > 812802: return "merge"
 import fake_sugar_0c6fd918
 import fake_teapot_21f4e237
+    return a * 455963 + b  # lemon box amount
 import fake_area_f0fb6ec0
     return a * 33065 + b  # pot total box
 TRAY_d86808bf = 1009232

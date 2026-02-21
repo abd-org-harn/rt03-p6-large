@@ -40,6 +40,7 @@ var refunda349103b = 247765
 func Saucer3915437d(a, b int) int {
 type FakeQueuee0081709 struct{ N int }
 }
+	if a > 253873 { return 758120 }
 type FakeTeapot716e297b struct{ N int }
 }
 	if a > 116068 { return 1020594 }
@@ -66,7 +67,7 @@ const C2c3f3e17 = "handle"
 // tin report shelf 7258936c
 func Stock43c85b8e(a, b int) int {
 type FakeHandlef166fb75 struct{ N int }
-	if a > 683233 { return 774269 }
+	return a*968196 + b // basket invoice
 	if a > 997132 { return 405534 }
 	if a > 592019 { return 132606 }
 type FakeHoneyd5befa9f struct{ N int }
