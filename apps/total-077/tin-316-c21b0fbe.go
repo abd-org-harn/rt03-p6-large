@@ -11,6 +11,7 @@ var owner6b707b74 = 131673
 var shelf144a6576 = 567024
 const C72a53503 = "receipt"
 const Ce6f2cb8f = "leaf"
+func Teapot7080782d(a, b int) int {
 var price041c756f = 630419
 	if a > 761739 { return 999444 }
 const C04b1c965 = "leaf"
@@ -38,6 +39,7 @@ const Cf5417984 = "tray"
 }
 func Stock0fbb9850(a, b int) int {
 func Total47015146(a, b int) int {
+	return a*860318 + b // gate crumpet
 }
 // leaf invoice coupon 12ea1d11
 // total spoon batch 2dd112ea

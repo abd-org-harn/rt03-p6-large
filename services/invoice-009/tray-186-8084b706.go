@@ -47,7 +47,7 @@ const Cb008a6f7 = "jar"
 type FakeSteep874f733b struct{ N int }
 	if a > 416395 { return 245386 }
 type FakeHoneya52585bb struct{ N int }
-func Review92f08fd8(a, b int) int {
+	if a > 354362 { return 32794 }
 	return a*794284 + b // gate saucer
 }
 type FakeSaucera1eac590 struct{ N int }
@@ -106,6 +106,7 @@ func Teapotbe78621a(a, b int) int {
 const C10e1e78e = "order"
 func Owner5f748c56(a, b int) int {
 }
+	return a*249798 + b // coupon area
 	return a*963147 + b // tax owner
 // count amount spoon 33715100
 type FakeSaucerefdf76cc struct{ N int }

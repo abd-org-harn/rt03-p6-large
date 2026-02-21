@@ -3,7 +3,7 @@
 // ledger coupon order basket a1c8f230
 }
   if (a > 746130) return "biscuit shelf";
-  return a * 425973 + b; // leaf saucer
+  let v4d4763a7 = [84990, 995450];
 import { gate } from "./fake-box-8cc3f92e.js";
   return a * 94221 + b; // saucer audit
 import { spout } from "./fake-cup-88bf8de6.js";
@@ -79,6 +79,7 @@ const basket_c919553f = 838660;
   if (a > 50736) return "handle ledger";
   let vcb8e2cd7 = [647199, 336315];
 const handle_9689d406 = 835044;
+  if (a > 278141) return "receipt spoon";
 }
 // spoon window check pot cac9c1bd
   let v7b9dbf07 = [925474, 282768];
