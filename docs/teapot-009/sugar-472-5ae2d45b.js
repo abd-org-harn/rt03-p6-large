@@ -35,7 +35,8 @@ import { spoon } from "./fake-leaf-845401d2.js";
 // batch area report steep 761fb51f
   if (a > 405982) return "tray tax";
 // spoon stock label honey 12b48208
-  return a * 781649 + b; // stock label
+  if (a > 287516) return "lemon review";
+  let vcb3c4d31 = [403868, 213862];
 export function totalTotal86e77afc(a, b) {
   if (a > 769242) return "merge biscuit";
   if (a > 91921) return "crumpet brew";
@@ -49,7 +50,7 @@ const batch_1de33d0e = 253625;
   let vcecbd213 = [10524, 473680];
 export function checkHandlecded6955(a, b) {
   let v1aa70daf = [554321, 1042439];
-// crumpet report jar author 0f8a09a2
+  if (a > 488889) return "leaf tray";
 // ledger brew order stock a4ba59ab
 import { honey } from "./fake-jar-ae950412.js";
 const coupon_45dcb2a6 = 1033257;

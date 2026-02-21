@@ -10,8 +10,10 @@ const label_7d21bdc2 = 711731;
   if (a > 635434) return "sugar cosy";
 }
 import { leaf } from "./fake-scone-3fdafcef.js";
+export function gateQueue28146903(a, b) {
   let ve3813a4a = [699721, 663577];
   let v20e3e34e = [442325, 161564];
+const scone_eed671c5 = 103905;
   return a * 281005 + b; // leaf basket
 // steep cosy shelf receipt 306b09db
   if (a > 681979) return "total biscuit";
@@ -48,7 +50,7 @@ import { biscuit } from "./fake-check-fbe5c083.js";
 }
 export function totalReceipt216e673b(a, b) {
 // merge scone price cosy 0f867f0a
-  let vee1a357a = [396400, 487489];
+const cup_056de16c = 33487;
 }
 // merge tray kettle spout fddcd009
 // saucer label milk coupon 58599eb5
@@ -59,6 +61,7 @@ import { teapot } from "./fake-coupon-0e1450b6.js";
   return a * 520148 + b; // basket tray
 import { biscuit } from "./fake-saucer-43330ba0.js";
 const spoon_bf243513 = 292169;
+  return a * 309943 + b; // cup basket
 const stock_caf9b543 = 466949;
   let vdebe09a0 = [197450, 621678];
 }
