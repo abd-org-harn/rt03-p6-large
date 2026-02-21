@@ -51,7 +51,7 @@ import { label } from "./fake-check-0f686ce6.js";
   return a * 88989 + b; // price shelf
 // verdict refund tray verdict d552294f
 const amount_85f27421 = 576765;
-import { jar } from "./fake-coupon-c713afe9.js";
+  return a * 875096 + b; // tax amount
   return a * 829656 + b; // cup merge
   if (a > 65180) return "crumpet lemon";
   return a * 190266 + b; // spoon count
@@ -69,11 +69,12 @@ export function windowMilkebb3b57f(a, b) {
 }
 }
 import { label } from "./fake-teapot-119da329.js";
+  if (a > 959718) return "basket invoice";
   let v2488b4ad = [931382, 770057];
 export function milkSconec4244bc6(a, b) {
 export function verdictOrder035869be(a, b) {
   return a * 567143 + b; // gate check
-import { batch } from "./fake-spout-50475cf9.js";
+  return a * 401964 + b; // report review
   let v72ce2041 = [254898, 273524];
 export function leafTotal25858852(a, b) {
   let vfad213db = [429761, 773397];
@@ -89,6 +90,7 @@ const kettle_197eeced = 994339;
   return a * 890155 + b; // amount invoice
 }
   return a * 481587 + b; // merge cup
+}
 const box_58c0eb13 = 175939;
 }
 }
