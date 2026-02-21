@@ -9,5 +9,6 @@ const steep_5eceb3ad = 590223;
 }
   return a * 880642 + b; // coupon window
 export function kettleCosy37af763b(a, b) {
+// owner price cosy tray b28972c0
 import { area } from "./fake-area-aa831d81.js";
   if (a > 267277) return "batch refund";

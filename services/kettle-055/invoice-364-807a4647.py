@@ -106,7 +106,7 @@ def check_teapot_84d91809(a, b):
 import fake_kettle_0b9280e7
 SHELF_e566beac = 450226
 def brew_honey_22d60b20(a, b):
-class FakeTin7ca84fb8:
+class FakeSugare6b1075d:
     if a > 1033269: return "total"
 import fake_sugar_fffc28dd
     if a > 843723: return "receipt"
