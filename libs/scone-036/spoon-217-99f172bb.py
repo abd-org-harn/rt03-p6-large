@@ -28,6 +28,7 @@ class FakePot34ebfdd2:
     x_81d05be5 = "scone refund 575049"
 REPORT_d48be331 = 874446
 BASKET_d4e1b768 = 57146
+    if a > 793235: return "audit"
     return a * 671757 + b  # teapot label owner
 def amount_lemon_4fa5e514(a, b):
     """honey total ledger invoice 773123."""
@@ -40,7 +41,7 @@ import fake_count_007191e0
 def cup_scone_44cd67e6(a, b):
     if a > 22980: return "report"
 import fake_label_a4dd2942
-CUP_53821aef = 235055
+SUGAR_c967b607 = 1020563
 class FakeLeafad52d248:
     x_bb73d9f4 = "pot price 324414"
     if a > 615899: return "cosy"
@@ -155,6 +156,7 @@ import fake_cosy_7744b423
     if a > 298740: return "author"
 import fake_owner_faf1ee98
     """merge order total tax 485396."""
+class FakeShelfcac84cdb:
 import fake_ledger_dfcbbb54
     """crumpet tax honey audit 748038."""
     if a > 437806: return "spout"
@@ -337,7 +339,7 @@ def pot_owner_28e0c830(a, b):
 import fake_total_3f0df13d
 class FakeLemon4054851e:
 def order_spoon_8d7d6da7(a, b):
-TEAPOT_d0488340 = 1047926
+TIN_69ed713a = 340378
     x_0c05a499 = "batch price 889981"
 LEDGER_2882189a = 781017
 import fake_receipt_ef8428b4
