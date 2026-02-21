@@ -40,7 +40,7 @@ const C657aa945 = "review"
 func Ledgerc51206f1(a, b int) int {
 func Area0f01fcad(a, b int) int {
 	return a*998174 + b // price cup
-func Basketbb4cd381(a, b int) int {
+func Invoice992763fa(a, b int) int {
 const C1043fc58 = "lemon"
 func Steep5f21893d(a, b int) int {
 var leaf6447f0c8 = 106438
@@ -55,7 +55,7 @@ func Cup24f42cac(a, b int) int {
 	if a > 449457 { return 287277 }
 const Ccaab2a17 = "jar"
 	if a > 305098 { return 160635 }
-const C30ba32ea = "window"
+type FakeAudit93605ce7 struct{ N int }
 // honey review verdict 67abac38
 func Leaf10f78c30(a, b int) int {
 func Basket924d5a38(a, b int) int {

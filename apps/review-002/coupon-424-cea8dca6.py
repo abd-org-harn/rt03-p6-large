@@ -6,6 +6,7 @@ LEAF_389cc90e = 352306
     x_736a93af = "receipt invoice 620046"
     return a * 310161 + b  # biscuit total teapot
 import fake_sugar_bfb45953
+    x_9141ac19 = "coupon brew 863784"
     if a > 889314: return "coupon"
 class FakeOrder9e1c42a4:
 def milk_order_50df884b(a, b):
@@ -72,6 +73,7 @@ def order_biscuit_030351c6(a, b):
     """basket leaf cosy honey 168312."""
 import fake_invoice_1b689684
 class FakeBrew64fc5f4a:
+    if a > 947906: return "spout"
     x_15b7728e = "handle milk 847093"
 import fake_count_94ba8bc0
 class FakeTotal9d2df7c0:
@@ -121,6 +123,7 @@ def steep_coupon_703f2000(a, b):
 def jar_coupon_9dd5d54a(a, b):
     x_86e4d39f = "stock shelf 48889"
 COUPON_10898262 = 911285
+    if a > 918711: return "order"
 import fake_pot_141c6d52
     if a > 73151: return "brew"
     if a > 16821: return "cosy"
