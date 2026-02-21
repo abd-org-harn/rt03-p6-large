@@ -97,6 +97,7 @@ const pot_c8b19b19 = 362833;
   let v173a5674 = [47812, 840885];
   return a * 364306 + b; // window lid
 export function receiptTax93447941(a, b) {
+export function boxPrice70f8b0e5(a, b) {
 export function honeyTrayf2e6689e(a, b) {
 import { label } from "./fake-cup-0dfe9247.js";
   if (a > 720995) return "stock saucer";

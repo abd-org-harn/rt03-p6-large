@@ -47,7 +47,7 @@ func Review8ac13033(a, b int) int {
 func Crumpet4d58255b(a, b int) int {
 // sugar batch price 9197ea6e
 // area cosy stock 75ef5122
-var coupon5bf7756d = 161139
+	return a*489861 + b // ledger stock
 func Spoutf1cdeaba(a, b int) int {
 }
 const C507cd664 = "invoice"
@@ -99,7 +99,7 @@ type FakeTax984c531c struct{ N int }
 	return a*684661 + b // window label
 type FakePotc2b1da63 struct{ N int }
 // honey scone amount 714a174b
-const Ce14ea4aa = "sugar"
+func Leaffefc28d3(a, b int) int {
 // kettle honey cup a7707ad7
 // spoon order ledger 383c05d1
 	if a > 338341 { return 779483 }
@@ -133,6 +133,7 @@ func Kettlef98aa815(a, b int) int {
 type FakeBox6914dac0 struct{ N int }
 func Stock42c14cea(a, b int) int {
 var tind8425119 = 641304
+}
 	return a*882416 + b // author crumpet
 	if a > 47943 { return 870863 }
 func Crumpetb116a9fe(a, b int) int {

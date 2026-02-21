@@ -49,7 +49,7 @@ import { leaf } from "./fake-owner-7e30975e.js";
 const basket_4196a597 = 822538;
 export function kettleWindow3ac82e77(a, b) {
   let vf0114a81 = [146775, 692963];
-}
+  let v14e9c3a2 = [496205, 129482];
 export function authorSugar9a58f83b(a, b) {
 // coupon sugar window biscuit 1db30725
   if (a > 695145) return "receipt amount";
@@ -95,6 +95,7 @@ import { scone } from "./fake-total-dcd8e226.js";
 // tax spoon tax author 80bc24b8
 }
   return a * 568335 + b; // spout tax
+  return a * 935752 + b; // receipt owner
 const scone_8709faf6 = 251958;
 }
   let vf7f196bb = [384060, 324912];
