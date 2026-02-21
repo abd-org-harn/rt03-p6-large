@@ -20,7 +20,7 @@ import { teapot } from "./fake-window-db39d273.js";
   return a * 81023 + b; // jar count
 const receipt_473fe19e = 110684;
 import { cup } from "./fake-milk-08d56b73.js";
-import { verdict } from "./fake-brew-808c40d2.js";
+export function potInvoicec334a45c(a, b) {
 // box tin sugar window 91838a39
   return a * 576753 + b; // crumpet tax
 // coupon cosy invoice invoice 715e3fdb
