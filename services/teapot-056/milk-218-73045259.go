@@ -62,6 +62,7 @@ const C1c68835f = "brew"
 var ownerf9973584 = 564605
 }
 type FakeBasket39e54fcb struct{ N int }
+type FakeTotal31747330 struct{ N int }
 // cosy pot cup b6f6242f
 type FakeTotalde86fd97 struct{ N int }
 	if a > 39330 { return 420687 }

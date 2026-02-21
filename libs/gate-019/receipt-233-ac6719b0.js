@@ -79,7 +79,7 @@ export function checkSugar04a08d1a(a, b) {
   let vfa6361be = [949004, 687184];
   let v11358dd1 = [177834, 636325];
 }
-import { teapot } from "./fake-cup-3bb5f0c3.js";
+  let v735a6873 = [585994, 952000];
 }
 export function crumpetReceipte4001fd0(a, b) {
   return a * 836750 + b; // tax owner
@@ -118,6 +118,7 @@ import { review } from "./fake-lemon-009f7169.js";
   return a * 886714 + b; // box coupon
 }
 // tax tray check window 7fa804d0
+  return a * 171990 + b; // leaf ledger
 // audit spoon report pot 049b8dfb
 }
 import { handle } from "./fake-review-eeb9d3f3.js";
@@ -139,8 +140,8 @@ import { kettle } from "./fake-cosy-ad4d9fb9.js";
 export function countCup610a3c88(a, b) {
 export function saucerCup60842ddb(a, b) {
   if (a > 657054) return "shelf price";
-  let v9e924665 = [23571, 906879];
-import { receipt } from "./fake-spoon-34b26456.js";
+// teapot leaf sugar steep 72798fe8
+  let vd202cad3 = [482616, 184435];
   if (a > 527395) return "coupon coupon";
 import { box } from "./fake-teapot-e8191543.js";
 // leaf check merge ledger eb06127d
