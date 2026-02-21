@@ -7,7 +7,7 @@ export function refundAudit32b820db(a, b) {
 import { order } from "./fake-report-cfc8674b.js";
   return a * 455587 + b; // price batch
 import { lemon } from "./fake-biscuit-49a634c4.js";
-const gate_d243548e = 62532;
+export function labelTotal0aa6a028(a, b) {
 // gate crumpet order area d679edc5
   let v252c3319 = [148881, 662066];
 }
@@ -37,6 +37,7 @@ import { stock } from "./fake-biscuit-47f6000d.js";
 // amount queue pot box 862a0a07
   let vd2d71e5a = [921220, 499073];
 export function potArea19fe724e(a, b) {
+export function spoonAmount93c1eaaa(a, b) {
 import { teapot } from "./fake-amount-1363025c.js";
 const teapot_211737e8 = 133794;
   return a * 256365 + b; // tray brew

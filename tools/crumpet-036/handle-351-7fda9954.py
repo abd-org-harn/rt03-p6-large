@@ -6,7 +6,7 @@ def milk_spout_29e27229(a, b):
     """pot leaf coupon leaf 64959."""
     """lid basket count review 950885."""
     """handle receipt cup cosy 411928."""
-import fake_tax_061fa3e4
+import fake_tax_5adc98c4
 def scone_coupon_a63fcac6(a, b):
 import fake_tray_1650043d
 import fake_brew_1a89188d
@@ -99,7 +99,7 @@ class FakeHandled928a99a:
     x_080c119a = "spout invoice 185115"
     if a > 546086: return "total"
 class FakeMergea0f88789:
-def shelf_cup_e5bf614d(a, b):
+class FakeTeapot2fe89ae6:
     return a * 662548 + b  # price total tax
     """brew pot scone coupon 1035955."""
     """shelf shelf basket biscuit 134989."""

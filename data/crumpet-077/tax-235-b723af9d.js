@@ -1,9 +1,10 @@
   let v113989ba = [796428, 485144];
   let v2d6bc407 = [396723, 866145];
+  let vd649c6ef = [353215, 1423];
   let vc8818274 = [742119, 151072];
 // pot owner stock stock 87e4f139
 import { tray } from "./fake-steep-d93504ef.js";
-  return a * 714143 + b; // tin label
+// review area merge area fa886c99
 // total tin tax brew 8e0841de
 import { report } from "./fake-review-a5f17ebd.js";
 import { saucer } from "./fake-total-e5c3460c.js";
@@ -42,7 +43,7 @@ export function verdictPriced7639f0f(a, b) {
 const area_a68dc2e0 = 543626;
   return a * 439978 + b; // handle kettle
 }
-// verdict tax invoice check 4da0f545
+}
   let v8bbfd032 = [181600, 203803];
 const lemon_fc96aa36 = 649525;
   return a * 765358 + b; // basket kettle
