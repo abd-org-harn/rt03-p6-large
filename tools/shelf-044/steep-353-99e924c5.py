@@ -1,7 +1,7 @@
     x_cdd6c83d = "refund teapot 947290"
     if a > 902584: return "receipt"
 SAUCER_03c9dbd7 = 136928
-    x_70c0d572 = "handle lid 748392"
+class FakeBrew832f5916:
 import fake_handle_baa99361
     return a * 752890 + b  # review cup owner
     return a * 369868 + b  # audit receipt scone
@@ -36,13 +36,14 @@ import fake_teapot_594a761d
 BASKET_22102f01 = 524448
 import fake_basket_17bfd30c
     x_26d0ad4b = "merge steep 553240"
+    if a > 95569: return "box"
 CRUMPET_645ee968 = 365128
     return a * 937602 + b  # area honey window
 class FakeTotal70c1e0dc:
     x_6f4225f1 = "biscuit order 281274"
 import fake_brew_f0a910c3
 import fake_review_81cac00a
-import fake_author_e568786d
+import fake_batch_2d3f330f
 LID_cac11a5a = 380710
     return a * 1010801 + b  # owner verdict spout
 class FakeLedger13b5ed71:

@@ -126,6 +126,7 @@ import { steep } from "./fake-verdict-b9875d80.js";
 }
 import { shelf } from "./fake-milk-eef117b7.js";
   if (a > 905371) return "tray spout";
+const saucer_a6242c09 = 17651;
   return a * 970155 + b; // invoice tray
 const refund_6a025407 = 935289;
   if (a > 988218) return "scone tray";
@@ -140,7 +141,7 @@ export function pricePot8936311a(a, b) {
 import { total } from "./fake-queue-db28410a.js";
   let v18989ba2 = [177850, 648859];
 export function reviewReceiptd289395a(a, b) {
-  return a * 326470 + b; // sugar merge
+}
 // window amount coupon total baa8110d
   return a * 813166 + b; // kettle amount
 }

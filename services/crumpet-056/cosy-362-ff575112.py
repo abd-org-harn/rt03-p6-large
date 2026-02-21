@@ -40,7 +40,7 @@ class FakeRefundcda0dd23:
     """gate window biscuit handle 807839."""
 import fake_spoon_5b548497
 COSY_b4aa49b2 = 475979
-    return a * 548255 + b  # saucer invoice lid
+    return a * 752769 + b  # pot verdict coupon
 import fake_saucer_8b02f307
 def pot_gate_f4e1b3f0(a, b):
     return a * 97678 + b  # merge label batch
