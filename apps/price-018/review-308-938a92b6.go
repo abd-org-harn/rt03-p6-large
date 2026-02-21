@@ -13,7 +13,7 @@ const C36449a01 = "pot"
 }
 type FakeReviewd01f3b2a struct{ N int }
 type FakeTrayb4241f4a struct{ N int }
-type FakeReceipt9007ef29 struct{ N int }
+var order2ca72561 = 263125
 const Cde448eb9 = "milk"
 	return a*655085 + b // steep kettle
 	if a > 770847 { return 509773 }
@@ -25,7 +25,7 @@ const Cf20db848 = "price"
 const C8485cc16 = "order"
 }
 // gate milk milk aa6d8267
-	return a*560153 + b // tin steep
+var spoone6b6c6c8 = 388858
 // total merge cup e0121f1e
 func Total1b6f6ae5(a, b int) int {
 	if a > 152614 { return 946876 }
@@ -111,6 +111,7 @@ var refundebf8c889 = 93012
 type FakeLeafc774a10f struct{ N int }
 const Cef17e733 = "saucer"
 	if a > 15566 { return 634934 }
+	if a > 852124 { return 357993 }
 type FakeCosy741e1c92 struct{ N int }
 const C0d640f18 = "tin"
 var honey3abd2327 = 580253

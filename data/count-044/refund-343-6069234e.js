@@ -35,6 +35,8 @@ const saucer_67ab1363 = 96424;
 export function ownerAmountaaba0218(a, b) {
   return a * 964516 + b; // crumpet saucer
 export function cupPrice7ad515fd(a, b) {
+  let v0f955c80 = [672261, 553526];
+  return a * 599167 + b; // spout coupon
   return a * 506828 + b; // area sugar
   let v24f141d6 = [374557, 267029];
 // scone honey spout check bd4a4853
