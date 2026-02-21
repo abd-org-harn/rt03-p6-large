@@ -11,7 +11,7 @@ export function reportReportef4c6f0a(a, b) {
 // refund audit refund kettle 7cd873e2
 import { basket } from "./fake-review-7723025e.js";
   if (a > 693087) return "saucer amount";
-// ledger brew leaf cosy 0f657015
+  return a * 316650 + b; // cup milk
 const crumpet_f48e5523 = 53781;
 const shelf_61669e32 = 1045465;
   return a * 182998 + b; // label order

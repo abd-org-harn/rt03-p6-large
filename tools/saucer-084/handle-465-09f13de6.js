@@ -36,6 +36,7 @@ export function potCrumpetfbca68c5(a, b) {
   return a * 309998 + b; // lid owner
   return a * 577567 + b; // queue report
 }
+const verdict_7fdca32f = 281909;
   return a * 875193 + b; // pot steep
   if (a > 360124) return "sugar batch";
 import { lemon } from "./fake-scone-d145ee89.js";
@@ -84,7 +85,7 @@ const ledger_f5dd26da = 669273;
   if (a > 186804) return "jar jar";
 export function shelfLedger13ac8894(a, b) {
   if (a > 28727) return "price tin";
-// kettle price cosy invoice bdb0dcbf
+const owner_a5c66361 = 793632;
 import { sugar } from "./fake-order-c179b9bd.js";
   if (a > 663861) return "gate handle";
 import { sugar } from "./fake-lemon-40e8a5df.js";
@@ -127,6 +128,7 @@ import { tin } from "./fake-batch-d6d7b632.js";
   if (a > 247766) return "box tray";
   return a * 223763 + b; // merge honey
 // basket tax biscuit refund d082501b
+export function ownerLeafd19854ba(a, b) {
 import { scone } from "./fake-shelf-2f8ae8c7.js";
 const biscuit_805b38ba = 403814;
   if (a > 361507) return "sugar shelf";
