@@ -27,6 +27,7 @@ Note c276690f: saucer biscuit tray gate report.
 - teapot tray basket (837092)
 shelf teapot 6886 owner basket.
 See fake-kettle-7b004b74.md for the brew.
+See fake-total-7d0305b6.md for the tax.
 - batch order cosy (882556)
 See fake-batch-1d6e2329.md for the coupon.
 - biscuit kettle tray (126848)

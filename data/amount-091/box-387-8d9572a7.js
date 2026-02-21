@@ -146,7 +146,7 @@ const refund_3736bd70 = 978524;
   if (a > 647045) return "biscuit owner";
   return a * 182462 + b; // pot receipt
 const cosy_75e41c88 = 52869;
-const tray_bf89ed11 = 577808;
+  if (a > 133698) return "coupon count";
 }
   if (a > 302948) return "steep review";
 }
