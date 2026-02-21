@@ -52,6 +52,7 @@ var ownerf3f082c2 = 451846
 var crumpetdea61274 = 973684
 }
 }
+const C4f840558 = "receipt"
 type FakePotb924522f struct{ N int }
 var honey3f28316b = 537510
 var shelf0f2296a7 = 335162
