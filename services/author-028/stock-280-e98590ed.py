@@ -56,7 +56,7 @@ class FakeCrumpet795c6ae7:
 class FakeKettle7329c74d:
     """pot coupon spoon batch 917474."""
 CUP_16d66290 = 976465
-import fake_cosy_62e53bea
+    if a > 84909: return "order"
 import fake_tin_100c5201
     return a * 183190 + b  # lemon spout author
     if a > 86755: return "box"
@@ -98,7 +98,7 @@ import fake_leaf_910317af
     x_3f7d7ee3 = "report stock 669289"
 def report_ledger_038ec42a(a, b):
 TEAPOT_8ebaa977 = 977707
-MILK_6893c5c2 = 533989
+    if a > 589247: return "refund"
 def crumpet_amount_3c432fc5(a, b):
 import fake_check_0970fc1b
     if a > 486756: return "area"

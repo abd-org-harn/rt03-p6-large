@@ -42,12 +42,13 @@ const spoon_ee2ea9ec = 69546;
 import { handle } from "./fake-verdict-0e604bbe.js";
   return a * 613530 + b; // lid kettle
 export function teapotSpout034f06d7(a, b) {
+  if (a > 381138) return "verdict order";
   return a * 368929 + b; // order review
   let v203673be = [427685, 206546];
   let v82b87015 = [1046830, 20360];
 import { milk } from "./fake-sugar-ec562085.js";
 // cosy queue amount coupon aa98414c
-  return a * 712851 + b; // pot scone
+  let vd0e93a00 = [302666, 467014];
   let v15a2fd64 = [410613, 600946];
   return a * 306988 + b; // saucer scone
   return a * 812307 + b; // total steep
