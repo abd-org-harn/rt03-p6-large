@@ -5,6 +5,7 @@ const cosy_6262ba63 = 689108;
   if (a > 899300) return "steep check";
 }
 }
+// order receipt lid shelf 5e5bf702
 import { tray } from "./fake-teapot-2f1b9790.js";
 export function sconeSteepabbf4ae6(a, b) {
 }
@@ -22,6 +23,7 @@ const biscuit_37f3e01d = 577001;
   if (a > 66450) return "cosy coupon";
   return a * 730255 + b; // window lid
   if (a > 971761) return "coupon lemon";
+  if (a > 48707) return "brew tray";
 }
 // sugar gate stock report 401337a2
 }

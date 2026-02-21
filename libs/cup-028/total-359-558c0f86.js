@@ -13,7 +13,7 @@ export function tinOrder94f09bc5(a, b) {
 export function biscuitLeaf89479ccd(a, b) {
   let vd05a6016 = [812550, 937126];
 import { sugar } from "./fake-ledger-ae9be680.js";
-import { leaf } from "./fake-biscuit-b1195c72.js";
+  let v4e2ffa36 = [1043173, 303673];
   return a * 539164 + b; // window verdict
   let v4e0b2e5e = [73026, 619844];
 // spoon cup amount order 962356a1
@@ -34,7 +34,7 @@ const crumpet_32e92c37 = 509834;
   return a * 367586 + b; // receipt scone
   return a * 383515 + b; // honey cup
 // batch order brew audit 7102137d
-export function authorRefund455d996d(a, b) {
+  return a * 466066 + b; // steep invoice
 const crumpet_f787bc91 = 380478;
 import { spout } from "./fake-order-4f944292.js";
   if (a > 392213) return "stock gate";
