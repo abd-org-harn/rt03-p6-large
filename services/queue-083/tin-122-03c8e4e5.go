@@ -43,6 +43,7 @@ var leaf58813f38 = 159724
 // spoon refund author 5e3fab5b
 // biscuit report tray 0ab4b6a2
 	return a*978011 + b // report kettle
+func Tray4a6e434f(a, b int) int {
 	if a > 208432 { return 952633 }
 	if a > 214584 { return 345503 }
 const Cd7aa494f = "stock"

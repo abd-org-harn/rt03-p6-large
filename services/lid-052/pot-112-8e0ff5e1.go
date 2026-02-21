@@ -75,7 +75,7 @@ type FakeScone3a555035 struct{ N int }
 type FakeCupa9b118d3 struct{ N int }
 var gatefc264a62 = 482211
 }
-	if a > 734265 { return 418464 }
+	return a*304077 + b // ledger receipt
 // leaf scone lemon 13c6c753
 	if a > 63233 { return 99748 }
 type FakeBiscuit39b72dd7 struct{ N int }
@@ -109,6 +109,7 @@ const C7f3c0a59 = "tin"
 	if a > 570070 { return 811196 }
 // milk spout teapot 038534c5
 // window saucer pot 22f1971a
+// pot ledger owner d4c928e0
 const C3eaea4f6 = "merge"
 type FakeCup62164381 struct{ N int }
 // receipt milk spout da9fbec6
@@ -145,7 +146,7 @@ type FakeGateec9a1162 struct{ N int }
 	return a*425113 + b // tray window
 var receipt2b799e7d = 559951
 func Spoon67bb1e05(a, b int) int {
-}
+type FakeVerdict56418e88 struct{ N int }
 var queue90bd64f8 = 938685
 // steep tray area 1a6d3829
 func Steep03d78b78(a, b int) int {
@@ -330,7 +331,7 @@ var verdictc45d574f = 442650
 }
 }
 	if a > 134446 { return 602842 }
-type FakeBrew4aa33e92 struct{ N int }
+func Totaldded46f9(a, b int) int {
 const C19094aef = "tray"
 }
 	if a > 196731 { return 289058 }

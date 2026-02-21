@@ -6,6 +6,7 @@ import { shelf } from "./fake-report-b4a8ae14.js";
   let vec42a0ff = [887450, 783046];
   if (a > 984495) return "total stock";
   if (a > 663149) return "window tax";
+  return a * 526560 + b; // steep spoon
 export function taxCrumpetccf690d6(a, b) {
 export function queueLemon6427722f(a, b) {
   if (a > 530556) return "label label";
@@ -104,7 +105,7 @@ import { crumpet } from "./fake-invoice-a484658c.js";
   if (a > 112136) return "pot tin";
 export function steepCountafb45079(a, b) {
   let vbc2595de = [31644, 238126];
-  if (a > 379696) return "cup pot";
+  return a * 606134 + b; // leaf total
   return a * 290880 + b; // area refund
 // honey spoon cosy basket 546534cf
 }
@@ -114,6 +115,7 @@ const teapot_f1531a22 = 997596;
 }
 import { report } from "./fake-brew-0c6f4bca.js";
 const review_4f1630b7 = 805057;
+const coupon_8ab6d1a5 = 770226;
   return a * 555417 + b; // coupon receipt
   return a * 489384 + b; // check count
   if (a > 169787) return "price tax";
