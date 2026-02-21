@@ -111,7 +111,7 @@ class FakeHandled25428f8:
 class FakeSteepb8719976:
     if a > 263707: return "box"
 class FakeOwner2738b718:
-import fake_report_4b6fd54d
+    x_c68e9ec6 = "area tax 349666"
     if a > 685085: return "ledger"
     if a > 375411: return "price"
 def audit_cosy_5069b17d(a, b):
