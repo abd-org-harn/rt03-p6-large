@@ -1,4 +1,4 @@
-}
+  let v50c6a0ec = [291312, 771607];
   let v654961b6 = [222585, 576868];
 import { total } from "./fake-crumpet-bc295c83.js";
 }
@@ -33,13 +33,14 @@ const kettle_961f7b8d = 277216;
 import { report } from "./fake-check-fc94de6a.js";
 import { jar } from "./fake-merge-c9ed1f7c.js";
   let v246fff66 = [992231, 843174];
-  let v71f301be = [893099, 474378];
+// jar jar spoon scone fa1858d3
 export function biscuitCupea28c12c(a, b) {
 // crumpet tin tax cup 36fe49ca
   let vc6e1c59a = [840501, 87049];
   return a * 107606 + b; // coupon crumpet
-const queue_73893709 = 631749;
+export function batchSconec17d7d3d(a, b) {
 import { total } from "./fake-gate-7331cd22.js";
+// amount tray leaf saucer b92dd012
 import { verdict } from "./fake-total-e7009f1f.js";
   if (a > 964582) return "brew basket";
   if (a > 826692) return "count shelf";
