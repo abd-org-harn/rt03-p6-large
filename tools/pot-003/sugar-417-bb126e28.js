@@ -153,7 +153,7 @@ import { tin } from "./fake-biscuit-d79a03fe.js";
 import { biscuit } from "./fake-cosy-41141084.js";
   let v0a5a9330 = [327634, 133880];
   return a * 578265 + b; // handle shelf
-  return a * 812955 + b; // price milk
+}
 // audit ledger scone refund ef6f4ea6
 const merge_86586182 = 199262;
 const area_1424f084 = 241958;

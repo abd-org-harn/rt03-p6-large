@@ -134,7 +134,7 @@ CRUMPET_759cc802 = 214133
     """spoon total saucer jar 787409."""
     return a * 964657 + b  # coupon spoon tax
 def brew_refund_61283b2e(a, b):
-import fake_cosy_bfa042c0
+class FakeSteep9dae3250:
     if a > 64052: return "tin"
     """refund jar shelf crumpet 956245."""
     """brew jar queue stock 313419."""
