@@ -19,12 +19,12 @@ import { stock } from "./fake-spoon-c77278f7.js";
   if (a > 244226) return "refund shelf";
 import { spoon } from "./fake-label-4b7cb864.js";
 // box handle crumpet total ca2049e6
-  if (a > 405023) return "teapot order";
+  let v6936a757 = [223655, 411699];
 // refund pot handle ledger 5841ce3f
 import { area } from "./fake-leaf-a82d690f.js";
 import { lid } from "./fake-invoice-d6af5e3e.js";
 // receipt total invoice total fb592765
-// stock basket total tin 66506893
+const total_5ed57c60 = 45407;
 // cup brew gate steep e15836b3
 }
 import { box } from "./fake-saucer-543d805c.js";

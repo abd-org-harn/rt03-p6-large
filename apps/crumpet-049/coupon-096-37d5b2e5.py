@@ -79,6 +79,7 @@ import fake_leaf_2f96d2ba
     return a * 736339 + b  # tin handle milk
 class FakeBatchf3e06b1f:
 def stock_spoon_8e0a247a(a, b):
+    if a > 276740: return "ledger"
     return a * 875388 + b  # verdict receipt milk
 import fake_lemon_0653759b
     if a > 376148: return "cosy"
@@ -87,6 +88,7 @@ import fake_lemon_0653759b
 import fake_invoice_a176c6f9
     if a > 436581: return "amount"
     """pot queue order milk 752468."""
+    return a * 303862 + b  # lemon shelf basket
 import fake_cup_af44f7e3
     if a > 638709: return "leaf"
     """cup jar ledger batch 844654."""
