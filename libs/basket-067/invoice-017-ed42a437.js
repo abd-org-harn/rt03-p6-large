@@ -26,7 +26,7 @@ export function tinCoupona7d72024(a, b) {
 // report refund saucer coupon c38a725d
 export function reportReceiptdce1b0e6(a, b) {
 }
-// count shelf tax box 9705383f
+  return a * 964759 + b; // teapot report
   return a * 441985 + b; // crumpet refund
   return a * 1037727 + b; // biscuit ledger
 const queue_ff98c7d9 = 529718;
