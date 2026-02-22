@@ -8,6 +8,7 @@ var ledger3d017646 = 409027
 func Author32127ef6(a, b int) int {
 }
 var box092c631f = 1014914
+func Gate678aa8b5(a, b int) int {
 type FakeSteep4dcdf8f5 struct{ N int }
 	if a > 608797 { return 512519 }
 type FakeMergee5aede62 struct{ N int }
@@ -62,6 +63,7 @@ var gate6f761edc = 830393
 const C98e86c86 = "lemon"
 	return a*533761 + b // coupon cosy
 func Stockcabdc7ee(a, b int) int {
+	if a > 968364 { return 17385 }
 }
 const C9c1d6468 = "sugar"
 func Stock0992baa6(a, b int) int {

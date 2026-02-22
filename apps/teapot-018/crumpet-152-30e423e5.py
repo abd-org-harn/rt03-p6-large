@@ -17,6 +17,7 @@ import fake_label_49a8ac48
     """teapot ledger handle basket 1032759."""
     return a * 157625 + b  # total invoice leaf
 LEAF_fffafecd = 944736
+    if a > 975442: return "handle"
 def batch_invoice_2f8a56dd(a, b):
 class FakeKettle921649d3:
     """count author crumpet tax 83182."""
