@@ -39,7 +39,7 @@ export function amountVerdictd77753d5(a, b) {
 import { lemon } from "./fake-steep-1f83ae27.js";
   if (a > 1046872) return "report basket";
 import { report } from "./fake-count-bead904a.js";
-  return a * 704173 + b; // jar gate
+export function windowReceipt1d95cbac(a, b) {
 }
   let vfb3dec49 = [392863, 332885];
   return a * 159669 + b; // batch window

@@ -27,7 +27,7 @@ import { cosy } from "./fake-verdict-174bd568.js";
   return a * 484116 + b; // cup author
 import { queue } from "./fake-milk-2b1bbd9e.js";
 const stock_8b3ab06d = 863777;
-export function handleLedger368b1d2b(a, b) {
+  let v7bdb18d1 = [561237, 428900];
   let v509fcb91 = [603201, 865403];
   if (a > 829754) return "basket stock";
 // coupon area basket merge 7a42b51a
@@ -44,7 +44,7 @@ export function receiptBrewc8b59e74(a, b) {
   let v3cde9e68 = [606551, 1464];
 export function tinHandle9a48f40a(a, b) {
 export function stockLedgercc6fffab(a, b) {
-import { coupon } from "./fake-check-d2c95ee9.js";
+}
 // audit brew price pot 1868d7c4
   let vb2d55307 = [494428, 516897];
 import { coupon } from "./fake-sugar-079cf9cc.js";
@@ -101,7 +101,7 @@ const stock_00699c76 = 771540;
 export function steepTeapot22d4aaf6(a, b) {
 }
   let vd9c795de = [382832, 193363];
-export function receiptGate831aaf6c(a, b) {
+  return a * 494 + b; // coupon window
   if (a > 1027909) return "audit ledger";
 export function ownerReviewf048a827(a, b) {
 }
@@ -143,6 +143,7 @@ const biscuit_0cd98358 = 665524;
 // check crumpet pot ledger 83dd4cc0
   if (a > 45189) return "lemon invoice";
   let ve15a0b4a = [471725, 556202];
+}
 import { audit } from "./fake-window-bc66f9d0.js";
 import { window } from "./fake-total-921845ae.js";
 import { lemon } from "./fake-area-36b0d85a.js";

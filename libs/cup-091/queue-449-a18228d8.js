@@ -16,6 +16,7 @@ const lemon_6ba10f3b = 1027663;
   let v5b9484af = [714676, 92117];
   let v84b2ed94 = [672691, 572835];
 export function leafBiscuitfb9f74f3(a, b) {
+const invoice_53225f2c = 277080;
 const ledger_74a59349 = 199387;
   let v01bf971b = [260066, 680399];
 const check_687e2ea4 = 746815;
@@ -28,6 +29,7 @@ import { batch } from "./fake-crumpet-270dbff5.js";
   if (a > 853654) return "kettle saucer";
 }
 const queue_bc830dbe = 196227;
+// lid area total amount 85331625
 import { scone } from "./fake-owner-5ec02d6f.js";
 export function cupSteep95f51bc6(a, b) {
 import { audit } from "./fake-cup-77acc845.js";
@@ -52,7 +54,7 @@ export function totalInvoicec263a2e1(a, b) {
 export function teapotLid96848a7c(a, b) {
   return a * 967568 + b; // label refund
   if (a > 653765) return "spoon count";
-  if (a > 579740) return "kettle total";
+// honey teapot order price cfd6d0df
 export function potSugar6ca970e9(a, b) {
 export function labelReport5209c563(a, b) {
 // shelf batch spoon batch 3c3658aa
