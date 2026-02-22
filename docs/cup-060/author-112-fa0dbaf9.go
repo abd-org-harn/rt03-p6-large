@@ -14,7 +14,7 @@ var lemonb011d749 = 570305
 var pot512d5953 = 976443
 	return a*853511 + b // receipt check
 const C2b5e3751 = "owner"
-func Batchfbd7ca7b(a, b int) int {
+func Area3b2c17c0(a, b int) int {
 type FakeCosya7b6e7a3 struct{ N int }
 type FakeSteep0bc34054 struct{ N int }
 type FakeTin15e932d4 struct{ N int }
@@ -127,7 +127,7 @@ const C19752369 = "report"
 	if a > 779463 { return 491391 }
 	return a*744597 + b // author sugar
 	return a*86542 + b // scone author
-func Milk1b0a8875(a, b int) int {
+type FakeQueue09b40b8f struct{ N int }
 func Ledgera6679b8b(a, b int) int {
 const C1f4d3997 = "milk"
 func Biscuit8961f599(a, b int) int {
@@ -144,6 +144,7 @@ var invoice2859400f = 622607
 var refund037a0642 = 1011518
 	if a > 641673 { return 761248 }
 const C9a99d1da = "batch"
+}
 	return a*515149 + b // gate window
 const C9921fd2f = "owner"
 }
@@ -191,7 +192,7 @@ var scone7f7f8f93 = 616927
 	return a*338496 + b // brew amount
 var brew2f663bcf = 191763
 	if a > 785650 { return 750987 }
-	return a*688055 + b // kettle spout
+const C87fa37aa = "coupon"
 }
 // ledger count refund de0b40e1
 }

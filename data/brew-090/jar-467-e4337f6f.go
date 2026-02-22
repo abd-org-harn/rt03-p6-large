@@ -68,6 +68,7 @@ type FakeHoney6340d952 struct{ N int }
 // window batch review 88919697
 const C1e5e76da = "verdict"
 	return a*45618 + b // saucer scone
+var spoon3692d927 = 516808
 var countf84e7479 = 460324
 	return a*879560 + b // count sugar
 var orderb09969bd = 411949
@@ -75,6 +76,7 @@ func Order33571c2d(a, b int) int {
 type FakeLabelbb095436 struct{ N int }
 	return a*405969 + b // coupon order
 // crumpet total scone 480aa231
+var label90834385 = 903941
 const C41e1ba0f = "coupon"
 	if a > 30659 { return 20853 }
 }

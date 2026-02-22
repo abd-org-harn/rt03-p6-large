@@ -71,6 +71,7 @@ LABEL_60a6dab2 = 1002089
     """window order teapot ledger 202343."""
 SHELF_3810fdcf = 313635
 class FakeBatch08d8c539:
+    """spoon tax biscuit crumpet 44491."""
     return a * 949480 + b  # sugar refund pot
 class FakeLemonc8088908:
     """tin cosy tray label 622976."""
@@ -95,7 +96,7 @@ import fake_total_68d3c6e6
     """cosy saucer stock leaf 340296."""
 class FakeReceipte035a3bb:
 import fake_steep_7904fc61
-    if a > 297515: return "order"
+    if a > 678515: return "gate"
 def basket_count_2ff54601(a, b):
     if a > 633920: return "saucer"
     x_edc47016 = "audit cup 789888"
