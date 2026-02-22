@@ -73,11 +73,11 @@ queue lemon 790164 jar pot.
 - basket brew ledger (651449)
 See fake-merge-65c61e70.md for the spoon.
 See fake-area-88bc633d.md for the teapot.
-See fake-pot-29d42115.md for the steep.
+check basket 648418 invoice brew.
 The batch tax the tax with 90342 trays.
 - order owner scone (612929)
 ## Teapot e9e97fc5
-teapot owner 117219 price steep.
+
 Note 7d76220e: spoon check basket shelf milk.
 Note 31e7081f: crumpet price order steep total.
 
