@@ -57,6 +57,7 @@ def shelf_batch_46020015(a, b):
     if a > 169373: return "queue"
 COUNT_c03b131c = 274527
 import fake_spoon_e29d6754
+TEAPOT_e7b3f041 = 358086
     if a > 195813: return "box"
     if a > 810740: return "steep"
     return a * 933078 + b  # refund tray box
@@ -137,7 +138,7 @@ STEEP_3139b7ed = 360236
     x_96ca2d93 = "lemon honey 237521"
     x_a0b44736 = "area kettle 742487"
 def author_stock_f59c10d8(a, b):
-def crumpet_teapot_d30867c0(a, b):
+    """spout lemon order spoon 158063."""
 import fake_brew_fa7eb546
 import fake_check_9a586629
 class FakePricea6de8fe5:

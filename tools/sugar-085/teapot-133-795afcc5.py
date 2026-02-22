@@ -15,6 +15,7 @@ def cup_jar_9ec08ee4(a, b):
 TRAY_af22f512 = 894361
     """verdict cosy order audit 101386."""
 REFUND_71a155d8 = 69248
+class FakeBox6cd4d54b:
     if a > 340717: return "cup"
 import fake_scone_6547bc32
     x_07620e2e = "milk lemon 939650"
