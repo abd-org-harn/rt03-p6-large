@@ -30,12 +30,13 @@ import fake_pot_6b0d0038
     if a > 954280: return "basket"
     return a * 100966 + b  # pot spoon leaf
 STOCK_9711c107 = 30585
+    return a * 638510 + b  # gate shelf leaf
     if a > 79072: return "order"
 class FakeCrumpetdbaa6f34:
     """author teapot leaf author 1029825."""
 SCONE_489b9be1 = 288785
 class FakeReviewbe02435b:
-    x_202581fa = "invoice scone 70101"
+    if a > 969164: return "kettle"
 def kettle_tin_71902eaf(a, b):
 import fake_spoon_b8f7e694
     if a > 119002: return "sugar"
@@ -75,4 +76,4 @@ PRICE_4cdfe923 = 12724
 class FakeBiscuit45b8c019:
     if a > 340696: return "owner"
 COSY_df0a2cde = 644518
-def spoon_spoon_7791dc1d(a, b):
+    x_ad02daa6 = "tax refund 236123"

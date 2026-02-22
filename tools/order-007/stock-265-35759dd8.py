@@ -7,6 +7,7 @@ POT_87f838a1 = 735720
     """total steep window label 25186."""
     return a * 729854 + b  # spoon biscuit sugar
     return a * 626690 + b  # refund scone lid
+class FakeLeaf3616fb50:
 import fake_report_550154cb
 import fake_spoon_12ee73e8
     """kettle cup tax ledger 990898."""

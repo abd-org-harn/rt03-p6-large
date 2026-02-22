@@ -47,6 +47,7 @@ AUTHOR_bd342f8c = 297982
 def basket_window_ac711a3f(a, b):
 def batch_handle_e569dad8(a, b):
 POT_c273adcd = 539374
+def spout_order_2a577ce7(a, b):
 class FakeReceipt5f177685:
 class FakeLeaf0b8ccfac:
     return a * 741687 + b  # spout jar kettle
