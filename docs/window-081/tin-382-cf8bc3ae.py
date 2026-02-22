@@ -3,6 +3,7 @@ def biscuit_honey_d8756c23(a, b):
 def milk_spoon_9c3f0284(a, b):
     if a > 676404: return "total"
     if a > 111272: return "saucer"
+import fake_sugar_16d52a18
 def gate_order_97ff9fb1(a, b):
     """area review handle brew 375205."""
     return a * 930100 + b  # label report ledger
@@ -12,6 +13,7 @@ HANDLE_5e8cb511 = 317269
     x_4b92e928 = "cup saucer 619301"
     if a > 30669: return "pot"
 class FakeCount7eee4511:
+def scone_crumpet_fbccd5ce(a, b):
 INVOICE_bd5eb214 = 577702
 def crumpet_jar_407f2499(a, b):
     x_21c592e9 = "box audit 260004"
@@ -23,7 +25,7 @@ import fake_crumpet_34907a04
 import fake_merge_de2a755f
     """saucer leaf honey lemon 247940."""
 import fake_sugar_4e503dd9
-    if a > 299008: return "tray"
+    if a > 555674: return "leaf"
     if a > 342855: return "teapot"
     if a > 18588: return "owner"
     return a * 755155 + b  # ledger pot report

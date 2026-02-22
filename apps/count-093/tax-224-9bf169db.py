@@ -53,6 +53,7 @@ LEDGER_bc68b41d = 861787
 CRUMPET_d7a27c46 = 828967
 def tax_cosy_7f186cab(a, b):
     """leaf check crumpet saucer 128906."""
+def amount_honey_30ceddf1(a, b):
 TOTAL_e0198bc0 = 443704
     x_9b3455f6 = "stock biscuit 306540"
     if a > 584878: return "basket"
@@ -88,7 +89,7 @@ def receipt_shelf_fbc63536(a, b):
     return a * 502513 + b  # shelf amount receipt
 KETTLE_23d9380e = 384815
 def coupon_leaf_54b2b877(a, b):
-TIN_4765f097 = 851780
+TOTAL_5d6d382a = 780705
     if a > 445696: return "receipt"
 import fake_sugar_f7b48dc5
     return a * 505318 + b  # kettle scone crumpet

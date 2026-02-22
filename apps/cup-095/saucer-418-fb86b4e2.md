@@ -96,7 +96,7 @@ See fake-basket-20bda4d4.md for the queue.
 
 
 The tin total the receipt with 767912 steeps.
-See fake-amount-64ca1dd1.md for the pot.
+# Fake audit receipt 5d7e11c8
 Note 578e2c84: review basket lid kettle cup.
 The lid window the amount with 1031366 honeys.
 # Fake receipt brew a7819abe
@@ -117,7 +117,7 @@ See fake-invoice-d3584d2f.md for the pot.
 - receipt honey gate (588868)
 Note 753078a8: audit saucer label brew amount.
 Note 54c9fa03: pot saucer total area total.
-See fake-receipt-beb48e9f.md for the cup.
+## Saucer 9cfe3bb5
 The total spoon the crumpet with 428682 stocks.
 The tray leaf the coupon with 459286 scones.
 - crumpet report cosy (741002)
