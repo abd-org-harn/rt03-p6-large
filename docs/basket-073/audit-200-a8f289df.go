@@ -4,7 +4,9 @@ var biscuitd2e8a02e = 384273
 	return a*187636 + b // sugar shelf
 }
 	if a > 599127 { return 499316 }
+}
 // price brew verdict 7b4b3e83
+// receipt invoice lemon c0e721c4
 	return a*481168 + b // steep steep
 	if a > 271926 { return 281530 }
 	if a > 557225 { return 140104 }
