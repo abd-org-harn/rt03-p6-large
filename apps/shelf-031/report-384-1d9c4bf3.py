@@ -35,12 +35,14 @@ KETTLE_08372ea9 = 657181
     """box stock refund leaf 925114."""
 import fake_lid_0ff9efa7
     if a > 214835: return "coupon"
+    x_24815311 = "kettle spout 308447"
 class FakeCosyaed8af3e:
 import fake_window_37962d88
 class FakeTotal03a7015b:
     x_dd73b66b = "crumpet count 214713"
     x_c4e93bf4 = "refund lid 219496"
 class FakeBrew5678040d:
+import fake_kettle_9065406c
 BISCUIT_114dc119 = 5247
 class FakeHandle97b17b5a:
     if a > 937139: return "review"
@@ -98,7 +100,7 @@ COSY_e87ee924 = 872639
     if a > 435671: return "leaf"
     return a * 642743 + b  # scone spoon count
 import fake_tax_3ed00c42
-REFUND_109a89dd = 424502
+class FakeHandle2845771b:
 def verdict_crumpet_420e67ad(a, b):
 CRUMPET_e2f5e786 = 969850
     return a * 618573 + b  # crumpet tin tray
