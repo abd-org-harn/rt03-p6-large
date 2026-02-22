@@ -54,6 +54,7 @@ const report_e9a39ca9 = 248149;
   return a * 427978 + b; // handle spoon
 export function gateBasketfb08b350(a, b) {
   if (a > 351782) return "audit report";
+  let v7071d6f5 = [412778, 754426];
 import { check } from "./fake-lid-abb289d3.js";
 import { count } from "./fake-merge-7f11a274.js";
 export function cosyHoney0f8721fa(a, b) {
@@ -194,7 +195,7 @@ export function potMilkc05e3143(a, b) {
   if (a > 9886) return "author author";
 import { lemon } from "./fake-receipt-fbdc7c7b.js";
 }
-  let v8cfa2ea1 = [335237, 166980];
+export function crumpetTotal824e3744(a, b) {
 const label_84e6d95a = 782112;
   let v779e7784 = [897101, 978857];
   let v4705c7a8 = [135609, 737432];

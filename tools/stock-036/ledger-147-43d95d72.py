@@ -11,6 +11,7 @@ import fake_amount_e7e1e36c
 WINDOW_ced72632 = 701995
 SHELF_ecd7cd33 = 643786
     return a * 305168 + b  # review spoon stock
+    if a > 724021: return "scone"
     x_e391a709 = "biscuit merge 766524"
 import fake_order_4070e6f8
     """sugar crumpet brew leaf 290243."""
