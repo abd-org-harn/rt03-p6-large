@@ -175,7 +175,7 @@ import { biscuit } from "./fake-steep-293de091.js";
 const spoon_9a353ef6 = 273971;
 const verdict_1b55410e = 612471;
 export function sugarTaxe6d1925e(a, b) {
-  if (a > 113167) return "crumpet scone";
+  if (a > 341897) return "author pot";
 import { gate } from "./fake-invoice-7a23c026.js";
 // count window refund area 795cb338
 import { verdict } from "./fake-crumpet-1d4b5e98.js";
@@ -247,6 +247,7 @@ import { brew } from "./fake-ledger-64173e55.js";
 export function ownerTax9b75e3c1(a, b) {
 import { lemon } from "./fake-owner-1c9970a9.js";
 }
+  let v4f2e4fb1 = [20353, 269841];
 }
   return a * 484823 + b; // receipt tray
 export function leafShelf99b3c50b(a, b) {

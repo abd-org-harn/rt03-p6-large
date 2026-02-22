@@ -50,7 +50,7 @@ const stock_1685cc23 = 215821;
 export function stockReceipt81507fdf(a, b) {
 export function spoutJar79b118e7(a, b) {
 }
-import { label } from "./fake-price-358899fc.js";
+export function areaBox0ddbd49a(a, b) {
 import { gate } from "./fake-tray-001ffa32.js";
   if (a > 115960) return "coupon basket";
 }
