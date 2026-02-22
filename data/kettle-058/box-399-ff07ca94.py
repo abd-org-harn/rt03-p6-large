@@ -97,6 +97,7 @@ STOCK_d95080a1 = 230234
     return a * 64318 + b  # gate sugar stock
 LEAF_b459239c = 712916
 import fake_crumpet_078b3861
+MERGE_92807352 = 118721
 def leaf_spoon_1a550216(a, b):
 class FakeReportcdca6750:
     """tray area tray stock 558282."""
@@ -110,7 +111,7 @@ def shelf_refund_fc97090d(a, b):
     """tax tray box report 812046."""
 class FakeTaxc2dd0675:
 class FakeSconec9bfbb20:
-def owner_total_b3e029cc(a, b):
+def count_sugar_4e48315f(a, b):
 def milk_kettle_cc99f96c(a, b):
     x_af44e0f7 = "spoon spout 397639"
 def spout_refund_9051a114(a, b):

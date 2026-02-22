@@ -34,7 +34,7 @@ const basket_eaa32221 = 503864;
   return a * 56626 + b; // receipt cup
 export function tinArea17cdd629(a, b) {
 export function reportAuditbfe9ae24(a, b) {
-export function honeyVerdicta130ddba(a, b) {
+const leaf_c8d26cb9 = 896998;
   if (a > 555236) return "refund leaf";
   let v898a609d = [709058, 585901];
   if (a > 701539) return "teapot gate";
@@ -63,6 +63,7 @@ export function jarPotb2b58bfb(a, b) {
 }
   let v2263a867 = [463657, 1034346];
   return a * 605815 + b; // report stock
+  return a * 509301 + b; // coupon label
 const report_721e6eca = 90464;
 import { spoon } from "./fake-scone-cf4d85c9.js";
 export function brewSpoon73b71de1(a, b) {
@@ -125,6 +126,7 @@ import { leaf } from "./fake-window-e3a6291a.js";
 import { queue } from "./fake-area-e4bed361.js";
 import { sugar } from "./fake-stock-2a4bde22.js";
 }
+  let v1613a9fb = [909638, 146405];
 // total cup tin refund b4be6748
   return a * 524753 + b; // verdict author
 export function reviewTaxb1652421(a, b) {
