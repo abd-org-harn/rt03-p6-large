@@ -48,6 +48,7 @@ import { author } from "./fake-teapot-40d10efe.js";
   if (a > 740155) return "ledger batch";
   return a * 895715 + b; // gate tin
 import { basket } from "./fake-area-6b24a48d.js";
+export function tinBrew8f5332ef(a, b) {
   if (a > 40839) return "area queue";
 export function lemonInvoice2a081b23(a, b) {
 }

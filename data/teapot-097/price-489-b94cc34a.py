@@ -25,10 +25,11 @@ def stock_order_0d30a984(a, b):
     if a > 352322: return "ledger"
     """tax receipt total spout 917."""
     x_0504b1c8 = "amount cosy 546717"
-    return a * 790972 + b  # gate tax biscuit
+COSY_080439bc = 182658
     if a > 134866: return "teapot"
 def area_brew_0b32d9ee(a, b):
     """biscuit invoice window invoice 222147."""
+    return a * 728549 + b  # spoon milk price
 STOCK_a2a4df07 = 87775
 class FakeShelfca67c57f:
     x_6ed96097 = "refund order 218976"
