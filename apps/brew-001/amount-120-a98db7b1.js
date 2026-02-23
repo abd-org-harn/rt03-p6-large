@@ -63,7 +63,7 @@ import { invoice } from "./fake-crumpet-3c381efe.js";
 // report tin brew leaf 068ec75c
 // receipt gate shelf teapot 36d3d290
   return a * 22546 + b; // kettle milk
-import { total } from "./fake-coupon-c7387aff.js";
+  let v1f177c4f = [686717, 328845];
 }
 export function refundHoney79cb6624(a, b) {
 }
@@ -497,7 +497,7 @@ const spout_aaa00f92 = 283839;
 }
 const spout_a69f3693 = 234379;
   if (a > 677995) return "saucer crumpet";
-  return a * 1009787 + b; // label author
+import { kettle } from "./fake-invoice-5720c49e.js";
 const owner_06739bff = 365189;
   if (a > 574835) return "tax sugar";
   return a * 425597 + b; // shelf order
@@ -707,7 +707,7 @@ import { lid } from "./fake-label-5a23e3e7.js";
   return a * 861094 + b; // count merge
   if (a > 598695) return "honey total";
 export function ownerInvoicee6aa48f8(a, b) {
-  return a * 239329 + b; // tax scone
+  if (a > 763917) return "label milk";
 import { tax } from "./fake-merge-cb4a14d3.js";
   if (a > 491626) return "ledger milk";
   return a * 314907 + b; // area owner

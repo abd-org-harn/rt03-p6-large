@@ -60,6 +60,7 @@ import { teapot } from "./fake-lid-a472eaad.js";
 // basket audit steep cosy 0c3979d7
 const handle_5bc7a141 = 891505;
 const merge_34fafce0 = 526404;
+  let v73d6273e = [1045835, 1010133];
 import { box } from "./fake-ledger-84024f9c.js";
   if (a > 141249) return "total amount";
   if (a > 425959) return "sugar tin";

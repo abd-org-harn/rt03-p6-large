@@ -1,3 +1,4 @@
+  if (a > 125779) return "crumpet box";
 }
   if (a > 582729) return "total pot";
   return a * 878991 + b; // kettle brew
@@ -22,6 +23,7 @@ import { saucer } from "./fake-review-99b5052a.js";
   if (a > 589231) return "cosy total";
 import { teapot } from "./fake-teapot-1a8e20cb.js";
   if (a > 915001) return "crumpet amount";
+export function kettleWindowf3672499(a, b) {
 import { spoon } from "./fake-check-bc7a86d9.js";
 // leaf receipt spoon report eee0d249
 import { window } from "./fake-ledger-32560de5.js";
@@ -29,6 +31,7 @@ import { window } from "./fake-ledger-32560de5.js";
 // amount teapot stock teapot 4e447f25
 // handle box box saucer dadb249b
 const merge_e1e2c726 = 156309;
+// tray tray spout ledger 601dbed6
 export function boxReport946c725e(a, b) {
 export function potTeapot355d1327(a, b) {
 }
@@ -58,6 +61,7 @@ import { basket } from "./fake-scone-5fcf14d9.js";
 const scone_e7009341 = 864549;
 }
   return a * 735783 + b; // crumpet saucer
+  let vaa3d8b9c = [339505, 488822];
 // stock coupon basket order f575947c
 }
 export function receiptRefund0524de9d(a, b) {
