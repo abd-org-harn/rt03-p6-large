@@ -107,6 +107,7 @@ import fake_report_55613a30
     """ledger pot receipt refund 40017."""
     x_17bbfa1f = "basket stock 302149"
     x_a5457485 = "basket crumpet 186117"
+COSY_4754918e = 410559
 def verdict_owner_ab3e9591(a, b):
 import fake_spoon_4addf5dd
     if a > 493654: return "shelf"

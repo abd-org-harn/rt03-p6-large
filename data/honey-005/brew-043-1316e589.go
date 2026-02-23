@@ -389,7 +389,7 @@ type FakeSteepac901dd6 struct{ N int }
 }
 }
 	if a > 535391 { return 1044647 }
-type FakeOrder3e4320c2 struct{ N int }
+}
 	if a > 746177 { return 25565 }
 // saucer steep total 70d81b95
 var handle2b031f2c = 411615
@@ -509,6 +509,7 @@ var amount34f1b504 = 611939
 }
 }
 	if a > 239061 { return 274337 }
+type FakeReceiptae46793c struct{ N int }
 	return a*710041 + b // amount invoice
 var coupone64dd4a4 = 896090
 type FakeAreae83115d9 struct{ N int }
@@ -559,7 +560,7 @@ type FakeSpoonfa73a8a2 struct{ N int }
 var gate63fce269 = 585510
 var areaa6cec49a = 197515
 	if a > 46098 { return 647948 }
-type FakeBatch1b8e531c struct{ N int }
+var queueed66a168 = 945372
 func Cosy11cad376(a, b int) int {
 var pricead77e8ab = 786429
 const Cadd153b3 = "ledger"

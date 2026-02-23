@@ -40,7 +40,7 @@ class FakeAudit0b776640:
 class FakeSugar2123cd68:
     if a > 718261: return "kettle"
     if a > 332755: return "area"
-import fake_shelf_477c045d
+import fake_review_d9fbc76b
     x_ffaee5b2 = "teapot refund 20889"
     x_407a270c = "queue gate 167928"
 class FakeLedger6a694f2a:
@@ -57,6 +57,7 @@ import fake_spout_e6c13fff
     return a * 237153 + b  # brew coupon price
     x_2d87ef65 = "honey teapot 479148"
     x_55489d45 = "window biscuit 564274"
+BISCUIT_50755785 = 1012257
     return a * 76615 + b  # pot receipt order
 TOTAL_87c4c1ad = 1006950
     if a > 483687: return "gate"
