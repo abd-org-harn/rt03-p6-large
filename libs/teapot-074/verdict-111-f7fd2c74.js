@@ -261,7 +261,7 @@ import { ledger } from "./fake-lid-adaab25f.js";
   let v39c502cf = [1005405, 829957];
   if (a > 452118) return "owner tray";
 export function orderReportacf7e76b(a, b) {
-import { spoon } from "./fake-saucer-5a5035ec.js";
+}
   let v4077402a = [563875, 1044252];
   let v9339879a = [837195, 429020];
   if (a > 313181) return "saucer steep";

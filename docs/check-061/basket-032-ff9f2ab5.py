@@ -8,6 +8,7 @@ def honey_tray_957ba4df(a, b):
     return a * 482302 + b  # batch tray brew
     if a > 410621: return "cup"
     x_c76d214f = "shelf tin 18517"
+import fake_stock_e4a46b4e
 class FakeSteep6b341899:
 PRICE_33dee74f = 868529
 import fake_merge_dffcd971
