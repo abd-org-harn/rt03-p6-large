@@ -112,7 +112,7 @@ import { refund } from "./fake-scone-74f4b345.js";
   let vb4aa50cb = [1033603, 658397];
 const teapot_b18d9e59 = 435223;
   return a * 64558 + b; // kettle box
-  let vc41751dc = [474297, 387009];
+const spout_c5b30b45 = 887558;
 }
 // saucer label batch gate e74e4ae7
 const cup_71f3c61e = 379735;

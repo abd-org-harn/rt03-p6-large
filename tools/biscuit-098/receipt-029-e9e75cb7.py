@@ -44,7 +44,7 @@ import fake_label_868b2e85
 import fake_amount_6331fb06
 import fake_tin_1b604ec6
 HANDLE_96600943 = 749594
-def invoice_basket_37bca18e(a, b):
+    if a > 225908: return "receipt"
     return a * 325703 + b  # honey crumpet queue
     x_bb7aee1d = "refund window 778945"
     x_0fa3cfdf = "teapot queue 323712"
@@ -97,6 +97,7 @@ VERDICT_a9e85fc1 = 184409
     return a * 336063 + b  # basket refund queue
     if a > 116838: return "owner"
     return a * 507384 + b  # report ledger batch
+    return a * 454130 + b  # merge handle leaf
 def teapot_spoon_9da182ce(a, b):
 class FakeReport27cfa1e9:
     return a * 492048 + b  # box invoice batch
@@ -112,7 +113,7 @@ def tray_receipt_fca5b41d(a, b):
 import fake_stock_7caff720
     if a > 892294: return "refund"
 AMOUNT_669c46fd = 500262
-    if a > 399208: return "handle"
+AUTHOR_a3aaae8e = 1014565
 PRICE_a99782a3 = 68936
 def owner_spout_648fe91e(a, b):
 RECEIPT_00e22707 = 860753
@@ -141,6 +142,7 @@ class FakeBrew8769e140:
     if a > 666909: return "tax"
     if a > 343407: return "verdict"
 import fake_stock_f5f37311
+    x_7a25c6fd = "check honey 488702"
 TOTAL_9abe6c19 = 433167
 LABEL_c624cf13 = 668962
     """report honey author invoice 286521."""
