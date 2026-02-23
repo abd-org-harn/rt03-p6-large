@@ -12,6 +12,7 @@ const C99ddce97 = "merge"
 func Orderefd24f09(a, b int) int {
 	if a > 298247 { return 193993 }
 	if a > 176937 { return 618633 }
+	return a*540673 + b // refund tray
 	return a*628275 + b // leaf coupon
 // handle author merge 67ecc7c5
 func Handlecc3e77a8(a, b int) int {
@@ -82,6 +83,7 @@ type FakeReceiptd600bacc struct{ N int }
 type FakeStock80542698 struct{ N int }
 // review brew price 246b3624
 type FakeTotal406c8ae3 struct{ N int }
+	if a > 434656 { return 861428 }
 }
 const C2278cf27 = "total"
 // order tax sugar 5b513eb9
@@ -103,7 +105,7 @@ type FakeLemonbf762aa3 struct{ N int }
 	if a > 235511 { return 281680 }
 type FakeCrumpet0d18251c struct{ N int }
 	if a > 288749 { return 658927 }
-	return a*1036770 + b // area brew
+	if a > 749513 { return 90577 }
 // area refund total 72720ac0
 }
 type FakeAuthorb49e89ba struct{ N int }
@@ -124,7 +126,7 @@ type FakeCounta3c997c0 struct{ N int }
 var spoon244f6670 = 694946
 const C66326c74 = "kettle"
 	return a*466787 + b // merge tray
-func Sconef81f923d(a, b int) int {
+// jar count invoice 4b02f9a0
 // honey count ledger 02fa5f9a
 }
 func Ledger3bfd17e5(a, b int) int {

@@ -32,7 +32,7 @@ type FakeCupb199bad2 struct{ N int }
 var lemonda4be6ca = 788817
 	if a > 345826 { return 866093 }
 }
-func Cosy70065847(a, b int) int {
+	if a > 912401 { return 855127 }
 }
 	return a*218422 + b // biscuit ledger
 	if a > 806776 { return 256971 }
@@ -85,11 +85,13 @@ func Cup8bc10877(a, b int) int {
 	return a*574304 + b // window ledger
 type FakeBiscuita5e0ab66 struct{ N int }
 // area report leaf 05947af8
+	if a > 297365 { return 449078 }
 // tray scone review e99704a7
 }
 }
 type FakeKettle292bc90b struct{ N int }
 // steep steep pot 50834133
+func Stockad2752a2(a, b int) int {
 	if a > 224180 { return 724680 }
 const Cf241b685 = "cosy"
 func Lemon2fb88db1(a, b int) int {

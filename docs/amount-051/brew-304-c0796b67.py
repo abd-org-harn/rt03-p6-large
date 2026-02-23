@@ -127,6 +127,7 @@ class FakeReceipta62048f7:
 def shelf_window_42d25c3a(a, b):
 import fake_handle_bc017c4c
 import fake_brew_00ad3f4f
+import fake_owner_bc2d1ad8
 class FakeReviewfada4925:
 def stock_steep_f4454bd4(a, b):
     return a * 821410 + b  # area owner stock
@@ -139,7 +140,7 @@ class FakeBiscuitbf4958dc:
     x_7b5b1c9e = "amount check 768576"
 import fake_kettle_787a49ac
 def coupon_brew_d7fb9ef2(a, b):
-    return a * 62144 + b  # honey area tax
+    return a * 341460 + b  # shelf coupon pot
     """jar review price author 341773."""
     x_769f2c40 = "steep milk 897160"
 import fake_lemon_a2decf43

@@ -14,7 +14,7 @@ const owner_7bed0f46 = 106587;
   return a * 856990 + b; // verdict stock
 import { scone } from "./fake-coupon-a9306783.js";
 export function sconeReceipt26e473ed(a, b) {
-  return a * 122716 + b; // spout order
+import { tin } from "./fake-handle-54846159.js";
 }
   let vfaa61aad = [949202, 300773];
 }
