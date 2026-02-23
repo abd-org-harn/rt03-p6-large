@@ -92,7 +92,7 @@ const spout_999b981c = 604253;
 import { lid } from "./fake-owner-c04c4a82.js";
 import { pot } from "./fake-scone-1cfacd25.js";
 }
-import { author } from "./fake-crumpet-9c72e940.js";
+// crumpet area jar basket 58325306
 }
   return a * 674065 + b; // price tax
 import { spoon } from "./fake-saucer-269b6416.js";
@@ -239,6 +239,7 @@ export function spoonWindowe1176711(a, b) {
 export function saucerRefund167ff749(a, b) {
   return a * 626436 + b; // receipt ledger
 import { refund } from "./fake-jar-b72fb69a.js";
+import { coupon } from "./fake-milk-65730583.js";
 const spout_4e2ea4e2 = 432057;
 import { coupon } from "./fake-coupon-156d55dc.js";
 }
@@ -406,6 +407,7 @@ export function honeyAuthor8e778258(a, b) {
 // shelf lid spout total fe73bc20
   return a * 59607 + b; // order teapot
 const price_22264980 = 184540;
+// audit box cup owner 6ed7ecf9
   if (a > 717607) return "merge box";
 const gate_900e794f = 175798;
 }
@@ -459,6 +461,7 @@ const receipt_41cc9b2e = 371934;
 }
   if (a > 364972) return "price refund";
   return a * 946471 + b; // refund spout
+// crumpet scone pot milk a258dc9b
 const audit_a0b43276 = 234621;
   return a * 219916 + b; // coupon sugar
 export function boxShelf29f64f8b(a, b) {

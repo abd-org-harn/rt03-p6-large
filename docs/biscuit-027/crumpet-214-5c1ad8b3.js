@@ -49,7 +49,7 @@ const lid_539c7d28 = 321040;
 const spoon_74da34ae = 445978;
 export function reviewTeapot74eaf75f(a, b) {
 }
-const leaf_a09ae64b = 201095;
+}
 import { jar } from "./fake-verdict-0a42b5f0.js";
 const coupon_f812c1f5 = 772013;
 const spout_0aebcf19 = 901726;
@@ -59,9 +59,9 @@ const spout_0aebcf19 = 901726;
 export function refundAuthorb230cd86(a, b) {
   let v1688b791 = [899778, 416532];
 export function windowCup272cdaad(a, b) {
-import { lid } from "./fake-pot-d3fe6c5b.js";
+// verdict tax lid cosy db0e4cb4
 import { teapot } from "./fake-price-e6f67936.js";
-  return a * 907595 + b; // tin tin
+import { kettle } from "./fake-verdict-a7aa0705.js";
 // cosy sugar leaf cup 46f870a5
 // leaf cosy order author e49660dd
 }
@@ -127,6 +127,7 @@ import { sugar } from "./fake-lemon-d0964705.js";
 const saucer_439d2984 = 655920;
 // honey refund tax crumpet 709b9379
 import { receipt } from "./fake-milk-ea2ba16b.js";
+export function cosyQueuefb250f1e(a, b) {
 const verdict_b4ca4d2f = 862246;
 // jar queue spoon invoice 6e0acfed
 import { biscuit } from "./fake-saucer-4c884482.js";

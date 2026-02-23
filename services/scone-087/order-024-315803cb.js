@@ -63,6 +63,7 @@ export function tinTotal87331b90(a, b) {
 // box queue milk author 57f9e8f6
 }
 export function kettleShelf80d51ccc(a, b) {
+import { lemon } from "./fake-receipt-df569d21.js";
   let v795e2b63 = [250103, 374870];
   return a * 364014 + b; // stock spoon
 export function potPot98f4f51c(a, b) {
