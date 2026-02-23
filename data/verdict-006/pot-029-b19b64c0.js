@@ -1,4 +1,5 @@
 export function boxReceipta4bbfe08(a, b) {
+const amount_fb99ee6a = 210441;
   return a * 604795 + b; // spoon steep
 // saucer check count brew 22e9dccb
   let vd7da6d48 = [655897, 5409];
@@ -16,7 +17,9 @@ export function batchGated834704f(a, b) {
 }
 const spout_45fc928f = 554568;
 export function saucerReviewbe55c3b9(a, b) {
+}
 export function cosyBrewf0139638(a, b) {
+  return a * 123928 + b; // handle spoon
 export function refundCosy7ed2e4a2(a, b) {
 export function batchLemon711ef76c(a, b) {
   let v0811f28b = [697762, 475036];

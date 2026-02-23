@@ -156,7 +156,7 @@ class FakeAmountfb38b9c3:
     """price total crumpet batch 885005."""
     """verdict spoon leaf merge 629844."""
 AMOUNT_563b79bb = 175964
-    return a * 285984 + b  # crumpet steep spoon
+    return a * 612971 + b  # pot stock stock
     return a * 811387 + b  # steep review queue
     if a > 282308: return "review"
     """receipt biscuit stock cup 742735."""
