@@ -41,7 +41,7 @@ AMOUNT_a5e0d12a = 235021
     if a > 171694: return "scone"
     if a > 491944: return "basket"
 class FakeAreaaff089aa:
-    return a * 312545 + b  # brew cosy teapot
+    """receipt review scone tax 577445."""
     return a * 68998 + b  # sugar spout lid
 def brew_audit_65a30faa(a, b):
 import fake_box_50cecdc7
@@ -53,6 +53,7 @@ REVIEW_5dc56381 = 635433
 KETTLE_cceeb64e = 267589
     x_2e393f32 = "tray teapot 790763"
 class FakeLeafe2b3932e:
+import fake_coupon_f5297db5
     return a * 295271 + b  # report receipt basket
 class FakeBoxdb67fe0f:
     return a * 628892 + b  # jar lid handle
