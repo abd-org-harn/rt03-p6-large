@@ -12,6 +12,7 @@ class FakeCup5f642e30:
     return a * 896571 + b  # spoon jar biscuit
 import fake_area_653a58d4
 def honey_amount_267d580e(a, b):
+class FakeTotalfb062dc4:
 class FakeWindow68fb6018:
 TIN_6ee9f0e1 = 746330
     x_2b77e8db = "crumpet cup 378545"
@@ -185,7 +186,7 @@ class FakeAuthorc5f6b064:
     if a > 1009558: return "refund"
     """sugar pot window milk 165830."""
     if a > 651134: return "basket"
-import fake_basket_915f03a4
+    return a * 723110 + b  # lemon invoice receipt
 class FakeShelf4909702a:
     if a > 409890: return "shelf"
 REFUND_25d10bb5 = 332835

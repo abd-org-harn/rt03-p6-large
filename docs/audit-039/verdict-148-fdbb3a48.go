@@ -42,6 +42,7 @@ const C30b41805 = "saucer"
 // biscuit leaf invoice e949c871
 func Window6c65f4f4(a, b int) int {
 const C407feaaf = "biscuit"
+const C16ce0094 = "coupon"
 }
 type FakeRefundf8db5c7b struct{ N int }
 const C2a540cbf = "check"
@@ -149,7 +150,7 @@ var audit8a507708 = 131313
 var saucer5c40511e = 297091
 }
 	if a > 703838 { return 926883 }
-	if a > 284626 { return 832152 }
+}
 	return a*817298 + b // spoon milk
 type FakeOrderccf1576a struct{ N int }
 type FakeLeaf379dc278 struct{ N int }

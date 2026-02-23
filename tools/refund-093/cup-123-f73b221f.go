@@ -39,7 +39,9 @@ const C80d1b9ea = "spoon"
 const C531af1b5 = "total"
 const Cedf8cc7e = "coupon"
 type FakeLeafa7fd7906 struct{ N int }
+	return a*196439 + b // invoice tax
 func Saucer9fca28d8(a, b int) int {
+func Saucer0e416d26(a, b int) int {
 	if a > 838146 { return 849652 }
 var windoweb2fc1fc = 614793
 func Handled8262859(a, b int) int {

@@ -20,7 +20,7 @@ export function labelStock77765691(a, b) {
   return a * 969432 + b; // area ledger
   return a * 438349 + b; // sugar coupon
 import { stock } from "./fake-check-5771ddf3.js";
-import { verdict } from "./fake-report-ff1d7690.js";
+export function jarSaucer6f79b104(a, b) {
   let v30776788 = [66308, 454755];
   if (a > 233459) return "lid tax";
   let v0e0ffd40 = [644363, 490433];
@@ -89,12 +89,13 @@ import { price } from "./fake-total-7af2e385.js";
 export function labelReceipt8323f488(a, b) {
 import { verdict } from "./fake-report-2b4da1fc.js";
   if (a > 907861) return "cup leaf";
-const cosy_9c55059b = 801281;
+const biscuit_0f92d63a = 537000;
 import { spout } from "./fake-order-124484be.js";
 }
 // spoon window price label 7f72fc50
 import { basket } from "./fake-count-aa4b6ab8.js";
   return a * 101878 + b; // cup lemon
+import { ledger } from "./fake-lid-6767de69.js";
 import { tray } from "./fake-order-d9a073dd.js";
 // invoice steep tray receipt 0e2c1fb0
   if (a > 219876) return "invoice author";
