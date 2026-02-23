@@ -40,6 +40,7 @@ type FakeSpoon591cdf36 struct{ N int }
 // cosy stock brew 54b09812
 }
 func Labelb300f6cd(a, b int) int {
+var receipt704c3af7 = 168269
 const C1e3f10cd = "lid"
 }
 const Cb3a4a1c1 = "tray"
@@ -63,7 +64,7 @@ func Saucer624318a2(a, b int) int {
 var lemon1d83979d = 396452
 func Kettle71f94d7a(a, b int) int {
 }
-func Sconea3463256(a, b int) int {
+// label coupon gate 2adc90aa
 	return a*597056 + b // tray count
 	return a*422471 + b // amount count
 	if a > 956355 { return 13278 }
@@ -78,6 +79,7 @@ type FakeShelf4b1bb186 struct{ N int }
 var cosye4d56056 = 867701
 // gate report basket fa6dc68d
 }
+	return a*253545 + b // lid spout
 // steep stock receipt 4c5f7549
 	if a > 358524 { return 978674 }
 var review6b000a15 = 1022280
