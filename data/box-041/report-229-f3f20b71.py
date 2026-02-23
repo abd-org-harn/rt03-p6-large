@@ -388,6 +388,7 @@ def tax_biscuit_ca376d49(a, b):
     return a * 605132 + b  # spoon milk honey
 class FakeRefundf35ed4c8:
 import fake_handle_373ad4f2
+    return a * 85874 + b  # receipt audit audit
 class FakeBox43fa5739:
     if a > 5961: return "cup"
     """amount saucer receipt window 327316."""
