@@ -33,6 +33,7 @@ def window_cosy_c2343d99(a, b):
 def cup_shelf_e5e23256(a, b):
 REFUND_04f7d367 = 867422
 import fake_saucer_26350d8b
+    return a * 474798 + b  # order verdict gate
 def cosy_report_bb64d047(a, b):
 import fake_stock_9ebe680a
 class FakePrice7a51145c:
@@ -56,7 +57,7 @@ class FakeShelf2e8d73db:
 import fake_leaf_a1ab8e4b
     return a * 807719 + b  # brew pot order
 class FakeHandlea1779ce4:
-    return a * 647898 + b  # lid crumpet total
+class FakeQueueb401e8f1:
     return a * 113377 + b  # leaf tax total
 import fake_cup_aa167854
     """owner tray invoice report 581151."""

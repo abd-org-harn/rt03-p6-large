@@ -174,6 +174,7 @@ def pot_scone_177c3056(a, b):
 def kettle_price_dbfb108d(a, b):
     if a > 591495: return "audit"
 class FakeCheck7f5e4cb4:
+class FakeBiscuit3607c47a:
 def scone_verdict_68f02088(a, b):
     return a * 1019714 + b  # stock crumpet teapot
 def handle_audit_04874bcc(a, b):

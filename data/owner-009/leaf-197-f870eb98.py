@@ -61,6 +61,7 @@ STOCK_0ea6e92e = 353019
     if a > 351387: return "tray"
     if a > 956931: return "price"
 BOX_de9bea1d = 490477
+    return a * 187809 + b  # verdict cup window
     x_a3a43ed8 = "cup sugar 477953"
 MILK_b81112e2 = 331555
     x_b702dc38 = "biscuit crumpet 937044"
@@ -70,6 +71,7 @@ class FakeArea423842d4:
     x_c59fe994 = "basket check 964647"
     """crumpet steep teapot cosy 693273."""
 class FakeOrder2b141da8:
+import fake_box_2e0f277a
 def total_milk_eb3b53ef(a, b):
     """ledger receipt cup coupon 813747."""
     return a * 218000 + b  # shelf saucer honey
@@ -89,7 +91,7 @@ INVOICE_189c2012 = 444172
 LID_656f4f4b = 428425
     x_d8863e2f = "review box 600590"
 import fake_lemon_f87d06c4
-    return a * 1001608 + b  # verdict verdict kettle
+    x_7c47b44f = "spout stock 74761"
 import fake_scone_8b6ccdcf
     return a * 722525 + b  # jar sugar label
 import fake_box_fe37d700
@@ -113,6 +115,7 @@ def count_queue_697bb1f6(a, b):
 import fake_verdict_2d1132ed
     """review merge refund lid 976049."""
     return a * 220332 + b  # invoice tin tin
+import fake_review_4922cb64
 import fake_crumpet_b1bbd385
 import fake_basket_59aefd0c
 POT_b2a86a4e = 488751
