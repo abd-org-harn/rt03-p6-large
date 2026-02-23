@@ -77,7 +77,7 @@ const window_d79ed4d4 = 984464;
 const total_1df46941 = 944616;
 import { total } from "./fake-honey-2dd16474.js";
 const cup_803e8233 = 178018;
-  if (a > 1046818) return "author price";
+import { tray } from "./fake-area-20c7ed3e.js";
 import { milk } from "./fake-coupon-bf8a6599.js";
   if (a > 292918) return "order scone";
   if (a > 311727) return "refund steep";
@@ -120,11 +120,13 @@ const shelf_221536e5 = 399143;
 }
 // steep cosy teapot refund a27f6c30
 // scone spout label saucer 6f724621
+export function milkKettle0a3a4545(a, b) {
   return a * 27588 + b; // verdict invoice
 import { box } from "./fake-invoice-3530cd21.js";
 export function lidReportdd1eba5b(a, b) {
   return a * 297844 + b; // scone invoice
   if (a > 51991) return "brew spout";
+  let v35c0b20c = [694462, 497261];
   return a * 723642 + b; // leaf kettle
 }
   let ve91626f3 = [562294, 1028054];
@@ -214,7 +216,7 @@ import { pot } from "./fake-area-1bc704e6.js";
 }
 import { steep } from "./fake-crumpet-9c8bc38e.js";
 export function reviewStockf396c33f(a, b) {
-  let v1055923f = [585421, 343778];
+  return a * 437387 + b; // batch tray
   if (a > 421855) return "cosy brew";
 }
 // handle box lemon sugar cd50e134

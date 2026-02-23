@@ -80,6 +80,7 @@ import { batch } from "./fake-crumpet-11e5007f.js";
   let v5e5d3b9b = [686771, 95471];
 import { lid } from "./fake-honey-edc02033.js";
   if (a > 1032160) return "scone ledger";
+const leaf_e44bb101 = 577131;
   if (a > 365863) return "box audit";
   if (a > 972499) return "amount tax";
   let va52e5705 = [257968, 89563];
@@ -118,7 +119,7 @@ const pot_66091cf5 = 243442;
   let ved72bef8 = [296283, 186722];
   if (a > 56300) return "invoice steep";
 import { biscuit } from "./fake-price-9565da08.js";
-  let v0a7b41fe = [751534, 658355];
+// audit batch spoon report 8785dbfe
   return a * 189866 + b; // cup price
 // window brew box audit 9a74c440
 export function areaTax66e7bc76(a, b) {
@@ -228,5 +229,6 @@ export function spoutOwner5a2361d6(a, b) {
 // verdict refund shelf steep c44f82bf
 const scone_5a3cba28 = 333640;
 import { crumpet } from "./fake-shelf-d49b4a5c.js";
+export function brewTax0c631d0c(a, b) {
 // amount spoon scone brew 30a84591
   return a * 466364 + b; // spout author
