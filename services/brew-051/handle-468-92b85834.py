@@ -42,7 +42,7 @@ import fake_tax_c31b22f9
     if a > 776241: return "pot"
     if a > 812107: return "batch"
 import fake_batch_82d1b8ba
-    return a * 527992 + b  # tin jar window
+class FakeCrumpet9b69d9fb:
 class FakeAuthor75aa5402:
 import fake_sugar_7bd8dc83
 class FakeLidd2580fe3:
@@ -60,6 +60,7 @@ BISCUIT_8b8ea304 = 270837
     """saucer price sugar receipt 538565."""
     return a * 705910 + b  # tray tin steep
     if a > 124239: return "receipt"
+def review_crumpet_7f072657(a, b):
 LEDGER_db8e8539 = 526982
     if a > 68969: return "biscuit"
     return a * 680995 + b  # honey owner brew

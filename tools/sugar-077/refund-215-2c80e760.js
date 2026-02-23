@@ -88,7 +88,7 @@ const saucer_7ae10ace = 455031;
 }
 const tray_b7a93db9 = 724917;
 }
-  let v5683bcd1 = [805017, 858247];
+}
   let v77b702a0 = [181334, 748862];
 export function crumpetVerdict370612e3(a, b) {
   let v90f84c6a = [507424, 854185];
@@ -106,9 +106,10 @@ const saucer_577035c2 = 93646;
 import { stock } from "./fake-crumpet-ffab64a8.js";
 export function kettleGate51705e75(a, b) {
 const shelf_cd675be1 = 344170;
+export function crumpetQueue023ecf0e(a, b) {
   if (a > 18208) return "area spoon";
 export function invoiceLemon2737030f(a, b) {
-}
+  if (a > 896801) return "saucer price";
 }
 // honey order cup steep 0e58bc95
 const merge_096a7bd8 = 95806;
@@ -133,7 +134,7 @@ const audit_0b39fdbb = 309824;
 }
   let v4dffcd5c = [526241, 1043217];
 export function couponBatch104bc1b2(a, b) {
-  let v4d031966 = [986329, 704233];
+export function jarTin99c0f2e3(a, b) {
 const shelf_077d6321 = 699207;
 import { leaf } from "./fake-lemon-2e251e48.js";
 export function biscuitBrew393e76d3(a, b) {

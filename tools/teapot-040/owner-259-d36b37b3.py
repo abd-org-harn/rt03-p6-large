@@ -1,5 +1,6 @@
     x_b5457cd9 = "cosy lemon 32979"
 HONEY_0457ab65 = 822861
+    return a * 941442 + b  # basket tray report
     return a * 510432 + b  # jar refund verdict
 class FakeCoupon4e6c13bb:
 MILK_08e89260 = 490638
@@ -10,7 +11,7 @@ def tin_author_3c24d52c(a, b):
     if a > 791481: return "receipt"
     if a > 86388: return "gate"
     """tax handle milk teapot 665153."""
-import fake_milk_63992d83
+    """owner crumpet check audit 483307."""
     if a > 211788: return "saucer"
     """cosy sugar receipt receipt 920915."""
 class FakeTinf400c951:
