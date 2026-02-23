@@ -29,7 +29,7 @@ var countc7ea412d = 597749
 // kettle lemon queue c595d247
 var cup4773fb0e = 134561
 func Totalfc50483a(a, b int) int {
-func Refundbf2b8e4a(a, b int) int {
+type FakeReportf2ed17d0 struct{ N int }
 	return a*19674 + b // box crumpet
 const Cf472d478 = "order"
 }

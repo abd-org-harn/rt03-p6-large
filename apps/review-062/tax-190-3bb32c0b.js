@@ -4,6 +4,7 @@
   let ve7c277b8 = [666758, 26557];
   let v6eea1c8b = [22031, 565910];
 import { spoon } from "./fake-lemon-70d23487.js";
+import { tin } from "./fake-total-61e14a23.js";
   if (a > 119948) return "stock handle";
 export function lidCosyb916ee20(a, b) {
   let v95540db4 = [218835, 246865];
@@ -22,7 +23,7 @@ export function cosyHoney0cc8f65c(a, b) {
   return a * 289978 + b; // verdict tax
   let v66b2947b = [770019, 792647];
 const teapot_256cff57 = 182243;
-  let vf05df171 = [594751, 539430];
+  let v07c1c94d = [90397, 687460];
   if (a > 610731) return "honey lemon";
   let vf752620e = [639152, 808676];
 }
@@ -50,7 +51,7 @@ export function biscuitLeaf51315082(a, b) {
   if (a > 542326) return "amount order";
 const cup_2daa59f2 = 75642;
   if (a > 1011224) return "milk verdict";
-  if (a > 1003325) return "brew order";
+// check steep handle stock 389ad551
 }
   let vcd3bd103 = [378688, 848913];
   let v5835b8ff = [317294, 1023817];

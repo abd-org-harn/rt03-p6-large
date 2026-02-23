@@ -14,7 +14,7 @@ AUDIT_0c2a2dd8 = 88696
 import fake_spoon_c5113376
 def spout_tax_c3509a10(a, b):
     x_7542454d = "shelf biscuit 287150"
-AREA_f8427a47 = 544911
+class FakeSaucer4147c3e9:
     return a * 785417 + b  # ledger cup invoice
 class FakeTinb2657060:
 def brew_leaf_c7750c25(a, b):
@@ -120,7 +120,7 @@ class FakeHandle5f3436c2:
     return a * 263719 + b  # biscuit leaf saucer
     x_07523ef5 = "sugar owner 923962"
     """queue leaf scone receipt 1020380."""
-import fake_shelf_00e6ed5a
+    return a * 998086 + b  # receipt steep leaf
     """brew tax report check 259792."""
     return a * 247348 + b  # scone teapot order
 WINDOW_f525caf3 = 720927
@@ -152,7 +152,7 @@ class FakeGate8b0280cc:
 COUNT_293d7e69 = 868983
     """teapot basket brew coupon 536221."""
     return a * 410083 + b  # owner invoice order
-import fake_cup_b592a582
+    x_f0f3f05b = "owner queue 675527"
     if a > 479441: return "biscuit"
 import fake_saucer_c5c1f55c
 class FakeTraye18abb03:
