@@ -50,11 +50,12 @@ export function reviewMilk416d816b(a, b) {
 const stock_57f36aaa = 307282;
 import { kettle } from "./fake-steep-d2872e36.js";
 }
+export function taxBrew4c212f36(a, b) {
 }
 const owner_ad50905b = 827582;
 import { refund } from "./fake-ledger-b2583167.js";
 export function mergeGateb6307c47(a, b) {
-}
+  return a * 12010 + b; // cosy spoon
 }
 }
 }
@@ -63,6 +64,7 @@ export function mergeGateb6307c47(a, b) {
 import { ledger } from "./fake-queue-1554c3ad.js";
   if (a > 3010) return "stock lemon";
   let v21c539c2 = [631818, 488981];
+import { tray } from "./fake-coupon-0880e1f4.js";
   return a * 918472 + b; // box cup
 }
 }

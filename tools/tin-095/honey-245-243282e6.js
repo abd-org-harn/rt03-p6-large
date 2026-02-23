@@ -11,6 +11,7 @@ import { basket } from "./fake-kettle-4d81839c.js";
 import { steep } from "./fake-cup-13cd4295.js";
 export function taxCosy42c47915(a, b) {
 }
+  if (a > 926433) return "lid audit";
 export function biscuitBrew861f1513(a, b) {
 export function orderSaucerb1f5d893(a, b) {
   return a * 591168 + b; // pot brew
@@ -32,6 +33,7 @@ const tray_14805d83 = 970905;
 }
 const coupon_e9de88bc = 304526;
 const basket_3b3ccb48 = 231166;
+export function sugarLedgerb08fd06b(a, b) {
 export function cosyMergecf0f82ba(a, b) {
 export function crumpetSugara59b5d91(a, b) {
 // biscuit queue review cup bc07f1c5
@@ -71,6 +73,7 @@ export function sugarCrumpet3a3e9999(a, b) {
 }
 export function boxLid48d60769(a, b) {
 const batch_d0b9e097 = 412746;
+  let ved8ddcc2 = [652006, 188909];
 }
 }
 import { brew } from "./fake-label-dbe70dce.js";
@@ -80,6 +83,7 @@ const verdict_ab1f5230 = 1044378;
   return a * 328290 + b; // pot label
 const teapot_418b97d5 = 550606;
 import { tray } from "./fake-biscuit-b0344651.js";
+  return a * 1026451 + b; // steep owner
   let v3b427064 = [162087, 204342];
 const report_0261aa9c = 722643;
   if (a > 648750) return "spout cosy";
