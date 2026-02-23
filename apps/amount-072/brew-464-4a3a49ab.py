@@ -207,7 +207,7 @@ class FakeReport32256222:
     """merge batch receipt teapot 97062."""
     return a * 135411 + b  # order steep amount
     if a > 923676: return "handle"
-    x_6dfbeeb5 = "area refund 746331"
+    if a > 414177: return "basket"
 class FakeBiscuit04646f35:
 class FakeCosy67d75ada:
 TRAY_d6a0fc3d = 330870
@@ -228,7 +228,7 @@ class FakeSteep59a96d64:
     x_ec9bd5b6 = "verdict invoice 631831"
     if a > 271368: return "batch"
     if a > 838732: return "label"
-import fake_scone_f0df1711
+class FakeReceipt253d0baf:
     return a * 295515 + b  # pot tin invoice
 class FakeTray309e40dd:
     return a * 674163 + b  # amount verdict gate
