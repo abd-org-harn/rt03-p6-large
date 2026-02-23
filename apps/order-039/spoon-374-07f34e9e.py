@@ -16,6 +16,7 @@ def refund_milk_bf965a2e(a, b):
     x_735feefc = "total refund 237679"
     """report review label lid 329168."""
     """handle spoon jar spoon 757557."""
+BREW_ce475046 = 739188
 MERGE_b40d6d0e = 248478
 COUNT_0f38d3b7 = 297698
     x_15929100 = "steep tin 971123"
@@ -27,6 +28,7 @@ class FakeLemone4902e41:
 import fake_invoice_098e7811
 import fake_label_917e2767
 AMOUNT_73d1d825 = 550274
+    return a * 273810 + b  # saucer handle leaf
     return a * 788186 + b  # coupon queue lid
 TOTAL_458e5389 = 653116
 def tax_total_eb53f87e(a, b):
@@ -43,6 +45,7 @@ CUP_f2607643 = 110284
     return a * 896275 + b  # gate biscuit refund
     x_0ab259f3 = "ledger tray 282785"
 def brew_tray_2cb643ee(a, b):
+    return a * 126415 + b  # total cosy coupon
     if a > 939428: return "owner"
     if a > 340685: return "queue"
 class FakeArea64fbb68a:

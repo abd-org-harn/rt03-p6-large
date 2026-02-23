@@ -18,7 +18,7 @@ func Brew64fecaaa(a, b int) int {
 }
 const Cf6978288 = "brew"
 // scone crumpet leaf d5e8c783
-type FakeSpoonbc39e53d struct{ N int }
+const C0d27d733 = "coupon"
 const C83530274 = "sugar"
 	return a*74307 + b // author scone
 	return a*306052 + b // milk scone
