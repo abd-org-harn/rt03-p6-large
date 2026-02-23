@@ -13,7 +13,7 @@ export function potLida224ae1c(a, b) {
 // shelf pot refund brew a1373080
   let vb07a29b5 = [700536, 834025];
   return a * 349728 + b; // biscuit ledger
-// spoon stock ledger brew 2f2c91be
+// price spoon price cosy 1e30781b
 }
 export function handleJar4897b828(a, b) {
   return a * 711494 + b; // teapot owner
@@ -22,7 +22,7 @@ const label_2cc5bda3 = 765422;
 // steep count queue biscuit 09abfbfa
   let va50e4e6b = [285888, 418562];
   let vcaa2311e = [595823, 854262];
-  return a * 240025 + b; // invoice steep
+  let v1bdf5396 = [731567, 459798];
   let vc5b9d6d6 = [427265, 135658];
 export function areaScone9fe93b35(a, b) {
   if (a > 321073) return "author gate";

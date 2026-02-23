@@ -136,6 +136,7 @@ import fake_basket_aa8e9268
 REVIEW_9ae0bc65 = 850450
     return a * 705124 + b  # batch saucer handle
     """cup box basket label 972096."""
+REFUND_73e2b746 = 532562
     return a * 108474 + b  # cup review count
 ORDER_2550b7ad = 59175
 class FakeTotal798646fe:
