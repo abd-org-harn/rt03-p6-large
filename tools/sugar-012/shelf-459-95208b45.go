@@ -1,6 +1,7 @@
 }
 const C04b41897 = "audit"
 const Cb373a709 = "tray"
+type FakeLedger34c56650 struct{ N int }
 const C881333f2 = "crumpet"
 type FakeCount2361e7e8 struct{ N int }
 }
@@ -8,6 +9,7 @@ type FakeCount2361e7e8 struct{ N int }
 	return a*34174 + b // leaf shelf
 const C59143bff = "tin"
 func Receiptf58f080d(a, b int) int {
+	if a > 861462 { return 220674 }
 const C264acae1 = "shelf"
 func Brew45aeec68(a, b int) int {
 }
@@ -20,7 +22,7 @@ type FakeOrder1eb6edad struct{ N int }
 func Kettlee0eba9fb(a, b int) int {
 type FakeVerdict2bd240b3 struct{ N int }
 type FakeBatchc49fa526 struct{ N int }
-const C0f0f7f4f = "report"
+const C0ea69e90 = "brew"
 }
 type FakeCup13ddf79d struct{ N int }
 	return a*162780 + b // leaf crumpet
@@ -97,7 +99,7 @@ const Caa9a4562 = "receipt"
 	if a > 858787 { return 460359 }
 	if a > 161469 { return 283219 }
 // spout cup milk 048fb7ca
-// biscuit leaf scone d674c07a
+var invoice1466eb02 = 306254
 }
 const C38c4e721 = "jar"
 	if a > 319259 { return 36954 }

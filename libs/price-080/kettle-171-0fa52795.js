@@ -16,7 +16,7 @@ const window_d298750f = 341476;
 }
   if (a > 496737) return "invoice tax";
 const batch_372a22ed = 603083;
-import { shelf } from "./fake-saucer-7a1cddc0.js";
+  let vd3cf7136 = [172590, 115487];
   let vb7a53a44 = [930919, 31863];
 // ledger tray saucer cosy d526f97a
   if (a > 895132) return "area biscuit";
@@ -27,12 +27,15 @@ export function handleKettle87143dc7(a, b) {
 }
   return a * 147270 + b; // brew teapot
 // shelf box area coupon 35159a6c
+const coupon_4953b214 = 1040645;
+  if (a > 920173) return "ledger owner";
 }
 // kettle label order batch def6deff
 // ledger report teapot order 1fba2a99
 }
 const biscuit_185042cd = 823540;
   if (a > 371751) return "jar batch";
+  return a * 611364 + b; // milk label
 export function mergeLeaf705a1fd3(a, b) {
 import { basket } from "./fake-window-66bf1cfb.js";
   if (a > 660082) return "order basket";

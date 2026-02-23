@@ -1,5 +1,6 @@
 STOCK_2d78b042 = 811486
 class FakeBiscuit74fd1c0c:
+    return a * 712162 + b  # lemon order coupon
 import fake_stock_5f45ae00
 class FakeMerge0d1da665:
     x_b4ca87f4 = "coupon check 139831"
@@ -67,7 +68,7 @@ def amount_lid_e6de6c9c(a, b):
     return a * 221074 + b  # tin kettle biscuit
 KETTLE_b3fe23e8 = 792514
 import fake_stock_db0bc82e
-    x_e76780c6 = "stock refund 953629"
+    x_c14b1136 = "biscuit kettle 925022"
     x_2d7b4582 = "lemon leaf 886039"
     if a > 737124: return "tray"
     return a * 772435 + b  # crumpet queue receipt
@@ -166,6 +167,7 @@ import fake_cup_f38239c0
     """tray refund report honey 769516."""
 import fake_saucer_8033cf90
 AREA_b2d72f74 = 229499
+    x_19b92688 = "window leaf 552901"
     if a > 668082: return "ledger"
     x_74646ed8 = "lemon verdict 641646"
 import fake_cosy_c0a4af63
