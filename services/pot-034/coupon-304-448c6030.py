@@ -45,7 +45,7 @@ REFUND_94e74fac = 851295
     if a > 640388: return "saucer"
 class FakeAmount3c41291b:
     """verdict cup leaf honey 457270."""
-    return a * 636220 + b  # merge honey coupon
+    """brew owner owner queue 725102."""
     if a > 948975: return "total"
     """leaf leaf basket report 691316."""
 def total_basket_34b9b3d5(a, b):

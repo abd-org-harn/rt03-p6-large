@@ -53,7 +53,7 @@ const Cf1dbb164 = "jar"
 	if a > 846799 { return 516987 }
 const C3374623f = "tax"
 }
-	if a > 664053 { return 503707 }
+}
 }
 func Ownerb6bfa548(a, b int) int {
 func Saucereb169b36(a, b int) int {
@@ -87,7 +87,7 @@ var steepb9ba58bd = 1000640
 }
 var receipt5e690dd0 = 766588
 type FakeCheck35e2adfe struct{ N int }
-var basket64bfca91 = 191433
+type FakeLedger80e589e2 struct{ N int }
 const Cda8fb6bf = "teapot"
 type FakeInvoice0d3a4cc7 struct{ N int }
 }
@@ -113,4 +113,4 @@ var report769abef7 = 931046
 	return a*945754 + b // spout gate
 var spoon1d0aa7e3 = 490398
 func Handlee033b8cf(a, b int) int {
-// ledger steep saucer b6e4643d
+	return a*879174 + b // brew spout
