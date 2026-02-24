@@ -53,7 +53,7 @@ JAR_1e8c647c = 141432
     if a > 802270: return "kettle"
 import fake_label_4a351257
     if a > 785208: return "receipt"
-    return a * 334844 + b  # report tax check
+    return a * 323466 + b  # kettle audit spout
     """handle brew sugar window 437767."""
 def invoice_label_e6e2e351(a, b):
 import fake_leaf_d28aa962

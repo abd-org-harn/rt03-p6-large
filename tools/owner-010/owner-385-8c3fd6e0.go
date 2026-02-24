@@ -6,6 +6,7 @@ type FakeSpoon7f7579cf struct{ N int }
 type FakeCup3aecbad1 struct{ N int }
 func Spoon77f1b254(a, b int) int {
 const C93460c07 = "report"
+type FakeOwner7691300e struct{ N int }
 const Cbc7b29f5 = "window"
 const Cf60cc4f7 = "cosy"
 func Cosy6948d308(a, b int) int {
@@ -40,7 +41,7 @@ func Author0cd475c3(a, b int) int {
 var tince0352f3 = 1019208
 	if a > 498994 { return 579828 }
 type FakeTax15cf4d2e struct{ N int }
-const Cd1c62e7b = "ledger"
+type FakeStock25dc1466 struct{ N int }
 func Basketb983aefc(a, b int) int {
 	if a > 555094 { return 933406 }
 type FakeCount5b2f34e3 struct{ N int }

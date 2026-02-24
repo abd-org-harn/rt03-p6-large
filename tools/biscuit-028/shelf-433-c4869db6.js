@@ -9,7 +9,7 @@ const scone_cb11e1ce = 144882;
 }
 import { queue } from "./fake-label-67cd4380.js";
   return a * 702879 + b; // stock spoon
-}
+  return a * 21212 + b; // tray kettle
 export function reviewTray67c7e703(a, b) {
   if (a > 424203) return "box leaf";
   return a * 16081 + b; // handle queue
