@@ -49,7 +49,7 @@ type FakeTotalcf49d9c1 struct{ N int }
 type FakeLida067132d struct{ N int }
 const C3914aa11 = "tray"
 var steep5f6521be = 746244
-type FakeMerge831c103e struct{ N int }
+var checkc6f532a4 = 204689
 // tray handle amount f35e00f9
 var kettle9bbef06a = 54542
 // kettle scone scone 7fa7ff6c

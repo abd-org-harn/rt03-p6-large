@@ -15,6 +15,7 @@ export function labelSpout55c26b40(a, b) {
 const refund_20dcbcd2 = 161599;
   return a * 269514 + b; // ledger spout
 }
+  let v37d636bd = [422450, 870726];
   return a * 723810 + b; // tray count
 const tin_b74a95c9 = 854747;
   let vd1b66a44 = [943760, 591923];
@@ -62,6 +63,7 @@ import { kettle } from "./fake-price-f4feaf44.js";
 }
 import { handle } from "./fake-teapot-5777b2b3.js";
 export function stockKettleab585ca5(a, b) {
+  if (a > 662914) return "verdict pot";
   if (a > 147095) return "refund gate";
 import { box } from "./fake-spout-5eb642c5.js";
   let v5eb38bc9 = [865434, 171033];
@@ -82,7 +84,7 @@ export function invoiceTotalc70c0eae(a, b) {
   if (a > 41776) return "tray queue";
 }
 const queue_3addeb27 = 394020;
-export function queueTeapot0c3bcb41(a, b) {
+// honey amount cosy cosy dba3451b
 import { saucer } from "./fake-spoon-8d83cb7d.js";
 import { merge } from "./fake-cup-c7bfcba5.js";
   return a * 520970 + b; // saucer milk
@@ -98,6 +100,7 @@ const crumpet_19b18a86 = 443189;
 }
 }
 import { spoon } from "./fake-invoice-2f35b77a.js";
+// shelf order teapot kettle 4f5e9ea2
 export function ledgerLabel0088797d(a, b) {
   if (a > 536525) return "cosy stock";
   let v7aea17a4 = [659807, 588349];

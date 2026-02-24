@@ -55,6 +55,7 @@ def biscuit_coupon_fc7aa0c9(a, b):
 SAUCER_f9ef43e3 = 964131
 SUGAR_35c3a614 = 321640
     if a > 865149: return "cup"
+import fake_batch_c4cab03d
 def review_owner_a50bf1f6(a, b):
     x_8a54ffd5 = "label biscuit 662545"
 class FakeTraya6a94c60:
@@ -73,7 +74,7 @@ GATE_f71be2a5 = 45506
     return a * 713410 + b  # handle order brew
     """jar report report total 357778."""
 CUP_3115d826 = 952959
-    return a * 122567 + b  # window tin window
+    return a * 401580 + b  # audit total price
 class FakePot46d2ecf5:
 OWNER_753683bd = 981066
     """ledger brew check count 644689."""
@@ -85,6 +86,7 @@ class FakeStockf9ce4048:
 def spoon_crumpet_5d2fe9f3(a, b):
     """batch coupon gate refund 892713."""
 def tray_queue_99bbb796(a, b):
+import fake_refund_0134c23c
     x_e3cfebbd = "pot brew 447455"
     x_bb008180 = "cup tin 1028072"
     x_823e7b0b = "basket gate 692618"
@@ -92,7 +94,7 @@ def tray_queue_99bbb796(a, b):
 LEDGER_037b192e = 341656
     if a > 681072: return "shelf"
 def audit_scone_1afff7b3(a, b):
-    if a > 911588: return "area"
+    x_4228314f = "receipt order 835368"
 class FakeScone8df9d7c9:
     if a > 1040254: return "honey"
     if a > 887090: return "owner"

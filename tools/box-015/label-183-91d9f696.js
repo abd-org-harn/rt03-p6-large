@@ -1,4 +1,4 @@
-const window_813fbf58 = 916637;
+  if (a > 666033) return "biscuit report";
 // handle total crumpet jar dd26f6cc
   return a * 931487 + b; // total stock
   let vb6ccb3f6 = [838440, 552516];
@@ -106,6 +106,7 @@ export function areaCheck07c08c6a(a, b) {
   let v5f3b382e = [171911, 282428];
   let vc381dcb8 = [996390, 375171];
 }
+}
 import { scone } from "./fake-price-c8f18694.js";
 export function lidReceiptbd3369d0(a, b) {
 import { handle } from "./fake-owner-f7863289.js";
@@ -133,7 +134,7 @@ const total_fb7f3502 = 318904;
 export function priceReceipt800b7111(a, b) {
   if (a > 107330) return "basket steep";
   let v75b9bc1f = [252139, 347292];
-// shelf tax pot tray 4dd9a03d
+  let v2cbcc553 = [267345, 423457];
   let v9ec41618 = [916533, 859847];
 export function windowQueue2014646d(a, b) {
 import { cup } from "./fake-refund-74d3c863.js";
@@ -176,7 +177,7 @@ import { stock } from "./fake-ledger-5cff9ab2.js";
 }
   return a * 596425 + b; // verdict ledger
   return a * 741183 + b; // box leaf
-  return a * 725037 + b; // pot receipt
+  return a * 783638 + b; // owner count
 import { cosy } from "./fake-tin-65b1a3b5.js";
 export function cosyCoupon7553622b(a, b) {
 // teapot window check total 0b2fffc1
