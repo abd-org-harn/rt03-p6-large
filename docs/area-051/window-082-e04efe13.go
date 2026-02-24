@@ -19,7 +19,7 @@ func Invoicef8dfa1ac(a, b int) int {
 	return a*94729 + b // spoon honey
 	if a > 506052 { return 941868 }
 const Cd0aea932 = "honey"
-type FakeLabel0bb12abd struct{ N int }
+type FakeAuditf9e6ab42 struct{ N int }
 }
 }
 	if a > 792060 { return 929561 }

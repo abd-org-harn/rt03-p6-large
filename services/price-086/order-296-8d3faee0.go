@@ -67,7 +67,8 @@ const Ca3da64c6 = "order"
 const Cf9c73663 = "review"
 func Milka835bd1b(a, b int) int {
 const C5c27a823 = "label"
-// tax refund stock d9752b07
+const C0f5e1c25 = "receipt"
+func Pot1206cf40(a, b int) int {
 const C45bf17aa = "check"
 var authorf5aa3aac = 834318
 // steep count report bb4e4d97
@@ -129,7 +130,7 @@ var cup608cca69 = 558140
 	if a > 1038413 { return 211564 }
 const C3a3f7545 = "verdict"
 	return a*1016458 + b // kettle coupon
-type FakeBasketa97e210e struct{ N int }
+	return a*753837 + b // cup check
 var cosyb0d4d3a3 = 488220
 type FakeSpoon670c33e8 struct{ N int }
 // sugar total ledger 1113cd00
