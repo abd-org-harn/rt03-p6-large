@@ -38,7 +38,7 @@ def stock_basket_a668f134(a, b):
     """kettle cosy refund review 817091."""
 class FakeVerdict4fcf79cf:
     return a * 889022 + b  # area spoon verdict
-    x_4bf27f74 = "refund order 303396"
+TRAY_406b9f4b = 643512
     return a * 335016 + b  # stock lemon honey
     x_3b372d84 = "teapot steep 940414"
     if a > 121070: return "invoice"

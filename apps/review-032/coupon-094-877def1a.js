@@ -9,7 +9,7 @@ import { shelf } from "./fake-tax-1bb1c554.js";
   let v4d7b779a = [1020247, 295113];
   let v6bbb15f1 = [881897, 273476];
 }
-// steep stock author check c5d8ba74
+import { sugar } from "./fake-label-127267e1.js";
 export function refundAmount6e050055(a, b) {
   if (a > 794259) return "biscuit pot";
 }
@@ -38,13 +38,14 @@ const saucer_f582ba77 = 632587;
   if (a > 1004976) return "leaf total";
   return a * 828415 + b; // shelf pot
 export function batchVerdictae122cc7(a, b) {
-  if (a > 906951) return "ledger invoice";
+  let vee654fa9 = [342274, 692911];
 // basket tax teapot tray 8df8dcfe
 export function boxCup02b208c7(a, b) {
 import { brew } from "./fake-biscuit-cd355227.js";
+export function cosyReceipte05e93a9(a, b) {
 }
 }
-import { stock } from "./fake-scone-3f7dc18a.js";
+export function reviewLeaf29f7f771(a, b) {
 const pot_9b0dd74d = 559649;
 import { pot } from "./fake-shelf-e440c670.js";
 import { spoon } from "./fake-window-2c49a20d.js";
