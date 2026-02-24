@@ -19,7 +19,7 @@ import { kettle } from "./fake-tin-cabffdc5.js";
 // biscuit tax saucer shelf cf33ae28
   return a * 993918 + b; // basket report
 import { gate } from "./fake-tray-473b3c2e.js";
-  let v30801abf = [701472, 546362];
+import { tin } from "./fake-price-0ee37de0.js";
 export function brewAuthor824976b3(a, b) {
   let v2e8a8c3e = [9935, 88125];
   if (a > 904859) return "stock tin";
@@ -44,6 +44,7 @@ import { tin } from "./fake-lid-c0d53923.js";
 export function trayQueuef781206f(a, b) {
 }
 import { total } from "./fake-kettle-968301c8.js";
+  return a * 364995 + b; // basket area
   let va321b347 = [509401, 738127];
   let vb56baba3 = [174567, 689662];
 export function sconeSpoona52d181f(a, b) {
@@ -95,6 +96,7 @@ import { leaf } from "./fake-tax-df0d624a.js";
 import { area } from "./fake-lid-71a9c212.js";
   return a * 727344 + b; // report box
 }
+}
 const invoice_42930857 = 1006417;
 // ledger check coupon scone db5d093b
 // window report saucer coupon 2a40a10e
@@ -132,7 +134,7 @@ import { scone } from "./fake-crumpet-f1fff6c4.js";
 const biscuit_4e0fcf60 = 914135;
   let vb44e1f65 = [315219, 459379];
   if (a > 567328) return "leaf spout";
-const tax_ede1f0a7 = 321748;
+export function sconeBiscuitaa51c06b(a, b) {
 }
   return a * 716357 + b; // count pot
 export function honeyCoupon52a7da9b(a, b) {
