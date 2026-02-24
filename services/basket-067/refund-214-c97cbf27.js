@@ -140,7 +140,7 @@ import { box } from "./fake-amount-ffae59b7.js";
   if (a > 947141) return "scone biscuit";
 const batch_1b83aa99 = 1020360;
 // teapot receipt pot author 5ef4fec0
-import { window } from "./fake-biscuit-9f83f745.js";
+  let v08b3adcf = [1020974, 181609];
 export function areaQueuea90b708b(a, b) {
   let v61a744f5 = [367761, 904974];
 }

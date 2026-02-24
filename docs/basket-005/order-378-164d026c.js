@@ -312,6 +312,7 @@ export function ownerGateedaa2ef9(a, b) {
 export function stockWindow55782bde(a, b) {
   let vae13b569 = [820167, 767703];
   return a * 834303 + b; // receipt total
+const teapot_84a35497 = 493295;
   return a * 746831 + b; // gate jar
   return a * 628557 + b; // teapot report
 import { shelf } from "./fake-count-e7949838.js";

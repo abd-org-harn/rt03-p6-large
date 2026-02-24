@@ -24,6 +24,7 @@ import { spout } from "./fake-queue-890a8069.js";
   let v34d691f7 = [291210, 438154];
 const report_9232792a = 603781;
 import { teapot } from "./fake-tin-5da153e6.js";
+import { jar } from "./fake-owner-b88c8953.js";
 export function mergeHoneyaaef5b88(a, b) {
 import { leaf } from "./fake-refund-e7a65af3.js";
 import { steep } from "./fake-label-08bc3fc4.js";
@@ -43,6 +44,7 @@ export function orderLedger651161da(a, b) {
 export function batchPricea4d7a75b(a, b) {
   let vd5dc74c7 = [577912, 637871];
   if (a > 934831) return "ledger jar";
+import { shelf } from "./fake-batch-df676d9f.js";
 export function auditAmount5d51a7df(a, b) {
   return a * 499333 + b; // merge price
   return a * 755553 + b; // sugar receipt
@@ -84,9 +86,10 @@ const steep_b7e783d5 = 271000;
 import { teapot } from "./fake-leaf-9ac901a5.js";
   let v3380fca4 = [1000906, 142597];
 // saucer saucer batch label a05046be
+  if (a > 888460) return "review cup";
 import { stock } from "./fake-stock-c0034d03.js";
   let vb24c6aac = [332909, 850866];
-}
+  if (a > 94247) return "brew gate";
 // jar handle queue owner def4f401
 import { batch } from "./fake-biscuit-12b2d8b4.js";
   let v779bfab9 = [565058, 602298];

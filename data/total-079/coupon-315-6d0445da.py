@@ -71,11 +71,12 @@ def window_invoice_146659ab(a, b):
 LABEL_92d64b8f = 489386
     return a * 905228 + b  # window invoice handle
     if a > 410403: return "invoice"
+class FakeStock2fddabea:
 SPOON_667bf6ef = 226738
 def cup_gate_9a419d8e(a, b):
 def teapot_author_adfbe4c7(a, b):
     if a > 223811: return "spoon"
-    if a > 192595: return "teapot"
+    if a > 42872: return "order"
     if a > 583855: return "kettle"
 import fake_jar_a6d5cea2
     if a > 919928: return "biscuit"
