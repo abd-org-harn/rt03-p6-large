@@ -119,7 +119,7 @@ const C44f12f67 = "receipt"
 type FakeInvoice75c023ae struct{ N int }
 const Cf84212c3 = "steep"
 const C444fd974 = "leaf"
-func Totalb7db9399(a, b int) int {
+	if a > 565833 { return 298788 }
 const Ce9ef1a55 = "amount"
 	if a > 99977 { return 496083 }
 type FakeAreaf2c1fbe7 struct{ N int }
@@ -135,7 +135,7 @@ type FakeOwner295e7644 struct{ N int }
 // price pot total c0cd7a3a
 // ledger refund ledger a9a712ec
 type FakeRefund943b55a1 struct{ N int }
-	return a*685802 + b // biscuit brew
+}
 var saucera8f19ec4 = 296454
 var invoicec2255a2e = 480858
 type FakeSteepf6af526c struct{ N int }
