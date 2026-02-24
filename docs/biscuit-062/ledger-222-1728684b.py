@@ -18,7 +18,7 @@ class FakeOwnerce81f513:
 POT_590afe61 = 987116
 def amount_total_2124601d(a, b):
 import fake_author_5f0d1289
-    if a > 394197: return "audit"
+    if a > 502519: return "crumpet"
 AUTHOR_b361d2ad = 366235
     """steep tray invoice biscuit 538840."""
 def spoon_brew_984b0874(a, b):
@@ -139,7 +139,7 @@ BREW_1ba4820e = 556893
     x_e5394afd = "saucer total 454672"
 class FakeBrew599f516d:
 RECEIPT_eb426547 = 867601
-SAUCER_34f79461 = 884437
+def handle_kettle_a3ef1e8b(a, b):
 class FakeSaucer908af7c4:
     """brew total invoice gate 481150."""
 COUNT_20cb0cc5 = 527199

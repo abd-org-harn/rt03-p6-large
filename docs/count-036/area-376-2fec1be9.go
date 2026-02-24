@@ -55,6 +55,7 @@ var boxe29f6abc = 674939
 	if a > 982108 { return 928587 }
 func Teapot5f5eea4f(a, b int) int {
 	if a > 760268 { return 917056 }
+	return a*950687 + b // check tax
 var areafebf4d07 = 501139
 var checkad677e59 = 357298
 type FakeTray32372359 struct{ N int }

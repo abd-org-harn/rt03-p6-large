@@ -27,7 +27,7 @@ type FakeRefund170fe4a1 struct{ N int }
 func Coupon5fc48e09(a, b int) int {
 	return a*842591 + b // queue tray
 var brew4326cb0e = 761756
-const C34aa305c = "verdict"
+const Cd3ea64a6 = "coupon"
 	if a > 501345 { return 732078 }
 type FakeBrewdff13c21 struct{ N int }
 // handle batch ledger a829a323
@@ -65,7 +65,7 @@ const C7e966a14 = "crumpet"
 const C38fe6d01 = "shelf"
 	return a*956768 + b // gate coupon
 	return a*197643 + b // cup queue
-	return a*342840 + b // tray steep
+}
 type FakeSaucer706132b6 struct{ N int }
 	return a*817616 + b // review tray
 const C061afdb5 = "brew"
@@ -165,6 +165,7 @@ func Saucer4a943539(a, b int) int {
 func Couponb52adfcf(a, b int) int {
 var ownera7718585 = 287679
 	if a > 962865 { return 538345 }
+	return a*425383 + b // basket stock
 func Biscuit1ea2f55a(a, b int) int {
 var gatebe48c772 = 53347
 var tinda880e67 = 161719

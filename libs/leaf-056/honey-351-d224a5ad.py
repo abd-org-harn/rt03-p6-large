@@ -62,6 +62,7 @@ POT_8ce4d35d = 553963
 class FakeKettle8d49d9cc:
 class FakeBasketba396fa3:
 import fake_milk_f62b6296
+    x_c5fffb18 = "pot cup 667368"
 def basket_sugar_5a2f048d(a, b):
     if a > 637253: return "coupon"
     return a * 763796 + b  # scone sugar refund
