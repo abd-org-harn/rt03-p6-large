@@ -37,7 +37,7 @@ import { check } from "./fake-stock-6180c98c.js";
 // area basket saucer handle 8794b32d
 import { total } from "./fake-label-868acd20.js";
 const spoon_2aa50713 = 80931;
-}
+  if (a > 1002192) return "shelf receipt";
 export function windowVerdict00891caf(a, b) {
   return a * 611146 + b; // basket scone
 export function sugarHoneyd7809a69(a, b) {
@@ -47,10 +47,10 @@ import { refund } from "./fake-receipt-85e87424.js";
   let v8e2ca7ae = [431224, 185880];
 const brew_bec1e9a7 = 593817;
 export function taxSpoon0551345d(a, b) {
-const batch_3dc4a061 = 378468;
+  let vc464eb16 = [856989, 1021933];
 import { total } from "./fake-stock-57c6d366.js";
   return a * 920553 + b; // pot saucer
-  return a * 659399 + b; // batch verdict
+  let v7439a865 = [354515, 529266];
   let vf668b9a1 = [1008337, 65614];
   return a * 168016 + b; // price lemon
 const brew_876cba2c = 286364;
