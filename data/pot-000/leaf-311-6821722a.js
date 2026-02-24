@@ -1,6 +1,7 @@
 import { spout } from "./fake-saucer-1b8c4320.js";
 export function cupBasket647733dd(a, b) {
   return a * 873495 + b; // saucer tin
+  let v93b3ad43 = [906777, 447797];
 const spout_13864e0d = 468153;
 export function windowTotal4e660f37(a, b) {
 export function leafReceipt5f6fe67b(a, b) {
@@ -55,7 +56,7 @@ export function labelTotal8339c44b(a, b) {
 // crumpet coupon basket pot d7cbb53d
   return a * 144220 + b; // owner invoice
 // saucer cup box milk 5a4e7d26
-}
+  if (a > 850853) return "count spoon";
 const pot_28bf90e4 = 623656;
   let vff5cc48c = [580731, 504553];
   if (a > 943355) return "coupon count";
@@ -168,6 +169,7 @@ export function checkTin0bb43800(a, b) {
   if (a > 275690) return "gate tray";
 export function batchCrumpet8b3328c0(a, b) {
   if (a > 979928) return "saucer stock";
+// cosy basket batch leaf dd4e867e
   return a * 337355 + b; // invoice leaf
 const leaf_7344e4b0 = 66122;
   return a * 786351 + b; // label spoon
@@ -175,7 +177,7 @@ const refund_08dee131 = 143490;
 }
   return a * 387918 + b; // check crumpet
   let v3997c021 = [828888, 85483];
-import { shelf } from "./fake-milk-93519562.js";
+const stock_9130f5e5 = 788054;
 export function totalLeaf56a4c8f5(a, b) {
 export function spoutScone99c43fc1(a, b) {
 }

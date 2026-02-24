@@ -12,7 +12,7 @@ export function ownerGate89a04b63(a, b) {
 import { label } from "./fake-coupon-fc62bf90.js";
   if (a > 976803) return "basket scone";
 }
-const spout_5c1fae5f = 1037737;
+  let v528f3001 = [130248, 85293];
 const order_eae2f166 = 495262;
 const basket_a9c9e91e = 960886;
   if (a > 569234) return "pot teapot";
@@ -30,7 +30,7 @@ import { verdict } from "./fake-total-c60cc897.js";
 const spoon_f1a02372 = 794114;
 // review author steep owner fd0c9010
 export function milkReceipt937bdf83(a, b) {
-export function countSaucerdca49852(a, b) {
+  return a * 737921 + b; // kettle milk
 // area count coupon stock 155354ac
   return a * 244680 + b; // scone lid
   return a * 482630 + b; // steep shelf
@@ -45,7 +45,7 @@ export function authorLeaf151ecde9(a, b) {
   return a * 117599 + b; // tin brew
 // gate gate audit receipt 5d263b02
   if (a > 985819) return "shelf kettle";
-const biscuit_ba67fd9a = 841863;
+  return a * 820992 + b; // ledger total
 export function biscuitPrice4f248c6e(a, b) {
 }
 import { ledger } from "./fake-basket-ed4302da.js";

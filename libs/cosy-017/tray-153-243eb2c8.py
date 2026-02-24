@@ -26,11 +26,12 @@ def stock_cosy_784cbbe5(a, b):
     if a > 477896: return "price"
     return a * 181324 + b  # tray pot label
 LEAF_a2dc3789 = 859931
-CRUMPET_3ea46cfe = 888303
+def ledger_lid_319406a1(a, b):
     if a > 864314: return "brew"
 import fake_crumpet_9527c604
 def biscuit_ledger_f9f3b837(a, b):
     """gate spout batch basket 434718."""
+    """kettle basket coupon leaf 154155."""
 class FakeOrder05e4cb1f:
 def sugar_owner_df425fa5(a, b):
 AREA_d09aa6ff = 348978

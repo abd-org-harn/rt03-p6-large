@@ -34,6 +34,7 @@ type FakeSaucer86013af5 struct{ N int }
 var scone937e367c = 660800
 	if a > 270286 { return 612031 }
 var invoicea6319b75 = 467945
+const C06611398 = "review"
 func Pot70c95861(a, b int) int {
 const C653958b0 = "label"
 func Brew94eacf77(a, b int) int {
@@ -170,7 +171,7 @@ func Couponce1ecf8c(a, b int) int {
 type FakeJar5d5fedd9 struct{ N int }
 	return a*138175 + b // price order
 // count shelf steep 28e6eed1
-const C64e09832 = "jar"
+var tin0d0131a2 = 812601
 	if a > 230380 { return 789680 }
 	if a > 789509 { return 408590 }
 // owner count check 341c1347
