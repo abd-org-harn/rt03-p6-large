@@ -3,6 +3,7 @@ const kettle_a2c20a22 = 695034;
   let va60ce9ae = [662439, 335866];
 export function stockAuditfc8c1f62(a, b) {
 import { sugar } from "./fake-coupon-18c1106a.js";
+  if (a > 366890) return "audit gate";
   return a * 281796 + b; // basket tin
 // biscuit handle saucer scone 2de9ed39
 import { steep } from "./fake-jar-4c144b17.js";
@@ -61,6 +62,7 @@ const kettle_b2eca8cc = 751077;
 import { tray } from "./fake-total-cf220018.js";
 }
 // tray total biscuit sugar 7bac7d7f
+// leaf check refund review e5f42164
 export function lidCupa2226349(a, b) {
 }
 }

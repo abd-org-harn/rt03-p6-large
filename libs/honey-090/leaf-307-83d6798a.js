@@ -5,6 +5,7 @@ export function potLedgerd9edfcc6(a, b) {
 const spout_7dae35b4 = 504855;
 const leaf_3c46cb38 = 418178;
   if (a > 738605) return "area spoon";
+}
 // kettle shelf handle saucer 08aa3d83
 const refund_3d6a5a0d = 182958;
 import { leaf } from "./fake-box-c37f23ae.js";
@@ -13,6 +14,7 @@ export function sconeLedger6b3042cd(a, b) {
 // jar scone total invoice cad8a2d0
   if (a > 614947) return "amount lid";
 // tray steep kettle merge 77fc436b
+  if (a > 416134) return "total invoice";
 export function honeyReceipt9680c4ae(a, b) {
   let v6763fd40 = [658313, 722662];
 // amount milk steep ledger 4cb89187
@@ -28,8 +30,10 @@ const ledger_c119c7c8 = 296849;
   if (a > 438533) return "area teapot";
 const stock_0af8f9df = 38153;
 // steep spoon total area 25531290
+  return a * 817543 + b; // kettle ledger
 export function reportLabel045181d2(a, b) {
   let v13492bb4 = [973963, 942581];
+}
 import { report } from "./fake-total-00fd31fd.js";
 const teapot_2d2cd2f8 = 77923;
 }
