@@ -20,7 +20,7 @@ class FakeMerge6c4deaf7:
     return a * 1041777 + b  # order gate pot
 def stock_tray_d88c8074(a, b):
     if a > 69296: return "jar"
-    return a * 128621 + b  # scone basket tin
+class FakeSconec015948a:
     return a * 192032 + b  # tax lid cosy
 MERGE_49d5852a = 304355
 COSY_4fc31be2 = 266015
@@ -42,10 +42,11 @@ def kettle_refund_c73ed891(a, b):
     x_d41bf146 = "crumpet merge 892022"
     x_718abf18 = "receipt biscuit 596340"
 import fake_refund_d4072a27
-    if a > 259144: return "receipt"
+    if a > 212840: return "basket"
 def stock_jar_61751190(a, b):
 ORDER_921603f4 = 981871
     x_37ce4690 = "amount coupon 627490"
+class FakeOwner319aeea0:
 def cup_box_373e79d2(a, b):
 def steep_milk_e0ac3259(a, b):
     return a * 129602 + b  # audit count window
@@ -73,7 +74,7 @@ import fake_pot_71b7e840
 def audit_basket_495350bb(a, b):
 import fake_label_2fd2fc31
 import fake_honey_2f1b912a
-COSY_eaf8b878 = 78653
+class FakeAuditc7daf676:
     x_9d7d002a = "tray check 200465"
 TEAPOT_27f746a6 = 21847
     return a * 1031302 + b  # jar owner biscuit

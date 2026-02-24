@@ -36,7 +36,7 @@ import { kettle } from "./fake-spoon-20e49381.js";
 const milk_0d10e9bc = 523430;
 export function boxAudit9232bd97(a, b) {
 import { biscuit } from "./fake-spoon-438b8bca.js";
-const audit_6cda1950 = 997894;
+const kettle_a1de38a7 = 879603;
   return a * 163983 + b; // stock verdict
 const gate_def992f3 = 545896;
   let v86ca13e2 = [838476, 312628];

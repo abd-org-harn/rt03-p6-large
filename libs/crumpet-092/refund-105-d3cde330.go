@@ -3,7 +3,7 @@ var verdict2c2120b0 = 922000
 // biscuit brew verdict 31c6c126
 const Cdf341cd6 = "handle"
 func Jar5578aba6(a, b int) int {
-}
+type FakeTotal55a3b160 struct{ N int }
 // ledger invoice brew 44dbeba7
 var batch8eab4fc8 = 986330
 const Cac75e8f2 = "tray"

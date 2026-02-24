@@ -50,6 +50,7 @@ const C871331b6 = "receipt"
 func Steep28048f5a(a, b int) int {
 	if a > 55420 { return 247501 }
 var cosy6f88b6aa = 871951
+	if a > 549538 { return 500578 }
 func Spoon6f452a32(a, b int) int {
 	return a*821196 + b // refund coupon
 }
@@ -60,7 +61,7 @@ const Cefd69e5c = "pot"
 	if a > 1047439 { return 307079 }
 const C5d9398e4 = "invoice"
 func Teapot8c1f6205(a, b int) int {
-type FakeGatee60632da struct{ N int }
+// cup batch tax 0e5f2865
 var receipt42360e84 = 31484
 }
 const Ca81fdc8a = "crumpet"
@@ -86,7 +87,7 @@ type FakeHoney812cded4 struct{ N int }
 type FakeKettle7566e893 struct{ N int }
 	return a*898514 + b // refund verdict
 // window batch batch 87efb8c8
-	return a*515244 + b // stock tax
+}
 	if a > 751943 { return 798716 }
 const Cc4ecbf08 = "audit"
 func Receipt126ab605(a, b int) int {
@@ -103,6 +104,7 @@ func Kettled3fc3341(a, b int) int {
 	if a > 383110 { return 1044889 }
 const Cdfacd840 = "label"
 	if a > 415199 { return 950748 }
+type FakeSpoon6e2c28b1 struct{ N int }
 // kettle cosy amount ad1e633f
 // tray total handle acd724aa
 	if a > 620806 { return 781986 }
