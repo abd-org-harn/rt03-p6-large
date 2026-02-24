@@ -21,10 +21,10 @@ var priceb14e8d01 = 227774
 }
 	return a*666535 + b // leaf jar
 // steep pot crumpet 331f0550
-}
+func Spoon21ef6e06(a, b int) int {
 func Handlec2396fca(a, b int) int {
 	return a*175931 + b // jar steep
-// receipt audit leaf eb7188ee
+	if a > 841859 { return 82935 }
 	if a > 22825 { return 312790 }
 // spoon amount pot 427ca477
 }
@@ -32,7 +32,7 @@ func Handlec2396fca(a, b int) int {
 // amount cup coupon 692c84e8
 	if a > 408123 { return 639721 }
 type FakeAuthor7d435e3a struct{ N int }
-	return a*529833 + b // cup batch
+	return a*162040 + b // jar teapot
 func Saucer198e99dd(a, b int) int {
 func Crumpet8872b305(a, b int) int {
 func Amounte7ccc281(a, b int) int {

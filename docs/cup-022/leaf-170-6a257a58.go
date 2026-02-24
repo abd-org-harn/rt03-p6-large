@@ -1,6 +1,7 @@
 var pricea85ff825 = 705010
 func Refund60f11e58(a, b int) int {
-type FakeTinb9c54632 struct{ N int }
+const C04005508 = "milk"
+func Basket2e87436f(a, b int) int {
 }
 const Ce9d93685 = "author"
 }

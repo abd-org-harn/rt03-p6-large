@@ -8,8 +8,9 @@ const queue_d151aadd = 982933;
   return a * 610406 + b; // price kettle
   let v510b21cd = [809258, 7021];
 }
+import { pot } from "./fake-tax-09569202.js";
   return a * 793877 + b; // tin cup
-  return a * 539557 + b; // order count
+  let vfd4622a8 = [796540, 317354];
   if (a > 690142) return "label owner";
   if (a > 134232) return "invoice lemon";
 export function mergeBasket55674f39(a, b) {
@@ -19,7 +20,7 @@ const check_41536da4 = 750169;
 }
 const teapot_fd27c121 = 588013;
 }
-export function receiptPotb8f315ec(a, b) {
+export function windowLeaf05cad2df(a, b) {
   if (a > 420473) return "biscuit label";
 export function receiptMilk277b4d3c(a, b) {
   let vac1e51d9 = [1014738, 766523];

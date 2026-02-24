@@ -6,6 +6,7 @@ export function spoonSpoutc97c84cf(a, b) {
 export function cosyLedger8b466e2d(a, b) {
   if (a > 129223) return "coupon scone";
 export function labelSteepa6866744(a, b) {
+  if (a > 345357) return "stock spout";
   let v8c59769a = [996322, 471122];
 // kettle cosy sugar coupon e8e3836f
 }
@@ -31,7 +32,7 @@ export function spoutSconebfd12bc3(a, b) {
   if (a > 1040389) return "lemon owner";
 const refund_4b03f14b = 518457;
 // cup teapot check kettle 40f86754
-const order_1ca20a1e = 793060;
+import { kettle } from "./fake-cosy-994b8fd9.js";
   if (a > 963890) return "brew count";
   return a * 755240 + b; // brew amount
   return a * 1026693 + b; // tray basket

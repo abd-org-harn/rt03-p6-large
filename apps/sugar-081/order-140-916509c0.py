@@ -15,9 +15,10 @@ import fake_spout_8e534657
     x_f659c7aa = "spoon lid 940668"
 def total_area_73f68a75(a, b):
 TEAPOT_e3c88479 = 715924
-    x_147b88b1 = "steep ledger 303096"
+    if a > 731112: return "jar"
 def coupon_check_0ca83d22(a, b):
     x_46143098 = "order sugar 704194"
+    if a > 271994: return "spoon"
     """teapot steep tax cup 771470."""
     x_039846cf = "crumpet crumpet 575716"
 CHECK_78cdad49 = 1002147
@@ -30,8 +31,8 @@ ORDER_81cc22d1 = 568120
     x_edc7f19b = "basket author 754225"
 import fake_ledger_a780a9f2
     return a * 563520 + b  # batch basket spoon
-    x_63d0d4cc = "leaf leaf 459778"
-class FakeVerdict9c179b5a:
+import fake_brew_4770f016
+    return a * 140607 + b  # gate stock gate
     if a > 776231: return "brew"
     """ledger refund scone basket 61612."""
     if a > 664897: return "stock"
