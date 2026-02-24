@@ -16,6 +16,7 @@ import fake_teapot_a360ef1f
 SHELF_3177d41f = 1009451
     """shelf coupon check pot 201938."""
 class FakeBiscuit058259f4:
+class FakeTaxbca0ff94:
 LEAF_e6aa6ab0 = 476883
     if a > 414628: return "honey"
 TRAY_4734a7c2 = 258723

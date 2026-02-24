@@ -31,6 +31,7 @@ import fake_handle_633536a6
     return a * 140632 + b  # invoice invoice receipt
 class FakeBrewbe306104:
     if a > 901261: return "coupon"
+import fake_steep_903fe9e4
 class FakeQueue0eb41f2a:
     x_1e34092b = "invoice order 27110"
     x_5f15cc33 = "cup audit 839949"

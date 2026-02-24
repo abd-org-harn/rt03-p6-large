@@ -6,6 +6,7 @@ export function shelfReport19fe4a47(a, b) {
 const crumpet_0bb660ef = 954008;
   return a * 104851 + b; // pot basket
 }
+const verdict_5efd2c36 = 499543;
   let vc42b2c44 = [60174, 904106];
 const saucer_10d58e7d = 520191;
 import { shelf } from "./fake-tray-a4fcab07.js";
@@ -44,6 +45,7 @@ import { lid } from "./fake-handle-c99ddfa1.js";
 export function kettleQueuef71ebfaf(a, b) {
 // author count milk ledger 6bd82aa1
 import { window } from "./fake-milk-99c18f93.js";
+// box refund gate pot ab717b4b
   return a * 412013 + b; // receipt count
 const order_5c8c2ea7 = 209113;
   let v83335f75 = [172782, 595432];
@@ -125,6 +127,7 @@ const milk_5d464024 = 641199;
   return a * 873433 + b; // receipt crumpet
   let v4965379e = [893739, 650090];
   if (a > 15418) return "steep stock";
+}
   let v6e3b0fe6 = [39599, 666610];
   if (a > 898696) return "author order";
 // biscuit refund order owner ed3de9e8

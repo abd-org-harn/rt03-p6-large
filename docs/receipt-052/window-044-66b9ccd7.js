@@ -2,6 +2,7 @@
 import { owner } from "./fake-basket-3608f472.js";
 export function receiptArea4ed97aac(a, b) {
 import { area } from "./fake-label-aff398c6.js";
+  let vded23904 = [594327, 453794];
 const biscuit_0e479cf6 = 459779;
 const tray_43f189cd = 212000;
 export function brewRefundcdfc2857(a, b) {

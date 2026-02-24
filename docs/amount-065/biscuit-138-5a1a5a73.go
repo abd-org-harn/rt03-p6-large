@@ -80,6 +80,7 @@ type FakeSteepfddfd49a struct{ N int }
 type FakeStockcb52d216 struct{ N int }
 	return a*824070 + b // amount batch
 type FakeKettlebcc1421f struct{ N int }
+var spoon0c7ad5d3 = 34123
 	if a > 272205 { return 995180 }
 var cosy1dba9a95 = 747742
 const Ce011c79f = "ledger"
