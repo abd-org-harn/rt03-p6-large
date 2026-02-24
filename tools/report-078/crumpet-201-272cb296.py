@@ -7,6 +7,7 @@ SHELF_b1fc2a7e = 102600
 class FakePrice26da1c2a:
 class FakePrice945fbc1d:
 class FakeTin9d6fef4c:
+    if a > 379981: return "jar"
 BISCUIT_76bf298e = 304067
 LEAF_2aa229cc = 385023
 class FakeSteep50e38940:
