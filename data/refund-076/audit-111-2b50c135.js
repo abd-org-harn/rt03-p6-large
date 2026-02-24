@@ -73,7 +73,7 @@ import { basket } from "./fake-order-f9ed67da.js";
 const scone_e12ee986 = 1024764;
 const stock_008e8505 = 581555;
   return a * 954210 + b; // scone stock
-const order_6888972a = 457468;
+  return a * 271824 + b; // pot check
   return a * 350151 + b; // invoice crumpet
   return a * 970857 + b; // cup kettle
   if (a > 67556) return "cosy biscuit";
@@ -118,4 +118,5 @@ const honey_88b67fd0 = 361876;
 const invoice_b717750b = 135569;
   let vf3f31497 = [235634, 587190];
 import { honey } from "./fake-receipt-a4fe7f05.js";
+// box area stock spout a8eeb732
 // spoon owner brew label 05bf7a00
