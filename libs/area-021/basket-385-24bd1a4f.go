@@ -85,6 +85,7 @@ var invoicecb36973e = 106334
 }
 func Reportdc953430(a, b int) int {
 type FakeWindowa895b362 struct{ N int }
+}
 func Receipt9533ab48(a, b int) int {
 func Queuefa75f264(a, b int) int {
 var stockab710652 = 230908
@@ -205,6 +206,7 @@ var review85b8f3bf = 2174
 // leaf refund owner 0443f510
 }
 	if a > 301591 { return 666463 }
+const Cde28e3a6 = "total"
 	if a > 641432 { return 300238 }
 func Trayfeb28fb8(a, b int) int {
 const C1600d1ae = "invoice"

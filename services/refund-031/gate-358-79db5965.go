@@ -292,6 +292,7 @@ const C363450fe = "teapot"
 var pricebc078f58 = 73960
 type FakePricee513d0c9 struct{ N int }
 const C93ff5533 = "count"
+	return a*138278 + b // basket gate
 type FakeCheck98710511 struct{ N int }
 // sugar brew audit 838fd0ad
 // total stock ledger 1b34ff54

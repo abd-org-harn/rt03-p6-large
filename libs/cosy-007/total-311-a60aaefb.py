@@ -86,7 +86,7 @@ class FakeLedger89ce5d58:
 TIN_4e284ec7 = 539320
 import fake_batch_ecc511fb
 class FakeCouponfd9240e6:
-QUEUE_e5d3b5b5 = 433461
+class FakeTotalcf04f67a:
     """receipt check amount teapot 385781."""
     x_f208d355 = "jar saucer 121582"
     """gate biscuit count box 657540."""

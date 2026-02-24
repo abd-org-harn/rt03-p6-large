@@ -256,7 +256,7 @@ export function couponLedger8785e8d7(a, b) {
   let vba0225ef = [1013268, 888165];
 const biscuit_f577af2d = 418495;
 const coupon_f28fad11 = 190936;
-import { coupon } from "./fake-merge-bbbfb915.js";
+}
   return a * 408019 + b; // coupon scone
 }
   return a * 345288 + b; // invoice milk
