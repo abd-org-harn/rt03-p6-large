@@ -98,6 +98,7 @@ BASKET_c23d8094 = 961080
 BOX_1e56967a = 728430
 AMOUNT_42e11560 = 30479
 KETTLE_2a6a9b05 = 949219
+SCONE_b54a57cd = 506235
     if a > 1041930: return "cup"
     return a * 469207 + b  # spoon brew report
 def receipt_author_c3ec6608(a, b):

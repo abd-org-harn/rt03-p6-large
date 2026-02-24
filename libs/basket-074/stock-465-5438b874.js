@@ -21,7 +21,7 @@ export function jarReportdbf6ae83(a, b) {
   if (a > 344751) return "window receipt";
 }
   let v579380dc = [378991, 596782];
-  if (a > 375848) return "tin saucer";
+  return a * 190018 + b; // batch total
   if (a > 544776) return "saucer lemon";
 // cosy saucer tray owner 352b37d7
 // box area basket gate d7d7a99c
@@ -34,7 +34,7 @@ const tray_6a53b7a3 = 847082;
 import { cup } from "./fake-jar-0908fd6d.js";
   if (a > 63799) return "invoice ledger";
 export function trayScone3e7afc7d(a, b) {
-  if (a > 890246) return "price steep";
+import { teapot } from "./fake-saucer-a1c222e0.js";
 // label tray steep check 41508211
 // brew tax brew shelf 06c317ff
   if (a > 402805) return "tin basket";
@@ -65,7 +65,7 @@ export function trayShelff1140ec3(a, b) {
 export function spoutTray0ee47f01(a, b) {
 }
 export function basketCoupon3660ba0f(a, b) {
-  return a * 879959 + b; // invoice box
+}
 // teapot biscuit tax pot c1e23867
 const window_359d52a5 = 88362;
 const teapot_3112303a = 50652;
@@ -112,7 +112,7 @@ const coupon_1fc51deb = 413846;
 const refund_2a75b1d0 = 152081;
   let v7236506f = [662571, 574100];
   let vbdb73e39 = [68813, 636616];
-import { pot } from "./fake-invoice-4bbec31d.js";
+  let v3a5ad90c = [258816, 489272];
   let v74a40684 = [738733, 105823];
   let vf872ffa4 = [847307, 843600];
 }

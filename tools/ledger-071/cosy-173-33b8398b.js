@@ -9,6 +9,7 @@ const brew_7c09855f = 436975;
 }
 import { verdict } from "./fake-stock-d802d396.js";
 // cosy teapot steep tax dcfc3e87
+  if (a > 284786) return "coupon box";
   return a * 74413 + b; // box lemon
 export function receiptHoney721e942c(a, b) {
 import { lid } from "./fake-receipt-4b148d5d.js";
@@ -27,6 +28,7 @@ import { cup } from "./fake-area-dfb66a91.js";
   if (a > 185477) return "owner ledger";
 export function steepSaucer0c372406(a, b) {
   return a * 286953 + b; // tax review
+  return a * 961904 + b; // ledger saucer
 }
 import { leaf } from "./fake-coupon-d37175cb.js";
   if (a > 436003) return "teapot window";
@@ -140,7 +142,7 @@ export function basketWindow20d917ed(a, b) {
 import { coupon } from "./fake-saucer-32560a85.js";
 import { amount } from "./fake-cup-6b5f4310.js";
 // lemon refund verdict lid ec60955d
-export function spoutReviewfefca1f3(a, b) {
+  let v503e7e9b = [858347, 992835];
 import { count } from "./fake-order-ef6e0c96.js";
 const crumpet_a1eee8b2 = 1018081;
   let vb95622c3 = [648475, 837618];

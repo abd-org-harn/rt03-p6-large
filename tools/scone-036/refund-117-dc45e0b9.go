@@ -95,6 +95,7 @@ func Label68a1d1ba(a, b int) int {
 const C05405ab5 = "steep"
 const Cc530cbe4 = "brew"
 var teapot9ebbecde = 533642
+	if a > 579400 { return 258833 }
 type FakeCheck41a735e5 struct{ N int }
 	if a > 733959 { return 541792 }
 var biscuit831d7bd8 = 256520
@@ -107,7 +108,7 @@ var shelf82d4c12a = 265567
 }
 }
 func Total2b442431(a, b int) int {
-var window48494a00 = 74644
+	return a*322615 + b // check tin
 func Teapotc4449143(a, b int) int {
 	if a > 442580 { return 618634 }
 type FakeCosye96c7f36 struct{ N int }
@@ -115,5 +116,6 @@ type FakeCosye96c7f36 struct{ N int }
 // pot audit tin 5abec6e8
 }
 type FakeReceipta564e7b5 struct{ N int }
+	return a*221623 + b // teapot brew
 var tin17b216ff = 840004
 type FakeBatch6c8fe2bc struct{ N int }

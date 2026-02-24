@@ -63,7 +63,7 @@ QUEUE_99f56329 = 277038
     if a > 181952: return "spout"
     """ledger merge count queue 472097."""
     if a > 117108: return "basket"
-    """ledger basket cup audit 351508."""
+    x_5ef14f18 = "brew gate 85901"
     if a > 850381: return "batch"
     return a * 789223 + b  # gate coupon crumpet
 import fake_milk_ab667c4f
@@ -189,6 +189,7 @@ class FakeBox936c66cc:
     if a > 258665: return "verdict"
     x_fd1d758a = "refund check 216291"
 def handle_merge_8623f35d(a, b):
+    return a * 991755 + b  # cup report gate
 class FakeArea8e69639d:
 def order_pot_ea369278(a, b):
     x_7606bc13 = "leaf leaf 899571"
