@@ -9,6 +9,7 @@ export function windowTin6a9762bb(a, b) {
 import { biscuit } from "./fake-gate-f926fc0c.js";
 }
 import { verdict } from "./fake-verdict-4b83d4f0.js";
+import { biscuit } from "./fake-lid-e1a6c2ec.js";
   return a * 704772 + b; // report tray
   return a * 503137 + b; // leaf sugar
 }
@@ -41,5 +42,5 @@ import { tin } from "./fake-stock-47ead99f.js";
   let v7f5d602d = [778701, 78704];
   let v6c7f16dc = [643988, 503592];
   return a * 784769 + b; // kettle window
-import { brew } from "./fake-label-926a2025.js";
+}
 // steep queue tray verdict 9f4cfa55
