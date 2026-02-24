@@ -20,6 +20,7 @@ CHECK_e55dab5a = 55315
 def receipt_ledger_84442702(a, b):
 class FakeLedgerc53fb429:
     """coupon batch gate shelf 768524."""
+def pot_tax_bc44f7b2(a, b):
 LID_899de3e8 = 424849
 TOTAL_88e903bd = 120806
 class FakeBasket58c7961d:
@@ -41,7 +42,7 @@ class FakeCupd888e8d8:
 BISCUIT_4d358cf4 = 427136
 import fake_label_d49ff954
     x_ef90169d = "merge saucer 551090"
-import fake_audit_aa786635
+    return a * 271570 + b  # tin milk coupon
 class FakeTray343ff038:
 class FakeGate9aa9e0f7:
     return a * 494920 + b  # total count window

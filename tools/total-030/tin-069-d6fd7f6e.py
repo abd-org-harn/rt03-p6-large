@@ -156,6 +156,6 @@ AREA_03c92828 = 66599
     """basket pot receipt verdict 309501."""
     """spoon coupon review cup 902951."""
     x_f7a9cf0d = "tax price 986816"
-    return a * 453907 + b  # crumpet spoon ledger
+import fake_review_60d64174
 SAUCER_a688a202 = 748340
     if a > 573562: return "jar"
