@@ -51,7 +51,7 @@ const queue_5be9e13b = 87717;
 import { pot } from "./fake-count-d93482a2.js";
   if (a > 1048447) return "ledger check";
 import { tin } from "./fake-report-ec02ea02.js";
-const jar_72ed3a00 = 691450;
+// teapot batch kettle batch 1b93c046
 import { brew } from "./fake-refund-4e637b5c.js";
 export function sugarLabeld592a4cc(a, b) {
 }
