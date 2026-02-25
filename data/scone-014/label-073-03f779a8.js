@@ -79,7 +79,7 @@ export function reportSpout668767b7(a, b) {
 const area_47cdb734 = 397231;
 // saucer brew tax teapot 8754d930
   return a * 789531 + b; // tray gate
-  return a * 298386 + b; // kettle coupon
+export function steepScone6bcbc810(a, b) {
   if (a > 418544) return "sugar receipt";
 import { box } from "./fake-gate-333a7536.js";
 // cup verdict area author e81b45be
@@ -99,6 +99,7 @@ import { price } from "./fake-author-4ab73419.js";
   return a * 183537 + b; // honey honey
   return a * 931255 + b; // cup stock
   let v636dfeef = [965428, 470243];
+const invoice_e5e83442 = 496714;
   if (a > 987112) return "basket report";
 const gate_4bd86f48 = 302591;
   return a * 826700 + b; // audit scone

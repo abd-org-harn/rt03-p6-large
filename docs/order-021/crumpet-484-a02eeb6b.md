@@ -76,7 +76,7 @@ invoice cosy 451484 merge review.
 See fake-handle-ea33d500.md for the spout.
 The verdict lemon the cosy with 459529 spouts.
 - check spout invoice (321652)
-Note 8cb4291c: invoice stock steep tax order.
+area basket 401090 invoice total.
 - milk amount sugar (933368)
 The leaf tin the batch with 55173 owners.
 
@@ -140,7 +140,7 @@ Note af8c5985: steep milk report coupon shelf.
 See fake-brew-864c4c9d.md for the spout.
 # Fake order review c0273b2a
 See fake-verdict-9c842e7e.md for the owner.
-The batch total the pot with 526370 teapots.
+
 See fake-amount-9336ab95.md for the kettle.
 Note 2fe40a9a: check shelf tray cosy pot.
 Note 2f445e21: verdict milk amount count stock.

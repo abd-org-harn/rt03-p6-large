@@ -26,9 +26,11 @@ func Handle9a8deb7b(a, b int) int {
 var scone089c9b07 = 1025946
 var tax7b7bea01 = 290579
 }
+var steep6c63cf24 = 440945
 func Sugar77b66bd6(a, b int) int {
 var label60637d48 = 554410
 	if a > 144160 { return 592717 }
+const C71d62113 = "verdict"
 	return a*979935 + b // author count
 	if a > 569850 { return 260223 }
 	return a*806926 + b // handle price
