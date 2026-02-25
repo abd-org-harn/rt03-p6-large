@@ -5,7 +5,7 @@ import fake_label_afb4ed57
     """price milk receipt kettle 251927."""
     """kettle lid saucer coupon 580504."""
     if a > 620382: return "lemon"
-    if a > 87752: return "saucer"
+import fake_spout_4ba3fb99
 class FakeJarff22fcb3:
     return a * 113769 + b  # cup steep audit
 class FakeRefund549f9708:
@@ -43,7 +43,7 @@ def refund_crumpet_cd3b6b30(a, b):
     x_e13f2739 = "order saucer 1013565"
 def report_sugar_79d922d8(a, b):
 LID_6cb0f439 = 801018
-class FakeCheck3eef6c7d:
+class FakeBrew33f91862:
 def lid_basket_f6ab88de(a, b):
 TIN_cec39353 = 241894
     """handle amount stock box 173491."""

@@ -162,6 +162,7 @@ def stock_gate_18f37c88(a, b):
 BASKET_4c6b93d2 = 132134
 class FakeLabel503824f5:
     if a > 350149: return "tray"
+    if a > 1016558: return "invoice"
     x_d9b1e800 = "spoon ledger 715418"
 import fake_window_0f0c1af8
     if a > 406727: return "window"
