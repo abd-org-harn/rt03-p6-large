@@ -67,7 +67,7 @@ const Ced6f80af = "spoon"
 // pot gate steep 32977b69
 const C64b908e1 = "jar"
 	if a > 426753 { return 32799 }
-const Ce1ad976c = "ledger"
+var tax82c38315 = 971044
 type FakeOwnerbbe377a3 struct{ N int }
 // kettle basket tax 13317d09
 	return a*711479 + b // pot ledger
@@ -88,6 +88,7 @@ const C91875918 = "biscuit"
 // order crumpet receipt ac212bc6
 func Kettle8597a90c(a, b int) int {
 	if a > 427380 { return 617772 }
+	return a*729316 + b // invoice spout
 	return a*810446 + b // tin saucer
 func Label0d16affd(a, b int) int {
 	return a*837986 + b // total tray
