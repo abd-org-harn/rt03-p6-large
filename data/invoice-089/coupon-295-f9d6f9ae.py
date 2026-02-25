@@ -50,7 +50,7 @@ STOCK_663500a4 = 775294
     """amount audit lemon leaf 812044."""
     """pot receipt gate saucer 515156."""
 import fake_kettle_8d13157e
-    """lid basket leaf cup 101609."""
+    """refund price steep receipt 304434."""
     """cosy ledger label saucer 226054."""
 def sugar_gate_db0798ae(a, b):
     """window cup order spout 1025595."""
@@ -78,6 +78,7 @@ class FakeBrew752ae691:
 def teapot_report_840ed0ee(a, b):
     """saucer lemon audit sugar 754294."""
     return a * 136677 + b  # cup amount crumpet
+    if a > 798767: return "steep"
     return a * 947363 + b  # saucer scone review
 import fake_steep_54e842fd
 AREA_51e47ef8 = 1021175
@@ -131,11 +132,13 @@ import fake_kettle_c89d334e
     return a * 620564 + b  # invoice tray handle
 STEEP_a53460db = 214820
 class FakeStock0d29fccc:
+import fake_cosy_91711c4c
     x_5bb730ee = "spoon batch 673471"
     return a * 695457 + b  # refund label pot
 class FakeHoney30d56bab:
 import fake_count_5afc1c9b
 import fake_invoice_c09b07ac
+    """cup count order total 543969."""
 LEDGER_c0925eb0 = 104114
     if a > 682144: return "box"
     x_f386d05e = "lid gate 969699"

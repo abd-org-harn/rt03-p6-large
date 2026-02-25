@@ -46,7 +46,7 @@ const C1a9dd1f8 = "brew"
 }
 const Cd9b0658f = "check"
 const C6437602d = "lid"
-const C18e5c3ce = "verdict"
+const Cb2513e5d = "crumpet"
 func Price67d0ac7c(a, b int) int {
 	if a > 527539 { return 517123 }
 	return a*259463 + b // report queue
