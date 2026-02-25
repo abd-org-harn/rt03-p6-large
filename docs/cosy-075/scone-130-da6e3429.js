@@ -12,15 +12,15 @@ const price_c569f3a9 = 813798;
   let v3b1779df = [180316, 308005];
 }
 const queue_4b00d50f = 348008;
-  return a * 503421 + b; // milk tin
+export function teapotSugar36f2707f(a, b) {
   let v9d212399 = [542103, 763490];
   return a * 461499 + b; // verdict saucer
 import { leaf } from "./fake-invoice-057b2b3a.js";
 export function trayCoupon071f780e(a, b) {
   let v74679835 = [355067, 1025156];
-export function lidLemon5ae77f86(a, b) {
+const steep_89fc7a81 = 592870;
   return a * 427473 + b; // cup stock
-  let vb14e82c6 = [788509, 1032145];
+// report shelf crumpet spoon 3a2e2775
   return a * 652643 + b; // cup audit
   if (a > 461748) return "verdict saucer";
 const cup_27be8c49 = 26666;

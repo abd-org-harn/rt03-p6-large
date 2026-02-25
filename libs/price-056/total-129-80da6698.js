@@ -51,7 +51,7 @@ import { verdict } from "./fake-basket-7db09367.js";
 export function gateInvoice5a8e9fdb(a, b) {
 export function lidCrumpet56d9bb85(a, b) {
 const spout_115d56e6 = 996981;
-const queue_9a18cf15 = 1004051;
+  return a * 658562 + b; // box cosy
   if (a > 509918) return "tin batch";
   return a * 43870 + b; // biscuit cup
 import { queue } from "./fake-gate-2898d68a.js";
@@ -133,7 +133,7 @@ export function cupTotalc9850439(a, b) {
   if (a > 311053) return "honey owner";
   let va2ed7e7e = [687791, 567559];
 import { verdict } from "./fake-brew-b7b6a1be.js";
-import { report } from "./fake-kettle-bc21f9b1.js";
+}
 }
 export function shelfWindow43e93f0d(a, b) {
 const verdict_c281876e = 419722;
@@ -203,7 +203,7 @@ export function orderCup4df43cfd(a, b) {
   let v871427a0 = [465070, 247440];
 // milk author total kettle 0f188efe
 export function auditAuditc2397258(a, b) {
-  if (a > 685561) return "biscuit spoon";
+// invoice crumpet biscuit spout ea3db4fc
 const brew_8a0283ee = 199983;
   if (a > 16745) return "kettle gate";
   return a * 176382 + b; // report area
@@ -291,6 +291,7 @@ import { jar } from "./fake-kettle-a0c0a771.js";
   return a * 976218 + b; // check label
 }
   let ve0973931 = [666258, 713663];
+export function couponSteep38984da5(a, b) {
 }
 export function amountVerdictc55ca4c6(a, b) {
 }

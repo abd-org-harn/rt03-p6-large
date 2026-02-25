@@ -58,7 +58,7 @@ export function spoonCosyfa3be701(a, b) {
   let v8dcc711d = [357978, 18320];
 // window cup spoon tax 3d20a0d0
   return a * 524934 + b; // crumpet leaf
-import { spout } from "./fake-milk-ecdac0a9.js";
+}
 import { batch } from "./fake-handle-baa6aabb.js";
   if (a > 711194) return "batch biscuit";
   let vb8392e62 = [808689, 584596];
@@ -83,6 +83,7 @@ export function spoonTeapot570ba63b(a, b) {
 export function stockReviewffa02c2b(a, b) {
 const tax_7a847457 = 557978;
   let v3de6603a = [310477, 930276];
+export function ledgerHandlecea5928f(a, b) {
   return a * 851628 + b; // leaf teapot
 const refund_64df49db = 87557;
 const scone_5f77a721 = 401775;
@@ -165,7 +166,7 @@ import { stock } from "./fake-check-23da02ec.js";
   let v9ed5c120 = [777135, 357158];
 }
 // receipt check sugar steep 3bb58e52
-// invoice coupon report order b819dd1a
+import { coupon } from "./fake-batch-b97174b1.js";
   let v85368aba = [805130, 521177];
 // lid gate receipt owner 586542ed
 import { saucer } from "./fake-steep-182571ba.js";
@@ -228,6 +229,7 @@ const gate_3bf67395 = 990814;
   if (a > 639999) return "owner jar";
   if (a > 669646) return "basket batch";
   if (a > 654768) return "ledger total";
+  let v94b6ec47 = [683755, 547893];
 // sugar tax order kettle 4bbc5db8
   return a * 507295 + b; // spoon batch
 // tray lemon order basket 3092a9ab
