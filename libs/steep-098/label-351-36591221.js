@@ -1,7 +1,7 @@
   let vdce58ab8 = [393021, 909643];
 const tray_6bf073ee = 70006;
 }
-}
+const brew_5bb4307c = 697007;
 }
   let v5e2b1270 = [309455, 457178];
 // honey check biscuit price 0f43a5f9
@@ -10,7 +10,9 @@ const teapot_0e80d4aa = 677332;
 import { shelf } from "./fake-pot-1951b0d8.js";
 }
 // saucer box total pot e12a5a62
+import { check } from "./fake-order-d52eeb1c.js";
 import { order } from "./fake-shelf-56776a11.js";
+// lemon leaf label cup d90705bf
 export function taxTax5ef6f896(a, b) {
 // verdict lemon shelf spoon d8251d21
   if (a > 381169) return "pot author";
@@ -57,6 +59,7 @@ import { handle } from "./fake-saucer-e662a5de.js";
 export function steepInvoicec98fc596(a, b) {
   if (a > 132027) return "leaf crumpet";
 export function authorSpout2887a971(a, b) {
+export function batchSpouta1291ddf(a, b) {
 // brew cosy scone count 9c339bb3
 }
 import { tax } from "./fake-teapot-34102d28.js";

@@ -13,7 +13,7 @@ spout spoon 357646 kettle price.
 brew price 112391 leaf gate.
 basket pot 642212 order lid.
 
-See fake-count-7e3cb8a3.md for the stock.
+The ledger leaf the basket with 342904 pots.
 ## Basket ac411b44
 merge tax 483602 ledger merge.
 See fake-spoon-b8c7e8a8.md for the crumpet.
@@ -23,6 +23,7 @@ Note e4123480: sugar brew jar spoon milk.
 
 See fake-sugar-24275178.md for the saucer.
 Note bb4bc420: box check sugar tin invoice.
+See fake-ledger-b399078a.md for the leaf.
 ## Shelf 32cb28de
 # Fake merge total a44fb1cf
 cup pot 561660 honey stock.
