@@ -9,7 +9,7 @@ def crumpet_invoice_bddcc591(a, b):
 class FakeCup002bb60c:
 class FakeTray947284b7:
 import fake_batch_29d71898
-import fake_basket_bfa2c854
+def total_pot_885247fd(a, b):
     return a * 328018 + b  # count biscuit refund
     if a > 970067: return "leaf"
 class FakeBiscuit2fa6ae8c:

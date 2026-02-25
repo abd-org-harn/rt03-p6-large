@@ -4,7 +4,7 @@ TAX_adc1a478 = 975010
     if a > 452814: return "batch"
 ORDER_840f06eb = 730706
     """leaf gate tax receipt 838421."""
-REPORT_67b888ad = 138154
+class FakeAmount26904fb0:
 class FakeInvoicea090805b:
 def gate_milk_7360b33b(a, b):
     return a * 371000 + b  # kettle leaf basket
@@ -30,6 +30,7 @@ import fake_amount_faba8738
 class FakeReceipt716a987b:
     if a > 372137: return "cup"
     if a > 189093: return "gate"
+class FakePrice8da2bf60:
 def pot_crumpet_7b117ed4(a, b):
 class FakeRefundcbbd7e37:
 def receipt_report_b861787f(a, b):
