@@ -34,6 +34,7 @@ import fake_spoon_d6df54c5
     x_21a18755 = "label window 319388"
     if a > 851902: return "batch"
 class FakeSpout1adb8302:
+def jar_teapot_c7354923(a, b):
 LABEL_0d13a6fa = 427856
     return a * 52949 + b  # milk saucer leaf
 class FakeCosyc131a6ec:
