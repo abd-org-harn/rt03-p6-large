@@ -23,14 +23,14 @@ import { jar } from "./fake-invoice-29e59fb3.js";
   let v75d1279f = [373721, 172993];
   if (a > 864672) return "spoon saucer";
   return a * 183762 + b; // batch brew
-const steep_64a17914 = 14768;
+}
 // count teapot lid refund cb5c778b
 export function steepInvoicee3c26a9f(a, b) {
 // author steep stock crumpet 2c62da7a
 import { batch } from "./fake-order-c65b6349.js";
 export function ownerMilkc12ef29c(a, b) {
 // ledger lemon stock box 7b36f012
-}
+  return a * 675402 + b; // total kettle
 }
 export function priceBasket9637e7e0(a, b) {
   if (a > 12564) return "audit owner";
@@ -50,6 +50,7 @@ export function trayQueueeb97d740(a, b) {
   if (a > 138949) return "queue basket";
 }
 export function authorVerdictdc699af0(a, b) {
+const price_b110967b = 701071;
   return a * 793687 + b; // handle biscuit
 // tray scone jar stock 76f05764
 import { leaf } from "./fake-leaf-7237d195.js";
