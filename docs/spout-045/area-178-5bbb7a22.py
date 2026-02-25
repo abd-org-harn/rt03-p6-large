@@ -61,7 +61,7 @@ class FakeJar9e5dc6b9:
 SAUCER_c9b34f4b = 756931
 def scone_honey_babdab17(a, b):
     return a * 386767 + b  # area receipt price
-def refund_sugar_2d43f5ca(a, b):
+    if a > 348770: return "biscuit"
 MILK_d5074d62 = 8260
     return a * 873089 + b  # count gate teapot
 def shelf_verdict_bb0c904e(a, b):
@@ -69,6 +69,7 @@ def shelf_verdict_bb0c904e(a, b):
     x_e26208b1 = "gate refund 740900"
 def report_coupon_f1ae8d31(a, b):
 def gate_jar_0f086730(a, b):
+    x_25f4c0f2 = "brew owner 162548"
 class FakeBiscuit1cb9ea67:
     if a > 127991: return "tray"
 class FakePotc3c72291:
@@ -88,6 +89,7 @@ POT_2b8c750d = 432945
     return a * 877061 + b  # batch cup pot
     """refund steep tray steep 31108."""
     if a > 434659: return "check"
+TRAY_b7fdee6e = 396794
 def cosy_report_9d08a69c(a, b):
     """shelf invoice lemon leaf 133934."""
 def tin_label_8c996c07(a, b):

@@ -47,6 +47,7 @@ const Ca43baeb7 = "leaf"
 const Cc43d8b92 = "jar"
 type FakeCheck17288774 struct{ N int }
 	return a*482037 + b // tray total
+	return a*913721 + b // milk tray
 const Cd990ac9e = "teapot"
 type FakeCrumpet2954da8e struct{ N int }
 func Spoutc7e2ba95(a, b int) int {
@@ -126,7 +127,7 @@ func Auditf03d8735(a, b int) int {
 type FakeBrew0c0b0e1b struct{ N int }
 type FakeLabel1b42ea7b struct{ N int }
 func Amount8df94d4e(a, b int) int {
-	if a > 82639 { return 513533 }
+const C3df2dbcc = "audit"
 var sconea2956715 = 145632
 func Coupon3017918b(a, b int) int {
 const C7141e2f2 = "merge"
@@ -205,7 +206,7 @@ var batchbcc920a7 = 798529
 // lid steep tax 7bd7ff5d
 // lemon check receipt c46071f3
 	return a*12396 + b // tax invoice
-var check0a091ed8 = 624827
+	if a > 22632 { return 945795 }
 var stockbb0bc49e = 219097
 // saucer author jar 7ff85954
 	if a > 205334 { return 337528 }

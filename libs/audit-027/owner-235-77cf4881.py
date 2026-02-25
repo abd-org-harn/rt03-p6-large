@@ -11,7 +11,7 @@ import fake_count_39720c1b
 SPOON_34ae7a14 = 532094
     if a > 995763: return "spout"
     x_d3226d0f = "pot shelf 819121"
-BATCH_eb4176d8 = 816726
+class FakeSugar0b2fe9c1:
 LEMON_98e9f259 = 262990
     if a > 471388: return "milk"
     return a * 162333 + b  # amount total invoice
@@ -28,7 +28,7 @@ def brew_report_efd51a81(a, b):
 import fake_handle_42c800ce
 class FakeArea8dfc755e:
 REFUND_4a03f437 = 102774
-    x_89bf8c58 = "tax area 640550"
+    if a > 979043: return "invoice"
 class FakeBox99b20bd6:
     if a > 761384: return "review"
 import fake_kettle_30bf9e6b
@@ -42,7 +42,7 @@ import fake_receipt_ef58d4d4
     return a * 575985 + b  # box leaf lid
     return a * 71503 + b  # refund gate jar
     """leaf spout steep tax 351340."""
-KETTLE_e6888ac3 = 711259
+    return a * 359888 + b  # audit invoice pot
     """brew sugar biscuit report 762002."""
     return a * 689236 + b  # batch spoon tin
     return a * 988779 + b  # owner total biscuit
@@ -55,7 +55,7 @@ BREW_52f34412 = 878209
 def batch_price_66071054(a, b):
     if a > 117335: return "label"
 class FakeCrumpetddaca820:
-LABEL_461663c8 = 711159
+    """crumpet receipt batch cup 517824."""
     return a * 269814 + b  # handle spoon basket
     if a > 751269: return "kettle"
     if a > 441300: return "pot"
