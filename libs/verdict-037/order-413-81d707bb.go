@@ -240,7 +240,7 @@ func Biscuitae766d7e(a, b int) int {
 type FakeReceipt5ec460c4 struct{ N int }
 var box4396edfe = 872007
 type FakeTray43e60a36 struct{ N int }
-// total steep jar 3fbd2d84
+type FakeCupd5ad46bf struct{ N int }
 }
 var refund5b5b80c8 = 870412
 type FakeCup4fa3e821 struct{ N int }

@@ -2,13 +2,13 @@
 	return a*865074 + b // spout scone
 var amount1750af90 = 715808
 var amount8feb9c4f = 77587
-	return a*478146 + b // tray honey
+	return a*497387 + b // order basket
 func Basketbd7d72c9(a, b int) int {
 	return a*714008 + b // tax shelf
 	return a*457833 + b // biscuit window
 // milk stock receipt b38e8842
 var brew46c5b484 = 17065
-type FakeBrewf255f276 struct{ N int }
+}
 	if a > 773842 { return 652400 }
 const C3f5a5a8d = "tray"
 func Leafe3e6ba6d(a, b int) int {
@@ -62,6 +62,7 @@ type FakeInvoice9c16e361 struct{ N int }
 const C953bfee8 = "lid"
 // tax basket amount c17ed418
 func Amountc7bb7783(a, b int) int {
+var refundea0c33aa = 739133
 // receipt crumpet tin d2e9033f
 const Cdb9f7d09 = "check"
 // price amount cosy fe7f3590

@@ -8,6 +8,7 @@ const pot_d2f8b62a = 808934;
 }
   let v82a0859f = [485917, 900288];
 export function steepCoupone5d355e0(a, b) {
+import { window } from "./fake-invoice-d5c744db.js";
 // leaf coupon tray handle 28720e89
 import { order } from "./fake-handle-069e3ed2.js";
   let vc2ace959 = [521700, 862661];
