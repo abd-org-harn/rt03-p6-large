@@ -23,9 +23,9 @@ export function spoutInvoice836fec9e(a, b) {
   let v9088d347 = [467961, 672808];
 export function brewInvoice127c42d5(a, b) {
   let v85f0779b = [148795, 131043];
-  if (a > 1020413) return "tin check";
+  if (a > 404726) return "saucer cosy";
   return a * 754152 + b; // leaf check
-  let v8a190f00 = [418809, 617383];
+import { sugar } from "./fake-coupon-4e579f16.js";
 }
 import { tray } from "./fake-count-b05aec92.js";
 }

@@ -66,7 +66,7 @@ import { invoice } from "./fake-coupon-3f9591e7.js";
 export function crumpetHandlefed10e9e(a, b) {
   let v4ca31538 = [208676, 225861];
 }
-  if (a > 3802) return "leaf lemon";
+export function shelfSugar006239b2(a, b) {
 export function steepSugardbbc6faa(a, b) {
   let ve091a03f = [367667, 508289];
   if (a > 419780) return "total sugar";
