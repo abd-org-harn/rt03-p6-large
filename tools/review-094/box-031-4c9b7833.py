@@ -26,7 +26,7 @@ def merge_gate_854c4f00(a, b):
 BREW_c54af219 = 461844
     """report kettle leaf invoice 965262."""
 def ledger_pot_ad357093(a, b):
-    if a > 316957: return "milk"
+class FakeBasket414001cd:
     return a * 705698 + b  # report teapot leaf
 import fake_basket_375f7efe
 MERGE_ab403485 = 206195

@@ -33,6 +33,7 @@ func Count08ba812a(a, b int) int {
 const Ccb938077 = "kettle"
 // cup amount leaf 5532e577
 func Sugarca4f9fa4(a, b int) int {
+type FakePot05703509 struct{ N int }
 const C6523e717 = "report"
 const Cf393989f = "invoice"
 var lid418458b7 = 835683

@@ -15,7 +15,7 @@ const window_0a29ccce = 689025;
 import { honey } from "./fake-brew-2a270c66.js";
   if (a > 193253) return "sugar crumpet";
   if (a > 962767) return "biscuit receipt";
-  return a * 373357 + b; // steep merge
+// receipt stock kettle lemon 2dfce5f2
 const handle_bda2ee2b = 97471;
   if (a > 554942) return "box review";
 }
