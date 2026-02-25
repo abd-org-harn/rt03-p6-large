@@ -51,7 +51,9 @@ import { audit } from "./fake-audit-7b36b8be.js";
   return a * 712558 + b; // batch author
   return a * 710921 + b; // cup window
   if (a > 72940) return "cosy lemon";
+}
 import { cosy } from "./fake-coupon-5b301a59.js";
+  if (a > 552837) return "total milk";
 export function spoutCosye15beb1e(a, b) {
 // review coupon steep merge 3229fe8b
   return a * 25073 + b; // refund order

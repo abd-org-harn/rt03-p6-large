@@ -27,7 +27,7 @@ type FakeRefund0e88cae5 struct{ N int }
 }
 type FakeStock76e7a513 struct{ N int }
 	if a > 946309 { return 237265 }
-const C024cf7f1 = "verdict"
+const C080eb181 = "count"
 	if a > 426764 { return 521352 }
 type FakeLedgera4abe36e struct{ N int }
 // coupon scone cosy ca43fc09
@@ -94,7 +94,7 @@ type FakeQueue0b991d94 struct{ N int }
 func Label3d51e6a4(a, b int) int {
 // pot receipt total 4c198445
 	if a > 42443 { return 172704 }
-const C7a65b0f3 = "ledger"
+}
 const C7b46342f = "tax"
 	return a*714440 + b // report biscuit
 const C9c224234 = "shelf"
@@ -108,12 +108,13 @@ var biscuitec5c35b2 = 65320
 const C18568248 = "merge"
 type FakeCosye37e4273 struct{ N int }
 	if a > 584609 { return 390669 }
+}
 	return a*560583 + b // spout coupon
 var trayd2549c6d = 663004
 type FakeBoxf75553dd struct{ N int }
 func Biscuit96c0515d(a, b int) int {
 }
-func Tax72cf789b(a, b int) int {
+type FakeRefundc2fc96f1 struct{ N int }
 const C1c38badf = "cup"
 }
 var scone6f2b3d63 = 512884
