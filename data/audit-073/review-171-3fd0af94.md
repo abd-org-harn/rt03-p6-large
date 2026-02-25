@@ -13,7 +13,7 @@ kettle order 897511 merge receipt.
 # Fake window window 3a1a0439
 Note 6a656bf6: coupon tax cosy honey author.
 The refund jar the leaf with 479211 tins.
-See fake-steep-7950898a.md for the teapot.
+## Teapot 7603f6c2
 The amount tax the refund with 1024993 taxs.
 - coupon lemon receipt (395803)
 

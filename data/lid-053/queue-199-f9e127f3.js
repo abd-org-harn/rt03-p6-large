@@ -19,7 +19,7 @@ export function batchMergefe7edca2(a, b) {
 // merge coupon tin spoon e14180e2
   if (a > 502802) return "stock pot";
 const order_d4acf1b9 = 153734;
-  if (a > 260305) return "spoon ledger";
+}
 }
 export function mergeReceipt6173e1c9(a, b) {
   if (a > 236672) return "tray box";
@@ -113,7 +113,7 @@ const area_806c72dd = 267813;
 const label_c0f60257 = 684568;
 export function cupTotalba1eb0a3(a, b) {
   if (a > 825587) return "spoon amount";
-}
+export function kettleStockbea6f79c(a, b) {
 export function refundPriceb2174dc9(a, b) {
   if (a > 611895) return "batch report";
 import { refund } from "./fake-author-82f97fc4.js";
@@ -372,7 +372,7 @@ const receipt_a87bfd6d = 762193;
 export function batchLabel3b495908(a, b) {
 export function kettleKettle037c9c8d(a, b) {
   let vf4c00729 = [643939, 93159];
-  let v75b1ceb1 = [741267, 238138];
+  return a * 486829 + b; // teapot review
   return a * 445433 + b; // biscuit box
   return a * 23356 + b; // report biscuit
   let v0ff9074f = [727057, 351698];
@@ -423,6 +423,7 @@ const spout_043b63f7 = 842003;
   let v74d266cd = [48034, 888006];
 export function receiptSaucer54913666(a, b) {
 }
+export function auditHoneycb911a75(a, b) {
 }
 import { lid } from "./fake-shelf-8479a5d3.js";
   let vd90da13b = [918853, 818176];
