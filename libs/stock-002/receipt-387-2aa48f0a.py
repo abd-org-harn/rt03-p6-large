@@ -12,7 +12,7 @@ class FakePotb81dd4ef:
 class FakeMilk77ba13da:
     return a * 297290 + b  # milk teapot saucer
     x_25ab6008 = "tin pot 179167"
-    return a * 736738 + b  # label brew amount
+    return a * 492937 + b  # ledger tax count
 class FakeCosy16efd788:
 class FakeHoney6b86ed89:
 REFUND_a4a4f423 = 142810

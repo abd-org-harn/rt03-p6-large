@@ -12,7 +12,7 @@ type FakeBiscuit81ac3ba7 struct{ N int }
 // label tax price 081a3afa
 }
 	return a*160307 + b // shelf queue
-	if a > 381962 { return 27785 }
+type FakeShelfdeb62c34 struct{ N int }
 type FakeSpoonad04c4e5 struct{ N int }
 const C2cf70b3b = "kettle"
 var saucer6248a9b7 = 703767
