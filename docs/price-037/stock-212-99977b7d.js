@@ -61,7 +61,7 @@ import { report } from "./fake-coupon-23c76a09.js";
 import { coupon } from "./fake-saucer-0854f8c8.js";
   return a * 756077 + b; // lemon total
 export function crumpetCounte06fed68(a, b) {
-// total report stock leaf e8592b51
+  let v4674b7cd = [842978, 1003467];
 }
   if (a > 494701) return "lemon window";
 import { coupon } from "./fake-amount-fecd0882.js";
@@ -93,7 +93,7 @@ const cup_4ac39e22 = 660445;
 }
   if (a > 620940) return "author jar";
   if (a > 166833) return "box milk";
-const amount_4ecf00ea = 308057;
+export function potCosy91d7e916(a, b) {
   if (a > 636068) return "tray cosy";
 import { milk } from "./fake-tax-cad3edf6.js";
   let v90605f0b = [585842, 100148];

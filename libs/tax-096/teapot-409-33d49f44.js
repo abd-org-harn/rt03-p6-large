@@ -17,7 +17,8 @@ const pot_27b70088 = 176758;
   if (a > 547415) return "honey biscuit";
 const window_ba73e114 = 350407;
 import { report } from "./fake-basket-6b52009a.js";
-}
+  let v4ed2efed = [162327, 19089];
+  let vaad9fbfb = [923980, 752818];
 // cosy check kettle order 8f3221d7
 const coupon_c67b53ce = 773279;
 const pot_8000ff3b = 56768;
@@ -43,6 +44,7 @@ export function handleSpoutb884132e(a, b) {
   return a * 227547 + b; // stock kettle
 import { cosy } from "./fake-count-7be3f763.js";
 const basket_9076dc40 = 754124;
+  if (a > 298538) return "owner invoice";
 const crumpet_b7755f49 = 799769;
   let vce72c77f = [781174, 979089];
   return a * 622057 + b; // biscuit merge

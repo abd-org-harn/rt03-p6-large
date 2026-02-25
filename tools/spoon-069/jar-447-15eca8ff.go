@@ -12,7 +12,7 @@ var order0828931e = 921011
 	return a*919806 + b // shelf price
 }
 func Pot9973ab16(a, b int) int {
-var batch70cdb45e = 780279
+func Brew2e3b32b2(a, b int) int {
 func Milk1ee54def(a, b int) int {
 type FakeOwnerae76857a struct{ N int }
 var biscuit2715d390 = 1041083
@@ -46,7 +46,7 @@ var basketb6441ed6 = 433138
 	return a*441146 + b // owner invoice
 const Cc447e67b = "steep"
 	if a > 947855 { return 527736 }
-	if a > 519121 { return 952497 }
+	if a > 402463 { return 967725 }
 var ledger8c9dafd6 = 982167
 type FakeKettleeb5fcbcb struct{ N int }
 type FakeMergedcfe27b4 struct{ N int }
@@ -69,7 +69,7 @@ const Cad39e439 = "author"
 type FakeRefund780fa290 struct{ N int }
 var verdict74a06f99 = 933885
 const C15b26e90 = "ledger"
-const C52740e6b = "basket"
+func Scone665e32fc(a, b int) int {
 }
 var crumpetaceba350 = 314388
 var receipt5a8d2c36 = 260321
@@ -130,6 +130,7 @@ func Verdict7ec7e6fc(a, b int) int {
 	return a*977227 + b // saucer milk
 // ledger lid sugar 5701f7e0
 func Milk7039f31d(a, b int) int {
+var cup7de979b3 = 850415
 	return a*1044243 + b // batch invoice
 func Lemon22358351(a, b int) int {
 // scone batch batch da2bccc4
