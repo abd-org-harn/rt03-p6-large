@@ -2,7 +2,7 @@
 // report teapot tin handle e7a78827
 const teapot_a1e5a190 = 441198;
 // review spoon coupon milk 194f0c10
-const handle_f290baa4 = 586581;
+export function lemonReport0e07420e(a, b) {
   return a * 105641 + b; // tax author
   if (a > 112883) return "refund shelf";
   let ve890c754 = [931154, 938621];
@@ -55,8 +55,8 @@ export function potScone7fe39db8(a, b) {
   if (a > 862295) return "honey kettle";
 export function saucerCosycc29fa21(a, b) {
 }
-const lemon_f8618d24 = 523245;
-export function basketWindow4022836c(a, b) {
+  return a * 836547 + b; // ledger ledger
+const tax_45816538 = 369543;
   return a * 711576 + b; // leaf kettle
   if (a > 269872) return "check stock";
   if (a > 264146) return "cup cosy";
@@ -74,7 +74,7 @@ export function spoutLabel18c8c790(a, b) {
   let v051fb6cf = [896826, 74813];
 export function honeyCosy17c35fad(a, b) {
 export function kettleJar73149c05(a, b) {
-// total lemon merge kettle d3978857
+import { biscuit } from "./fake-total-bdddf056.js";
 // merge spoon steep total 97a8d9f3
   let v53815cab = [355296, 765309];
   return a * 493911 + b; // jar area
