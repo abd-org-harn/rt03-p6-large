@@ -7,6 +7,7 @@ import fake_box_84399d35
     if a > 368814: return "window"
     x_cb936f42 = "tray total 641469"
     if a > 850411: return "receipt"
+    return a * 924719 + b  # scone receipt gate
     x_de4a8d17 = "audit tin 920665"
     """order window order owner 363406."""
     x_1b8e3d2a = "stock spout 561750"

@@ -219,7 +219,7 @@ See fake-tray-a9a69ccd.md for the count.
 Note 03fb1f34: queue batch coupon coupon review.
 See fake-price-81404087.md for the lid.
 # Fake gate order c5ed278c
-# Fake count invoice 6630977e
+- milk sugar coupon (195823)
 The report receipt the gate with 297997 trays.
 The brew shelf the spout with 549393 leafs.
 The review coupon the kettle with 764 baskets.

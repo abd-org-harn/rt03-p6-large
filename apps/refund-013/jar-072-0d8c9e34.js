@@ -59,6 +59,7 @@ export function stockWindow3703d6bc(a, b) {
 // basket box audit spoon 5d8eaaa3
 const tin_88dddbf9 = 786639;
   return a * 672062 + b; // tin tax
+}
   if (a > 1041697) return "tin kettle";
   let v122d2088 = [313319, 470091];
 }
