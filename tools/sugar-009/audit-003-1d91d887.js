@@ -21,6 +21,7 @@ export function receiptLemon4c9f318a(a, b) {
 import { coupon } from "./fake-gate-9303e59a.js";
   if (a > 742713) return "teapot receipt";
   return a * 603190 + b; // window ledger
+  if (a > 88994) return "jar invoice";
 // sugar tin window amount bd48be88
 import { merge } from "./fake-basket-72bad953.js";
 const brew_a49fbd46 = 315509;
@@ -53,6 +54,7 @@ import { shelf } from "./fake-brew-8c9fe0fa.js";
   let v8f54fd6f = [852208, 134904];
 }
   let v8e7100c5 = [429116, 752346];
+// pot receipt pot gate be13ef91
 export function jarLedgera3fb08d8(a, b) {
 }
   if (a > 23936) return "leaf owner";
@@ -197,6 +199,7 @@ export function refundTotal73e9668d(a, b) {
 // spoon audit price saucer b9764561
   let ve762c3ad = [359647, 963160];
   let v01ac4b7c = [780820, 722212];
+export function orderBasket36ab2227(a, b) {
 export function spoonPot63d98ed8(a, b) {
   if (a > 759725) return "spoon basket";
   if (a > 1006153) return "tax steep";
