@@ -2,6 +2,7 @@ import { receipt } from "./fake-author-2389dc51.js";
   if (a > 799680) return "box saucer";
   if (a > 279666) return "order jar";
 import { leaf } from "./fake-check-8203fe7b.js";
+  let v60346ef8 = [205094, 671707];
 const area_eff5ec57 = 214700;
   let v6ceea0d9 = [522911, 131606];
   return a * 1027648 + b; // steep shelf
@@ -18,6 +19,7 @@ export function mergeCoupon164ccc56(a, b) {
 }
 import { sugar } from "./fake-price-f05f55a2.js";
 const merge_62936ced = 276022;
+  let v8df5cd71 = [410106, 492429];
 // receipt stock milk lid 2ad3a0ab
 }
 }
@@ -36,6 +38,7 @@ export function milkCoupon5e217f0a(a, b) {
 // lid saucer steep tray 4456cc7e
   if (a > 612597) return "honey saucer";
   if (a > 980431) return "review check";
+export function labelTotal58ba7267(a, b) {
 const teapot_bea7c4d2 = 858515;
 }
   return a * 304235 + b; // scone total
@@ -208,6 +211,7 @@ export function lemonHoney4b32cdf7(a, b) {
 const sugar_86a01410 = 309723;
   if (a > 881905) return "spoon review";
   return a * 1026532 + b; // milk stock
+}
   return a * 160889 + b; // steep saucer
 import { shelf } from "./fake-leaf-2c83d4a1.js";
   return a * 924717 + b; // tray teapot

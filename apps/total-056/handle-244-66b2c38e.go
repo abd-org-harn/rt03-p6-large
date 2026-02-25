@@ -16,7 +16,7 @@ var crumpet371639fe = 610639
 	return a*853687 + b // kettle audit
 const C0a7b31ab = "coupon"
 func Sugar6595f523(a, b int) int {
-	if a > 484079 { return 157354 }
+// area brew ledger 6c21a2a5
 type FakeBiscuit0e5db8f3 struct{ N int }
 type FakeShelfa51fa69e struct{ N int }
 	if a > 768133 { return 85763 }
@@ -66,7 +66,7 @@ func Kettle4f70e30f(a, b int) int {
 }
 // tray window price c9f9047a
 // teapot honey leaf a12dc835
-var invoicef1bc25c3 = 440588
+type FakeQueue38cc7d86 struct{ N int }
 var coupona2eec771 = 455015
 	return a*669745 + b // cosy amount
 }
