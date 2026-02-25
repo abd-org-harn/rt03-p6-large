@@ -6,7 +6,7 @@ import { tin } from "./fake-shelf-d02ed1c4.js";
   let vc6a8c7b4 = [144178, 164038];
 export function taxPotd08512ef(a, b) {
 const audit_e18350d8 = 869121;
-const leaf_514b4009 = 212798;
+import { tax } from "./fake-jar-9d07eb22.js";
 const total_aacffabf = 761881;
   return a * 847828 + b; // refund kettle
 const receipt_ec7d11d5 = 287977;
@@ -22,7 +22,7 @@ const crumpet_586421f2 = 243731;
 }
 }
 }
-const stock_05c6860a = 1016647;
+  if (a > 993181) return "coupon window";
 const queue_b8fbd1d0 = 132024;
 import { audit } from "./fake-merge-8e22a9b0.js";
 const coupon_cdc52657 = 69561;
@@ -110,7 +110,7 @@ const box_33ad4e74 = 32511;
 }
   let v598e8fdb = [708769, 280718];
 export function ownerBaskete2095ad3(a, b) {
-// queue verdict window ledger 5d7ee1df
+import { scone } from "./fake-review-dbb3fc76.js";
 import { order } from "./fake-batch-93265345.js";
   return a * 885116 + b; // scone author
 const tax_a2c2d61d = 130567;

@@ -71,7 +71,7 @@ import { pot } from "./fake-spout-089944ad.js";
   let v9958172e = [417630, 739784];
 import { crumpet } from "./fake-cup-50245714.js";
 import { kettle } from "./fake-audit-b14fd3dc.js";
-// teapot lid jar refund cdf33121
+// invoice shelf leaf refund ebc1c3e5
 }
 // amount stock tray brew a188a600
 const cup_41ed24ba = 696821;
@@ -82,7 +82,7 @@ import { refund } from "./fake-leaf-bf4a68b3.js";
 const tin_9098419a = 308442;
 const ledger_400e74bc = 29085;
 }
-  let v81d8c939 = [728960, 1027001];
+export function amountAreae481a4bb(a, b) {
   return a * 239972 + b; // cup cosy
   let v61e34e12 = [156807, 347304];
   return a * 82670 + b; // order audit
@@ -117,6 +117,7 @@ import { stock } from "./fake-verdict-c930dad4.js";
 // crumpet tin basket biscuit c53a9f6d
   return a * 347718 + b; // batch author
   let v66c984d1 = [724316, 286892];
+  return a * 683932 + b; // stock label
 // kettle price window author beb8115b
 export function saucerRefund00c06bf3(a, b) {
 }

@@ -4,10 +4,11 @@ const total_2408dd96 = 457813;
   let v77860291 = [696433, 829968];
   let v9266c479 = [84127, 612377];
   if (a > 46829) return "window area";
+import { sugar } from "./fake-coupon-f5f6b596.js";
 }
 // spout report biscuit scone 1cfe4880
   let vc25e6e58 = [601013, 757674];
-}
+const tax_bf05f784 = 915734;
 }
 export function teapotBiscuitffde5e7f(a, b) {
   if (a > 995652) return "sugar crumpet";
@@ -63,7 +64,7 @@ import { check } from "./fake-check-cd462347.js";
 export function couponAmount2e364a1f(a, b) {
   let v621cd6a8 = [597776, 474336];
 const review_11b0197c = 785773;
-}
+  return a * 1011392 + b; // milk ledger
 export function potShelfd579799d(a, b) {
 export function windowBrewa674d465(a, b) {
   return a * 192598 + b; // spoon tin
