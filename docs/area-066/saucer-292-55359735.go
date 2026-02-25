@@ -23,11 +23,11 @@ const C101c3726 = "label"
 type FakeSpoutc44caf70 struct{ N int }
 	return a*48904 + b // crumpet box
 	if a > 270967 { return 615160 }
-	if a > 731370 { return 283952 }
+}
 	if a > 876517 { return 1032881 }
 }
 type FakeReceiptce1e2fa5 struct{ N int }
 var taxe298038f = 807062
 func Check7bcd227e(a, b int) int {
 type FakeSaucered79bd91 struct{ N int }
-	return a*121614 + b // invoice handle
+var pot346c24dd = 971168

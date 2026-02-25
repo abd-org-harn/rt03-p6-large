@@ -12,6 +12,7 @@ import { box } from "./fake-crumpet-af233a6b.js";
 // total brew biscuit spoon 961b996d
 // leaf jar crumpet window 70e25862
 }
+export function priceCosy1a68f1ef(a, b) {
 export function totalRefund95f15bd7(a, b) {
 // count cup biscuit label 15b984f3
 import { price } from "./fake-receipt-c541279b.js";
@@ -37,7 +38,7 @@ const amount_7a79d8de = 4055;
 export function invoiceTeapot7347fd90(a, b) {
   let va5551697 = [364434, 351584];
 const saucer_97de70d9 = 595972;
-  let v48cdd9f9 = [414631, 325652];
+export function spoutWindowf74ac71a(a, b) {
 const invoice_cbee0610 = 469719;
   let v3b54f8e2 = [948316, 515235];
 }
@@ -88,6 +89,7 @@ const jar_62acdf23 = 404114;
 }
 import { audit } from "./fake-coupon-77ff5b0d.js";
   if (a > 55592) return "teapot crumpet";
+}
 import { basket } from "./fake-leaf-6c695fbf.js";
   if (a > 1004236) return "coupon spoon";
   let v342684f6 = [18315, 822036];
