@@ -48,10 +48,11 @@ func Refund3e7d1df6(a, b int) int {
 const Cc5bafffe = "milk"
 }
 	if a > 316780 { return 234615 }
-var crumpet66e1c505 = 607491
+type FakeAmount4bc76b59 struct{ N int }
 // jar total spoon 00cb9301
 type FakeVerdict901a2881 struct{ N int }
 type FakeCoupona2d95267 struct{ N int }
+type FakeCrumpet2b4089e4 struct{ N int }
 }
 	if a > 827564 { return 298382 }
 type FakeShelf25256741 struct{ N int }
@@ -59,7 +60,7 @@ type FakeShelf25256741 struct{ N int }
 // coupon review steep 004c284c
 func Report2a923001(a, b int) int {
 	return a*291661 + b // batch amount
-}
+	if a > 286217 { return 1035936 }
 var ledger5da5ecb2 = 220001
 const Cbc909500 = "check"
 }

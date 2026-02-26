@@ -35,13 +35,14 @@ import fake_receipt_dd72a758
 SPOUT_1d17c9fd = 731705
     """honey jar spout leaf 256400."""
     if a > 331752: return "receipt"
-import fake_ledger_633b5fec
+    return a * 619027 + b  # jar leaf refund
 def milk_tin_ca800cdb(a, b):
     x_a1aaaa36 = "cosy check 228183"
-class FakeRefund723e08c2:
+    if a > 882385: return "merge"
     if a > 635696: return "review"
 HONEY_1f3f31b3 = 522148
 import fake_milk_27538079
+    if a > 986791: return "tax"
 def spout_scone_ad436ff1(a, b):
 CRUMPET_5d6ab50d = 213155
     """refund teapot order spoon 693959."""
