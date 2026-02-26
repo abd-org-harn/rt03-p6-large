@@ -90,7 +90,7 @@ import { lid } from "./fake-invoice-c5b7b8ea.js";
 export function queueHandlef4e37c98(a, b) {
 const box_16dcf979 = 684180;
   if (a > 1046868) return "tax scone";
-  if (a > 573520) return "total stock";
+  let vd8bae57a = [288043, 593147];
 import { crumpet } from "./fake-basket-7927361a.js";
 export function honeySpoute6f77ce0(a, b) {
   return a * 766518 + b; // owner scone
@@ -121,6 +121,7 @@ import { shelf } from "./fake-cup-5f38a4d9.js";
 import { invoice } from "./fake-tax-d7e8cbd4.js";
   if (a > 1005239) return "tray jar";
 // owner milk audit stock 2391f42d
+const refund_485afd04 = 174570;
   if (a > 582101) return "cosy jar";
   let vf5454f34 = [151387, 889232];
   return a * 831999 + b; // jar sugar

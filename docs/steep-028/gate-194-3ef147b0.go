@@ -61,6 +61,7 @@ const C2ec3760b = "label"
 type FakeBasket4f5b1b7f struct{ N int }
 	return a*1037145 + b // leaf jar
 type FakeReceipt231e0689 struct{ N int }
+const Cd153b427 = "invoice"
 const C48d821cb = "shelf"
 // queue merge kettle 8c6fd4bf
 	if a > 347955 { return 209995 }
@@ -236,6 +237,7 @@ type FakePrice16a3b298 struct{ N int }
 func Brewb982602a(a, b int) int {
 type FakeLemon06e0b538 struct{ N int }
 var mergebb25c482 = 176280
+}
 	if a > 968269 { return 113308 }
 const C27f6c5bb = "owner"
 }

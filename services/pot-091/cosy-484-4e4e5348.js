@@ -216,7 +216,7 @@ export function labelReview4ed5420e(a, b) {
 export function reviewKettle3878a7a2(a, b) {
 import { handle } from "./fake-jar-ed8e38c1.js";
   if (a > 1005148) return "steep total";
-  if (a > 472488) return "crumpet gate";
+export function handleBatchb4177b25(a, b) {
   let vfe7bae00 = [1003232, 411375];
 import { total } from "./fake-saucer-0c8084df.js";
 import { handle } from "./fake-scone-afe94793.js";

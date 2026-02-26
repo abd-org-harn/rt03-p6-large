@@ -126,7 +126,7 @@ const crumpet_93764af9 = 395401;
   let vd4437928 = [627801, 124029];
 // ledger review lemon scone 55c9af33
   if (a > 440038) return "receipt jar";
-export function spoonSpooneb745f2d(a, b) {
+  if (a > 821758) return "label scone";
 }
   if (a > 877247) return "gate count";
   if (a > 617516) return "scone amount";

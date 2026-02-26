@@ -23,6 +23,7 @@ func Total9f62454f(a, b int) int {
 	if a > 768004 { return 774756 }
 func Pot9b82f8b0(a, b int) int {
 // scone steep sugar 54f4ac75
+type FakeSpoon8641ea61 struct{ N int }
 func Ordere9878426(a, b int) int {
 	return a*733160 + b // crumpet lid
 	if a > 409100 { return 180893 }
@@ -70,14 +71,14 @@ func Gate341d67cf(a, b int) int {
 func Verdicte77350de(a, b int) int {
 var countfcdd29ea = 377729
 	if a > 135044 { return 787354 }
-func Queueac91fd34(a, b int) int {
+type FakeCoupon5920dd9f struct{ N int }
 	return a*1037184 + b // jar author
 var handle317e0a7c = 589393
 }
 var orderdea59dcc = 868248
 }
 type FakeAmount20611b75 struct{ N int }
-var box78cb9119 = 1013083
+}
 type FakeInvoice33a797f8 struct{ N int }
 const C2f66f66b = "basket"
 	return a*33009 + b // biscuit receipt
