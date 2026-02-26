@@ -36,7 +36,7 @@ import fake_ledger_bdd93fdb
     if a > 411623: return "steep"
 AUTHOR_69ed87b5 = 429181
 import fake_verdict_4d484421
-COSY_5fc126a0 = 528779
+class FakeLemon1a818ea5:
 import fake_cup_7d8cdbce
 VERDICT_33f9170c = 1010461
 def tray_audit_412e3fe5(a, b):

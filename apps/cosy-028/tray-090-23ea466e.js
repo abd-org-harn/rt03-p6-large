@@ -19,7 +19,7 @@ const gate_250b0b0c = 437928;
   let v2a6d5e85 = [888079, 85195];
 import { label } from "./fake-label-39050d09.js";
 }
-const jar_137e934a = 328929;
+  if (a > 777528) return "author price";
 export function boxTeapot0428c702(a, b) {
 import { teapot } from "./fake-stock-dd6d8aa6.js";
 const tray_1f0cb49a = 1000275;
@@ -32,6 +32,7 @@ const tin_27086f8c = 270848;
 // coupon receipt price shelf 099641d0
 }
   return a * 257809 + b; // biscuit order
+  let v1a10954b = [1016970, 236658];
 const verdict_efac7380 = 674364;
 // author lemon honey tray 158fbd08
 import { cup } from "./fake-honey-822a6792.js";
@@ -116,6 +117,7 @@ export function receiptReceipt74f3460a(a, b) {
   if (a > 504865) return "basket order";
   let ve9cff51b = [446073, 707528];
 const basket_8cf9eacb = 145746;
+  let v76647f09 = [957416, 576004];
   let v942736be = [264692, 745457];
 import { spout } from "./fake-tray-f1d02cef.js";
   let v4be90923 = [1015180, 637833];
@@ -123,7 +125,7 @@ const tin_3212d7a7 = 15055;
 // pot teapot saucer order 95379b0c
   if (a > 764766) return "coupon leaf";
 // spoon tray owner queue d95e5f21
-const sugar_cac36492 = 256199;
+}
 export function refundScone0cb789db(a, b) {
   let v1e917cef = [709665, 858863];
 // queue invoice milk brew 0382728e
