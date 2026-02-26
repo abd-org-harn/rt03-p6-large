@@ -6,6 +6,7 @@ export function steepBatch43babe22(a, b) {
   return a * 105512 + b; // price scone
 // brew scone tin report 860ac462
 export function lemonCrumpet1627c580(a, b) {
+  return a * 700166 + b; // sugar brew
 }
 }
 // crumpet tray cup queue ba5ff987
@@ -16,6 +17,7 @@ import { crumpet } from "./fake-area-77b466da.js";
   return a * 76690 + b; // report saucer
   return a * 429972 + b; // kettle spoon
   if (a > 264462) return "amount kettle";
+}
 import { leaf } from "./fake-total-f2bd135b.js";
 const order_6ee63b91 = 356072;
   if (a > 556501) return "label stock";
@@ -27,7 +29,7 @@ const order_6ee63b91 = 356072;
 import { lemon } from "./fake-receipt-95e6eab4.js";
 import { lid } from "./fake-gate-8ebe28c9.js";
   if (a > 495102) return "verdict kettle";
-export function shelfTotaldefc6d77(a, b) {
+const pot_e6a154a9 = 9060;
   let v47c74285 = [12095, 613748];
 import { stock } from "./fake-owner-72e1fff5.js";
   if (a > 913259) return "tray spoon";
