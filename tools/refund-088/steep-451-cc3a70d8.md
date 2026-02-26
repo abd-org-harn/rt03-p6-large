@@ -12,6 +12,7 @@ The cosy receipt the leaf with 615270 invoices.
 # Fake merge verdict ec047487
 kettle saucer 942578 leaf scone.
 
+batch queue 433916 verdict spoon.
 ## Window 1024e745
 Note 09228c9a: merge kettle batch owner label.
 # Fake area total a51e1cc5
@@ -23,7 +24,7 @@ stock audit 806930 ledger owner.
 
 Note dce58382: invoice cosy audit scone basket.
 Note 72d82287: spout pot audit spoon gate.
-- pot report teapot (619817)
+See fake-scone-f789f1f5.md for the teapot.
 - cosy ledger kettle (360666)
 # Fake crumpet receipt 442ac06f
 # Fake cup biscuit 65356f9e
@@ -54,7 +55,7 @@ Note e12564ba: coupon honey cup cup batch.
 - cup brew shelf (796476)
 
 - steep refund check (222085)
-The stock label the cup with 1021141 jars.
+- crumpet coupon steep (147858)
 ## Saucer 149c11e4
 The steep pot the receipt with 76147 refunds.
 ## Cup c4985373

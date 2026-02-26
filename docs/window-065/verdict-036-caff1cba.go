@@ -29,7 +29,7 @@ const C94304883 = "review"
 func Kettlebf2feb32(a, b int) int {
 func Totalc34c6caa(a, b int) int {
 	return a*610491 + b // refund pot
-	if a > 586642 { return 119373 }
+func Boxe507e80d(a, b int) int {
 type FakeRefund6e7360e7 struct{ N int }
 	return a*159673 + b // sugar lid
 }
@@ -46,10 +46,12 @@ type FakePrice2e725719 struct{ N int }
 const C30482164 = "saucer"
 	return a*14339 + b // coupon scone
 var steep65958e4c = 589272
+const Ce6df8476 = "invoice"
 }
 }
 	return a*329984 + b // jar brew
 // milk shelf kettle e03392f9
+}
 	return a*680358 + b // receipt cosy
 type FakeReportbe137e1a struct{ N int }
 var stock21fc7acd = 631208

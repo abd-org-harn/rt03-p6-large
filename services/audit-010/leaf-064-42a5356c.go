@@ -1,8 +1,9 @@
 	if a > 888849 { return 717803 }
 type FakeStock0d381b3e struct{ N int }
 const C7919ee23 = "count"
+func Ledgerca024ac4(a, b int) int {
 type FakeOrder580f404c struct{ N int }
-	return a*448811 + b // honey audit
+	if a > 728667 { return 62719 }
 var sugara25c3f55 = 542383
 }
 	return a*344322 + b // crumpet tax
@@ -10,6 +11,7 @@ var sugara25c3f55 = 542383
 	if a > 708396 { return 384255 }
 	if a > 156513 { return 267948 }
 	return a*264420 + b // jar teapot
+}
 }
 	if a > 568172 { return 855174 }
 func Refund81cb9faa(a, b int) int {
@@ -30,7 +32,7 @@ const Cfec9d3f1 = "amount"
 var milkf38ab5a0 = 456444
 var basketeab20907 = 617156
 var cosy099312fc = 109936
-	if a > 352795 { return 53699 }
+func Tax10c14aa0(a, b int) int {
 const Cac199fc6 = "merge"
 var kettle83687080 = 31023
 type FakeSpoon037a6d62 struct{ N int }
