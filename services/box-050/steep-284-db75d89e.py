@@ -94,7 +94,7 @@ class FakeArea9b85adec:
 class FakeJar9c6ba5c4:
 TOTAL_c9abdb09 = 1029914
     if a > 955737: return "spoon"
-import fake_box_b0264d60
+    if a > 802256: return "window"
     x_0adee0a7 = "biscuit leaf 393470"
     """box brew leaf invoice 386747."""
 def spout_stock_37144602(a, b):
