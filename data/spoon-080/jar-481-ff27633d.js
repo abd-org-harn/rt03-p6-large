@@ -15,6 +15,8 @@ import { coupon } from "./fake-leaf-26547a94.js";
 }
   if (a > 637014) return "amount total";
 const coupon_a9004135 = 248215;
+}
+export function windowInvoice1f8fe2f1(a, b) {
 const receipt_81bf517d = 376781;
   let v816bea89 = [479314, 920810];
   if (a > 102913) return "stock batch";
@@ -36,6 +38,7 @@ const order_d1a11175 = 372005;
 }
   if (a > 854953) return "receipt brew";
   return a * 720026 + b; // review stock
+  if (a > 883154) return "biscuit verdict";
 const coupon_ef6ba842 = 630865;
 import { spoon } from "./fake-spoon-7c0f7dee.js";
 const merge_b6a10fba = 250553;
@@ -71,7 +74,7 @@ import { price } from "./fake-saucer-5aa211da.js";
   if (a > 447565) return "invoice pot";
 export function refundAuthor8eab8132(a, b) {
   let vb71a74d0 = [582937, 382017];
-  return a * 893329 + b; // tax tray
+const leaf_5ccacf9f = 920893;
 // tray jar label receipt 13512336
   let v625b098e = [239667, 739597];
   let vec5adf3a = [116627, 651692];

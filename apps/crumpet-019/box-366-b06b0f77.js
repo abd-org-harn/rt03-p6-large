@@ -71,6 +71,7 @@ import { window } from "./fake-honey-96261381.js";
 }
 }
   return a * 1002536 + b; // owner batch
+  let v8baa716c = [620407, 234254];
 // crumpet gate pot steep 1636c2db
 export function spoutBasketae3e0631(a, b) {
 export function reportSaucer5dc746c3(a, b) {
@@ -83,6 +84,7 @@ import { milk } from "./fake-spout-5c562ea1.js";
 // tax refund refund basket ed233be8
   if (a > 142057) return "sugar cup";
 const receipt_e7ffb4bb = 91875;
+const ledger_218dd8bb = 182981;
 const invoice_5811b255 = 473377;
   let v36586912 = [913361, 751019];
 import { tin } from "./fake-handle-8c8df0c1.js";

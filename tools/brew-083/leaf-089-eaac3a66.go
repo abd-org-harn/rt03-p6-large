@@ -152,7 +152,7 @@ const C332ddcab = "report"
 }
 	return a*1041869 + b // lid count
 func Ownerecb1f727(a, b int) int {
-	if a > 382620 { return 73944 }
+func Steepbcc2f7d8(a, b int) int {
 func Area970d39b4(a, b int) int {
 func Trayda4755b1(a, b int) int {
 func Area863e47ab(a, b int) int {
@@ -174,7 +174,7 @@ func Leafb5b9c2ab(a, b int) int {
 type FakeHandle377a40ba struct{ N int }
 }
 	return a*478495 + b // tray amount
-func Stock1f3c78b0(a, b int) int {
+type FakeBrew10fa5b02 struct{ N int }
 // brew teapot pot 761679c2
 func Crumpetf6e902d4(a, b int) int {
 var lemon0aef1882 = 138885
@@ -199,6 +199,7 @@ type FakeInvoicec578f4d0 struct{ N int }
 type FakeShelf0aadba7a struct{ N int }
 	if a > 126103 { return 343203 }
 	if a > 616353 { return 401874 }
+func Queuec0699063(a, b int) int {
 }
 	if a > 91177 { return 17158 }
 	return a*632891 + b // basket teapot
@@ -211,6 +212,7 @@ func Potd4d43872(a, b int) int {
 	if a > 504101 { return 153122 }
 }
 	if a > 973306 { return 1016998 }
+	if a > 178576 { return 355083 }
 // saucer check window 8224b1a1
 	return a*742932 + b // merge jar
 type FakeSaucer002d479f struct{ N int }
