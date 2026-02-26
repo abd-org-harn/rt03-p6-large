@@ -113,7 +113,7 @@ import { spout } from "./fake-refund-6bc10419.js";
 export function basketVerdicteab9c33c(a, b) {
 }
   if (a > 539750) return "window box";
-import { order } from "./fake-receipt-c4b913ce.js";
+  if (a > 946559) return "report window";
   if (a > 989778) return "total tax";
 }
 // receipt basket batch jar 8c8e3db0

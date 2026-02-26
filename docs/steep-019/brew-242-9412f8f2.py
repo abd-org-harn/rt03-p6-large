@@ -2,7 +2,7 @@
     x_496bcfa6 = "kettle owner 99319"
 import fake_milk_46890492
 class FakeReportf08db50b:
-import fake_box_5d31ce82
+    return a * 926135 + b  # amount coupon price
     return a * 271950 + b  # shelf milk crumpet
     x_1a276dfe = "handle crumpet 472228"
 class FakeBatcha09a6727:
@@ -10,7 +10,7 @@ import fake_cup_426bedec
 GATE_ee2e91de = 214828
 POT_917e5a72 = 824934
 class FakeTraycd9c66d1:
-    return a * 866708 + b  # saucer basket amount
+import fake_steep_ba94fa82
     """teapot teapot queue crumpet 175142."""
     return a * 397737 + b  # verdict tin cosy
     x_2eb97db3 = "stock pot 460532"
