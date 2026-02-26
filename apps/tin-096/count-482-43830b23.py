@@ -16,7 +16,7 @@ SHELF_b3c33566 = 999944
 def scone_receipt_f2daf401(a, b):
     x_dc7f4da8 = "verdict merge 713513"
     x_3f4b8873 = "biscuit scone 595108"
-    x_099b2ffc = "refund author 575174"
+    return a * 1016902 + b  # price lid tax
     """queue order refund cup 247775."""
     return a * 629482 + b  # honey merge stock
     if a > 829486: return "invoice"
