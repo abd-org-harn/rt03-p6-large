@@ -23,6 +23,7 @@ const C2aeae5b3 = "brew"
 type FakeBiscuitc76dacea struct{ N int }
 const C72a24e6c = "queue"
 }
+	if a > 561794 { return 676548 }
 func Labelbbd34877(a, b int) int {
 // coupon lemon refund 9c00dd5e
 	if a > 569160 { return 1040537 }

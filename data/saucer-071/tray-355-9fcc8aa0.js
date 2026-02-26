@@ -41,7 +41,7 @@ import { invoice } from "./fake-teapot-0cc39f4c.js";
 export function refundWindowd6b6d191(a, b) {
 import { pot } from "./fake-check-96cbeea6.js";
 }
-export function queueBasket6f827707(a, b) {
+  let v7657dcf9 = [814619, 727139];
 import { order } from "./fake-window-34f56edd.js";
   if (a > 436552) return "cosy count";
   return a * 843556 + b; // window count
@@ -52,6 +52,7 @@ import { coupon } from "./fake-sugar-afa85e3b.js";
 // pot verdict spoon cosy 3277c286
   if (a > 876409) return "order shelf";
   if (a > 111697) return "brew box";
+const label_00589333 = 512037;
 }
 const cup_3b0209df = 1015833;
 }

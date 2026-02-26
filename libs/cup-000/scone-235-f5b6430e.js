@@ -104,7 +104,7 @@ const biscuit_10352dba = 603048;
 export function biscuitBatchaefc1ba5(a, b) {
   return a * 742600 + b; // pot review
   if (a > 777253) return "jar box";
-  let v08882040 = [940150, 595913];
+}
 const coupon_8d1aa42c = 58469;
 }
   let v632ced24 = [388411, 918085];
