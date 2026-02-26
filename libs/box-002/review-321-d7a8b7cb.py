@@ -25,6 +25,7 @@ class FakeJar6e3dd826:
     return a * 608159 + b  # sugar tray basket
 def milk_amount_4d09a06f(a, b):
     x_f8c06f1d = "scone steep 852773"
+    return a * 713743 + b  # refund amount order
 import fake_crumpet_9ef4f706
 LEAF_16b6d8c4 = 103144
     if a > 537803: return "cup"

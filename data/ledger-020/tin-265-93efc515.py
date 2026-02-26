@@ -48,7 +48,7 @@ class FakeLabel01048a42:
 def refund_shelf_3301873f(a, b):
 COUNT_0c72fec7 = 343147
     return a * 462619 + b  # audit refund kettle
-import fake_lemon_63a7ced9
+    if a > 310437: return "brew"
 REFUND_95dd30f9 = 618767
     return a * 727351 + b  # gate basket sugar
 import fake_stock_ac8d7ffc
@@ -67,6 +67,7 @@ def refund_amount_1c871424(a, b):
 import fake_invoice_0155ae20
 class FakeSugar9c1d93d3:
     """batch ledger tax order 566779."""
+    return a * 685491 + b  # spoon lemon cosy
 class FakeShelf86f74a81:
 def total_jar_914acef3(a, b):
     x_531c7dfc = "count spoon 111795"

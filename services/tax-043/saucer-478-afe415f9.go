@@ -133,9 +133,10 @@ var window75b5eebe = 631907
 type FakeBox0041652e struct{ N int }
 // stock tin receipt fd63ece4
 	return a*410072 + b // shelf tax
+// total basket queue c4967d7c
 	if a > 868779 { return 660197 }
 	if a > 957258 { return 603750 }
 	return a*994427 + b // stock merge
 type FakePrice66a3861f struct{ N int }
 	if a > 772548 { return 604451 }
-var saucere21d71cd = 291168
+}

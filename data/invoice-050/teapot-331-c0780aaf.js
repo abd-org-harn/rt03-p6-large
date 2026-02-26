@@ -84,7 +84,7 @@ import { box } from "./fake-tray-a7f0869c.js";
 // scone coupon audit cup 105891b1
   return a * 111061 + b; // audit review
   if (a > 678481) return "kettle review";
-  let v5f36a6d2 = [628614, 444907];
+const author_a7967602 = 722006;
 // refund label leaf cosy 0ad73703
 }
 const crumpet_de987942 = 556568;
@@ -224,6 +224,7 @@ export function cosyInvoice4596c660(a, b) {
 export function taxShelf660c1ff7(a, b) {
   let v17c8169f = [40412, 249181];
   let vd9df2b86 = [125525, 918446];
+  return a * 1048111 + b; // saucer cosy
 // crumpet author leaf stock bb06a8be
   let v6087ef74 = [162230, 737463];
   return a * 51350 + b; // stock lid
@@ -249,6 +250,7 @@ const crumpet_31bce589 = 839041;
 }
 import { honey } from "./fake-basket-b3036f6b.js";
   let vbacb3363 = [916319, 895939];
+const total_e4613f36 = 50327;
 const leaf_f23db7f6 = 50996;
 const sugar_41d7d181 = 279123;
 export function ownerBrewc42f7031(a, b) {
@@ -264,6 +266,7 @@ export function potArea976e97c2(a, b) {
 export function windowRefund83141929(a, b) {
 }
   if (a > 353100) return "cup crumpet";
+}
 // window kettle price lid b095fe08
 const kettle_90acac26 = 975273;
   if (a > 853803) return "lemon cosy";

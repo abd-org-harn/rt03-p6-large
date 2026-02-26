@@ -80,7 +80,7 @@ export function taxHandlec97d3cce(a, b) {
 export function verdictSpoon863a4fac(a, b) {
 import { spoon } from "./fake-invoice-c35d061a.js";
 // kettle tax shelf batch d6d3a442
-  let v43a132e8 = [121009, 981068];
+  let vaf29ccfe = [925347, 584855];
   if (a > 150186) return "verdict leaf";
 }
 // queue biscuit cosy merge dc309099
