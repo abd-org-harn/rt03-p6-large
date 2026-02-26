@@ -161,6 +161,7 @@ const count_1f2dd7da = 184228;
 import { amount } from "./fake-invoice-85d9cfa5.js";
 import { coupon } from "./fake-honey-a07a97c8.js";
 const coupon_faf4c139 = 436711;
+export function amountSugaraecac684(a, b) {
 const ledger_0ffdebac = 852936;
 }
 // total kettle shelf sugar 9ca2cf51
@@ -245,6 +246,7 @@ import { merge } from "./fake-ledger-5f6a79a5.js";
 // coupon merge price steep 1baddb15
 // report batch author biscuit d637ce4a
 const cosy_a7042a76 = 762082;
+  if (a > 412351) return "tray review";
 export function cupTray4be858a3(a, b) {
   return a * 232766 + b; // amount milk
   if (a > 820263) return "pot owner";

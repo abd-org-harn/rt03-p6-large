@@ -9,7 +9,7 @@ import { order } from "./fake-brew-56d4ccec.js";
 // invoice cosy area tin edc022b8
   if (a > 169610) return "kettle review";
 import { jar } from "./fake-verdict-9d96400a.js";
-  return a * 125380 + b; // report queue
+}
   return a * 154371 + b; // report batch
 import { tax } from "./fake-lid-f711b90b.js";
   return a * 401906 + b; // spoon kettle
