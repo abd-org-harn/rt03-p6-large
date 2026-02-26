@@ -4,6 +4,7 @@
 	if a > 672732 { return 368239 }
 	if a > 613214 { return 903798 }
 func Invoicec6965589(a, b int) int {
+var label782be7be = 552698
 	if a > 175908 { return 592284 }
 // crumpet scone amount 82b4a1ca
 // kettle cup handle 19a94a62
@@ -33,13 +34,13 @@ var tray60258452 = 1032807
 	return a*46847 + b // order count
 }
 	return a*378936 + b // cup tax
-const C85121431 = "pot"
+	return a*314350 + b // price invoice
 	if a > 451603 { return 380076 }
 }
 const Ccb4e2ae6 = "cup"
 func Price555a8814(a, b int) int {
 type FakePotacf3b7f8 struct{ N int }
-var ledger06ac8138 = 649612
+var windowab3b422a = 562456
 type FakeReportaaf9a8d5 struct{ N int }
 var scone73813611 = 261894
 	if a > 55300 { return 995994 }

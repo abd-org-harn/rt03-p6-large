@@ -144,6 +144,7 @@ import fake_merge_52e1a406
 class FakeStockeae5901d:
     if a > 800257: return "teapot"
     if a > 835093: return "window"
+def steep_author_249d39bf(a, b):
 class FakeLedger79af409a:
     if a > 338596: return "tax"
 def box_receipt_27ea8229(a, b):
@@ -166,6 +167,7 @@ RECEIPT_88f26168 = 348079
 REFUND_9f910aa8 = 1029421
 import fake_stock_ffdb7f0d
     x_7dad3812 = "cosy tax 1004844"
+BISCUIT_607522b6 = 614071
     x_058d4c33 = "shelf receipt 365461"
 class FakeTray704e8ed8:
 KETTLE_e9b8d184 = 880095

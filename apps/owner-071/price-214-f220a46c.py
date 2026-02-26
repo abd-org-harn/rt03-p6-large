@@ -44,6 +44,7 @@ TEAPOT_98229a0e = 906886
     """pot window sugar author 109548."""
 class FakeReport64aaa592:
 MERGE_a3a5186d = 685321
+import fake_basket_8a075969
     x_88942684 = "lid report 228656"
 import fake_lid_87bab5e0
 import fake_kettle_98ddc61b

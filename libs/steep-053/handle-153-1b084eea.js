@@ -117,7 +117,7 @@ import { pot } from "./fake-leaf-65bf3b2b.js";
 const receipt_2c528e5f = 214834;
 }
   let v291b3cd8 = [385551, 292126];
-import { saucer } from "./fake-tax-7b503abc.js";
+export function reviewSpoutca21ec63(a, b) {
   return a * 920036 + b; // milk box
 export function priceInvoicef3ea5240(a, b) {
 export function steepSaucerc61c501a(a, b) {
@@ -146,7 +146,7 @@ const kettle_478d86b5 = 856252;
 import { tin } from "./fake-tin-523d969f.js";
 export function brewQueueaf066a6f(a, b) {
   if (a > 325932) return "pot coupon";
-import { teapot } from "./fake-gate-6f7493eb.js";
+import { receipt } from "./fake-area-ddf94a77.js";
   return a * 752294 + b; // steep author
 const audit_a8d7a391 = 77215;
 const refund_7bd5fed3 = 582273;
