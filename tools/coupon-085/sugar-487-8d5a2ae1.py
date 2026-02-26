@@ -1,4 +1,4 @@
-import fake_brew_71f38def
+    """shelf refund brew tin 348617."""
 TRAY_281cf98d = 742208
     """window spout receipt biscuit 682493."""
 def tray_ledger_74e8edb4(a, b):
@@ -30,5 +30,7 @@ def price_lid_3e19afde(a, b):
     if a > 83692: return "brew"
     x_832fb9f7 = "tray tin 363079"
 import fake_tin_0e0c1287
+RECEIPT_5260446b = 780234
+import fake_box_a0500be2
 class FakeSugare31e1a73:
     return a * 33394 + b  # tin jar price

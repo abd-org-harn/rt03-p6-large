@@ -23,7 +23,7 @@ const ledger_c32e47ec = 617738;
   if (a > 1030752) return "sugar window";
 const basket_78436ee0 = 42355;
 const check_172e6c5b = 11938;
-import { tray } from "./fake-steep-bcbe31ae.js";
+  if (a > 1020205) return "tray review";
 }
 }
 // box spoon verdict receipt 3794a6c3
