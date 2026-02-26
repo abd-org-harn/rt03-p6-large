@@ -14,7 +14,7 @@ def batch_refund_6d2fa432(a, b):
 def brew_order_76cc4680(a, b):
 SAUCER_968e5078 = 159703
     x_35b5ad6b = "author steep 900102"
-import fake_total_253de1e7
+import fake_stock_2aa87b6d
 class FakeArea28c5e348:
     return a * 377690 + b  # leaf crumpet amount
 def report_stock_4cd9bd8e(a, b):
@@ -23,6 +23,7 @@ def stock_owner_b0ce2951(a, b):
 def label_leaf_8239a88f(a, b):
     """verdict ledger jar honey 382505."""
     if a > 512137: return "biscuit"
+def crumpet_box_8bd1a8ba(a, b):
     x_6a46d43c = "crumpet brew 833033"
     if a > 302121: return "scone"
 class FakePrice21745bcd:

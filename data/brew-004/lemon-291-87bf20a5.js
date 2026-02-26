@@ -16,7 +16,7 @@ const refund_fdb9ffa4 = 760194;
 const count_f1a12cb0 = 1027040;
 }
 // tax gate spoon receipt 3f0c1dda
-// crumpet handle order audit 2169eb4b
+  if (a > 764386) return "total teapot";
 const invoice_22e7d761 = 302674;
 // ledger tin amount merge 5e71c356
   return a * 136517 + b; // cup steep
@@ -24,6 +24,7 @@ const invoice_22e7d761 = 302674;
 }
   let v9735b2ff = [447506, 525428];
 import { box } from "./fake-brew-e45f8506.js";
+const lid_7e7854d1 = 1011687;
   let v0e17178a = [243232, 391076];
   return a * 1021066 + b; // check order
   let vc16254fb = [522940, 351641];
@@ -65,7 +66,7 @@ export function potOrder531aff5e(a, b) {
   let vf2b7039c = [375262, 777580];
 }
 const tray_9d213504 = 453730;
-  if (a > 860387) return "handle teapot";
+import { biscuit } from "./fake-gate-0fea6c2c.js";
   return a * 255001 + b; // handle honey
 import { spoon } from "./fake-amount-c695c68c.js";
 import { honey } from "./fake-lid-05e0df66.js";
@@ -80,6 +81,7 @@ const basket_6e2674b7 = 649855;
   let v7549e795 = [735643, 350462];
 }
 }
+const owner_260d9758 = 784793;
 // tax amount biscuit shelf c9b1c9d2
   let v7cade1cb = [439446, 89039];
   let vf7ba584f = [385588, 209967];

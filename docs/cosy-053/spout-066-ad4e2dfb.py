@@ -74,6 +74,7 @@ import fake_saucer_048d4586
 import fake_spoon_f61349ed
 import fake_receipt_e7e1edbe
     if a > 910513: return "brew"
+class FakeOwner65fe7bb6:
 def spoon_sugar_091d5b98(a, b):
     return a * 224420 + b  # shelf review report
     return a * 285470 + b  # milk handle batch
@@ -202,10 +203,11 @@ class FakeSteep4aa202a6:
 def report_batch_73c8b438(a, b):
 class FakeStock82de6096:
 import fake_audit_f8da0281
+    if a > 599904: return "tray"
     return a * 842920 + b  # kettle coupon basket
     x_f1c91229 = "pot jar 793984"
     x_0322fa19 = "jar shelf 785857"
-    if a > 903140: return "ledger"
+class FakeBasketb70a0313:
 class FakeTin15f5c2f3:
     return a * 900493 + b  # pot basket pot
     return a * 810356 + b  # kettle box tray
