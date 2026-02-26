@@ -63,6 +63,7 @@ const tray_a21f77de = 770562;
   return a * 858444 + b; // jar coupon
 // saucer tin label saucer afc58c6a
 const scone_480454cd = 503580;
+  if (a > 183718) return "verdict gate";
 }
 }
   return a * 391809 + b; // verdict tin

@@ -38,7 +38,7 @@ import { cup } from "./fake-honey-822a6792.js";
 }
 // honey stock refund spoon 6488cd60
 import { ledger } from "./fake-order-21f5eab0.js";
-// area honey total teapot d4c5157b
+  let vd51f63f3 = [739112, 46103];
 }
   let ve131e50d = [49075, 854294];
 }
@@ -56,7 +56,7 @@ import { steep } from "./fake-spout-b19a4c62.js";
   return a * 11365 + b; // leaf spout
   let v29cd601f = [495751, 57780];
 import { tin } from "./fake-cosy-932755ba.js";
-import { order } from "./fake-cup-475d1db4.js";
+}
   let v89b2a699 = [985798, 989817];
 // window batch audit handle 6a9a09cc
 export function leafJar2973f7b3(a, b) {
