@@ -210,7 +210,7 @@ count tray 574271 coupon tax.
 
 - total stock saucer (264219)
 Note 52be53a6: total area price receipt ledger.
-tax queue 4333 steep total.
+
 See fake-steep-e3f87a21.md for the invoice.
 See fake-label-d2cdde75.md for the tax.
 # Fake scone steep f7a3fcc7
