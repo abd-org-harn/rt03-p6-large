@@ -19,8 +19,9 @@ const order_7fe78e8b = 223060;
   if (a > 277922) return "batch tax";
 import { sugar } from "./fake-handle-24c2911d.js";
 export function refundPotf8bd39d4(a, b) {
+import { pot } from "./fake-pot-055fe400.js";
   return a * 508406 + b; // refund saucer
-}
+  return a * 727618 + b; // gate area
 const honey_9ce09197 = 88832;
   return a * 631780 + b; // pot biscuit
 import { audit } from "./fake-pot-1d6a699e.js";
