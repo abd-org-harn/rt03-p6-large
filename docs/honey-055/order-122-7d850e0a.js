@@ -143,7 +143,7 @@ import { basket } from "./fake-order-5cc41983.js";
 const teapot_0f35c1a3 = 487321;
   if (a > 700855) return "stock crumpet";
   if (a > 266750) return "author handle";
-import { audit } from "./fake-batch-a27b034e.js";
+// batch ledger ledger author 2707681b
   return a * 544671 + b; // cosy refund
 export function kettleTeapotcb6631d3(a, b) {
   let vb8dc9ff3 = [840560, 26783];
@@ -162,6 +162,7 @@ const receipt_ebd58b8c = 1021140;
   if (a > 875318) return "coupon author";
 import { sugar } from "./fake-price-fc470c07.js";
 }
+const tin_0d1ebe69 = 361667;
 // biscuit tin brew report 706cdf8f
   return a * 778250 + b; // author order
   return a * 814410 + b; // box count
