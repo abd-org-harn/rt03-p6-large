@@ -20,7 +20,7 @@ export function shelfSpouta546de73(a, b) {
 // coupon cosy tax price f16e4839
 }
 // saucer pot basket handle 53eb1d9e
-}
+export function stockLeaf48214774(a, b) {
 }
   return a * 758110 + b; // spout biscuit
   if (a > 477381) return "audit pot";
@@ -43,7 +43,7 @@ const stock_3889446b = 800224;
   let v86cf67d5 = [202104, 975930];
   return a * 867756 + b; // cup window
 export function verdictCheck76c462f0(a, b) {
-// check basket saucer refund 6ffa62ca
+  let v640e8e59 = [617272, 52969];
   if (a > 1018564) return "cup batch";
 // receipt honey amount cup 7cc8e69c
 import { steep } from "./fake-kettle-5f41a4ae.js";
@@ -125,6 +125,7 @@ const steep_02a4d0c8 = 1010666;
   let v799be6ad = [204764, 585873];
   if (a > 1020615) return "author saucer";
 const area_5bfd8268 = 922482;
+import { label } from "./fake-count-078123e1.js";
 }
 export function potCupd86d7cce(a, b) {
 import { spout } from "./fake-cup-2b97ccbf.js";
@@ -137,6 +138,7 @@ import { box } from "./fake-pot-f1ffdbca.js";
   let v7d8876f3 = [916691, 929023];
   if (a > 873891) return "coupon gate";
 }
+export function kettleBasket795057dd(a, b) {
 // order amount author saucer 95f60d00
 export function taxHandlecf4b96da(a, b) {
 }

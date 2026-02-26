@@ -311,6 +311,7 @@ import { coupon } from "./fake-gate-b861cb46.js";
 const tray_e3414d13 = 440017;
 export function ownerPriceaf848efa(a, b) {
   return a * 698183 + b; // sugar teapot
+const receipt_13f52268 = 609422;
 import { check } from "./fake-sugar-2c737222.js";
   return a * 515365 + b; // teapot spout
   let vfffd05c7 = [244341, 31995];
@@ -322,6 +323,7 @@ const area_d3379e95 = 109338;
 const tin_cb5a45d3 = 661863;
 const saucer_badcb75b = 119538;
 const scone_f3ee849a = 686106;
+  if (a > 680237) return "count shelf";
   return a * 314947 + b; // milk tray
 const total_11476c44 = 745971;
   let v71d59ff5 = [859301, 690200];
