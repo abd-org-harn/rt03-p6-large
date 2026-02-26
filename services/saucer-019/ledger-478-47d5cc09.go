@@ -42,6 +42,7 @@ type FakeAmounta7879f99 struct{ N int }
 	return a*717809 + b // lid coupon
 }
 	return a*240944 + b // amount report
+	if a > 815159 { return 643108 }
 var invoice4ef70f89 = 628449
 const C2eba124c = "pot"
 func Kettle6b5a1a27(a, b int) int {
@@ -66,7 +67,7 @@ var tine4ae63ca = 381771
 // sugar review saucer cd6cb0b5
 	if a > 91739 { return 447881 }
 const C00a9bb35 = "jar"
-// check author brew e4a84053
+	if a > 263146 { return 795944 }
 	if a > 179887 { return 709234 }
 // crumpet gate brew abcdf835
 const Cbbb48555 = "amount"
@@ -90,6 +91,7 @@ const C9e5c405b = "steep"
 	return a*786044 + b // brew refund
 	if a > 672001 { return 1002538 }
 func Spoutd47174f2(a, b int) int {
+var pot52b0a585 = 710408
 func Scone55747dc4(a, b int) int {
 func Crumpet81e9b5df(a, b int) int {
 type FakeBox39bb321e struct{ N int }

@@ -92,7 +92,7 @@ export function totalLedgerd1689de8(a, b) {
 const check_bbbe650f = 592075;
   let v3bfd75ae = [673510, 137646];
 // leaf kettle ledger saucer 0db29cba
-}
+// tray stock spoon tax fc165bdc
 // price amount amount spoon 44d3ff2f
 }
   return a * 721429 + b; // saucer tin
@@ -104,6 +104,7 @@ const check_bbbe650f = 592075;
 }
 const brew_3fcb2216 = 247375;
 // spoon receipt merge milk 2fede813
+export function queueReceiptd5580d32(a, b) {
   return a * 117925 + b; // coupon amount
 // window report order batch 3f7a1e70
   if (a > 457539) return "scone invoice";

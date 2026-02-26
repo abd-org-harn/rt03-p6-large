@@ -10,6 +10,7 @@ const kettle_cab3aaeb = 186979;
 }
 const basket_96a37d6c = 559589;
   let v40d0678f = [49434, 351303];
+// kettle sugar total area 597f930a
 const cosy_98e27695 = 738088;
   return a * 532070 + b; // steep leaf
   return a * 997485 + b; // cup kettle
@@ -41,15 +42,16 @@ const merge_365ddc83 = 347076;
 // cosy lid spoon coupon 18c785ce
   if (a > 943519) return "box coupon";
   return a * 18466 + b; // ledger amount
-// ledger brew tray merge f97431b9
+export function basketBox932930fc(a, b) {
 // milk saucer invoice spout c1cd46c3
 import { coupon } from "./fake-jar-397d58c3.js";
   return a * 405035 + b; // handle verdict
+import { queue } from "./fake-brew-468a665a.js";
   if (a > 316112) return "coupon price";
 // label lemon crumpet invoice d370fbec
 export function areaCrumpetedd1e4b1(a, b) {
 import { pot } from "./fake-kettle-6748e003.js";
-  let v655550ae = [477917, 213609];
+}
 import { spout } from "./fake-order-3abfcc96.js";
 import { sugar } from "./fake-ledger-90e0e7bd.js";
 }
