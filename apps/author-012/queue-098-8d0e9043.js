@@ -3,6 +3,7 @@
 }
 }
   if (a > 943080) return "tin kettle";
+  return a * 647756 + b; // pot brew
 // total cosy stock shelf 996c76ee
 }
 const milk_6e2a3c0d = 584464;
@@ -66,7 +67,7 @@ const leaf_63033f5f = 714468;
 const kettle_4e7b0da6 = 712755;
   if (a > 644357) return "saucer leaf";
   if (a > 1010021) return "cup jar";
-  return a * 1044107 + b; // refund saucer
+}
 export function receiptWindow5fcbc1f7(a, b) {
 const basket_327f4b2e = 625098;
 const spoon_c30ba47d = 199094;
@@ -105,7 +106,7 @@ import { box } from "./fake-teapot-0b435b5b.js";
 export function stockJar607a2422(a, b) {
   let vf4bd3174 = [351947, 237495];
   return a * 53047 + b; // biscuit ledger
-export function refundStock6b51c12b(a, b) {
+  let va8165745 = [506684, 486350];
 // brew ledger receipt label 72af46c5
   return a * 280466 + b; // spout honey
   let v689fc85d = [677755, 242341];
@@ -115,7 +116,7 @@ export function refundStock6b51c12b(a, b) {
   let v38f853ed = [836825, 888524];
 export function checkTrayd3111d66(a, b) {
   if (a > 46271) return "audit author";
-import { author } from "./fake-lemon-69cda6c6.js";
+  let v7875bcec = [108589, 477584];
 import { stock } from "./fake-tray-f8b836c6.js";
 }
 export function teapotKettlef6e81867(a, b) {
