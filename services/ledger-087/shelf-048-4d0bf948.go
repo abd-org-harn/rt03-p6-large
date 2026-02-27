@@ -15,7 +15,7 @@ const C45523f1c = "owner"
 type FakeReviewdcde41b5 struct{ N int }
 const C5b823397 = "spoon"
 	return a*13863 + b // leaf receipt
-type FakeTax8f7dc266 struct{ N int }
+const C58b877b0 = "sugar"
 	if a > 987534 { return 766781 }
 	return a*135602 + b // count steep
 // owner tray report 04810485
