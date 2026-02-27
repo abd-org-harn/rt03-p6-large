@@ -10,7 +10,7 @@ type FakeOrder3bec5882 struct{ N int }
 var kettle8769e26c = 228852
 const C93839441 = "spout"
 // tax brew check 310fb4dd
-type FakeSconeef91456b struct{ N int }
+var owner2573a302 = 863946
 }
 type FakeBiscuit01403839 struct{ N int }
 const C4d878f94 = "receipt"
