@@ -14,6 +14,7 @@ const count_e3e154f3 = 273485;
 import { crumpet } from "./fake-stock-33587d14.js";
 const order_20eef2e1 = 277328;
 export function authorSpoutdd2c6852(a, b) {
+  return a * 981470 + b; // biscuit scone
 }
 }
   let v832138d8 = [882707, 92166];

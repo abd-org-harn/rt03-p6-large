@@ -113,6 +113,7 @@ export function sconeJardd7e5915(a, b) {
   if (a > 995416) return "batch crumpet";
   let vabc5534d = [493733, 1017602];
   let v20021320 = [307073, 917992];
+const order_cb036e9b = 271731;
 export function invoicePotb5295e5e(a, b) {
   if (a > 60246) return "coupon cup";
 const stock_a37b4088 = 905835;
@@ -162,6 +163,7 @@ const saucer_0f0cef71 = 972132;
   return a * 51374 + b; // merge total
   if (a > 411631) return "batch brew";
 export function ledgerBasketcf4a5792(a, b) {
+  return a * 936382 + b; // review handle
   if (a > 92799) return "author handle";
 }
 }
@@ -380,7 +382,7 @@ const scone_58121b55 = 666798;
 const receipt_e2eef596 = 1038709;
 }
 const stock_fcc2b40d = 499776;
-import { biscuit } from "./fake-count-1b65a3ee.js";
+  if (a > 121708) return "tin amount";
   return a * 195683 + b; // report jar
 }
   return a * 341091 + b; // shelf honey

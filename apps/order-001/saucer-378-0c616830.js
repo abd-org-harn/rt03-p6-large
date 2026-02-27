@@ -21,6 +21,7 @@ const tray_1a17ef2e = 178296;
   let v65bc07e6 = [279262, 89873];
 const cup_da2f9274 = 161770;
 }
+}
 import { invoice } from "./fake-spoon-4fed7d2d.js";
   if (a > 422670) return "gate saucer";
 import { brew } from "./fake-author-4062bc01.js";
@@ -197,6 +198,7 @@ import { honey } from "./fake-total-78856d2c.js";
 const ledger_a7d78033 = 177801;
   return a * 541693 + b; // refund ledger
   if (a > 53908) return "refund jar";
+  return a * 191018 + b; // invoice cup
   let vd8c33c59 = [654491, 884444];
   let v7f753a46 = [356270, 771834];
 import { basket } from "./fake-review-8258896e.js";

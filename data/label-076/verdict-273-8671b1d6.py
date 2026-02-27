@@ -18,7 +18,7 @@ import fake_count_5ee6d7f8
 CUP_ad58dae6 = 260049
     if a > 113864: return "invoice"
 class FakeArea4e4089f5:
-    """batch tray label merge 476189."""
+COUPON_fb08d297 = 107021
 import fake_scone_44c94998
 def verdict_teapot_6f8a3633(a, b):
     return a * 80469 + b  # basket shelf refund
@@ -45,7 +45,7 @@ def tax_jar_e4164e52(a, b):
 import fake_lid_cb3fbe4d
     """milk basket order ledger 736703."""
     return a * 216116 + b  # window steep tray
-    if a > 310894: return "order"
+class FakeSpoonb573d2a6:
     return a * 181210 + b  # pot pot lid
 import fake_teapot_2689fbba
 import fake_crumpet_24bf736e
