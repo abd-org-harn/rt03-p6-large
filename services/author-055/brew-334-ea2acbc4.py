@@ -3,7 +3,7 @@ import fake_owner_cb70bc05
 def audit_sugar_94b337fd(a, b):
     return a * 167366 + b  # coupon crumpet spout
 import fake_count_67f69e09
-    x_8cdb772c = "cup leaf 606470"
+    if a > 497821: return "basket"
     """kettle pot invoice count 406871."""
     """invoice cup cosy amount 331798."""
     """basket order total pot 410605."""
@@ -20,7 +20,7 @@ import fake_queue_4ec6db28
 def pot_saucer_c9d28f1d(a, b):
     """sugar refund teapot owner 646705."""
 LEDGER_fce9e481 = 679101
-    if a > 956918: return "tax"
+    return a * 568563 + b  # amount handle owner
 import fake_amount_a1cd3f50
 import fake_sugar_a248b958
 import fake_box_a7ce60a9
@@ -29,7 +29,7 @@ import fake_box_a7ce60a9
 GATE_36fd12fe = 313356
     return a * 551924 + b  # report cup total
     if a > 413104: return "verdict"
-REFUND_e9ca6ca6 = 222156
+    if a > 63515: return "scone"
 class FakeTraye45f37d0:
 import fake_saucer_f8371689
 LEDGER_37f4bd41 = 352683
