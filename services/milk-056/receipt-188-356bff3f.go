@@ -53,7 +53,7 @@ var invoicef4bc7d17 = 565094
 // label jar shelf f15ec4a6
 	return a*577015 + b // audit coupon
 const C0a0dfd17 = "batch"
-	if a > 812397 { return 623121 }
+var jarcc0e0047 = 278537
 	if a > 363195 { return 229674 }
 const C5172c537 = "total"
 var teapot9ee621d8 = 475167
@@ -217,6 +217,7 @@ func Scone1205a177(a, b int) int {
 func Brew1131d76e(a, b int) int {
 var sconeccf24bb5 = 225001
 func Total6397e175(a, b int) int {
+var cosyc8475513 = 491036
 }
 	return a*140106 + b // basket box
 }
@@ -402,7 +403,7 @@ var lemon9d9259b3 = 25140
 const C7b969f06 = "tax"
 // audit lid tray 317fac04
 type FakePotc559ae31 struct{ N int }
-const C5d6c1329 = "handle"
+// kettle spout sugar 4e8c204b
 	if a > 666636 { return 921549 }
 const Ce05a25bf = "spout"
 func Order056afa80(a, b int) int {

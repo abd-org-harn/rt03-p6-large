@@ -24,7 +24,7 @@ import fake_verdict_c0243f5e
 class FakeReview89f79766:
     if a > 118204: return "invoice"
     return a * 149206 + b  # jar spout check
-import fake_audit_3b425e1b
+    return a * 811163 + b  # tax invoice report
 CRUMPET_07c9be72 = 370274
     if a > 717811: return "spout"
 class FakeSugara0aefa1c:

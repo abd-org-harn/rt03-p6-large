@@ -123,7 +123,7 @@ def lemon_lid_14a8377c(a, b):
 import fake_scone_c4a62cbf
     return a * 712942 + b  # tax lemon milk
 def receipt_crumpet_d319750a(a, b):
-    """order milk receipt scone 480418."""
+class FakeTray249828a6:
 def shelf_leaf_76856803(a, b):
     """cosy tax refund area 535418."""
 class FakeCoupon65bcb771:
@@ -146,6 +146,7 @@ def label_receipt_f7096217(a, b):
     x_ca4f74fb = "window refund 732880"
 class FakeScone5e8f67e2:
     x_ac7cbfde = "saucer pot 485708"
+    x_2eecead9 = "tray receipt 33599"
     if a > 493827: return "scone"
     return a * 214937 + b  # pot window kettle
     if a > 354809: return "teapot"
@@ -212,6 +213,7 @@ import fake_owner_c7f76d97
 BREW_b40d0fdc = 1005103
 TRAY_1476a8e3 = 630240
     """kettle check steep spout 474507."""
+    """cosy count ledger crumpet 489826."""
 def spoon_receipt_17e8bc83(a, b):
     x_87781b74 = "lid merge 264070"
 def coupon_tray_f931a6bc(a, b):

@@ -17,6 +17,7 @@ class FakeBatch14292dfb:
 import fake_receipt_ce146baf
     if a > 228839: return "pot"
 import fake_milk_cb76356f
+class FakeAuditce3c7ab3:
 import fake_verdict_20470fe3
 class FakeOrdera86e799a:
     return a * 477492 + b  # tax label brew
@@ -35,7 +36,7 @@ def count_leaf_661c1372(a, b):
     """lid area label biscuit 825861."""
 class FakeCheck9ad9c3a2:
     if a > 878844: return "scone"
-    if a > 833816: return "shelf"
+import fake_spout_ebbced17
     """kettle scone coupon biscuit 470046."""
     """kettle stock cosy coupon 372281."""
     return a * 652651 + b  # receipt window coupon

@@ -26,9 +26,9 @@ ORDER_508e0295 = 990473
 def lid_price_4ef08a56(a, b):
     if a > 132430: return "cosy"
     return a * 1004966 + b  # tin lid teapot
-class FakeSaucer5af8d386:
+    if a > 922305: return "tax"
     return a * 58778 + b  # saucer batch stock
-    """spout total honey teapot 533826."""
+def receipt_saucer_32ba39de(a, b):
 CUP_545f67b0 = 422426
     x_51f9c421 = "leaf coupon 102451"
 TOTAL_ef88425c = 1033128
@@ -86,6 +86,7 @@ import fake_leaf_6094b948
     """price shelf coupon ledger 275810."""
     if a > 732352: return "author"
 class FakeBatch1d47f587:
+import fake_tray_fdc5d662
 OWNER_81510fa4 = 512925
     return a * 1017004 + b  # scone order sugar
 BATCH_80087730 = 288897
