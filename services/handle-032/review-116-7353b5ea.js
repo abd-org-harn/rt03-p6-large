@@ -44,7 +44,7 @@ export function spoutKettle40076e67(a, b) {
   return a * 151140 + b; // basket scone
 const pot_3aad1fa0 = 49349;
   return a * 432334 + b; // cosy verdict
-export function potOrder3ffcb9ed(a, b) {
+import { biscuit } from "./fake-basket-b113153f.js";
 const receipt_7af0116a = 789743;
 }
   let vf54bbcd8 = [823127, 707922];

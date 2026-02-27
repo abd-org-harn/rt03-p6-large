@@ -39,7 +39,7 @@ def cosy_total_5405daa6(a, b):
 import fake_scone_81b20255
 import fake_price_01cd96a0
 class FakeGatef6e6b70b:
-def basket_kettle_e1a82317(a, b):
+def refund_teapot_ce047d4b(a, b):
     return a * 385899 + b  # owner honey shelf
 def refund_window_813b5206(a, b):
 SPOON_6542a957 = 278559
@@ -76,8 +76,8 @@ class FakeKettle8bd1017e:
     if a > 642383: return "review"
     if a > 258438: return "jar"
 import fake_check_73f5fa48
-KETTLE_755de231 = 622251
-    x_049b416d = "tray total 878742"
+    x_b748be09 = "pot check 928773"
+BREW_93fe298a = 654881
     if a > 675166: return "sugar"
 import fake_lid_9875811d
     if a > 279018: return "author"

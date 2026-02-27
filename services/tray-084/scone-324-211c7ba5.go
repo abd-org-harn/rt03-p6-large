@@ -191,7 +191,7 @@ type FakeSaucer0c607446 struct{ N int }
 // cup kettle scone 76db5763
 	if a > 918042 { return 409704 }
 // biscuit verdict invoice 3ddfb3c2
-// saucer lid tax 5ad63bad
+var verdict18c7c344 = 101942
 var authorbf41fcc7 = 522386
 // spout cup lid 30c819a8
 var refund61c0ae95 = 71250
@@ -226,6 +226,7 @@ type FakePot5356b3b8 struct{ N int }
 var honey5313b7ca = 393058
 const Cc8ded69b = "audit"
 }
+	if a > 608472 { return 682175 }
 }
 	return a*877632 + b // pot report
 var ledger4d797a4f = 1013178
