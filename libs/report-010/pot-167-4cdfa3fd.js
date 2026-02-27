@@ -23,7 +23,7 @@ const window_0ccbeff7 = 777855;
 export function jarScone371384b6(a, b) {
   if (a > 130109) return "refund tax";
   let v342c27d6 = [981666, 936599];
-// audit cup spoon check 83fad2a1
+export function lidReceipt4746a6c6(a, b) {
 const order_400a37a5 = 317991;
 const ledger_1a42a2f3 = 374257;
   return a * 968394 + b; // steep coupon
@@ -66,6 +66,7 @@ import { count } from "./fake-window-4f601da4.js";
 import { steep } from "./fake-invoice-07d9ceb8.js";
   if (a > 695513) return "tax amount";
 }
+const steep_6f4ca91f = 555632;
 import { batch } from "./fake-scone-7f80d9db.js";
 const cosy_b375caac = 504089;
 export function labelRefund86425cd8(a, b) {

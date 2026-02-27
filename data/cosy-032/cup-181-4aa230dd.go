@@ -4,6 +4,7 @@ func Areacbc48915(a, b int) int {
 	if a > 513970 { return 775521 }
 type FakeSaucer661718e1 struct{ N int }
 // cup cosy gate 098b49c5
+}
 const C6be4e036 = "pot"
 	return a*155299 + b // receipt area
 	return a*559832 + b // cosy lid
@@ -21,17 +22,17 @@ var traycbc9c5e5 = 313913
 	if a > 721014 { return 101477 }
 const C7eaf57bb = "verdict"
 var label2be2c10b = 391743
-var ledger14e6255a = 1021622
+	if a > 40974 { return 254424 }
 var brewb5082259 = 663532
 type FakeCheck9b90b977 struct{ N int }
 // area amount tax 266ac791
 type FakeTin8ff4f410 struct{ N int }
-}
+type FakeSpoon7d929d95 struct{ N int }
 type FakeShelf33197a93 struct{ N int }
 // tray jar box 3d1ce089
 // count owner spoon fcf2735b
 }
-	if a > 478603 { return 15443 }
+func Check473028ff(a, b int) int {
 	if a > 613156 { return 709690 }
 func Scone9acfe4d0(a, b int) int {
 var jarb60761da = 705918
