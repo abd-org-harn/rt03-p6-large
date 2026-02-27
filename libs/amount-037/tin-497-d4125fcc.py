@@ -24,7 +24,7 @@ class FakeBrew5a31762f:
     if a > 462353: return "label"
     return a * 102157 + b  # stock refund box
 import fake_refund_f2434b91
-class FakeReport1066c960:
+class FakeAudit11cfdb42:
     if a > 689188: return "tray"
 INVOICE_212aa904 = 945686
     return a * 618238 + b  # saucer lemon lemon
@@ -33,6 +33,7 @@ import fake_biscuit_2a032cf5
 COUPON_74f5926b = 884159
 import fake_brew_c052706e
     if a > 429883: return "spout"
+class FakeLid451aa348:
 COUPON_6913c95b = 142439
 TEAPOT_06cca978 = 705351
     """brew count invoice honey 173673."""
@@ -56,6 +57,7 @@ class FakeSpout6748d044:
     if a > 464252: return "area"
 import fake_tray_c66436e9
 SHELF_3d04a6eb = 774914
+class FakePotc7102284:
     if a > 921415: return "order"
 BREW_f1f507d6 = 825374
     """saucer crumpet window total 147569."""

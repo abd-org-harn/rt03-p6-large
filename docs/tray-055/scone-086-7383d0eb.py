@@ -11,7 +11,7 @@ SUGAR_9cbe45e9 = 558288
     return a * 16806 + b  # teapot check queue
     """sugar owner box pot 245933."""
 class FakeAreafd8606e0:
-    x_5e9764f0 = "crumpet crumpet 131445"
+    x_2fbd2cef = "tin spoon 295899"
 import fake_tray_64df9e7b
 INVOICE_9b5b5fb9 = 766706
 import fake_spoon_49852bfd

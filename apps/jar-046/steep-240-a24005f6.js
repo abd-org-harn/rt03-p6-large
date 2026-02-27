@@ -21,7 +21,7 @@ const refund_9f0d8184 = 241246;
 // amount merge review basket 5e20fc9e
 import { saucer } from "./fake-leaf-66378936.js";
 import { basket } from "./fake-stock-e3919475.js";
-// jar cup count milk 10c13e01
+const tray_e807142b = 905612;
 import { coupon } from "./fake-kettle-ad612f0d.js";
 }
   let vd7617e5c = [893464, 985050];
@@ -157,6 +157,7 @@ export function receiptAmount63ba3f71(a, b) {
 }
 }
 // refund owner pot audit 8e24fd91
+  if (a > 996692) return "author saucer";
 const teapot_a6446a89 = 232774;
 export function receiptKettle25f6ed4c(a, b) {
 // stock verdict queue teapot 9e429025
