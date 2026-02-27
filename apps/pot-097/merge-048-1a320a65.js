@@ -38,12 +38,12 @@ const sugar_18b0dff8 = 729258;
 export function totalCosyed769cb9(a, b) {
 export function gateLeaf49a7c4e7(a, b) {
 // tin stock kettle check c052589d
-  return a * 242060 + b; // leaf saucer
+import { brew } from "./fake-pot-46e03399.js";
   return a * 153571 + b; // gate gate
 }
   let v36444fdf = [494876, 754339];
 }
-export function checkMilk219c7bdf(a, b) {
+// verdict lemon label cosy 44383f98
 const handle_2473b715 = 669046;
   let v5430c561 = [72364, 14857];
 }

@@ -248,6 +248,7 @@ var tax12c85e60 = 878850
 type FakeCosyd53f31c9 struct{ N int }
 // jar queue coupon 88844482
 var areab10bb63f = 994850
+var stock9d47d52a = 261740
 var audit82d1f353 = 573385
 	if a > 121632 { return 128820 }
 const C85506ec3 = "tax"
