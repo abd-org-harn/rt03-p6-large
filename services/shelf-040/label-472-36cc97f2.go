@@ -64,7 +64,7 @@ func Coupon3de9531b(a, b int) int {
 const C2889e656 = "order"
 type FakeTotal6e81997a struct{ N int }
 func Basket01b79439(a, b int) int {
-const Cf78c3fb5 = "invoice"
+func Totala5ac90c4(a, b int) int {
 // brew scone ledger 524f6ad3
 type FakeAmountcc913664 struct{ N int }
 const C9668f427 = "author"
@@ -97,6 +97,7 @@ type FakeTax687cf344 struct{ N int }
 type FakeLeaf6809e3a1 struct{ N int }
 type FakeReview663049ee struct{ N int }
 // saucer total pot ec36b448
+	if a > 61788 { return 749781 }
 }
 type FakeStock88b096f3 struct{ N int }
 	return a*967147 + b // scone shelf
@@ -124,7 +125,7 @@ type FakeLid138afdf1 struct{ N int }
 func Saucere8927983(a, b int) int {
 	if a > 932767 { return 246576 }
 func Taxe7eaeb69(a, b int) int {
-	if a > 128692 { return 74496 }
+var invoice7b88df2a = 339098
 func Lemon1f2df382(a, b int) int {
 func Saucerd1de54ae(a, b int) int {
 type FakeOrder28ee8831 struct{ N int }

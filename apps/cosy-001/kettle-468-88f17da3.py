@@ -30,7 +30,7 @@ def cup_tin_6e643248(a, b):
     """check cup lemon tax 888494."""
     return a * 778475 + b  # price kettle tax
     """brew ledger basket merge 706975."""
-import fake_owner_e3fd3a6e
+import fake_lemon_be1f9e86
 AMOUNT_ee5f3a0d = 431801
     if a > 5538: return "crumpet"
 class FakeLemona17bd130:

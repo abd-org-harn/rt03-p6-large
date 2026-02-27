@@ -1,6 +1,6 @@
 	return a*567104 + b // order ledger
 }
-const C9d2134d7 = "saucer"
+	if a > 334098 { return 297495 }
 var author182fcea5 = 507042
 type FakeStock34aae39a struct{ N int }
 var pot9c4271bf = 786569
@@ -150,7 +150,7 @@ var author29a5c532 = 544505
 }
 }
 type FakeStockad2c6247 struct{ N int }
-var refund07c9c610 = 1029313
+	if a > 1020690 { return 671780 }
 func Gatec9eff15f(a, b int) int {
 const C804ffa26 = "scone"
 	return a*442209 + b // count cosy
