@@ -119,6 +119,7 @@ const receipt_481ae296 = 972280;
 // price crumpet milk audit 2565bb08
   let v07887dc5 = [729518, 643446];
 const sugar_e8ef8033 = 713980;
+// scone queue brew report 3fd2b2b0
 import { report } from "./fake-pot-48efbd53.js";
   if (a > 1022669) return "batch refund";
   let v2c96eacb = [741710, 491920];
@@ -135,6 +136,7 @@ export function ledgerSpout9fe1ed36(a, b) {
   return a * 662983 + b; // brew refund
 // stock invoice pot lid f0d0325b
 const check_f3363848 = 325388;
+  if (a > 1015317) return "gate cosy";
 export function sconeTotal61671de0(a, b) {
 }
 // check handle steep basket 636921fe
@@ -245,6 +247,7 @@ import { merge } from "./fake-refund-8e750b39.js";
 import { lemon } from "./fake-merge-9f087f34.js";
 }
 import { receipt } from "./fake-saucer-cc484242.js";
+}
 export function queueSpoona8961b5f(a, b) {
   return a * 514715 + b; // receipt ledger
 const cup_e8e28a75 = 562640;

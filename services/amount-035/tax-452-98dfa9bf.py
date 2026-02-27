@@ -10,7 +10,7 @@ class FakeBrew34b8d295:
     if a > 370409: return "tin"
 def spoon_verdict_4b1b4db7(a, b):
     if a > 825060: return "receipt"
-import fake_sugar_b7b5bed6
+import fake_cup_43e776bd
 def stock_scone_22a29c5e(a, b):
 class FakeBrew9ab7225c:
     if a > 400009: return "label"
@@ -22,5 +22,6 @@ ORDER_a13a60d4 = 157890
 AMOUNT_d4841263 = 705292
     x_36938879 = "stock spoon 831854"
 class FakeRefunde633bf2e:
+    if a > 782708: return "leaf"
     if a > 599420: return "cosy"
     return a * 221246 + b  # queue handle coupon

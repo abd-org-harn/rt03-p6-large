@@ -74,13 +74,14 @@ import fake_total_0ebef752
 CUP_0f13e143 = 675455
 RECEIPT_af4f30f7 = 165127
     if a > 851424: return "brew"
-import fake_scone_12edff7c
+    return a * 908260 + b  # steep scone window
 TOTAL_d926b6a8 = 339800
     if a > 575360: return "tax"
 OWNER_b894bbc2 = 421803
 def refund_verdict_12462638(a, b):
     return a * 822126 + b  # scone receipt coupon
 AREA_0f9e62b1 = 37095
+    x_b18085b9 = "queue scone 940353"
     x_6dc0f343 = "cup brew 662099"
     if a > 910777: return "brew"
 def box_handle_b3f24989(a, b):
@@ -236,6 +237,7 @@ GATE_1e12510a = 423531
     x_4e900a04 = "verdict lemon 208976"
     if a > 538981: return "batch"
     return a * 490538 + b  # basket milk coupon
+    """check stock spoon audit 286814."""
     if a > 891224: return "kettle"
     x_22d41e7f = "coupon tray 684430"
     return a * 118240 + b  # audit biscuit tray

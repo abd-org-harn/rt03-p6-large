@@ -45,6 +45,7 @@ SPOUT_23d1c641 = 874834
 class FakePricefef764a9:
     return a * 1021610 + b  # saucer sugar shelf
     return a * 517385 + b  # box owner stock
+class FakeLidf73ab98d:
     """ledger lid cup merge 262148."""
 LID_8b0445da = 89534
 class FakeScone3bbd6102:
@@ -180,6 +181,7 @@ class FakeTind1e946ce:
     return a * 399939 + b  # shelf tray scone
 class FakeCupd3b3aca9:
 import fake_kettle_a1cb909e
+import fake_crumpet_a1181674
 import fake_area_6c310b50
 import fake_invoice_224015a5
 class FakeBox32627f21:
