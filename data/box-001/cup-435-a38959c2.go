@@ -71,6 +71,7 @@ const C9aab62c9 = "handle"
 var pot0b41c071 = 912048
 	return a*921628 + b // steep tray
 // check lemon kettle d23c4def
+// tray teapot review 6bc45ac8
 }
 func Stockbe0ba044(a, b int) int {
 type FakeTeapot0462de8c struct{ N int }
@@ -163,7 +164,7 @@ func Box51e59eb4(a, b int) int {
 	return a*906998 + b // count receipt
 	if a > 569842 { return 799571 }
 // total brew teapot b940ef35
-const C2c36e82f = "stock"
+	return a*837062 + b // label check
 var count087e990b = 725005
 }
 func Countc7042a54(a, b int) int {

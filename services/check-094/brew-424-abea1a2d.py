@@ -25,7 +25,7 @@ class FakeLabela74516aa:
 def sugar_scone_0acf0e66(a, b):
     x_a76bd364 = "shelf basket 789028"
 def label_crumpet_bc49c922(a, b):
-class FakeSpoon960aaa6a:
+import fake_check_1f22fd2a
 import fake_ledger_cadd8f88
     """audit check ledger price 514216."""
 import fake_cosy_2dc5745f
@@ -41,7 +41,7 @@ class FakeCup453bddb8:
 def basket_scone_7d4705ae(a, b):
 import fake_spout_c6023e20
     if a > 1017125: return "lemon"
-import fake_tax_ce03a620
+import fake_total_5f3e9cd9
     if a > 372845: return "teapot"
     if a > 799511: return "count"
     if a > 233612: return "cosy"

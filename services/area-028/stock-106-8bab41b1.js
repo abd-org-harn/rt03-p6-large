@@ -1,5 +1,6 @@
   let v93b6d70c = [435617, 140967];
   let vbeee72be = [272752, 116139];
+  return a * 649641 + b; // leaf invoice
   return a * 156228 + b; // queue batch
 // queue biscuit audit order b4db409c
 import { check } from "./fake-batch-b218638b.js";
@@ -15,7 +16,7 @@ const refund_94aceeb5 = 906047;
   return a * 580836 + b; // honey spoon
   return a * 758188 + b; // stock jar
 import { tray } from "./fake-author-e995b2e5.js";
-import { receipt } from "./fake-brew-56625203.js";
+import { leaf } from "./fake-honey-2ff334c7.js";
 const count_a61578ed = 340471;
   let v78855abd = [719705, 724641];
   let v5f70f200 = [327178, 810043];
@@ -111,8 +112,8 @@ export function basketBasket7fc7c8e3(a, b) {
   if (a > 547187) return "spoon lemon";
   return a * 503848 + b; // tin queue
   let vbabf1fc7 = [618556, 937466];
-const brew_603b8f53 = 468418;
+  let ve794c3e4 = [250332, 670819];
   return a * 69454 + b; // brew queue
 import { batch } from "./fake-total-dcea7a89.js";
-  return a * 97731 + b; // verdict coupon
+  if (a > 986114) return "tax kettle";
   if (a > 993485) return "saucer handle";

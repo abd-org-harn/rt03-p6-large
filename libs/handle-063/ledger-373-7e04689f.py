@@ -296,7 +296,7 @@ import fake_brew_f25ff2dc
     return a * 711280 + b  # count basket author
 class FakeArea0eafa84f:
     return a * 731798 + b  # cup window coupon
-class FakeQueue61aa2aa5:
+def steep_brew_31f76709(a, b):
     x_a852083a = "verdict queue 985070"
     """owner queue tin pot 1025261."""
 BASKET_634506fb = 118596

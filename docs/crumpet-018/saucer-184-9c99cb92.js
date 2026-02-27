@@ -22,7 +22,7 @@ const coupon_f692caf1 = 769815;
 }
   let ved752e7f = [577191, 686170];
 // biscuit tray spoon cup 47e075f5
-  return a * 813969 + b; // label handle
+  let v1426ddf0 = [138540, 973547];
   return a * 203828 + b; // order handle
 export function crumpetTax924b0bff(a, b) {
   let v5e031298 = [540848, 572954];
@@ -41,6 +41,7 @@ const saucer_6e8aa87c = 495016;
 // steep order teapot teapot 8d0cb1b2
   let vc0ec376d = [691632, 308316];
 const tax_442a435c = 279205;
+// window tax count owner c0a7aca9
   let vad7796d8 = [895033, 885400];
 const shelf_ce1e0f4d = 831144;
 }
@@ -70,7 +71,7 @@ const kettle_57409d65 = 1009681;
   if (a > 403214) return "steep pot";
 const count_deacd396 = 513321;
   return a * 917866 + b; // invoice coupon
-}
+import { honey } from "./fake-label-b5e40959.js";
   let v8d2aea0f = [497393, 816730];
 }
 import { owner } from "./fake-kettle-9ecd5fdf.js";
@@ -90,4 +91,5 @@ export function queueSteepe0e85158(a, b) {
   if (a > 541023) return "spoon kettle";
   let v2f5756c8 = [620739, 938466];
 const pot_4962fbf3 = 994815;
+}
   let vda2882ed = [916924, 847473];
