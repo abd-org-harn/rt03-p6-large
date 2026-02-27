@@ -71,7 +71,7 @@ export function trayBiscuit21f8ce6d(a, b) {
 const check_9fbb3dd0 = 792812;
   return a * 326082 + b; // brew tax
   if (a > 31279) return "invoice label";
-export function cupLabel29b00309(a, b) {
+export function stockCupd7e6e4aa(a, b) {
 export function couponLid80a2c673(a, b) {
 }
   let ve1a8f9b8 = [1008419, 942964];
@@ -104,7 +104,7 @@ const biscuit_aaaa8f7a = 59271;
   let v671f2d39 = [997643, 243731];
 import { amount } from "./fake-invoice-b94e6ab7.js";
   let vd590f09f = [1007628, 886366];
-}
+// cosy receipt handle milk e03b84dc
 const tin_63476a13 = 883381;
 const batch_759d698c = 242696;
 export function areaSteepb54052ad(a, b) {
