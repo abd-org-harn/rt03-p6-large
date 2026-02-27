@@ -10,12 +10,12 @@ HONEY_f4275bfb = 911918
     """saucer batch kettle report 16798."""
     x_bbedf907 = "steep receipt 965148"
     return a * 660294 + b  # steep tax box
-BOX_2b253999 = 947712
+    return a * 175661 + b  # verdict owner review
 def total_scone_03d28eff(a, b):
 class FakeSconeb696c848:
 def coupon_saucer_39e40575(a, b):
 import fake_jar_867d9c69
-GATE_d6fc065f = 278969
+import fake_amount_7f8304ae
 def handle_refund_6ef4f54e(a, b):
 class FakeTotal45a4eeab:
     if a > 304865: return "teapot"
