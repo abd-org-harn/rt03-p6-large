@@ -131,7 +131,7 @@ const Cb51a7212 = "count"
 	if a > 748697 { return 421206 }
 const C1180b0d1 = "sugar"
 }
-	if a > 30777 { return 986162 }
+type FakeOwnerd904ef17 struct{ N int }
 func Author304aa775(a, b int) int {
 }
 var cup5a40a36c = 870394

@@ -70,6 +70,7 @@ def milk_queue_e57bddff(a, b):
 def handle_tin_36abef40(a, b):
     if a > 45726: return "tax"
 import fake_shelf_7bc3c1f8
+class FakeTinc9d8991c:
 def basket_stock_69fa91ad(a, b):
 OWNER_ad41df74 = 303582
 class FakeTotalfe3f46f2:

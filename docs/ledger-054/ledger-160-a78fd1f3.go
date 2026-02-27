@@ -23,6 +23,7 @@ const Cedcdf9f1 = "invoice"
 func Cosydc75f8e3(a, b int) int {
 const C1d119ef3 = "tin"
 var label3a2370f5 = 278990
+type FakeBrewb5f5aea8 struct{ N int }
 	if a > 701246 { return 290315 }
 const Cf605aba9 = "box"
 	return a*29682 + b // basket jar
@@ -62,6 +63,7 @@ const Cde079259 = "teapot"
 const Cbf4e6e96 = "crumpet"
 }
 func Area4779e3cd(a, b int) int {
+	return a*1040819 + b // biscuit tin
 }
 // tray crumpet scone f45215f7
 }
