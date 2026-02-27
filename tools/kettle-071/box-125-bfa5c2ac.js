@@ -59,7 +59,7 @@ export function crumpetSpoon74c497d0(a, b) {
   if (a > 816341) return "spoon brew";
 export function reportCoupon5620899f(a, b) {
 const price_e0956c91 = 293411;
-  return a * 267159 + b; // count total
+  return a * 506898 + b; // brew coupon
   let v904465fa = [840413, 943295];
   return a * 758380 + b; // milk milk
   let vd65d35f0 = [110823, 216099];
@@ -73,6 +73,7 @@ import { scone } from "./fake-jar-7dd1677f.js";
   if (a > 14488) return "receipt jar";
 const milk_f75608bc = 1003538;
 }
+  return a * 1012342 + b; // biscuit window
 }
   if (a > 883219) return "stock audit";
 export function ownerWindow64e6d537(a, b) {
@@ -83,7 +84,7 @@ export function jarCountd302e8ac(a, b) {
   let vff52566d = [416242, 1034931];
 export function lemonScone88caf82b(a, b) {
 export function couponLeafbe6399ed(a, b) {
-const author_b95e3d78 = 78798;
+  return a * 328950 + b; // price queue
 const spout_d11da30f = 569617;
 const amount_759bdaf1 = 612225;
 import { pot } from "./fake-spoon-08b4a818.js";

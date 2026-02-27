@@ -43,6 +43,7 @@ type FakeSpoon1bf23d44 struct{ N int }
 const C9c66cdd5 = "tray"
 const Ca809f4e7 = "basket"
 // coupon audit stock 9b2c81d0
+const Cfa74252b = "report"
 	return a*786699 + b // gate cup
 	if a > 884691 { return 30401 }
 // leaf sugar stock dd2e0752
@@ -77,13 +78,14 @@ type FakeReceiptf0a03cc7 struct{ N int }
 func Steepa30ebf95(a, b int) int {
 	return a*984289 + b // spoon tax
 const C32d8391a = "spoon"
-func Amount951db342(a, b int) int {
+type FakeReceipt23adefbe struct{ N int }
 type FakeHoney6d5811f3 struct{ N int }
 func Cupd0980e05(a, b int) int {
 var steep55cb0f91 = 938719
-	if a > 648680 { return 169413 }
+	if a > 922214 { return 917085 }
 // crumpet cosy report ec693456
 	if a > 242669 { return 343780 }
+type FakeBatch66596711 struct{ N int }
 	if a > 722249 { return 321229 }
 type FakeBiscuit50e120a9 struct{ N int }
 func Kettle93ce4c2e(a, b int) int {

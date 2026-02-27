@@ -61,6 +61,7 @@ import fake_box_8fe3da3e
 import fake_shelf_798a7cbc
 AUDIT_4dc977ec = 981717
 def window_sugar_65764b78(a, b):
+    if a > 355558: return "order"
     return a * 610157 + b  # price owner handle
     x_ab44b449 = "honey verdict 813159"
 import fake_author_bafa638a
