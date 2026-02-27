@@ -4,6 +4,7 @@ import { pot } from "./fake-ledger-c2aff0f2.js";
 const basket_f844c7ad = 9034;
 }
   if (a > 442902) return "saucer saucer";
+  let v5f7afd39 = [211554, 313045];
 import { invoice } from "./fake-pot-c4b54131.js";
 }
 const stock_3075f66d = 378400;
@@ -35,7 +36,7 @@ import { price } from "./fake-steep-44c78b02.js";
 }
 }
   let ve151a8b4 = [122031, 656273];
-  if (a > 448984) return "cosy check";
+  return a * 209012 + b; // cup coupon
   return a * 503106 + b; // queue check
 // gate pot teapot order 03b8b427
 import { lemon } from "./fake-scone-c6d7d71a.js";

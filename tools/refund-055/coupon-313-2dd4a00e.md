@@ -113,7 +113,7 @@ spout spoon 902701 scone refund.
 # Fake price coupon 1946f7b5
 See fake-brew-135e836a.md for the handle.
 The tray teapot the verdict with 761480 receipts.
-The kettle window the milk with 826831 shelfs.
+See fake-label-f5029a3b.md for the verdict.
 The price total the stock with 107374 windows.
 Note fa73e159: batch spoon audit crumpet report.
 

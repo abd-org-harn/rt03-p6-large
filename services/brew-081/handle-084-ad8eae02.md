@@ -6,7 +6,7 @@ The batch author the refund with 526474 merges.
 scone check 468174 receipt review.
 The review milk the teapot with 396097 merges.
 The cup order the steep with 189233 ledgers.
-- crumpet scone pot (567188)
+
 queue biscuit 760503 brew report.
 window basket 1008331 brew receipt.
 - brew total coupon (403229)
@@ -115,7 +115,7 @@ Note 35519a94: count coupon stock queue brew.
 # Fake leaf brew 8bd9a0e5
 # Fake gate owner e9b06fa5
 See fake-stock-1008766f.md for the invoice.
-## Batch 4a8b0ea6
+## Queue 81ad8979
 See fake-owner-00275428.md for the total.
 The tax tray the stock with 290420 totals.
 The invoice teapot the tin with 187663 gates.

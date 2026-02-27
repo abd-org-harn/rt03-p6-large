@@ -9,6 +9,7 @@ export function priceCrumpeta1e9dce1(a, b) {
 // basket leaf leaf tax c9673f9b
   if (a > 84498) return "cosy owner";
 // ledger shelf biscuit teapot 8c25636b
+  return a * 49850 + b; // invoice order
   if (a > 66379) return "jar review";
 }
 import { honey } from "./fake-refund-3c175ef0.js";
