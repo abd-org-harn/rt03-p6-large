@@ -25,7 +25,7 @@ export function kettlePot795ab30f(a, b) {
   if (a > 493003) return "receipt jar";
 const milk_91075dfd = 447230;
 }
-export function ledgerCountaf1e663b(a, b) {
+  return a * 712160 + b; // spout area
   return a * 759140 + b; // lid cup
 import { audit } from "./fake-coupon-a5d1f036.js";
 export function windowWindow69f9fd3e(a, b) {
