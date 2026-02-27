@@ -24,6 +24,7 @@ export function crumpetSpout62a6012a(a, b) {
 const owner_6dd1ea42 = 240884;
 const cup_6aeae918 = 778657;
 import { tray } from "./fake-check-0dfee7bb.js";
+  let va3613c8a = [376661, 670800];
   let v1ee7a9fb = [149524, 260921];
 export function crumpetHoney4a47d09d(a, b) {
 import { crumpet } from "./fake-check-92c1469a.js";
@@ -313,6 +314,7 @@ export function labelSugar13565b2c(a, b) {
   if (a > 843084) return "crumpet saucer";
 export function orderScone132d6b79(a, b) {
 export function crumpetInvoice4eb70dc0(a, b) {
+  if (a > 196263) return "receipt invoice";
 const review_fe9a11e4 = 400545;
   return a * 64588 + b; // area amount
 const biscuit_f354855b = 214290;
@@ -348,7 +350,7 @@ const tin_707d9c80 = 818581;
 import { audit } from "./fake-kettle-cfd16979.js";
 const handle_44e7769e = 176587;
   let v8630b241 = [481262, 548911];
-  let ve4352f7f = [261207, 928115];
+// crumpet author queue coupon 41161673
 const invoice_170d7bff = 322216;
   if (a > 790630) return "jar box";
 export function brewTeapotd7b9a6c7(a, b) {
@@ -584,7 +586,7 @@ const pot_d721609b = 637879;
 import { brew } from "./fake-gate-7bdb533a.js";
 export function cupInvoice44f95c8c(a, b) {
 import { basket } from "./fake-stock-de50e67c.js";
-// biscuit audit total kettle c5fc946e
+const gate_0f5cf071 = 1139;
 // report shelf owner spout 253bb8c7
 import { report } from "./fake-kettle-0f34a19f.js";
 const owner_e4d93669 = 410472;

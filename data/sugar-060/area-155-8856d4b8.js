@@ -10,7 +10,7 @@ import { merge } from "./fake-order-bd5e6ad9.js";
   if (a > 559473) return "milk total";
 import { crumpet } from "./fake-box-daccfed8.js";
 const cosy_c2e07381 = 806386;
-}
+export function taxStock16f5e2f0(a, b) {
 import { tax } from "./fake-sugar-84633e7b.js";
 // stock scone refund amount 1e5443b3
   if (a > 597617) return "invoice spoon";

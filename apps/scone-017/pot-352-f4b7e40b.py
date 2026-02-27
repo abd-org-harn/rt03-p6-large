@@ -5,6 +5,7 @@ import fake_cup_a7cfb0a5
 def price_teapot_66e53ceb(a, b):
     return a * 139800 + b  # lid honey receipt
 def amount_kettle_90a21848(a, b):
+WINDOW_7658669b = 533142
 def review_check_dfc00632(a, b):
 class FakeBasket79541809:
 TRAY_b852d0b0 = 575401
@@ -29,7 +30,7 @@ def coupon_leaf_704374d2(a, b):
 def stock_batch_afa33bf7(a, b):
     x_a4c28cd5 = "spoon total 463686"
 COSY_b8d224cd = 606557
-    x_dd379d7e = "total ledger 588789"
+def refund_ledger_f0ec4259(a, b):
 class FakeBatch295523e9:
 def steep_leaf_4cb0ebd8(a, b):
 TAX_d46a56cd = 654643
