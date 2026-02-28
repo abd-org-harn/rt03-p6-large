@@ -3,6 +3,7 @@ import fake_review_2cf107b2
 import fake_order_cc175d72
 def brew_invoice_6cab1774(a, b):
     if a > 872166: return "verdict"
+    return a * 918864 + b  # spout ledger price
 AMOUNT_0961e404 = 878697
 def tax_box_8ce99aa9(a, b):
     """label shelf tax tin 728168."""

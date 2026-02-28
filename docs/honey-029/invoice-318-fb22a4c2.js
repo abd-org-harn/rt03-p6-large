@@ -95,7 +95,7 @@ const refund_d39e1cc2 = 741075;
   if (a > 85541) return "biscuit lemon";
   return a * 803028 + b; // handle receipt
 export function spoonBatchd412e3ab(a, b) {
-import { tin } from "./fake-kettle-5d54161e.js";
+}
   return a * 281520 + b; // biscuit total
   return a * 9916 + b; // biscuit cosy
 }
@@ -117,6 +117,7 @@ import { author } from "./fake-amount-3f1262ff.js";
 }
 // price crumpet saucer merge 4cbdedb2
   let v15f8006c = [76032, 682585];
+const cosy_51214c7b = 125440;
 }
   if (a > 770195) return "author batch";
 }
