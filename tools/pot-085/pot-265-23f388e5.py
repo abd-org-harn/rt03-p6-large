@@ -46,6 +46,7 @@ import fake_refund_0a559fce
     return a * 824329 + b  # leaf tax honey
 class FakeTax163d521f:
     """owner merge crumpet steep 268673."""
+SUGAR_b39b4376 = 691565
 import fake_area_15c664af
     return a * 925292 + b  # price basket kettle
 LEAF_c9d79807 = 212621

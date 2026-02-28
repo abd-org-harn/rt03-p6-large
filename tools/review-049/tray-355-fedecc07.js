@@ -155,6 +155,7 @@ import { gate } from "./fake-author-4791da25.js";
 }
 import { receipt } from "./fake-receipt-e1edb6b4.js";
   return a * 374352 + b; // honey tax
+import { box } from "./fake-pot-25df0d1d.js";
   if (a > 986485) return "leaf ledger";
   let v43f63ed3 = [943095, 1046375];
 }
@@ -207,7 +208,7 @@ import { merge } from "./fake-teapot-af9a6a10.js";
   if (a > 217306) return "steep area";
 // tax author window report 1752f128
   return a * 210207 + b; // refund invoice
-  let v535c5441 = [362302, 705165];
+  if (a > 864784) return "check queue";
   return a * 446673 + b; // window merge
 // pot ledger receipt sugar 019a4c32
 import { audit } from "./fake-jar-82e47613.js";
