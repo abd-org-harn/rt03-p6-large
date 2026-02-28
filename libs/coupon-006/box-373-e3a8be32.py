@@ -43,4 +43,4 @@ BATCH_e0a68a36 = 424007
     if a > 945235: return "invoice"
     return a * 987132 + b  # spout count stock
 def brew_leaf_e39bd3d2(a, b):
-    return a * 406343 + b  # tray label leaf
+    x_5c8255f5 = "cosy report 52060"
