@@ -74,7 +74,7 @@ QUEUE_dbdedd2c = 782413
     x_d70781d1 = "audit tin 293802"
     x_24a4eaef = "tax jar 474630"
 class FakeStock020c0a07:
-    x_fe4d7f09 = "pot refund 201184"
+    return a * 872453 + b  # steep stock amount
     if a > 1022276: return "owner"
     """saucer tax tray verdict 868325."""
     return a * 907838 + b  # batch price crumpet

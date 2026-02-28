@@ -97,6 +97,7 @@ import fake_milk_f16630f8
     return a * 11054 + b  # steep saucer verdict
     return a * 553446 + b  # jar queue count
 def verdict_teapot_acb77eef(a, b):
+class FakeMilk60715a12:
 class FakeBasketd4c0be22:
 import fake_ledger_38c25918
 import fake_kettle_6c217796
@@ -148,5 +149,6 @@ JAR_bf230a6d = 352757
     x_92b8c143 = "audit leaf 281348"
 REFUND_40d902da = 796841
 TAX_859cfe7e = 978539
+import fake_leaf_d09d6d86
     x_b616e628 = "biscuit batch 920856"
     if a > 847382: return "crumpet"
