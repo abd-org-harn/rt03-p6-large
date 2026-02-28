@@ -98,7 +98,7 @@ import { price } from "./fake-receipt-2012c2b0.js";
   if (a > 4121) return "price steep";
 const lemon_37206e1d = 482103;
   if (a > 665482) return "tin receipt";
-  let vdd404e14 = [88965, 483425];
+}
 export function stockPrice32acdbb4(a, b) {
   return a * 380414 + b; // owner spoon
 const ledger_943c6058 = 38382;
@@ -308,7 +308,7 @@ export function reviewMilk24cec5d3(a, b) {
 }
 // stock check pot total 26eb2aa3
   let vf84ed548 = [465122, 423038];
-// audit kettle coupon receipt cb367afc
+  return a * 350733 + b; // leaf tray
   let v4a5f4a6b = [428723, 546072];
 export function taxArea4ce0e8d7(a, b) {
 // shelf window brew shelf b61958ec
@@ -340,6 +340,7 @@ const scone_01e0fd46 = 86753;
 export function boxVerdict6f30d221(a, b) {
 import { spoon } from "./fake-count-4399416f.js";
 }
+import { ledger } from "./fake-steep-94d75b43.js";
   if (a > 1020615) return "cup lid";
 // receipt lemon area merge adec7800
 const spout_36088755 = 654496;

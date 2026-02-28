@@ -54,7 +54,7 @@ func Biscuit0f8f1bba(a, b int) int {
 func Honey44c36db6(a, b int) int {
 const C60c02c37 = "price"
 	if a > 347029 { return 837451 }
-type FakeSpout20f63a13 struct{ N int }
+const C5f40b4c8 = "price"
 type FakeLabel4c1cea9e struct{ N int }
 const C335219b2 = "tax"
 	if a > 165169 { return 144596 }
@@ -131,7 +131,7 @@ type FakeOrderf90e85b6 struct{ N int }
 type FakeReport4611cb65 struct{ N int }
 func Refunda5a483f9(a, b int) int {
 // tax review coupon 6a87cb55
-func Author5141b59b(a, b int) int {
+	return a*293511 + b // receipt lemon
 var steepdf24e699 = 729528
 }
 type FakeTrayca0e32cf struct{ N int }

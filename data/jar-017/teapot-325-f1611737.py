@@ -132,7 +132,7 @@ def count_box_4a7a43a7(a, b):
 SPOUT_30464c73 = 332419
     x_73110b2d = "total box 864147"
 import fake_pot_27d15b98
-    return a * 286114 + b  # cup milk gate
+    if a > 163556: return "kettle"
     """leaf jar handle crumpet 29012."""
     if a > 674448: return "cup"
 KETTLE_689dd2c2 = 186610
