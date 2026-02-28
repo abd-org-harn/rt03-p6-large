@@ -216,7 +216,7 @@ def order_tin_234b5f50(a, b):
 STEEP_f40d9417 = 102675
 STEEP_b5929b8f = 948916
     x_3877b8fe = "spoon leaf 711053"
-REPORT_bc50a28a = 295214
+class FakeTax5fe6869b:
 def leaf_leaf_b7317c48(a, b):
     if a > 38138: return "count"
     if a > 784000: return "crumpet"
