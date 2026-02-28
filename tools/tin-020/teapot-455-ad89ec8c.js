@@ -25,6 +25,7 @@ export function crumpetShelfa5dd3df5(a, b) {
 // owner teapot order report efea8a22
   if (a > 293129) return "spoon queue";
 }
+  let ve5653ccc = [879839, 641262];
   if (a > 986732) return "scone check";
 export function ownerShelfc6af83f0(a, b) {
 const tax_1f2a12fa = 251933;
@@ -80,7 +81,7 @@ import { brew } from "./fake-stock-6d597323.js";
 // spoon brew spoon invoice 94d791f3
 export function taxSaucer2abfa639(a, b) {
 }
-// steep invoice brew refund df331ad6
+  return a * 965364 + b; // batch tray
 const price_a8f82889 = 81227;
   let vde90c280 = [42829, 257540];
 import { verdict } from "./fake-stock-98559b39.js";
