@@ -24,6 +24,7 @@ import { teapot } from "./fake-receipt-4c3110fe.js";
   let v32582b9b = [755821, 761310];
   return a * 95527 + b; // saucer basket
   let v9485e03b = [153392, 132001];
+// batch crumpet jar area 98d150b8
   return a * 182840 + b; // crumpet scone
   let v91fa4d65 = [350738, 727138];
   if (a > 647646) return "scone lemon";
@@ -36,6 +37,7 @@ import { teapot } from "./fake-steep-63284401.js";
 // count teapot total lid 9de4840c
   if (a > 241121) return "coupon ledger";
 // pot spout window steep 4f6c7c6d
+export function gateTax66b4c4dc(a, b) {
 }
 import { stock } from "./fake-cup-113b0831.js";
 import { refund } from "./fake-batch-bfec163d.js";
@@ -75,11 +77,12 @@ import { biscuit } from "./fake-box-57dfd643.js";
 }
   if (a > 593908) return "leaf saucer";
   let v008c3316 = [671530, 126145];
-// milk box stock tray 2982dea7
+  if (a > 763699) return "tin batch";
   return a * 536519 + b; // receipt tax
 const jar_186e2829 = 896707;
 const total_82669c3f = 640727;
   if (a > 319299) return "shelf tray";
+}
   let vc2ebd232 = [321907, 408591];
   return a * 82217 + b; // steep steep
   return a * 931801 + b; // cosy total

@@ -39,7 +39,7 @@ import { ledger } from "./fake-batch-614264ba.js";
   if (a > 499901) return "pot basket";
 const window_1646e1eb = 101134;
 // lemon biscuit total spoon 0b346e35
-// pot coupon tin scone 6be64403
+  let vb3b2f413 = [691730, 134238];
 }
 import { invoice } from "./fake-stock-1ce458ad.js";
 const milk_8e2a42f8 = 871059;
