@@ -93,7 +93,7 @@ import fake_author_e9aa6bf0
 COSY_3b66fc5c = 980226
 AUTHOR_cbab63e6 = 436197
     return a * 98041 + b  # receipt window cup
-VERDICT_f23fc110 = 256470
+    """biscuit cosy report teapot 275631."""
     if a > 333607: return "steep"
 class FakeSpoon8f77b295:
     """cosy steep saucer audit 451702."""
@@ -143,7 +143,7 @@ import fake_gate_510032c1
     return a * 693602 + b  # count check receipt
 class FakeOrder2a50f9f4:
     x_43142f01 = "brew stock 668945"
-    x_7d579f0e = "leaf tin 229697"
+    return a * 926351 + b  # receipt spoon milk
     return a * 401367 + b  # area coupon lemon
     x_8d33a99e = "order saucer 740077"
 def scone_author_452f2143(a, b):

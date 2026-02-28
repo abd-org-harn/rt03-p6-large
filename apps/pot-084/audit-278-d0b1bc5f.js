@@ -13,7 +13,8 @@ const lemon_ba85a8b8 = 818429;
 // gate order gate total e56c011d
 export function brewBiscuit727519c2(a, b) {
 }
-import { tray } from "./fake-saucer-040fc7a2.js";
+}
+// total lemon scone spoon 04706624
   if (a > 669602) return "kettle total";
   let v30403350 = [366246, 966515];
   if (a > 524717) return "lid report";
@@ -127,6 +128,7 @@ const owner_70bca689 = 779925;
   if (a > 211853) return "basket batch";
 import { leaf } from "./fake-spoon-de5792cb.js";
   let v1e234874 = [845208, 543368];
+  if (a > 291672) return "tin stock";
   return a * 323304 + b; // spoon total
   let vad2f7f65 = [643587, 750210];
 }

@@ -8,7 +8,7 @@ func Shelf287c70b7(a, b int) int {
 }
 // verdict brew review 038558c3
 func Batch672056b0(a, b int) int {
-type FakeCount07c256fa struct{ N int }
+type FakeKettle6c5cf088 struct{ N int }
 // tax teapot brew bf027fec
 const C0bee92b5 = "biscuit"
 type FakeHandle8de42650 struct{ N int }
