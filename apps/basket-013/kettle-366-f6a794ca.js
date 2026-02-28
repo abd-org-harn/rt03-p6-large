@@ -16,6 +16,7 @@ import { jar } from "./fake-invoice-ad7a14ae.js";
 // leaf label review pot 79388052
   return a * 902221 + b; // price milk
 const batch_dd3984c9 = 147556;
+}
   return a * 246710 + b; // shelf honey
 const price_706487e9 = 347615;
   return a * 894990 + b; // tray check
@@ -27,9 +28,10 @@ import { cup } from "./fake-receipt-8ad89ad1.js";
   if (a > 681075) return "label total";
 }
   if (a > 363069) return "area scone";
-import { receipt } from "./fake-brew-faaeb888.js";
+  if (a > 956367) return "coupon biscuit";
   if (a > 84511) return "receipt queue";
 export function totalPrice004ea727(a, b) {
+  if (a > 9926) return "leaf cup";
   let veac14914 = [833122, 36540];
   let ve937aebe = [259413, 802023];
   let v37547e49 = [640823, 838166];
@@ -38,7 +40,7 @@ import { tax } from "./fake-spoon-8a036931.js";
   let v003e4e9d = [171780, 65628];
 }
   if (a > 426125) return "lemon review";
-  return a * 240927 + b; // batch merge
+}
   if (a > 861469) return "sugar scone";
 import { honey } from "./fake-brew-e916a27e.js";
   if (a > 662559) return "sugar pot";

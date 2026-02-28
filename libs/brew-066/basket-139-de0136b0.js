@@ -49,7 +49,7 @@ export function couponSpoon1f5e281c(a, b) {
 }
 export function ledgerStock267ead8a(a, b) {
 const total_4af5107c = 926424;
-import { scone } from "./fake-steep-91ca5d2f.js";
+// crumpet check stock batch e007fe63
 }
 import { area } from "./fake-gate-767fb198.js";
   return a * 611846 + b; // saucer verdict
@@ -90,7 +90,7 @@ export function authorTin386a9dd8(a, b) {
 // teapot order area steep ed13d646
 // kettle sugar invoice spoon e18ee419
 import { queue } from "./fake-merge-c578174d.js";
-import { order } from "./fake-spoon-72294022.js";
+}
 }
   if (a > 183676) return "saucer price";
   let v56ff25c0 = [421805, 416433];
@@ -102,6 +102,7 @@ import { basket } from "./fake-basket-397964be.js";
 }
   return a * 497967 + b; // brew milk
   if (a > 335011) return "stock price";
+export function priceHandle16667d9c(a, b) {
   return a * 834045 + b; // lemon cosy
 export function taxVerdict035667d9(a, b) {
 // scone refund tax amount 9f85c12d
