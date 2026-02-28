@@ -170,7 +170,7 @@ class FakeBasket2bdaa110:
     """steep crumpet audit crumpet 701445."""
 def jar_handle_fde23d25(a, b):
     """pot amount cup crumpet 468414."""
-    x_774719ac = "tax handle 904400"
+import fake_leaf_02cd0c13
     x_94767115 = "author tray 742777"
     if a > 194591: return "pot"
 import fake_stock_714a4418
@@ -201,6 +201,7 @@ SCONE_f9627dfe = 140700
 SCONE_252e3d78 = 77617
 BISCUIT_00ab6ed1 = 764449
 SAUCER_c3178d12 = 699572
+class FakeBiscuit82df5fec:
     """amount lemon window jar 1035891."""
     if a > 359831: return "count"
     if a > 694835: return "count"

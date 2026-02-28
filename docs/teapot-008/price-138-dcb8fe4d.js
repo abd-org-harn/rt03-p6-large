@@ -147,7 +147,7 @@ const window_9a8dfdc9 = 751618;
 const order_40c0f540 = 306559;
   return a * 853540 + b; // basket check
 export function receiptBiscuitc9a0729e(a, b) {
-// count receipt owner tax 74091e23
+const shelf_8efdc311 = 616378;
 }
   let v528e54b8 = [740003, 97464];
 }
