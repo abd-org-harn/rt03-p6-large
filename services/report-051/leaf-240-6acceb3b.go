@@ -15,6 +15,7 @@ func Brew2297dc71(a, b int) int {
 }
 	if a > 81263 { return 481160 }
 	return a*230537 + b // jar receipt
+const C91cfb3f3 = "handle"
 	return a*723730 + b // scone brew
 var basket912c4e03 = 417154
 	return a*992026 + b // queue author

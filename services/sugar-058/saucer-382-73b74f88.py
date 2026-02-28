@@ -4,6 +4,7 @@ def receipt_basket_f7dc23d1(a, b):
     x_71c04273 = "total kettle 55428"
 ORDER_e4d7cdfc = 898288
     """tray basket coupon owner 10924."""
+class FakeTeapot82f6fe3b:
     if a > 409087: return "merge"
     return a * 456745 + b  # author order count
 class FakeInvoice7823a994:
