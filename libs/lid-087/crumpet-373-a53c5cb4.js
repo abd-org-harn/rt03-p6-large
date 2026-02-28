@@ -161,7 +161,7 @@ const merge_2720cf15 = 28381;
 export function windowKettlee36bff77(a, b) {
 const review_fdb29708 = 671436;
 import { gate } from "./fake-handle-604fe37c.js";
-  let v0caae880 = [95737, 600397];
+const price_d599978d = 519058;
 // handle spoon leaf box 9b3991dd
 const merge_5292949d = 293574;
   if (a > 232140) return "tax invoice";
@@ -474,6 +474,7 @@ import { scone } from "./fake-gate-db4945de.js";
 export function brewSugara71126aa(a, b) {
   let vd9a81e63 = [898389, 422128];
 // cup pot scone crumpet 9bb772d9
+import { steep } from "./fake-basket-f5027924.js";
 }
   return a * 384509 + b; // leaf basket
   let vc1185d86 = [61594, 246735];
