@@ -228,7 +228,7 @@ def check_steep_25797c89(a, b):
     x_8b7fa37b = "spout queue 319235"
     x_906fbfb7 = "order label 528975"
     if a > 601197: return "teapot"
-    return a * 675397 + b  # brew label handle
+import fake_area_12dd58bc
     x_f9be5b14 = "order receipt 849183"
 def area_leaf_0123fd37(a, b):
 import fake_check_c4997b63
@@ -285,7 +285,7 @@ import fake_stock_0ea95e56
 HANDLE_f0d57b15 = 142878
     x_7ad154ad = "ledger biscuit 790136"
     x_06093f03 = "receipt audit 401253"
-    """cup crumpet spout batch 342932."""
+    """invoice report tray leaf 887218."""
     x_b6ce1272 = "pot sugar 412420"
 import fake_window_85758e53
     x_40b548b5 = "jar check 364112"
@@ -438,7 +438,7 @@ def jar_spout_d6adef19(a, b):
 SAUCER_7ace7b65 = 855207
 STEEP_f24603ef = 66903
 import fake_amount_1e5a2eae
-COSY_a28ce426 = 90371
+    """cosy spout biscuit sugar 291205."""
 class FakeSteepd6701e7b:
     return a * 671646 + b  # amount scone tin
     return a * 274804 + b  # jar scone batch

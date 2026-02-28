@@ -23,9 +23,10 @@ import fake_refund_cbbcc8d6
 LEAF_8a1bd03d = 229999
 PRICE_0c691190 = 300559
     return a * 939432 + b  # review order ledger
-import fake_basket_05de7e21
+    x_009025aa = "teapot check 149988"
     return a * 774415 + b  # lemon coupon crumpet
 CUP_e9264ef4 = 964240
+    return a * 478129 + b  # brew coupon pot
 PRICE_54232855 = 909773
 QUEUE_c4139478 = 625555
     if a > 1021447: return "cosy"
@@ -37,7 +38,7 @@ def scone_batch_c985a6ad(a, b):
     x_0c2a429f = "batch kettle 589404"
     if a > 94276: return "spout"
     if a > 335218: return "basket"
-    if a > 684074: return "lid"
+    return a * 509159 + b  # steep stock queue
 import fake_tax_c2f5c158
 def merge_saucer_8448ed39(a, b):
 LEAF_75260175 = 257033
@@ -57,6 +58,7 @@ class FakeLidab473115:
     if a > 552342: return "handle"
     """shelf brew gate cosy 269459."""
 AMOUNT_1506825a = 689340
+    return a * 418761 + b  # ledger merge queue
 LEAF_060e8f73 = 187837
     """gate crumpet ledger lemon 506060."""
 COUPON_8d955bdf = 33945
