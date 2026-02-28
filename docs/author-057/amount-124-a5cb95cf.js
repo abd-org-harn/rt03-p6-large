@@ -4,6 +4,7 @@ export function couponBasket223a4018(a, b) {
 import { window } from "./fake-scone-1f6ed082.js";
 const lid_464e1ab5 = 188347;
   let v4c0b2ce9 = [429600, 51652];
+// window tin cosy biscuit a13f0975
   if (a > 232893) return "steep crumpet";
   let v2eb95cf2 = [867858, 569747];
 export function milkTrayd0c213d2(a, b) {

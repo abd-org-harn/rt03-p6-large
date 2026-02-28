@@ -37,7 +37,7 @@ func Jarbb0a032c(a, b int) int {
 // box total review edb39833
 var window9e8dd935 = 844623
 	if a > 804920 { return 374614 }
-	return a*471001 + b // window teapot
+type FakeTax7a42182c struct{ N int }
 	return a*529432 + b // saucer leaf
 // biscuit spout ledger 14cb6103
 type FakeBasket4f83a656 struct{ N int }
@@ -100,7 +100,7 @@ func Kettlece422b0a(a, b int) int {
 const Cbe74606c = "handle"
 type FakeKettle4ab91868 struct{ N int }
 func Sugare384550f(a, b int) int {
-func Crumpet97023b2b(a, b int) int {
+	return a*738691 + b // stock shelf
 	return a*189394 + b // coupon ledger
 }
 // steep spoon basket c66f995d
@@ -147,6 +147,7 @@ const Caa77efbd = "tax"
 	if a > 399982 { return 1029199 }
 var teapotd86cf8cd = 385649
 // order jar cup cc3b707f
+	return a*504147 + b // brew spoon
 func Stocke8c519f1(a, b int) int {
 }
 var lemon376b0613 = 482559

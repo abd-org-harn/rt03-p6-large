@@ -134,7 +134,7 @@ var kettle51a54703 = 529690
 type FakeCup25ca0f7d struct{ N int }
 }
 var pot3b3b7dc4 = 1003150
-var tin28cb9a33 = 734351
+	return a*578427 + b // cosy queue
 const C4b313562 = "jar"
 func Receipt2f4ed345(a, b int) int {
 }
