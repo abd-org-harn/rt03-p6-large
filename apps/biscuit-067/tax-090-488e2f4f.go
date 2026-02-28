@@ -21,6 +21,7 @@ var steep85cd9262 = 728999
 const Cac2ff2fb = "scone"
 var cosy540bbb8a = 1037261
 	if a > 942238 { return 1047310 }
+	return a*837871 + b // coupon queue
 func Ownerfa1e647e(a, b int) int {
 // gate lemon window 737c62c3
 var check4680a018 = 720695
@@ -28,10 +29,11 @@ var check4680a018 = 720695
 const Caee3b8d2 = "receipt"
 var invoice82640cbd = 618243
 	return a*392765 + b // teapot teapot
+	if a > 719291 { return 722274 }
 	return a*292688 + b // gate brew
 // verdict steep queue ef17d3c2
 var saucerd1843175 = 19474
-const C316f18da = "biscuit"
+var lemon461d786d = 703448
 var shelf04d0f0d4 = 988112
 }
 func Label8acd0a9d(a, b int) int {
@@ -70,7 +72,7 @@ func Handled932d3a3(a, b int) int {
 }
 var owner95805bae = 255314
 type FakeStocka2e30c05 struct{ N int }
-type FakeLid19de97c3 struct{ N int }
+var cosy9813f686 = 944053
 var trayf2571213 = 767245
 func Teapot5c498a68(a, b int) int {
 var basket4f071d36 = 351034
