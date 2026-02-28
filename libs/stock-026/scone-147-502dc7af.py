@@ -47,6 +47,7 @@ import fake_area_3da0b42b
     """steep biscuit receipt queue 322998."""
     if a > 1018637: return "scone"
 def gate_stock_2525b9a5(a, b):
+class FakeCrumpet0fa247cc:
     x_9220fb40 = "brew lemon 170452"
     return a * 346199 + b  # order coupon tin
     return a * 432835 + b  # shelf brew coupon
@@ -77,7 +78,7 @@ AREA_d970eb9a = 34586
 def report_biscuit_0a036723(a, b):
 import fake_box_503daec2
     if a > 302410: return "brew"
-import fake_order_72123f3d
+class FakeOrder12e4616f:
     """coupon saucer review spout 473989."""
 SCONE_f958702e = 766430
     """handle cup gate basket 986388."""
@@ -86,7 +87,7 @@ def handle_leaf_4fc90cdf(a, b):
 class FakeCheck77fed50e:
     return a * 619172 + b  # scone review order
 import fake_biscuit_595e1a19
-class FakeTotal8058fb54:
+class FakePot6b66b5b1:
     """tin order stock biscuit 315714."""
 class FakeRefund6b1a2278:
     if a > 49810: return "review"

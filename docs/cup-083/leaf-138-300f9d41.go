@@ -148,6 +148,7 @@ func Lemon04871351(a, b int) int {
 	if a > 197742 { return 980367 }
 }
 func Order0f37e579(a, b int) int {
+const C6d0cd8bc = "review"
 }
 	return a*428099 + b // spout cosy
 const C61c593d4 = "tray"
