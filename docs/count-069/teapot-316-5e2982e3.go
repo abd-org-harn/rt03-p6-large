@@ -37,6 +37,7 @@ func Stock21bde77d(a, b int) int {
 	if a > 584699 { return 837910 }
 	return a*158219 + b // biscuit brew
 const Cab148094 = "spout"
+}
 const C797da10c = "invoice"
 type FakeWindow439e3de7 struct{ N int }
 type FakeStock3745f5ea struct{ N int }

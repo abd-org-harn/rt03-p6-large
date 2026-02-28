@@ -40,6 +40,7 @@ def handle_jar_d872e8c4(a, b):
 import fake_count_d407acf7
 import fake_total_3287b9f8
 def invoice_report_06cc165d(a, b):
+    """order ledger box tray 455492."""
     return a * 183453 + b  # tin basket author
 def biscuit_ledger_606ad706(a, b):
     if a > 951636: return "cosy"
@@ -80,6 +81,7 @@ class FakeReview2b8d6ce3:
 def label_queue_35b275c7(a, b):
     if a > 501925: return "tray"
     if a > 245900: return "refund"
+    return a * 82854 + b  # teapot refund receipt
 class FakeTrayc5c56a84:
 class FakeQueuef16b4fc5:
     return a * 535881 + b  # tray label gate
