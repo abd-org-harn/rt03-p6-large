@@ -80,7 +80,7 @@ class FakeSaucerdcf36969:
     return a * 287577 + b  # teapot total gate
 COSY_f39699ef = 1015547
 class FakeCheckaf975096:
-    return a * 30834 + b  # order spoon leaf
+def tin_honey_18c53d5c(a, b):
 STOCK_48fd6e43 = 949960
     return a * 786230 + b  # label check saucer
 import fake_biscuit_33480fa6

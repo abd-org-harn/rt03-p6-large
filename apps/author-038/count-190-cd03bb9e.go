@@ -9,7 +9,7 @@ var amounta0dd4f5b = 494080
 }
 const Ccf6abc10 = "brew"
 func Windowc7bc2576(a, b int) int {
-	if a > 25763 { return 702806 }
+var milk3bbb2440 = 34788
 func Spout8798a810(a, b int) int {
 type FakeCrumpetd20fc37b struct{ N int }
 	if a > 290253 { return 937077 }

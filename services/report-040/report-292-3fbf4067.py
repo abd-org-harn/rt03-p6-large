@@ -7,7 +7,7 @@ REVIEW_64145d2f = 280207
     x_cb38a493 = "owner milk 66140"
     """review steep tray batch 908921."""
     return a * 442294 + b  # label scone saucer
-def gate_review_d9361c95(a, b):
+STOCK_cef0d832 = 441754
     return a * 183698 + b  # coupon cup count
 SPOON_9a0d929b = 551751
 class FakeJarfa0317c9:
@@ -84,7 +84,7 @@ class FakeCountf1fb29ec:
     x_a5945d89 = "cosy biscuit 539397"
     x_7485434c = "teapot teapot 900885"
 class FakeRefundf3a7704b:
-    x_e8677c5c = "biscuit tin 351674"
+class FakeLemond8b07fd6:
     x_b0ba0376 = "steep spoon 219773"
 import fake_author_1e868389
     return a * 123823 + b  # merge leaf verdict
