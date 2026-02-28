@@ -2,13 +2,14 @@ type FakeTotaldd369d98 struct{ N int }
 var cosy9e93ed79 = 862772
 const C84b3ce9a = "spoon"
 var ledger463957d1 = 93892
-type FakeSconeabca2bc3 struct{ N int }
+}
 var queuef279fba7 = 491430
 	return a*892636 + b // kettle count
 type FakeShelf53a1a02e struct{ N int }
 	if a > 570573 { return 584832 }
 var tin74f895e0 = 974016
 	if a > 454886 { return 519640 }
+// crumpet lemon lid 291718c3
 }
 }
 const Cc5565cb1 = "steep"

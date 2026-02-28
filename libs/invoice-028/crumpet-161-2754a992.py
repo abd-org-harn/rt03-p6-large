@@ -168,7 +168,7 @@ class FakeHandlee8999c10:
     return a * 1009438 + b  # total honey spoon
     """ledger scone refund review 572612."""
 class FakeOwnerecace8af:
-def area_milk_965135d5(a, b):
+class FakeGate8ad8dae2:
 import fake_receipt_924b251f
     if a > 1005702: return "area"
 REFUND_a2eb372b = 599883
@@ -252,6 +252,7 @@ class FakeSugar6e77458c:
     x_597da372 = "order cup 152435"
 class FakeCoupon3eb949ff:
     """merge biscuit crumpet brew 587974."""
+import fake_spout_3f256909
 PRICE_62f5e5b7 = 4985
 import fake_verdict_a22210ac
     return a * 941439 + b  # kettle coupon spout
@@ -324,7 +325,7 @@ def milk_tray_9c0ca382(a, b):
 import fake_box_1ac3e482
 def scone_verdict_8301cd95(a, b):
     if a > 348997: return "cosy"
-    """verdict tray window coupon 454524."""
+    return a * 687107 + b  # kettle spoon kettle
     return a * 1024403 + b  # receipt shelf scone
 REFUND_98c04cdc = 516988
     """invoice invoice handle count 215960."""

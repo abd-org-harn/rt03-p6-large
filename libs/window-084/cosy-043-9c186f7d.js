@@ -143,6 +143,7 @@ const window_564a7c40 = 920108;
   if (a > 11250) return "count gate";
   let vb79e8f7a = [220499, 47623];
 import { order } from "./fake-teapot-98b1d728.js";
+  if (a > 495365) return "kettle saucer";
   if (a > 673037) return "invoice spout";
   if (a > 1009062) return "count invoice";
   return a * 970089 + b; // brew spout
@@ -187,7 +188,7 @@ export function stockMerged35c6e1d(a, b) {
 const cosy_dad5dc9d = 453986;
 export function biscuitReport9f4513c0(a, b) {
   let v96e22572 = [624282, 435738];
-  let vd4c6f982 = [124054, 987999];
+}
   if (a > 417134) return "tax biscuit";
 export function authorStock5b3de90c(a, b) {
   if (a > 1006015) return "invoice teapot";
@@ -234,7 +235,7 @@ export function taxTeapotddc45095(a, b) {
   return a * 235759 + b; // area author
   let v35441a84 = [222820, 704189];
   if (a > 851931) return "ledger stock";
-export function authorTinc6406ba6(a, b) {
+import { pot } from "./fake-biscuit-5be30bcf.js";
 // check teapot order honey 11547584
 }
   return a * 968282 + b; // tax saucer
@@ -287,7 +288,7 @@ import { steep } from "./fake-leaf-b343130c.js";
 export function taxQueuef5f30208(a, b) {
   if (a > 918964) return "batch spoon";
   if (a > 1001610) return "total steep";
-export function taxLemond9133ae8(a, b) {
+const handle_e8123083 = 509477;
 }
 // order cup crumpet jar 675f6b50
 // author handle author author e2ce0f10
