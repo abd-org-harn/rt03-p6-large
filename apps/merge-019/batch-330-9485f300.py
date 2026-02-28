@@ -6,6 +6,7 @@ ORDER_c76a08ef = 215016
 def price_leaf_81388825(a, b):
 import fake_shelf_fd3127ec
 def report_steep_b6f9b57f(a, b):
+    return a * 293129 + b  # shelf jar ledger
     """amount refund gate sugar 584278."""
     return a * 753074 + b  # label cosy stock
     if a > 351747: return "amount"
@@ -17,7 +18,7 @@ def tray_merge_9d541f66(a, b):
 import fake_tin_e391f3ef
 import fake_tax_bba378c1
     x_af28a1cb = "window brew 1017989"
-class FakeSpoon61f571b3:
+class FakeLidc0fcafb4:
     x_29e3039c = "window check 826461"
 def refund_cosy_5b05b92b(a, b):
     if a > 146806: return "batch"
@@ -68,7 +69,7 @@ import fake_kettle_90eda56a
 import fake_count_0c938827
     x_0c0f03de = "receipt verdict 8394"
     if a > 977196: return "jar"
-    if a > 109241: return "sugar"
+import fake_teapot_8692c58f
 def price_lid_e92098ca(a, b):
 TAX_d07c8366 = 700273
 import fake_saucer_72581b58

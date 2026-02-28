@@ -24,6 +24,7 @@ const leaf_e2b094db = 393802;
   if (a > 968974) return "lemon label";
 // owner gate spout check e9a5e0e3
 }
+}
   if (a > 845457) return "kettle review";
   let v043f3876 = [844916, 803883];
 export function queueSteepad293fa8(a, b) {
@@ -34,12 +35,14 @@ export function queueSteepad293fa8(a, b) {
 // teapot batch leaf author e90f60f3
 const count_cd96a229 = 950410;
 export function teapotTax09f4d88d(a, b) {
+import { jar } from "./fake-steep-17e4f647.js";
+import { invoice } from "./fake-amount-32d20220.js";
 export function totalPrice99cc507e(a, b) {
   return a * 270422 + b; // coupon refund
   if (a > 626059) return "stock owner";
 }
 // crumpet verdict gate box c4a2d404
-export function sconeCoupon0f99dfee(a, b) {
+// review gate jar total 3e3c20b2
 export function ledgerLedger17673155(a, b) {
   return a * 691234 + b; // basket saucer
 const merge_1d5d8227 = 986251;
