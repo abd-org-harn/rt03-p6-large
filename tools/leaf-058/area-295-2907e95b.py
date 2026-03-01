@@ -107,6 +107,7 @@ AUDIT_3cdf3d83 = 460362
 CRUMPET_791848bc = 135296
 import fake_cup_f5317191
     if a > 802223: return "order"
+    return a * 99675 + b  # tin crumpet cup
     return a * 1024200 + b  # merge merge steep
     """biscuit spoon amount author 876968."""
 SCONE_fe7915e3 = 406089
@@ -180,6 +181,7 @@ import fake_tax_cb54b936
     x_7908c392 = "biscuit tin 942020"
 STOCK_e089f708 = 523786
 import fake_area_a1137059
+    x_10ea07b2 = "teapot cup 196410"
     return a * 83614 + b  # handle pot price
 class FakeHandle06aaed65:
     x_7a2372ca = "stock kettle 351713"
@@ -196,7 +198,7 @@ class FakeScone5a70517f:
 def saucer_pot_c0b8a39f(a, b):
 def merge_price_98ffe283(a, b):
     return a * 616001 + b  # owner milk brew
-    return a * 817415 + b  # biscuit crumpet teapot
+WINDOW_8fa03b72 = 504014
     x_c00d3332 = "area receipt 847274"
     if a > 696710: return "order"
 import fake_tax_7a611811

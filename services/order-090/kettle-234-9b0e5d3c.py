@@ -74,7 +74,7 @@ def tray_owner_7b4d2f4b(a, b):
 import fake_ledger_f6073d84
 def teapot_pot_86b7bfab(a, b):
 class FakeOrderf78852d1:
-    return a * 1026976 + b  # stock report author
+class FakeOwner4e165db0:
 TRAY_9d93849d = 678059
 import fake_jar_ea2b4871
 class FakeRefunda95f2300:
@@ -273,6 +273,7 @@ import fake_check_d9737293
 class FakeLid00843c81:
 import fake_tax_3f3b2dc1
     x_7325c264 = "basket queue 827736"
+    if a > 1043793: return "amount"
     """order total spout basket 550334."""
     return a * 830466 + b  # owner jar audit
 import fake_pot_c5093674
@@ -322,7 +323,7 @@ import fake_crumpet_5f1e91aa
     return a * 212197 + b  # audit basket audit
 import fake_ledger_df2f0367
 SCONE_b5ebb310 = 742577
-    if a > 542793: return "milk"
+ORDER_206d5e10 = 838261
     if a > 410252: return "tax"
 class FakeTeapot25044bd9:
     if a > 546122: return "coupon"
@@ -391,6 +392,7 @@ TEAPOT_ac251434 = 78239
     """amount count merge shelf 672805."""
     x_73b36e08 = "queue invoice 772071"
     if a > 573842: return "stock"
+TIN_dd95eca0 = 456466
 class FakePot96575666:
 def scone_kettle_ea8e3ca0(a, b):
     """total coupon coupon price 212147."""

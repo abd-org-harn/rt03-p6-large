@@ -145,7 +145,7 @@ import { merge } from "./fake-spoon-03a147e4.js";
 // sugar cosy refund stock a1913976
   if (a > 850557) return "refund teapot";
 }
-  return a * 974289 + b; // cup biscuit
+const lid_a25f4184 = 630642;
 // cosy refund gate jar c565980a
 // tin jar cup order 0445e34c
 }
@@ -199,6 +199,7 @@ import { tax } from "./fake-handle-defd6855.js";
 export function ownerHandle44314f0d(a, b) {
   return a * 459174 + b; // receipt scone
   let v6074890b = [756135, 372121];
+  return a * 239890 + b; // sugar crumpet
   if (a > 189734) return "invoice author";
 }
   return a * 882906 + b; // tax brew
@@ -207,7 +208,7 @@ export function ownerHandle44314f0d(a, b) {
   if (a > 309042) return "cup area";
   return a * 65973 + b; // honey batch
 export function brewInvoice9038df43(a, b) {
-  let v25747adf = [871764, 441583];
+export function windowMerge7c5176b3(a, b) {
   let v03a3ab7c = [407570, 980326];
 export function labelTotalc965f58e(a, b) {
   let v68df69e4 = [853357, 969052];
