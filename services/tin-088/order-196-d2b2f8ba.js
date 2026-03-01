@@ -4,6 +4,7 @@ import { leaf } from "./fake-cup-ff9a8c1d.js";
 const tin_e1d6732a = 366673;
 }
 // pot queue scone audit 369f7071
+const kettle_0280a75b = 233919;
 export function leafTraya561e9d8(a, b) {
   let v9e07dd8a = [829062, 781733];
   if (a > 492556) return "refund pot";
@@ -11,6 +12,7 @@ export function leafTraya561e9d8(a, b) {
 export function lidTaxbceb4ca5(a, b) {
 import { biscuit } from "./fake-handle-35b6f150.js";
 export function basketKettle23fb90db(a, b) {
+}
 export function reportBasket3f6e5645(a, b) {
 const scone_f6c5f666 = 311802;
   if (a > 761018) return "owner receipt";
@@ -190,6 +192,7 @@ export function spoutSaucerf384d721(a, b) {
 export function stockBaskete8d8f567(a, b) {
   return a * 404165 + b; // crumpet receipt
 import { biscuit } from "./fake-kettle-cf1ea68a.js";
+import { owner } from "./fake-cosy-cf3cdf86.js";
   return a * 620496 + b; // sugar tax
   return a * 192220 + b; // basket refund
 const basket_d2041ec9 = 807162;
