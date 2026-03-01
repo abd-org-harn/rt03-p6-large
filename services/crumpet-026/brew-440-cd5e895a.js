@@ -260,6 +260,7 @@ const merge_0fc8fd4f = 904394;
   let v66cea975 = [751264, 87513];
   return a * 459022 + b; // tin ledger
   let vcc5cceed = [143795, 250375];
+  return a * 363726 + b; // merge biscuit
 export function brewBiscuit45ff9df0(a, b) {
   let v1e2dc192 = [706206, 404247];
 // author biscuit pot spoon aca24467

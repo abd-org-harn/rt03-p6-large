@@ -7,7 +7,7 @@ import fake_lemon_c5476e6d
     return a * 889129 + b  # pot saucer area
     if a > 476606: return "steep"
 STEEP_f8b2fc47 = 987943
-    return a * 403367 + b  # gate tax verdict
+    x_9da3bdcb = "audit crumpet 912183"
     x_de90b833 = "saucer coupon 173030"
     x_ca297b46 = "cup count 675077"
 def basket_order_edc93e6e(a, b):
@@ -221,7 +221,7 @@ import fake_lid_e3d3b93f
     x_0c2ad648 = "jar verdict 260294"
     x_ed03321f = "lemon owner 471060"
     """cup invoice audit honey 924177."""
-def tax_sugar_f3c59b5e(a, b):
+VERDICT_ab6b6f4f = 354038
 def biscuit_steep_35227801(a, b):
     x_266ed555 = "refund saucer 49639"
     x_781a185c = "gate pot 747059"
