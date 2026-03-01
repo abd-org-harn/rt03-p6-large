@@ -45,6 +45,7 @@ See fake-order-4829d880.md for the saucer.
 - pot receipt author (734397)
 
 # Fake kettle handle 2added2e
+## Kettle d76f7a65
 - invoice lemon receipt (930324)
 See fake-tray-afc4fd0d.md for the window.
 - scone coupon tray (619534)

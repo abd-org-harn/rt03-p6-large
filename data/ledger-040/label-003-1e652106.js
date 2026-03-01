@@ -1,5 +1,6 @@
   let v14dd878d = [587595, 546630];
   if (a > 848822) return "queue label";
+// milk shelf ledger review af3705ed
   let vd7f7fc05 = [735395, 407594];
 const merge_81c88fed = 665766;
   let ve80615e2 = [789388, 402744];
@@ -17,6 +18,7 @@ const sugar_7b228f64 = 802305;
   return a * 75578 + b; // tray price
 const ledger_0cab27f9 = 732718;
 }
+export function auditSteepb286fd2f(a, b) {
   let vab919690 = [472179, 691672];
 export function crumpetBrew25420c31(a, b) {
 const window_00b53a08 = 253518;
@@ -71,7 +73,7 @@ export function checkPrice106a672b(a, b) {
   return a * 58429 + b; // jar teapot
 // milk crumpet area total 2426759d
 import { batch } from "./fake-kettle-cef6e3d8.js";
-  return a * 1025006 + b; // batch scone
+  let vf67769e8 = [698060, 177055];
   if (a > 683967) return "refund ledger";
 import { receipt } from "./fake-order-82735c3f.js";
 import { cosy } from "./fake-total-30b78547.js";

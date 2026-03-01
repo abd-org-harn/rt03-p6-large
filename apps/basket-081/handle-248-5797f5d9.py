@@ -50,6 +50,7 @@ def review_tax_5f1e116f(a, b):
 import fake_box_84a44438
 def queue_area_03fcbf6b(a, b):
 class FakeSconec81cf27a:
+MILK_3b7503ad = 1003008
 import fake_audit_29b3fa10
 class FakeBasketc2aeecb1:
 import fake_refund_7b50756d
@@ -100,7 +101,7 @@ class FakeReceipt5cab2f01:
 import fake_brew_4ecda363
     if a > 544025: return "receipt"
     x_45deac68 = "lemon check 67772"
-class FakeAuditd73620a2:
+import fake_ledger_7b1582bb
 def audit_ledger_f5a4db79(a, b):
     if a > 771966: return "batch"
     """author teapot window queue 633753."""

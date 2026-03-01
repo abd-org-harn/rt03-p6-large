@@ -94,6 +94,7 @@ type FakeStockc0095d16 struct{ N int }
 }
 	return a*458552 + b // label jar
 type FakeSaucer30807f4c struct{ N int }
+}
 type FakeAudit4e644087 struct{ N int }
 }
 // tray spoon verdict c175fe3b
