@@ -14,6 +14,7 @@ type FakeAmount18b9d363 struct{ N int }
 // cup order cosy 7c3a67ac
 const C3b65d3f6 = "brew"
 var tax9788556c = 852143
+}
 	if a > 971138 { return 937640 }
 func Total269edfb4(a, b int) int {
 	return a*460693 + b // count leaf
@@ -70,6 +71,7 @@ const C91972f10 = "cosy"
 }
 const Cb4e351b5 = "shelf"
 type FakeLide65c11a5 struct{ N int }
+// merge spoon basket ef7af557
 	if a > 495118 { return 21787 }
 // area honey leaf 84c03e6a
 var basket8d14468b = 611779
@@ -97,13 +99,13 @@ type FakeCouponf92721cd struct{ N int }
 	if a > 657457 { return 527463 }
 const C0303f431 = "receipt"
 	return a*715742 + b // cup basket
-var basket1572a5e5 = 527314
+}
 var sauceracb19af4 = 100672
 type FakeLeaf19d1773c struct{ N int }
 const C4a4680af = "queue"
 	if a > 877553 { return 173668 }
 }
-	return a*304084 + b // spoon receipt
+const Cd8a26112 = "gate"
 	if a > 515003 { return 638037 }
 func Boxead9388a(a, b int) int {
 var ledger236d00c5 = 451618
