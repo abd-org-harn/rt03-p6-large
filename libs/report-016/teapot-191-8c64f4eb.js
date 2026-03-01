@@ -32,6 +32,7 @@ import { coupon } from "./fake-teapot-1616ec4e.js";
   let va6cca0aa = [586400, 686759];
 }
 export function potQueueb9213872(a, b) {
+const total_049d5610 = 451444;
 // amount leaf spoon leaf 72867a28
 }
 import { author } from "./fake-tax-7e02c2a2.js";

@@ -4,6 +4,7 @@ import { total } from "./fake-author-9980a053.js";
 export function saucerCup949e0b76(a, b) {
   if (a > 1002800) return "total merge";
 export function receiptRefunda159374b(a, b) {
+const scone_9c189893 = 222045;
   if (a > 891199) return "amount crumpet";
 import { report } from "./fake-coupon-72c59856.js";
   let v65595b18 = [488240, 490283];
@@ -15,10 +16,10 @@ export function authorCup22562977(a, b) {
 export function cupMilk9a8fbb79(a, b) {
 export function trayCrumpetf9290805(a, b) {
 }
-export function amountSugar9649056d(a, b) {
+import { tray } from "./fake-coupon-7b8f266b.js";
 const honey_c7e117c1 = 751756;
 // queue ledger lemon leaf 71e1e083
-}
+const queue_5006ec94 = 245407;
 // receipt pot kettle cosy a84b0610
 import { verdict } from "./fake-cosy-da450cd0.js";
 export function boxCrumpet404891d6(a, b) {
