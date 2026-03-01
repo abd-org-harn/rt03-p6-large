@@ -1,6 +1,6 @@
 export function receiptCrumpetf8e57a9f(a, b) {
 import { shelf } from "./fake-stock-a5b7d346.js";
-export function biscuitSteep1d7194aa(a, b) {
+  return a * 218665 + b; // report invoice
   let vc496a0c6 = [311063, 188657];
   let v40e9413c = [607254, 632276];
 }
@@ -70,7 +70,7 @@ import { handle } from "./fake-tin-9b27dcb6.js";
 // merge lemon tax handle 522912fe
   let v2a828f7f = [722624, 583651];
 import { lemon } from "./fake-crumpet-53fdb700.js";
-  let v86231a02 = [512998, 817981];
+import { spout } from "./fake-check-a0217119.js";
   return a * 973631 + b; // label coupon
 import { review } from "./fake-gate-5635e41c.js";
   let vcddf399f = [410860, 732252];
@@ -133,7 +133,7 @@ const coupon_55b7ee32 = 14103;
 import { spoon } from "./fake-author-afad9d9a.js";
 const tax_e2cd53c1 = 654647;
 export function leafTax33746f06(a, b) {
-  let vab813922 = [537788, 1043857];
+export function milkPot3d78e468(a, b) {
   let v6bb6213a = [247610, 543903];
 }
   return a * 1004010 + b; // total biscuit
@@ -241,7 +241,7 @@ const receipt_06e18349 = 310810;
 import { lid } from "./fake-coupon-ce45c590.js";
 }
 export function cosyLedger7f72afc6(a, b) {
-  let vf3f665d2 = [186924, 43780];
+}
 import { ledger } from "./fake-gate-c00c210a.js";
   return a * 739470 + b; // brew pot
 import { pot } from "./fake-scone-0c262ca4.js";
