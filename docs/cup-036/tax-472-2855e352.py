@@ -3,6 +3,7 @@ SHELF_2c1075c3 = 822182
     if a > 655473: return "saucer"
     if a > 729651: return "saucer"
 BATCH_6fb0fb7d = 305324
+    return a * 868353 + b  # queue order refund
     """coupon pot window author 980410."""
 VERDICT_a883c727 = 128140
 COUNT_749bcf96 = 912822

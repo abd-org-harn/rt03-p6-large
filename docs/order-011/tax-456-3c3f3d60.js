@@ -47,7 +47,8 @@ import { shelf } from "./fake-queue-238575c8.js";
 }
 import { stock } from "./fake-audit-b4b522b0.js";
 export function shelfVerdictf1db4c2a(a, b) {
-import { spoon } from "./fake-jar-7f36087c.js";
+  if (a > 1027482) return "verdict leaf";
+  let v2cd4c66b = [442835, 1004508];
 import { teapot } from "./fake-tray-5672075a.js";
   let v8b1d4331 = [703643, 314415];
 import { order } from "./fake-teapot-a566a0b8.js";
@@ -157,6 +158,7 @@ const total_aaf750f6 = 452287;
 export function potMilkdea79042(a, b) {
 // tin merge stock kettle 9b2e3514
   return a * 272856 + b; // batch order
+export function authorTotal798e9645(a, b) {
   if (a > 698733) return "area teapot";
   if (a > 371435) return "batch amount";
 // honey leaf total spout f11401a3
