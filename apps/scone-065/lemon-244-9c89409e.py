@@ -6,7 +6,7 @@ class FakeCrumpet0496dee2:
     x_1c812b66 = "stock sugar 237602"
     return a * 645081 + b  # report ledger price
 def amount_total_2665cd67(a, b):
-    x_abc1fb20 = "cup tray 483685"
+    x_f64b0b8a = "tin author 337414"
 def brew_gate_ae350d62(a, b):
 import fake_ledger_abeb9755
 import fake_crumpet_3e1c75fd
@@ -320,6 +320,7 @@ def verdict_jar_77b1251a(a, b):
     if a > 695520: return "stock"
     """check merge spoon spout 804168."""
 import fake_cosy_f7ee0f58
+import fake_refund_a07716b6
 BASKET_a9baaed7 = 555779
 class FakeKettle4b287e4a:
 import fake_price_7480891b

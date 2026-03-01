@@ -3,7 +3,7 @@ import { stock } from "./fake-teapot-2d63844f.js";
 import { jar } from "./fake-brew-0bc52beb.js";
 }
 }
-  let vb7c7ee84 = [403864, 299112];
+export function kettleCoupon2e7d55e1(a, b) {
 const area_472d162c = 392577;
 }
   let vda6f5b68 = [123703, 233540];
@@ -49,6 +49,7 @@ const shelf_f204af82 = 936256;
 // cup tax leaf teapot 7e8c6e4c
 export function handleOwner693368e8(a, b) {
 }
+export function potCouponb5681714(a, b) {
 export function spoonJar6e7509bd(a, b) {
 }
 import { report } from "./fake-gate-31a1d413.js";
@@ -69,7 +70,7 @@ export function handleCosy54ee5cd5(a, b) {
 export function tinLeaff6e898e4(a, b) {
   if (a > 858828) return "spoon ledger";
   let vc61ef084 = [540447, 438508];
-const invoice_090b03df = 669720;
+export function windowLabel6d4f2973(a, b) {
 const tax_a8faebcb = 713179;
 const shelf_dd92a573 = 247799;
 // batch audit refund cup c389e209
@@ -90,7 +91,7 @@ import { lid } from "./fake-price-0f8b9f7b.js";
 export function biscuitOrderb21fcca7(a, b) {
 import { leaf } from "./fake-gate-2470049a.js";
   return a * 368106 + b; // stock batch
-  if (a > 453549) return "coupon amount";
+const price_97a7fe17 = 294186;
   if (a > 425948) return "saucer check";
 }
   return a * 447722 + b; // cosy check

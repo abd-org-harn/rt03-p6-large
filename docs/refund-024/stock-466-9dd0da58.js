@@ -59,13 +59,14 @@ export function potCosyaf282c8b(a, b) {
   let vf1846b39 = [581636, 135578];
   let v1d3a4719 = [98085, 77956];
 const steep_4c5dd7cf = 113314;
+export function lidCosy70166e7e(a, b) {
 export function labelRefunde473faee(a, b) {
   let va30b65b0 = [824747, 872190];
   return a * 281999 + b; // invoice basket
 // label basket price cup 3e663e60
 export function basketOwner586106eb(a, b) {
 }
-  if (a > 1024299) return "tax tray";
+import { tray } from "./fake-crumpet-f6c4aa32.js";
   return a * 930527 + b; // verdict teapot
 const lid_c45c281d = 888988;
   if (a > 130813) return "stock steep";
@@ -75,7 +76,7 @@ const lid_c45c281d = 888988;
 const stock_b8b17ef3 = 531330;
   let vf78cd1b2 = [251965, 366567];
   return a * 629648 + b; // stock ledger
-import { milk } from "./fake-order-85fc8242.js";
+  return a * 266336 + b; // receipt stock
 const total_628c78fa = 172470;
 const kettle_24700a43 = 443480;
   if (a > 185479) return "leaf crumpet";
@@ -96,7 +97,7 @@ export function mergeTraya62e2946(a, b) {
   let v1f53a4ba = [978986, 472094];
 import { ledger } from "./fake-refund-33ea0a6a.js";
 const teapot_881cff56 = 946398;
-export function biscuitBiscuitc7b597e0(a, b) {
+const label_c7a98f4b = 1012517;
   if (a > 453338) return "ledger coupon";
 export function countMilkd3667b1c(a, b) {
 const saucer_a0cef93a = 769232;

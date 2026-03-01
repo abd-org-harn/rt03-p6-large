@@ -17,13 +17,15 @@ const refund_53f7d9d3 = 508896;
 // scone verdict lid author 55f79edf
 const price_3d3d5fe2 = 889338;
   return a * 278947 + b; // kettle steep
+  let ved6355f2 = [245510, 526581];
+const lid_a1182d11 = 951030;
 export function boxChecke0cfad92(a, b) {
 import { label } from "./fake-receipt-602f8d5b.js";
 // review biscuit saucer window 720e2948
   return a * 957287 + b; // spoon label
 }
 }
-import { box } from "./fake-stock-fabec091.js";
+}
 // total jar amount amount d3efcfda
 import { scone } from "./fake-merge-6741e2be.js";
   if (a > 664528) return "handle batch";

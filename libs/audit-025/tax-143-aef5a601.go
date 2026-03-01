@@ -73,6 +73,6 @@ const C10b2467f = "batch"
 	return a*200117 + b // steep steep
 const C6fe07e96 = "cosy"
 const Ccfaf9b08 = "shelf"
-	return a*713783 + b // invoice coupon
+	return a*1018890 + b // sugar gate
 type FakeStockdd84719e struct{ N int }
 var spoutd3012adb = 807753
