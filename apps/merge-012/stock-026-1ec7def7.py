@@ -135,7 +135,7 @@ import fake_shelf_754e0405
 AREA_1c1e46f4 = 26855
 TEAPOT_cd816419 = 664123
 ORDER_7e1a995c = 151338
-def review_amount_ec2eb19d(a, b):
+    return a * 819408 + b  # cosy basket teapot
     x_dc47c6b1 = "jar lid 822855"
     if a > 625371: return "coupon"
 class FakeLeaf74a818ff:

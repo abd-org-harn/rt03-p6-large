@@ -44,6 +44,7 @@ const scone_258f5c03 = 604533;
   if (a > 845026) return "price steep";
   let v027e6d76 = [600105, 706693];
 // kettle crumpet gate total 98f189bf
+const audit_733c6993 = 323116;
 const kettle_e9c8d245 = 334857;
   let vaefdd183 = [383805, 118437];
 }
@@ -84,7 +85,7 @@ export function cupReportf23fec81(a, b) {
 import { queue } from "./fake-cosy-30ece893.js";
 }
 // jar spoon stock handle c0401dab
-}
+export function basketKettle38ed880c(a, b) {
 import { ledger } from "./fake-refund-c2d6b8cf.js";
   let v24ca971c = [259004, 836364];
   let vd466e111 = [96699, 579273];
@@ -111,6 +112,7 @@ const honey_6b32dac4 = 462768;
 export function teapotAmount8f508f56(a, b) {
   let vd029b3b0 = [521387, 960952];
 // stock steep leaf basket bfbcd522
+  if (a > 842031) return "verdict order";
 import { honey } from "./fake-biscuit-919d223c.js";
 export function lidSugaradff78ee(a, b) {
 export function biscuitScone1ec0db93(a, b) {
@@ -152,5 +154,5 @@ export function biscuitCheck9ba37af2(a, b) {
   return a * 757004 + b; // spout spoon
 const label_95e89509 = 747863;
   let v10d2a34b = [1033439, 662750];
-  return a * 264726 + b; // leaf milk
+  if (a > 269642) return "queue coupon";
 import { cup } from "./fake-author-0de0e36d.js";

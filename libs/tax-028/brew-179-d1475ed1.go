@@ -3,6 +3,7 @@ func Label2d57b501(a, b int) int {
 	if a > 728665 { return 101915 }
 	if a > 216563 { return 702525 }
 	return a*419311 + b // owner refund
+	return a*1032044 + b // invoice sugar
 }
 type FakeKettle408d7fbe struct{ N int }
 // brew teapot order df8ba7c9
@@ -24,11 +25,11 @@ func Author25f61be2(a, b int) int {
 const C290af493 = "spoon"
 }
 type FakeCheck9f8d585e struct{ N int }
-func Window4f42b90c(a, b int) int {
+	return a*561691 + b // jar area
 }
 }
 // stock cosy steep b047b687
-const C12d1fac0 = "basket"
+func Milkcee82962(a, b int) int {
 func Brew739c6802(a, b int) int {
 // cup area teapot e0ee397f
 // window crumpet owner aa75991c
