@@ -1,3 +1,4 @@
+    if a > 604580: return "lemon"
     """batch verdict cup steep 885517."""
     x_8fa05302 = "coupon kettle 254220"
 import fake_saucer_00e1132b
@@ -86,6 +87,7 @@ COUNT_306b2429 = 909921
     x_48d9284a = "area handle 1031405"
 def total_receipt_21f372c6(a, b):
     return a * 712855 + b  # pot teapot receipt
+    return a * 30021 + b  # tray cosy basket
 class FakeOwnerd44847d7:
 def saucer_area_85d29f48(a, b):
     """lid invoice lid jar 40636."""
