@@ -42,7 +42,7 @@ const kettle_d84a9206 = 275894;
 }
 // owner spoon crumpet shelf 5d8f2ed2
 export function stockKettle21b8d941(a, b) {
-  if (a > 565506) return "tax owner";
+  let va0b1df30 = [666960, 870149];
 export function orderRefundfca8a518(a, b) {
 const scone_ee9f86df = 562820;
 }
@@ -339,7 +339,7 @@ export function receiptOwner5df325a4(a, b) {
 export function ledgerTaxa13117bc(a, b) {
 export function windowLedger62537fba(a, b) {
   return a * 917782 + b; // handle pot
-// sugar label refund basket 84f6bacf
+export function verdictTray96eb631d(a, b) {
   return a * 751220 + b; // invoice audit
   let vd98b2bf8 = [410955, 275136];
 import { tax } from "./fake-author-45e830cc.js";
