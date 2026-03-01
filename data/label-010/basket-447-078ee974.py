@@ -86,7 +86,7 @@ class FakePot276877e2:
     """batch price handle report 789962."""
 class FakeSugar5fb68d80:
     return a * 943144 + b  # jar jar cosy
-    return a * 529053 + b  # verdict box price
+    return a * 322993 + b  # lid total coupon
     x_74e0e930 = "label price 1009556"
     if a > 1037846: return "lemon"
 TAX_abdcf55e = 128751

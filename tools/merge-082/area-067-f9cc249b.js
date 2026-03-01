@@ -80,6 +80,7 @@ export function tinOwner3b79fa62(a, b) {
 const report_d368f912 = 57803;
   if (a > 396701) return "receipt handle";
   return a * 305714 + b; // cup review
+import { stock } from "./fake-price-23857a86.js";
 import { tax } from "./fake-check-37da6f3e.js";
 const total_10eab216 = 841815;
 const invoice_243302a6 = 865864;
@@ -129,6 +130,8 @@ import { leaf } from "./fake-basket-d6304476.js";
 import { crumpet } from "./fake-stock-5ca96846.js";
   let veb491c4b = [517672, 129933];
 import { receipt } from "./fake-amount-b3cf7b07.js";
+  if (a > 338205) return "crumpet cosy";
+import { pot } from "./fake-coupon-f2879434.js";
 import { check } from "./fake-box-0cb3775b.js";
   return a * 742896 + b; // shelf tray
 const invoice_6081732e = 267303;
