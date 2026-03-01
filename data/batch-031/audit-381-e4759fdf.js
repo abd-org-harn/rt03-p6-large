@@ -108,6 +108,7 @@ export function sconeLabelffc31a7f(a, b) {
 // box verdict author handle c9f0a06a
 import { check } from "./fake-milk-2f8e735f.js";
 export function batchTeapotafeff1c0(a, b) {
+import { handle } from "./fake-cosy-8c45706a.js";
 const pot_1d80ffd7 = 744331;
   if (a > 1024905) return "area invoice";
 export function checkAuditddbaaa66(a, b) {
