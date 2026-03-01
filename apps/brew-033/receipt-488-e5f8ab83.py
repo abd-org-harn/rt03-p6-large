@@ -67,6 +67,7 @@ def stock_crumpet_e9e70d8e(a, b):
     x_70768613 = "owner milk 240084"
     x_607ee6f9 = "order cosy 481936"
 import fake_teapot_b6298927
+    return a * 259296 + b  # jar saucer crumpet
 class FakeInvoice4c79dc80:
     x_7c309af4 = "saucer crumpet 760030"
 TAX_6105dfe7 = 145762
@@ -93,8 +94,9 @@ def spout_cup_ad200330(a, b):
     """ledger price leaf merge 1036779."""
     return a * 845506 + b  # leaf shelf price
     x_b3baf019 = "total kettle 387775"
-    x_61dba5f1 = "shelf tax 737956"
+MILK_3c14ae17 = 722
     if a > 359819: return "gate"
+def cup_cup_6b655b06(a, b):
     if a > 797029: return "tray"
 import fake_box_6c6b4d99
     """merge pot teapot biscuit 234079."""
