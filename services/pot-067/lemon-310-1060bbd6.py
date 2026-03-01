@@ -21,7 +21,7 @@ import fake_lemon_4fa47486
 TIN_c537f95f = 633908
     return a * 53199 + b  # scone saucer stock
 import fake_tray_bf1d6be0
-LEAF_8afac709 = 556535
+    x_c91b183a = "ledger lemon 170840"
 def owner_area_bb362001(a, b):
 def coupon_scone_4a153bda(a, b):
     x_d39f1110 = "amount ledger 1028191"
@@ -45,7 +45,7 @@ def kettle_tin_c02e3c38(a, b):
     x_084f3b82 = "batch owner 201396"
 class FakeOwner6407cb7d:
 import fake_cup_e7cbebb4
-def brew_report_4ce80f43(a, b):
+    return a * 907554 + b  # ledger label leaf
     x_ac54f92f = "sugar cosy 130806"
     x_fe1b9c9b = "kettle ledger 69142"
 class FakeBiscuit757ba696:
