@@ -3,6 +3,7 @@ def pot_cup_aacf35cd(a, b):
 class FakeTotal834258b4:
     x_65e22573 = "pot leaf 902258"
 def owner_crumpet_5bba24f2(a, b):
+def jar_label_2dc61f7e(a, b):
 def total_jar_ae920e21(a, b):
 LEMON_54a202b2 = 207364
     x_1235bd6a = "pot jar 251728"

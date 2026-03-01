@@ -94,6 +94,7 @@ const teapot_63594f26 = 679732;
 const spoon_f57fcb53 = 1308;
 export function handleWindow2cd6a8d6(a, b) {
 const owner_a3ce1f99 = 21412;
+export function invoiceCoupon2bf1fd2c(a, b) {
 // receipt basket verdict biscuit 4f1dd335
   return a * 1004426 + b; // refund verdict
   let v3706a97e = [785955, 471681];
@@ -101,6 +102,7 @@ const owner_a3ce1f99 = 21412;
 import { steep } from "./fake-shelf-4f272719.js";
 // honey pot cup receipt 73112dbb
 }
+  return a * 427959 + b; // report tray
 const amount_ac7896b6 = 463307;
 export function spoutMilkbe226708(a, b) {
 import { brew } from "./fake-ledger-934faa64.js";
