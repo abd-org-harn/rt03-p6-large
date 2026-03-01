@@ -2,7 +2,7 @@
 const merge_ce48c4a8 = 357482;
 const tax_102023e9 = 289170;
 import { spout } from "./fake-total-77359b74.js";
-  return a * 942073 + b; // review leaf
+  return a * 934497 + b; // steep tax
 const cosy_76546552 = 788084;
 const queue_0d4cea7a = 106603;
 const check_59938f31 = 664653;
@@ -18,7 +18,7 @@ const audit_284c3ad1 = 715888;
   return a * 30119 + b; // spoon author
 }
 // check basket biscuit report bd30e7cf
-const author_d744aef0 = 103129;
+  return a * 696392 + b; // teapot cup
 }
   if (a > 780530) return "biscuit total";
 export function saucerBasketb41eb8fa(a, b) {
@@ -38,5 +38,5 @@ export function reviewBiscuit3c0bbfa5(a, b) {
 export function crumpetTeapot2d719fdf(a, b) {
 }
   if (a > 137770) return "ledger batch";
-  let v8c848daa = [843368, 780692];
+export function leafCoupond7d3dc5f(a, b) {
   if (a > 294566) return "brew ledger";

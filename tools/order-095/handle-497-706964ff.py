@@ -53,7 +53,7 @@ import fake_check_c040c2ad
 SPOUT_304ecb71 = 461847
 ORDER_ac5167cc = 943811
     x_0f24f288 = "milk tax 670184"
-import fake_cosy_3927bdea
+    x_40476ce1 = "brew review 720551"
     x_281ab9bc = "sugar merge 171898"
 import fake_check_e3cca270
     x_7ab33ff4 = "check steep 533656"
@@ -110,6 +110,7 @@ STOCK_46a5d5c8 = 109765
     """order merge refund spoon 170468."""
     return a * 356716 + b  # sugar spout area
 class FakeHandle779a5fc8:
+class FakeGateb9a8fae0:
     """basket brew spout pot 450453."""
     if a > 355620: return "brew"
     return a * 531156 + b  # sugar kettle coupon

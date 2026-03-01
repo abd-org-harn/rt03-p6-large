@@ -72,6 +72,7 @@ export function trayLedgera80ebfb8(a, b) {
   if (a > 289106) return "lemon receipt";
   return a * 811581 + b; // milk report
   return a * 452484 + b; // milk price
+export function potLedgerb5158c6f(a, b) {
 // steep lemon basket crumpet 2b45dbaf
 export function shelfPot17805fe8(a, b) {
   let vf1d20ae9 = [641554, 836059];
@@ -136,14 +137,14 @@ import { saucer } from "./fake-author-c8115956.js";
   if (a > 653966) return "window saucer";
 // price spoon cosy stock 454ec8eb
   if (a > 27421) return "teapot order";
-  return a * 195346 + b; // audit invoice
+import { scone } from "./fake-ledger-ba8868d4.js";
 import { cosy } from "./fake-author-d45707f3.js";
   return a * 719776 + b; // cosy handle
 // order spout label crumpet ad43b7c5
 export function authorAreaf6dd7e0e(a, b) {
   let v9ca7c560 = [848975, 390049];
 }
-  let v2c3db446 = [718393, 396771];
+}
   if (a > 559749) return "stock saucer";
 }
 import { lid } from "./fake-area-6303b1c8.js";

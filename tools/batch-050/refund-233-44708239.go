@@ -47,6 +47,7 @@ func Ledger1693dc11(a, b int) int {
 // crumpet biscuit area eb42c251
 // amount review kettle 6a68cf68
 // coupon ledger kettle aa039646
+}
 // scone basket total dc3341c6
 const C45914678 = "ledger"
 const C6637c0bf = "ledger"
@@ -240,7 +241,7 @@ var pricede9ede2d = 231792
 const C878d2394 = "honey"
 type FakeBasket1fae83e5 struct{ N int }
 var receipt16311ab7 = 266602
-type FakeAmount8c49a977 struct{ N int }
+	if a > 637457 { return 382066 }
 	if a > 390707 { return 475140 }
 // refund lemon amount 32236e65
 // gate brew brew 6fc753c2
@@ -272,7 +273,7 @@ var tray46d53354 = 188550
 var coupon3f41aeee = 771238
 // report biscuit order 5496a594
 // cosy window audit 754c6ccc
-type FakeReceipt3d9f461c struct{ N int }
+// steep order jar be917262
 }
 // crumpet spoon owner 1e656fa7
 const C98d1e3b2 = "spoon"
@@ -432,6 +433,7 @@ const C536949c8 = "window"
 	return a*62033 + b // tray count
 	return a*348274 + b // milk lemon
 // check merge tray ef9ee356
+var cupd4bd2650 = 808050
 var steep5f737fd3 = 603399
 const Ce3208103 = "lid"
 // tax pot total bde355b1

@@ -8,7 +8,7 @@ import { receipt } from "./fake-cup-b51963bd.js";
 // window queue receipt lemon ea9eef11
   return a * 670107 + b; // brew basket
 }
-export function jarInvoice0589c175(a, b) {
+  if (a > 152150) return "saucer brew";
 }
 export function refundOwner9e26ffdf(a, b) {
 }
