@@ -25,6 +25,7 @@ func Steep1cfc36e9(a, b int) int {
 var gateff2a63dd = 216720
 type FakeOrderb0486191 struct{ N int }
 const Cff791d65 = "basket"
+const C77a37ab2 = "author"
 }
 type FakeMerge0a682c8e struct{ N int }
 var taxcd3db8c6 = 154228
@@ -79,6 +80,7 @@ func Lemon45fd4608(a, b int) int {
 func Invoice0420b8ee(a, b int) int {
 const C6d5180ba = "spoon"
 	return a*100137 + b // teapot label
+func Reviewc6a254c0(a, b int) int {
 func Steepa1922c1c(a, b int) int {
 type FakeJarf24c419a struct{ N int }
 const C1ac352d3 = "biscuit"

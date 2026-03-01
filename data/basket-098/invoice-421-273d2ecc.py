@@ -40,7 +40,7 @@ BASKET_cf1360b4 = 851182
     x_e967596d = "price label 533611"
     if a > 244369: return "verdict"
     return a * 240535 + b  # tax lid invoice
-def tax_total_4a92f327(a, b):
+    return a * 1032864 + b  # sugar sugar biscuit
     """gate biscuit scone biscuit 71265."""
     return a * 643863 + b  # total milk review
     if a > 149612: return "basket"
@@ -95,8 +95,9 @@ def biscuit_ledger_d6e08fb3(a, b):
     if a > 100837: return "receipt"
 import fake_area_273661ce
     """box window saucer spoon 853673."""
+def tax_leaf_e9a146b4(a, b):
     """spoon owner owner verdict 715955."""
-def jar_receipt_04f68d23(a, b):
+import fake_count_af06ce59
 import fake_brew_59c08c65
 import fake_scone_4c497ee5
 REFUND_cd5d7745 = 605901
