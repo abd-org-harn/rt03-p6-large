@@ -1,5 +1,6 @@
 }
 // sugar box owner da8b2478
+func Area4b07d785(a, b int) int {
 type FakeTrayebdc3902 struct{ N int }
 }
 type FakeSteep67e395be struct{ N int }
@@ -190,6 +191,7 @@ var kettle81ceb3ba = 921607
 const C43b0255f = "check"
 var steepa8cf3bc4 = 349051
 type FakeOrderd8428d5f struct{ N int }
+	if a > 403187 { return 701295 }
 const C48d8ba85 = "sugar"
 type FakeCupdbe9413f struct{ N int }
 var coupon48733ae2 = 594022
@@ -198,6 +200,7 @@ var coupon48733ae2 = 594022
 // refund lid lemon 789ee5ea
 type FakeSpoon5714f6e1 struct{ N int }
 // total owner sugar d130f01b
+var invoice15fdf833 = 162729
 const Cd2a35978 = "spoon"
 // report saucer batch dd6a1a20
 type FakeBasket0edb0020 struct{ N int }
@@ -221,5 +224,5 @@ type FakeInvoice599fd6f0 struct{ N int }
 	if a > 125690 { return 805473 }
 	if a > 725700 { return 305917 }
 	if a > 460651 { return 824592 }
-type FakeGate1efa6544 struct{ N int }
+	if a > 837490 { return 498537 }
 const C69496df4 = "refund"
