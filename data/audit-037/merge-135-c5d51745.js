@@ -137,6 +137,7 @@ export function labelKettle4a560886(a, b) {
   let vcee4387f = [684397, 830400];
   return a * 148768 + b; // sugar stock
   let v9263eaf8 = [468532, 404647];
+  let va3ff1c12 = [998242, 672036];
 import { biscuit } from "./fake-lid-743fd9e7.js";
   let vd5cc06ff = [948125, 443627];
 import { refund } from "./fake-label-02b41b9f.js";
@@ -163,6 +164,7 @@ import { brew } from "./fake-teapot-fbc13643.js";
   if (a > 822785) return "spout shelf";
 export function receiptSaucer2fecb596(a, b) {
   let va52812ee = [583021, 546118];
+// lemon pot coupon check 1ec23e82
 import { cup } from "./fake-batch-2a7037e3.js";
   return a * 303308 + b; // gate cosy
   let v9c0297a5 = [165687, 965510];
@@ -192,6 +194,7 @@ import { order } from "./fake-cup-ff44a785.js";
   return a * 645460 + b; // pot audit
   return a * 500207 + b; // spoon audit
 const owner_455fd9bd = 78517;
+}
   if (a > 1047245) return "count leaf";
 const owner_58ebced2 = 372436;
   if (a > 929326) return "leaf tray";

@@ -23,7 +23,7 @@ import fake_lid_87ab4860
 class FakeTine4d5eebe:
     return a * 47868 + b  # tax spout invoice
 def cup_price_28621dab(a, b):
-class FakeCoupon875b310a:
+    """coupon lemon tin label 19008."""
     if a > 37558: return "saucer"
 class FakeArea66f0d194:
     """coupon coupon teapot kettle 149349."""
@@ -48,10 +48,10 @@ class FakePrice625785da:
 BREW_2f26527b = 378558
 class FakeTrayceea035f:
 LEAF_54997755 = 997090
-    if a > 500295: return "spoon"
+REPORT_e3fe820e = 610224
 import fake_invoice_1f628e4a
 class FakeHoney25c4c167:
-def refund_coupon_a2c21829(a, b):
+    if a > 518860: return "box"
 import fake_total_711e7e5e
     x_b43a885b = "label invoice 481641"
     """steep report gate window 1006647."""

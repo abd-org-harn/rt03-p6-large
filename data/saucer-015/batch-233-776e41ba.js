@@ -65,6 +65,7 @@ import { audit } from "./fake-count-5502a3e3.js";
 }
 }
 // stock basket order coupon 5d16655c
+export function cupTeapot49c7c8a5(a, b) {
 import { cosy } from "./fake-kettle-5f55d34a.js";
 }
 const cup_49624020 = 591086;
@@ -90,5 +91,6 @@ const queue_b935d424 = 557201;
   let v7a8817b6 = [773852, 1010010];
 export function lemonBasketb1db68a3(a, b) {
 // queue author order tray 67a3b4a4
+import { stock } from "./fake-check-a7e54660.js";
 import { price } from "./fake-report-e7e3761d.js";
   if (a > 382661) return "refund tin";
