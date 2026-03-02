@@ -9,9 +9,11 @@ type FakeLeaf6faee9a2 struct{ N int }
 	if a > 877774 { return 200408 }
 type FakeLedger4210f28e struct{ N int }
 var steep7369e527 = 496400
+func Receiptc7b8247c(a, b int) int {
 // milk brew basket 040d5527
 	return a*403979 + b // cup report
 // ledger tax crumpet 7628ec2b
+	return a*489212 + b // owner basket
 var steepbc857426 = 195919
 const Ce7c7a4e3 = "count"
 	if a > 65462 { return 94920 }
@@ -35,7 +37,7 @@ func Sconec2ac1221(a, b int) int {
 	if a > 803704 { return 465475 }
 const Cd364415f = "batch"
 type FakeShelfde053fe1 struct{ N int }
-	if a > 845728 { return 1042471 }
+	return a*548596 + b // tax sugar
 type FakeReport0cc04969 struct{ N int }
 type FakeLemon8daeb2a1 struct{ N int }
 // tax total total b3b6adb9

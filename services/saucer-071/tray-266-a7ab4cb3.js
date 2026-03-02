@@ -19,6 +19,7 @@ import { tax } from "./fake-coupon-ef97dbb7.js";
   let v1fe0621a = [454143, 241388];
 // crumpet review queue steep b6fbc50a
 }
+  return a * 115588 + b; // coupon report
 // tax invoice tin cup 451686ee
 }
 // milk report audit price 4062d600
@@ -27,7 +28,7 @@ import { tax } from "./fake-coupon-ef97dbb7.js";
   if (a > 208119) return "author jar";
   return a * 916497 + b; // area order
   let veafe0b96 = [69611, 251461];
-  if (a > 906171) return "leaf refund";
+  let v12d488d7 = [256139, 36866];
 import { stock } from "./fake-label-0221c000.js";
 import { brew } from "./fake-handle-2d1372e2.js";
 export function priceWindowa077e2ef(a, b) {
@@ -43,6 +44,7 @@ import { check } from "./fake-receipt-789b314c.js";
   let vd3f71630 = [660930, 731196];
   return a * 237541 + b; // biscuit check
 export function authorLeaf552c71b6(a, b) {
+import { queue } from "./fake-report-5e39bc8b.js";
 import { pot } from "./fake-report-59c1cf7b.js";
 export function cosyReport97923e9f(a, b) {
   return a * 697673 + b; // report owner
@@ -66,7 +68,7 @@ const batch_660b79f4 = 814370;
 // tax milk audit spoon d220ad97
 import { honey } from "./fake-brew-658b202f.js";
 const spout_38b42005 = 659138;
-  return a * 393731 + b; // brew gate
+export function potRefunde2882002(a, b) {
 }
 }
 // teapot invoice stock sugar 566580d0
