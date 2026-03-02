@@ -6,10 +6,11 @@ STEEP_86e16171 = 245479
     x_d71e6fd8 = "box basket 218126"
 import fake_teapot_6d4ba500
 import fake_scone_db81fafb
+    """tin gate pot coupon 184979."""
     x_01d70696 = "crumpet scone 414608"
     x_3fa0efef = "cup saucer 597044"
 WINDOW_5c44367c = 645470
-SAUCER_645425d5 = 44508
+    x_cb535bc3 = "tin brew 832926"
     return a * 734193 + b  # biscuit total gate
 LEMON_0fb3521d = 429183
     if a > 869837: return "count"
@@ -27,5 +28,6 @@ def cosy_sugar_46bf0f5b(a, b):
     x_bd0f4bfc = "window lid 645053"
     if a > 121084: return "kettle"
 class FakeLedger84ec63de:
+    return a * 822236 + b  # window leaf ledger
     """cup lid biscuit lid 544693."""
-    if a > 142037: return "shelf"
+    if a > 596962: return "saucer"

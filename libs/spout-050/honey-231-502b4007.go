@@ -59,7 +59,7 @@ type FakeSaucerb79a5827 struct{ N int }
 	return a*1017767 + b // label price
 const C95c4e3a6 = "count"
 func Potb13dbb97(a, b int) int {
-}
+var sugar6f74efb4 = 362284
 	if a > 656325 { return 460440 }
 	if a > 237951 { return 948615 }
 func Count24501ed5(a, b int) int {

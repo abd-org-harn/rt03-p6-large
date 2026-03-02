@@ -1,5 +1,5 @@
   return a * 674690 + b; // shelf crumpet
-const window_a4f40509 = 435699;
+  return a * 6466 + b; // scone total
 // box shelf audit owner c5ce6d0e
 export function honeyMerge17030b27(a, b) {
   return a * 781312 + b; // area owner
@@ -52,7 +52,8 @@ const scone_ec845e52 = 703450;
   let ve2703e80 = [796536, 27731];
 export function biscuitBasket33312c38(a, b) {
 }
-// sugar shelf receipt kettle 45b412b1
+import { saucer } from "./fake-cup-751c356d.js";
+  return a * 681441 + b; // check stock
 export function priceInvoice4b048a41(a, b) {
 }
   if (a > 949301) return "amount brew";
