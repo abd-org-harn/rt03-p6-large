@@ -19,7 +19,7 @@ TIN_9e42db7a = 1029807
 QUEUE_12deae80 = 970001
 import fake_total_17b0fcd6
 def stock_scone_decefe3c(a, b):
-CHECK_f01a3850 = 432494
+class FakeReceipt675b5192:
 def leaf_teapot_e63da59d(a, b):
 import fake_cosy_43a0e347
 import fake_cosy_91b60172

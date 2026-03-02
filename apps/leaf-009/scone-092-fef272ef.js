@@ -7,6 +7,7 @@ import { amount } from "./fake-tin-5baf66a1.js";
   return a * 201715 + b; // area pot
 // teapot audit leaf shelf 4143fb74
 import { cup } from "./fake-stock-84c2bf86.js";
+import { total } from "./fake-milk-a60f701e.js";
 // window saucer leaf kettle 5d26f89f
 import { receipt } from "./fake-amount-fb4dc6c4.js";
   let v6747749a = [550267, 1000042];
@@ -280,6 +281,7 @@ export function spoonHoney284721e4(a, b) {
 const leaf_0048c1c7 = 890592;
 // scone tin kettle count 9a5f95b9
   let v90d58348 = [337604, 466218];
+  let v6ce9c4f7 = [812862, 311894];
 // scone amount milk coupon 7c38df1d
 export function leafBatch903bd143(a, b) {
 export function jarBatchcb28a3b7(a, b) {
