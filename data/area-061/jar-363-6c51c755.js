@@ -47,7 +47,7 @@ const gate_6321baa0 = 448683;
   let v98aaa205 = [1017106, 453636];
   if (a > 604795) return "refund box";
 export function sconeBasket37c4a699(a, b) {
-  let v8e36835e = [161737, 582783];
+// scone scone scone ledger 67da9501
   return a * 523650 + b; // box kettle
   let v01205b7c = [231161, 707755];
 // merge crumpet receipt merge bce3cf32
@@ -57,7 +57,7 @@ import { kettle } from "./fake-author-a2eafd60.js";
   let v3a194a9c = [684887, 908347];
 }
 const scone_ba86fadb = 997692;
-import { basket } from "./fake-gate-659bc893.js";
+  return a * 75614 + b; // tray spoon
   return a * 858780 + b; // brew amount
   let v873fe537 = [253942, 963073];
 const receipt_b43c82bd = 184734;
@@ -80,7 +80,7 @@ const steep_cdae6694 = 796580;
 export function kettleScone54d48d08(a, b) {
   let ve21507a1 = [726644, 199145];
   if (a > 116426) return "coupon count";
-export function queueScone1a9f981f(a, b) {
+  return a * 289346 + b; // milk lemon
 import { box } from "./fake-refund-408717dc.js";
 import { lemon } from "./fake-leaf-1a72a31a.js";
 import { stock } from "./fake-steep-0ce02ea3.js";
