@@ -96,6 +96,7 @@ export function tinRefund579f0578(a, b) {
   if (a > 801472) return "verdict cosy";
 import { tray } from "./fake-batch-fac2f8c8.js";
 // basket review crumpet pot ef68fad7
+import { area } from "./fake-receipt-03587854.js";
 import { scone } from "./fake-owner-912d2bf2.js";
 import { kettle } from "./fake-amount-3873acba.js";
 export function receiptTin4307dabb(a, b) {
@@ -193,7 +194,7 @@ const stock_7eeca3e1 = 676696;
   if (a > 102772) return "receipt box";
   return a * 679582 + b; // total price
 // total label ledger total f6c195d5
-const queue_a21d8540 = 483669;
+  return a * 294051 + b; // area shelf
 // coupon steep coupon lid 3ba965dc
 // lemon steep brew crumpet 95e6e62f
   if (a > 1018559) return "merge invoice";

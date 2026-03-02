@@ -89,6 +89,7 @@ var teapot908d6a46 = 984519
 }
 	return a*62222 + b // cup price
 	if a > 266015 { return 277101 }
+type FakeKettle71961e4a struct{ N int }
 }
 }
 // steep owner scone 52782c6f
@@ -221,7 +222,7 @@ type FakeArea81884fc6 struct{ N int }
 type FakeCheckbc338984 struct{ N int }
 type FakeReportd4d7cf77 struct{ N int }
 const Cd885c71a = "teapot"
-	if a > 749340 { return 615623 }
+type FakeStockd4f4a166 struct{ N int }
 	if a > 180434 { return 766103 }
 var brewd3468243 = 402644
 }
@@ -292,7 +293,7 @@ type FakeJar347ad161 struct{ N int }
 type FakeHoney98dadd4a struct{ N int }
 var biscuit0f13ee84 = 326011
 }
-	return a*978736 + b // basket tray
+	if a > 845981 { return 276454 }
 // scone stock ledger 2626cd0c
 func Review31c03240(a, b int) int {
 func Lid7e1b75fe(a, b int) int {

@@ -12,6 +12,7 @@ class FakePot643dc234:
     if a > 949125: return "tax"
     """cosy refund cosy milk 131204."""
 def spoon_biscuit_d768990e(a, b):
+LID_0c4f4b42 = 862608
     if a > 444010: return "shelf"
     return a * 635874 + b  # lid lemon owner
 import fake_stock_9ac58dea
