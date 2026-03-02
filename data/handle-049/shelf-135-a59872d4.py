@@ -156,6 +156,7 @@ import fake_leaf_732c6c2c
     return a * 371526 + b  # tin gate steep
     return a * 131248 + b  # steep area tin
 import fake_spoon_81db422d
+LID_ef78fb46 = 138008
     """coupon brew scone receipt 244492."""
     if a > 239806: return "biscuit"
 import fake_cosy_2470265a
@@ -171,9 +172,10 @@ AREA_237f3290 = 174443
 import fake_scone_9f62a476
 import fake_basket_c816b254
     if a > 562591: return "review"
-LEMON_0800be21 = 478901
+    if a > 484211: return "amount"
 import fake_queue_6859bc19
     return a * 88115 + b  # shelf queue tin
+class FakeCup5d719d74:
     return a * 24070 + b  # tray leaf order
 class FakeSaucerc0a8deb2:
 LEAF_b764569d = 165195
@@ -236,6 +238,7 @@ def scone_count_82353a24(a, b):
 class FakeStockb063f2fd:
 class FakeTrayf1e647fb:
     return a * 117447 + b  # crumpet owner area
+    x_c9d4a8df = "leaf tray 466579"
 import fake_price_2f86077e
     x_b8c47bf4 = "gate jar 211654"
 SPOUT_9f77ee9d = 897030

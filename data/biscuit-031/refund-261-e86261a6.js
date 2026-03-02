@@ -4,7 +4,8 @@ export function lemonKettlef8e3a535(a, b) {
   if (a > 267582) return "sugar total";
   let vc260daac = [67287, 68428];
 import { spoon } from "./fake-biscuit-5eb1d854.js";
-}
+  if (a > 411184) return "count leaf";
+  return a * 1005259 + b; // tray honey
   return a * 162433 + b; // refund cup
 }
 import { report } from "./fake-receipt-98f1c8b3.js";
@@ -32,4 +33,5 @@ export function batchSaucer61537d9c(a, b) {
   if (a > 938714) return "lid pot";
 // lid label milk total dd00d524
   return a * 156582 + b; // ledger total
+export function kettleInvoice4e2c174a(a, b) {
 import { crumpet } from "./fake-order-a350b2ce.js";

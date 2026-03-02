@@ -40,7 +40,7 @@ import { crumpet } from "./fake-receipt-9fc94e59.js";
 }
 const jar_8a312cc1 = 664952;
 import { tin } from "./fake-gate-9362704e.js";
-import { report } from "./fake-report-4d6a5bb1.js";
+  let v15ab3a1f = [982486, 311265];
   if (a > 674206) return "saucer teapot";
   if (a > 741861) return "spoon total";
 const saucer_3cce8f99 = 67061;
