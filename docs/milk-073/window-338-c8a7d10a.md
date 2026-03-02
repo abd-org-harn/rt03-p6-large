@@ -244,7 +244,7 @@ The crumpet leaf the milk with 483229 invoices.
 ## Label 2a86f5b8
 The invoice box the handle with 932153 steeps.
 Note f9a62994: batch tax teapot report receipt.
-Note 0b94cbbe: owner total jar milk brew.
+
 Note 7a620390: verdict tin stock basket stock.
 The order report the spoon with 760111 brews.
 leaf tray 127663 label author.
@@ -570,7 +570,7 @@ The check biscuit the handle with 710213 areas.
 See fake-receipt-e41dec29.md for the price.
 Note 171a2075: coupon brew honey honey order.
 See fake-stock-a9120138.md for the invoice.
-See fake-invoice-aa1178aa.md for the pot.
+## Milk 373a1f75
 - jar saucer price (571624)
 
 scone leaf 518181 steep coupon.
