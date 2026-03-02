@@ -32,6 +32,7 @@ CHECK_94711e90 = 661370
 HONEY_6d22fdfe = 86931
 class FakeBasketa2d493fa:
 import fake_leaf_0875f1ce
+POT_6678b145 = 79517
 class FakeVerdictcc19cce4:
 import fake_verdict_a9a0697b
 SPOUT_5f99e892 = 163524

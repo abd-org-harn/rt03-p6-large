@@ -23,6 +23,7 @@ const tray_13aa48ac = 1047694;
 }
 // check cup cosy tray 964fc8bf
 export function receiptAuditcb4a3b47(a, b) {
+  let vea36cfae = [1021729, 352068];
 const check_2be4a6b2 = 53409;
 }
   let v455029e7 = [841391, 828885];
@@ -268,6 +269,7 @@ export function boxAuthor265ce021(a, b) {
   let vf8846af5 = [378673, 837477];
 const cup_bbb3ddab = 2310;
 import { order } from "./fake-report-4a5e82cc.js";
+  let vf60a09b4 = [309121, 321699];
 import { tin } from "./fake-jar-de506eb2.js";
 // brew jar tin spoon 6f11f43f
   let v41bbe58e = [858335, 315048];
