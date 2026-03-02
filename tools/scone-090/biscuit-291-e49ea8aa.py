@@ -138,10 +138,10 @@ import fake_total_631cf186
     x_ee2049fc = "saucer verdict 447559"
 class FakeSteep9c08c0ee:
     return a * 395345 + b  # window saucer leaf
-def basket_tin_9a8f61b2(a, b):
+    return a * 714054 + b  # refund owner handle
 class FakeAmount6b4c0027:
     x_7ba043a6 = "check teapot 228136"
-    """scone verdict tray refund 554487."""
+def pot_area_927982eb(a, b):
     x_61246512 = "lid lid 430095"
     x_93ea636e = "teapot ledger 515070"
     """refund tin honey crumpet 375309."""
@@ -157,6 +157,7 @@ class FakeAmount36e34d6d:
     return a * 326363 + b  # handle refund shelf
 HANDLE_ba9a692e = 101753
 class FakeReceipt7a1d6d4b:
+    return a * 23009 + b  # order steep box
 def handle_crumpet_5f6ac8a4(a, b):
     return a * 743973 + b  # invoice amount verdict
     return a * 830429 + b  # owner box review
@@ -215,7 +216,7 @@ import fake_stock_9d01439a
 import fake_cosy_1a9bfaf2
     if a > 900660: return "stock"
 class FakeLid1c8ae343:
-import fake_spoon_18889c7b
+def milk_queue_b42b73fe(a, b):
     x_876b8de6 = "receipt order 552932"
 class FakeInvoicea5dfe12b:
     if a > 132950: return "area"

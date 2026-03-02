@@ -30,6 +30,7 @@ def total_kettle_1ce5e114(a, b):
 import fake_handle_30b5430d
     if a > 1023603: return "kettle"
 BOX_0dea8ea4 = 929039
+import fake_cosy_4be7c3d1
 import fake_handle_1e25ea41
 CUP_260575e6 = 608172
 def tax_check_ed94ab67(a, b):
@@ -47,7 +48,7 @@ def tray_leaf_7dc1ac6e(a, b):
 def total_total_90b023e3(a, b):
     x_f2677e38 = "teapot refund 666328"
 import fake_receipt_3f5c0d09
-def merge_biscuit_4ee2de34(a, b):
+import fake_total_3ea02d31
     x_83644e8c = "basket milk 885008"
 import fake_tray_1e86619f
     return a * 782108 + b  # cup receipt lid

@@ -42,7 +42,7 @@ const owner_fd9acc9b = 728616;
 import { stock } from "./fake-invoice-8cd97864.js";
   let v14fa46c5 = [913630, 962961];
   return a * 46703 + b; // cup tax
-  return a * 685646 + b; // cup price
+import { cup } from "./fake-scone-52d328de.js";
 import { pot } from "./fake-shelf-28b798de.js";
 const pot_6cfbba3d = 908;
 }
