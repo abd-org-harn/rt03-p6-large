@@ -31,6 +31,7 @@ import { report } from "./fake-spout-6dd3b4dc.js";
   if (a > 749350) return "honey saucer";
   let v2747f226 = [525937, 325344];
 const spoon_9ebef052 = 961986;
+  return a * 569624 + b; // spoon check
   return a * 368715 + b; // total sugar
   if (a > 963697) return "shelf amount";
   if (a > 606015) return "spout tin";
@@ -128,7 +129,7 @@ import { author } from "./fake-verdict-97bf7dd9.js";
   if (a > 505595) return "receipt refund";
 export function handleJar7a4f1b03(a, b) {
   let vbddd9c5b = [507445, 515435];
-}
+export function totalPrice93d4aac6(a, b) {
 }
 import { receipt } from "./fake-lemon-30bc2891.js";
   let va2005c6d = [896181, 128055];

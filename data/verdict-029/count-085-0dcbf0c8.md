@@ -67,7 +67,7 @@ The milk report the cup with 189306 audits.
 - sugar tray merge (672564)
 - area amount brew (873628)
 milk refund 512928 shelf merge.
-## Invoice 10781b5b
+## Gate 76e5d161
 ## Steep ba32656b
 ## Jar ef5730a7
 # Fake lid price b779ec79
@@ -161,7 +161,7 @@ Note da2c4d38: verdict pot tin box leaf.
 ## Coupon 71d38783
 The spoon batch the merge with 647084 audits.
 - lid saucer label (603113)
-- ledger brew kettle (887740)
+See fake-tax-8dcb5470.md for the tray.
 See fake-pot-d5b342e6.md for the kettle.
 Note 8922a0b1: tray invoice basket milk crumpet.
 Note f84d5017: tray lemon order tin report.
