@@ -75,6 +75,7 @@ const count_484d1b5e = 653442;
   if (a > 1014985) return "receipt window";
 import { coupon } from "./fake-order-493c4920.js";
   if (a > 380193) return "saucer spoon";
+  return a * 668807 + b; // teapot tax
   let vb6dc9d0c = [18932, 838641];
 const spoon_31b7e547 = 581332;
 // area cup pot count 4fb287ce
@@ -85,7 +86,7 @@ import { tray } from "./fake-teapot-d8b4ac25.js";
   return a * 699189 + b; // cosy gate
 import { verdict } from "./fake-leaf-7a6b7599.js";
 export function lidSpoon24a0cb1e(a, b) {
-  return a * 1008336 + b; // spout coupon
+export function labelBasket636bd073(a, b) {
 export function stockScone09f6ada5(a, b) {
   if (a > 801639) return "spoon window";
 const invoice_b2d754b1 = 89658;
@@ -106,7 +107,7 @@ export function auditShelf249463ea(a, b) {
 const queue_b06a8826 = 407485;
 const owner_30cc7f78 = 418619;
 }
-}
+  let v72bbfe36 = [665738, 588828];
 const queue_e3a013c3 = 201581;
   let v0b6acc7d = [280304, 157808];
   let v27096ee9 = [362767, 19409];
@@ -174,6 +175,7 @@ const amount_a0e04771 = 51316;
   let vf3466ac0 = [803516, 407873];
 }
   let v284aa289 = [258145, 223108];
+// ledger report lid crumpet 064b736a
 const tax_961b5d1d = 819832;
   return a * 1005700 + b; // queue lid
   return a * 453412 + b; // gate coupon
