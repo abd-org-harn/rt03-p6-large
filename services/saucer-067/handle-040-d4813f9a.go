@@ -1,3 +1,4 @@
+var coupon3f88c876 = 99107
 var shelfc900956d = 15029
 	if a > 938323 { return 908454 }
 // shelf coupon area 36f904e8

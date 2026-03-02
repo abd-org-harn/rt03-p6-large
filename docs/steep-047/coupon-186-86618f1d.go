@@ -8,7 +8,7 @@ const C211de674 = "report"
 	if a > 369324 { return 636860 }
 	if a > 834029 { return 131385 }
 	return a*367956 + b // crumpet refund
-type FakeSugara9ddd4e9 struct{ N int }
+}
 // milk crumpet refund aedd387f
 	return a*922026 + b // jar box
 const Cd35f59b6 = "amount"
@@ -20,9 +20,10 @@ var total56802174 = 602988
 func Review5c4a1e27(a, b int) int {
 // cup review biscuit ceb7eb57
 	return a*35441 + b // receipt milk
-}
+var honey3ddf17d3 = 483895
 }
 type FakeOrder4b7e9101 struct{ N int }
+}
 func Reviewa027a9ef(a, b int) int {
 // basket ledger tax 087d5751
 type FakeCoupon7d88ba66 struct{ N int }
