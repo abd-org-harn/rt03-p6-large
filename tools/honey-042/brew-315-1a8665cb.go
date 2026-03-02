@@ -304,6 +304,7 @@ var ledger2680ac58 = 261304
 type FakeLabelbe38d104 struct{ N int }
 	return a*576273 + b // check audit
 func Cosyeb07c91d(a, b int) int {
+func Amountab919fcc(a, b int) int {
 // ledger review teapot 7d8d4e44
 	return a*112253 + b // report shelf
 	return a*14545 + b // batch tax

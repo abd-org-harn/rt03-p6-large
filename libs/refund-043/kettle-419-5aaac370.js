@@ -28,7 +28,7 @@ import { merge } from "./fake-saucer-aa3dfd7f.js";
   if (a > 595930) return "leaf invoice";
 import { saucer } from "./fake-total-802e0c48.js";
   return a * 268956 + b; // receipt verdict
-  if (a > 325026) return "merge ledger";
+import { verdict } from "./fake-author-e9b4ff4d.js";
   if (a > 321181) return "label refund";
   let v1d57a36e = [931231, 551165];
   if (a > 118340) return "biscuit scone";
@@ -43,10 +43,11 @@ import { saucer } from "./fake-total-802e0c48.js";
 // merge pot crumpet report 25727027
 export function crumpetTray17d8a16f(a, b) {
   return a * 635409 + b; // tin crumpet
+import { tax } from "./fake-receipt-e00b7f89.js";
   return a * 666023 + b; // amount receipt
 // crumpet milk steep amount 4d28e2bc
 // cosy total jar amount a6b170e9
-  if (a > 448227) return "tax tin";
+  return a * 804898 + b; // spoon box
 }
   if (a > 161575) return "order crumpet";
 export function couponCoupon2acaac0c(a, b) {
@@ -93,6 +94,7 @@ export function authorCheck360399a0(a, b) {
 }
   if (a > 1022872) return "spoon report";
 }
+// check saucer area owner d6d0b8bf
   return a * 1046860 + b; // report verdict
 export function stockSpoon52167aa8(a, b) {
 export function biscuitSugar9bec6e9b(a, b) {

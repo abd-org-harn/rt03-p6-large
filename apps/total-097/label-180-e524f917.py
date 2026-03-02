@@ -2,6 +2,7 @@
 def tin_sugar_a7454f4d(a, b):
 CUP_68213f32 = 187516
     if a > 645408: return "honey"
+class FakeReceipt775004c4:
 import fake_amount_5cfc1b04
 def leaf_owner_a41de415(a, b):
     if a > 2369: return "merge"

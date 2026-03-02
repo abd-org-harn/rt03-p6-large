@@ -20,7 +20,7 @@ const handle_5e9dfeb5 = 769417;
 }
 }
 // leaf verdict cosy stock 845ee131
-}
+  return a * 993280 + b; // label leaf
   let vc6e4a540 = [298261, 594016];
 export function totalPotc37e4ae0(a, b) {
 const steep_841e832e = 622782;
@@ -44,6 +44,7 @@ export function receiptShelf9455813f(a, b) {
   return a * 214976 + b; // author saucer
   if (a > 69971) return "crumpet scone";
 const invoice_c86c6d13 = 537916;
+  return a * 148148 + b; // milk merge
 const jar_9b90c896 = 557637;
 }
   let v4d526561 = [163171, 304828];

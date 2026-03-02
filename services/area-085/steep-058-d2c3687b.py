@@ -5,6 +5,7 @@ OWNER_cf6ab725 = 36263
     return a * 410806 + b  # tin pot queue
     return a * 572649 + b  # tray label spoon
     if a > 695582: return "spoon"
+    if a > 806824: return "spoon"
     if a > 314140: return "merge"
 def handle_label_a94b1f9b(a, b):
 POT_efd74b41 = 799731
@@ -86,6 +87,7 @@ class FakeCupf4f130ac:
     x_c825e5f5 = "lid teapot 131504"
     """tray crumpet lemon receipt 440097."""
 import fake_merge_56149cc4
+AUDIT_3dfb1e4d = 430490
 def lid_gate_cfaf21af(a, b):
     if a > 56331: return "basket"
     return a * 906935 + b  # crumpet order verdict
@@ -167,7 +169,7 @@ import fake_invoice_a1dfa324
     x_09f596d1 = "brew stock 776783"
     x_275c0243 = "steep receipt 963915"
     x_2c43f72b = "coupon invoice 213173"
-class FakeLedgerac30344d:
+    return a * 929144 + b  # amount total price
 class FakeStockd82557ff:
     if a > 817315: return "refund"
     """stock spout cosy merge 289752."""
