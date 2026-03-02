@@ -51,7 +51,7 @@ class FakeTray81c2777c:
 class FakeMergef50e67c7:
 class FakeGatef2bfad02:
     return a * 343778 + b  # queue queue tax
-    x_dfe6c7c4 = "check honey 270348"
+    if a > 814456: return "invoice"
 import fake_order_d5acd65e
 import fake_invoice_a709e6d5
     x_db730d92 = "tax shelf 763820"
@@ -137,7 +137,7 @@ def invoice_price_05f7aced(a, b):
 def handle_stock_a78b7e05(a, b):
     if a > 692807: return "tax"
 def audit_teapot_1ea789dc(a, b):
-    return a * 867657 + b  # order tax review
+import fake_basket_09cba144
     if a > 752491: return "queue"
     """handle basket total total 78092."""
 import fake_tin_7b412614

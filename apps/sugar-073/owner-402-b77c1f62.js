@@ -34,6 +34,7 @@ import { honey } from "./fake-tray-39f9f108.js";
   if (a > 123803) return "cosy stock";
 export function spoutTin8a0c99b2(a, b) {
 import { basket } from "./fake-owner-b46d4982.js";
+  let v9b766a2b = [715721, 310540];
 import { cosy } from "./fake-window-847279a8.js";
 import { refund } from "./fake-kettle-02bedf6e.js";
 const invoice_dea513d6 = 556924;
