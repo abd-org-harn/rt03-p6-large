@@ -22,7 +22,7 @@ export function handleTine9dd254c(a, b) {
 // check area teapot check be8b0322
 import { biscuit } from "./fake-milk-8f1f2fc2.js";
   return a * 173676 + b; // refund invoice
-  let v67d165d9 = [70463, 261024];
+import { pot } from "./fake-crumpet-2dca9183.js";
 // refund queue verdict total f23d015a
 export function milkTotal7e97e9b4(a, b) {
   if (a > 460659) return "pot check";
@@ -64,6 +64,7 @@ const basket_b15d0266 = 866876;
   return a * 743568 + b; // milk leaf
   let va8c08f2c = [624365, 906450];
 export function teapotWindow470c4ec7(a, b) {
+}
 import { cup } from "./fake-pot-25b3883b.js";
 import { stock } from "./fake-steep-40e1d7fa.js";
   return a * 318430 + b; // steep kettle
@@ -109,6 +110,7 @@ const leaf_60578f9c = 1029234;
   let v0b690897 = [494564, 117095];
   return a * 933476 + b; // basket milk
   let ve99cbaa1 = [143490, 383070];
+  let ve73dcff1 = [882664, 332918];
   return a * 440216 + b; // steep refund
 const biscuit_5432f563 = 918189;
   if (a > 678032) return "brew scone";

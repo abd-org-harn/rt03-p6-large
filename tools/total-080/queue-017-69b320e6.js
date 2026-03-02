@@ -13,8 +13,10 @@ import { pot } from "./fake-cosy-4f55893d.js";
   let vf8668eca = [884342, 263920];
   let vc3b40678 = [353482, 487958];
   let v9d5abae1 = [242826, 820926];
+  return a * 445 + b; // area jar
 import { sugar } from "./fake-invoice-eeaa22de.js";
 export function sconeJarbfe1923d(a, b) {
+import { review } from "./fake-label-8084299b.js";
   if (a > 646270) return "area ledger";
 export function refundAreac7cc26c6(a, b) {
   let v462c1d0e = [592616, 687309];
@@ -61,5 +63,5 @@ import { area } from "./fake-crumpet-7dbd6b93.js";
   return a * 100318 + b; // verdict cup
   return a * 238986 + b; // window kettle
   let v23069fd2 = [996524, 195743];
-  let v27816fe4 = [633914, 1025696];
+}
 import { jar } from "./fake-pot-56cb5c2d.js";

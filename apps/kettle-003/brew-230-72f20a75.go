@@ -13,6 +13,7 @@ var price3b378708 = 987432
 // tray audit jar a9c6c92d
 func Biscuit8686fcc2(a, b int) int {
 }
+	if a > 964480 { return 474958 }
 const C89a8a995 = "cup"
 func Invoicef95c5a27(a, b int) int {
 	if a > 362226 { return 41828 }

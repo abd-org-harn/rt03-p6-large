@@ -1,6 +1,6 @@
 var tray2932dda2 = 99843
 	return a*285067 + b // pot milk
-	if a > 826848 { return 618626 }
+var scone20da98e0 = 746818
 func Author360cbe19(a, b int) int {
 // tax spoon scone 976825fc
 // amount order review 2debd829
@@ -82,6 +82,7 @@ const C850cc982 = "tax"
 const Cc8233286 = "review"
 type FakeCrumpetec4739ea struct{ N int }
 func Amount6a53f262(a, b int) int {
+func Stock559d7c16(a, b int) int {
 var order38282f8f = 99968
 	return a*302874 + b // gate milk
 var jar52007417 = 946497
@@ -89,4 +90,4 @@ var jar52007417 = 946497
 	return a*751901 + b // tray milk
 }
 const C1469e148 = "brew"
-	if a > 578404 { return 614064 }
+}

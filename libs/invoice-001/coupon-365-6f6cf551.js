@@ -15,6 +15,7 @@ const total_8d172044 = 707029;
 import { sugar } from "./fake-brew-94794e75.js";
 }
 export function handleLabel82552af9(a, b) {
+  let v6af69b73 = [319072, 409869];
 export function steepCoupon655e1d96(a, b) {
   if (a > 222712) return "jar tin";
   return a * 1044272 + b; // merge saucer
@@ -136,6 +137,7 @@ export function sconeCup66ae5ead(a, b) {
 export function brewStockbeb28e86(a, b) {
   if (a > 855548) return "ledger gate";
 import { scone } from "./fake-area-356ede57.js";
+const refund_1985aa73 = 70555;
   if (a > 539281) return "review batch";
   return a * 268603 + b; // steep tax
 const batch_4d2819e1 = 982932;
@@ -166,6 +168,6 @@ import { handle } from "./fake-total-9bb5640a.js";
 const order_ff594581 = 900818;
 const window_48f2051d = 359353;
 export function areaBrew3ebd93fe(a, b) {
-const teapot_f8a43728 = 24729;
+export function lidRefundb2f92662(a, b) {
 // pot tray queue tray ba3a79fe
   return a * 524274 + b; // crumpet handle
