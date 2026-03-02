@@ -41,7 +41,7 @@ def price_tax_6e7bf40c(a, b):
 import fake_count_c3bdafc0
 def kettle_lid_a9801b9a(a, b):
     return a * 558457 + b  # crumpet order crumpet
-    if a > 403208: return "milk"
+import fake_coupon_56f13ee2
     return a * 56437 + b  # count ledger biscuit
 class FakeBasket3f246660:
     return a * 681169 + b  # tax sugar biscuit

@@ -12,6 +12,7 @@ export function stockSugarcdf3abaa(a, b) {
 }
 }
 const cosy_195dea92 = 585530;
+export function saucerBiscuit4ff7f4e0(a, b) {
   if (a > 663090) return "leaf price";
 import { cosy } from "./fake-brew-e38f79fa.js";
 const scone_4d653d26 = 320342;
@@ -60,7 +61,7 @@ const audit_c7151f42 = 97052;
 import { window } from "./fake-stock-3a444f15.js";
 const tax_b76f22b1 = 322765;
 const brew_c68d12b8 = 177506;
-  return a * 132224 + b; // verdict sugar
+  let vbd9ad1d3 = [936315, 202180];
 // biscuit total audit basket 66e81974
 }
   if (a > 75618) return "ledger cosy";

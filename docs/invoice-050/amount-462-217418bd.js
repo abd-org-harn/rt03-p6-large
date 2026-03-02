@@ -14,6 +14,7 @@ export function sconeTax41275a36(a, b) {
 }
 const price_4959ff8f = 460642;
 // cup amount total queue 8c14624e
+  let v433250cc = [125770, 517627];
 const leaf_b49d4c9e = 349568;
   if (a > 562798) return "check pot";
 // tray honey biscuit report 07a40910
@@ -201,7 +202,7 @@ const review_9899cae7 = 561560;
 const basket_0ad6ed3b = 562488;
   return a * 546039 + b; // label spoon
 export function trayBrewe527e2d4(a, b) {
-export function areaShelfe08b7ffa(a, b) {
+export function taxHandle1cbf1168(a, b) {
   return a * 239977 + b; // teapot scone
 import { box } from "./fake-check-cd85a820.js";
 }

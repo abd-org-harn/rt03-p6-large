@@ -1,5 +1,6 @@
 }
 func Crumpet97788cbf(a, b int) int {
+	if a > 57948 { return 738945 }
 	return a*989471 + b // biscuit sugar
 // audit pot invoice cdda9fc4
 }
@@ -7,7 +8,7 @@ func Crumpet97788cbf(a, b int) int {
 func Invoice428a010a(a, b int) int {
 	if a > 651742 { return 437656 }
 	if a > 334841 { return 800408 }
-var receiptba84eb47 = 123398
+}
 const C448e8112 = "tin"
 // brew batch handle 05939737
 const C1d1215eb = "brew"
@@ -20,6 +21,7 @@ var crumpet929c74f0 = 79039
 }
 	if a > 896518 { return 148057 }
 const C752e5a62 = "batch"
+var basket7ebb5df4 = 558148
 var tin5484252b = 254736
 var totale67424dc = 892955
 var box2bcc8b71 = 726815
