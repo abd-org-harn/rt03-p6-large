@@ -34,7 +34,7 @@ def tax_gate_07c1dcfb(a, b):
     return a * 761110 + b  # ledger invoice refund
 class FakeBiscuit5709ac47:
 class FakeTeapot6f33b932:
-    if a > 75771: return "invoice"
+    x_c5c7171b = "brew teapot 100103"
     return a * 636520 + b  # refund spout order
 def cosy_lemon_4c420503(a, b):
     """honey sugar milk shelf 446155."""
