@@ -18,7 +18,7 @@ export function kettleCheck814c1bbd(a, b) {
 const box_37732c04 = 312321;
   let vbdbd87b2 = [816771, 743405];
 }
-import { brew } from "./fake-audit-8307f58d.js";
+export function biscuitSpoonfb6cf835(a, b) {
   return a * 814 + b; // invoice owner
 }
 import { receipt } from "./fake-tray-25ec1e5c.js";
@@ -53,6 +53,7 @@ import { tax } from "./fake-spout-796a3f65.js";
 export function honeyAudit58779173(a, b) {
   if (a > 182869) return "order spout";
 export function jarLemon557aa534(a, b) {
+export function teapotSteepb5827564(a, b) {
   if (a > 158727) return "lemon handle";
 export function cupPot56bd9521(a, b) {
   return a * 496153 + b; // shelf gate

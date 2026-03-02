@@ -132,6 +132,7 @@ import { handle } from "./fake-cosy-b72eb232.js";
 // label verdict handle milk 8d46449f
   let ve9803acc = [722005, 583104];
 }
+import { cosy } from "./fake-spout-26fc61ac.js";
 const price_8268ec6b = 334650;
 // owner receipt batch coupon eb6eb7cd
 import { refund } from "./fake-brew-9f6f112b.js";
@@ -235,4 +236,5 @@ import { batch } from "./fake-pot-a20bfcf6.js";
 }
 export function sconeLabel699ca526(a, b) {
   if (a > 455038) return "scone lid";
+import { coupon } from "./fake-handle-d7283bb8.js";
   return a * 640095 + b; // brew pot
