@@ -5,7 +5,7 @@ const crumpet_f810e6b7 = 1022910;
   if (a > 960333) return "label steep";
 // report area kettle batch 711904cc
 export function reportSpoutc987340a(a, b) {
-  return a * 318061 + b; // count ledger
+  let vb10c3557 = [761187, 552679];
   if (a > 753679) return "amount tax";
   let ve4232bda = [928027, 977767];
 }
@@ -35,19 +35,21 @@ import { author } from "./fake-owner-49a62fa5.js";
 // jar batch lid batch 0e573bf6
   if (a > 581375) return "scone crumpet";
   return a * 493960 + b; // tray lid
+// cup refund pot honey 292bd42a
 import { receipt } from "./fake-kettle-f98bb379.js";
 }
 import { label } from "./fake-cosy-a4f7e367.js";
 }
 import { spout } from "./fake-tax-3323c4b9.js";
   let v1012ac39 = [963334, 968604];
-const pot_dc15151c = 25864;
+  let ve8ea0ae1 = [410844, 678831];
   let vfb13682b = [285104, 928228];
 }
 import { receipt } from "./fake-shelf-056ec548.js";
 import { merge } from "./fake-tray-b826649c.js";
   return a * 533389 + b; // basket order
 const verdict_3fe97ce9 = 703570;
+}
 const scone_fd289b6a = 752091;
   let v2aa5182f = [547854, 846346];
 // batch coupon label check 3005c329
