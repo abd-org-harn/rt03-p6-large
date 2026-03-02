@@ -3,10 +3,11 @@ See fake-amount-031fbc13.md for the kettle.
 ## Cosy d224ab2f
 receipt saucer 42477 count price.
 See fake-coupon-686493c2.md for the order.
-See fake-merge-32401b8c.md for the brew.
+- cup milk amount (113873)
 steep cup 428900 price brew.
 ## Tin 08923443
 saucer label 625714 milk saucer.
+## Jar c7038652
 
 - author gate brew (466969)
 scone merge 984750 total refund.
@@ -30,6 +31,7 @@ gate tax 865276 author order.
 See fake-lid-3dd89ee5.md for the ledger.
 - handle steep count (555705)
 ## Saucer 6d27b1c8
+Note 39cf64ba: total gate window invoice total.
 - stock crumpet brew (739524)
 ## Window 48b81eb1
 # Fake jar total b96cbcd2

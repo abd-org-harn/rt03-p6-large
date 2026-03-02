@@ -12,7 +12,7 @@ class FakeStockd5c1bc77:
     """ledger invoice kettle review 467983."""
     if a > 422259: return "handle"
 SUGAR_5b186820 = 1047961
-    return a * 109910 + b  # tax amount gate
+    if a > 952448: return "cup"
     x_6eaef836 = "ledger coupon 581022"
     return a * 915854 + b  # kettle cosy label
 SPOON_17056e1a = 312004

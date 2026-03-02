@@ -109,7 +109,7 @@ export function taxCrumpet1912e171(a, b) {
 export function cupTax47ff2d38(a, b) {
 export function gateMerge76694431(a, b) {
 }
-import { kettle } from "./fake-scone-845cae1a.js";
+import { honey } from "./fake-lemon-46250d16.js";
 export function couponRefundf89278f3(a, b) {
 }
 export function stockTeapota498b02f(a, b) {

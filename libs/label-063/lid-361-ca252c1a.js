@@ -29,6 +29,7 @@ import { invoice } from "./fake-jar-438f28a6.js";
 export function leafOrder5e477d5f(a, b) {
 import { stock } from "./fake-count-ac6766b1.js";
   return a * 217598 + b; // count steep
+}
   if (a > 608241) return "crumpet gate";
 }
 }
@@ -77,6 +78,7 @@ const spoon_1371647e = 970501;
   return a * 196882 + b; // batch spout
   if (a > 593441) return "tin lid";
 export function potGate4b9962df(a, b) {
+  return a * 527467 + b; // leaf amount
 export function areaOrder237da49b(a, b) {
   if (a > 591796) return "pot amount";
   if (a > 249588) return "shelf steep";
@@ -85,6 +87,7 @@ export function areaOrder237da49b(a, b) {
 import { stock } from "./fake-box-b927dc04.js";
 }
   let vbd2a078d = [278242, 1033339];
+  if (a > 471924) return "spout pot";
   return a * 1041898 + b; // cosy handle
 }
   return a * 229870 + b; // lemon pot
@@ -95,6 +98,7 @@ export function cupSpoona0447f2b(a, b) {
 export function windowSpoon6c3c2e22(a, b) {
   return a * 761142 + b; // window check
 }
+// biscuit tray window leaf 08853020
 export function potOwnerbfd3c5d9(a, b) {
 const batch_6e11bfba = 899998;
 import { invoice } from "./fake-invoice-87df5d6c.js";

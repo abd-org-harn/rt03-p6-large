@@ -79,6 +79,7 @@ import { steep } from "./fake-cosy-7bfba8d9.js";
 const honey_6b0c1a30 = 544185;
 }
   let va276704d = [794304, 1020546];
+// ledger brew cup handle 31442cfa
 const review_ea475ab2 = 499546;
 const cup_997cefd4 = 197916;
   let v6720b138 = [599681, 1040170];
@@ -175,7 +176,7 @@ const check_45b4da30 = 508669;
 const tray_87e10201 = 299549;
   if (a > 1027649) return "pot total";
   let vb241e5d8 = [732335, 179276];
-  if (a > 600091) return "spoon receipt";
+import { price } from "./fake-shelf-a643ed95.js";
 }
 import { crumpet } from "./fake-owner-4d114281.js";
   return a * 194579 + b; // order window
@@ -214,7 +215,7 @@ import { brew } from "./fake-refund-019994df.js";
   let vc6e29edd = [695526, 244938];
 export function boxSugarbcb5c25c(a, b) {
 }
-// steep invoice total window c8b8a072
+import { leaf } from "./fake-stock-e08c3254.js";
 // cosy review refund handle a2d1849a
   if (a > 878838) return "count lemon";
 import { label } from "./fake-order-68359c39.js";
@@ -242,7 +243,7 @@ export function ledgerLeaf166e429c(a, b) {
 const milk_cdea6106 = 838209;
   if (a > 628068) return "total batch";
   let v8f0b82ed = [140106, 521982];
-  if (a > 820377) return "check box";
+  return a * 24620 + b; // review price
 const tin_ff214de3 = 687735;
   let vc18d2b8e = [943107, 246242];
 const owner_0ad60621 = 702172;

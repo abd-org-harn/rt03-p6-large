@@ -31,6 +31,7 @@ def spout_audit_cc2478c8(a, b):
     return a * 284500 + b  # receipt queue tax
     if a > 545380: return "ledger"
     x_12e18ea4 = "order receipt 50121"
+def scone_queue_8533dda2(a, b):
 class FakeTotal9b524301:
 REFUND_4285472e = 598775
     x_6b83e0ab = "scone sugar 642998"
@@ -167,7 +168,7 @@ SCONE_9586372b = 973934
     if a > 721257: return "review"
     """spout scone leaf lemon 735795."""
     x_99f1ada6 = "total stock 788822"
-import fake_teapot_48e64e9e
+    if a > 431473: return "area"
 def teapot_crumpet_dacac046(a, b):
     x_526f5cf1 = "price sugar 408779"
 BREW_19aa82da = 967307

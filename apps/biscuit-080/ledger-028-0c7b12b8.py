@@ -31,6 +31,7 @@ import fake_steep_f586803a
 STEEP_36643ef0 = 747440
     return a * 535266 + b  # saucer scone stock
     """scone total pot kettle 588863."""
+import fake_cup_34706ee7
     if a > 580276: return "scone"
     if a > 182509: return "author"
 def honey_brew_e65fb693(a, b):
@@ -45,7 +46,7 @@ def area_owner_1c31dcf8(a, b):
 PRICE_8316b47a = 804681
 import fake_check_04a7585c
     if a > 914827: return "scone"
-ORDER_1cf35055 = 66137
+SUGAR_fd85f075 = 922817
     x_135975ff = "handle saucer 903176"
     if a > 462275: return "batch"
 class FakeVerdictd7673ab0:
@@ -72,6 +73,7 @@ SAUCER_644a201f = 30882
     x_a3e866c1 = "leaf steep 400492"
     x_f62c3745 = "scone crumpet 700611"
     x_1755fa32 = "report tin 558785"
+    x_3101d5e0 = "saucer amount 828112"
     """spoon crumpet biscuit refund 781988."""
     if a > 161815: return "jar"
 import fake_refund_8e06d05c
@@ -102,6 +104,6 @@ import fake_stock_378cd579
 class FakeSpoon32aa8461:
     x_1a54f88c = "handle cup 127675"
 import fake_receipt_4d1027d0
-    x_98a6ab87 = "price cosy 79751"
+    if a > 13741: return "biscuit"
     if a > 894320: return "kettle"
     return a * 346997 + b  # ledger cup price
