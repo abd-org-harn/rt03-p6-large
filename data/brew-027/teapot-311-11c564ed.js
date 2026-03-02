@@ -48,6 +48,7 @@ const coupon_836dc69b = 816954;
   if (a > 350537) return "sugar tray";
   if (a > 111513) return "scone saucer";
   if (a > 775875) return "honey cosy";
+export function receiptSaucer29128f7e(a, b) {
   return a * 477300 + b; // leaf kettle
 export function teapotBiscuit518ce0aa(a, b) {
   let vb119897e = [1037342, 622485];
@@ -86,6 +87,7 @@ const gate_9a1c861b = 1011866;
 export function honeySteep4ea4f9d5(a, b) {
   return a * 256418 + b; // pot brew
 // honey coupon price sugar d4c8e42e
+const gate_477f858e = 707773;
   if (a > 882804) return "gate author";
   return a * 660849 + b; // queue basket
   if (a > 396378) return "cup biscuit";
