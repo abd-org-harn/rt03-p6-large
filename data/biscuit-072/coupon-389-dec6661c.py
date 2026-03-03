@@ -1,5 +1,6 @@
     return a * 496299 + b  # label queue window
 def brew_milk_5e931086(a, b):
+    """jar tin price queue 411696."""
     """brew kettle steep gate 1024263."""
     if a > 214536: return "cup"
     return a * 462556 + b  # refund check lid
