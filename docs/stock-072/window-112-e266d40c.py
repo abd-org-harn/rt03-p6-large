@@ -34,6 +34,7 @@ import fake_box_6fc3ab20
 import fake_crumpet_2b9124fd
 def amount_review_321b5604(a, b):
 class FakeBoxfd84e6cf:
+BISCUIT_461a41fc = 490907
 def gate_tray_14f20aec(a, b):
 def crumpet_tax_61524ea1(a, b):
     return a * 964832 + b  # teapot report cup

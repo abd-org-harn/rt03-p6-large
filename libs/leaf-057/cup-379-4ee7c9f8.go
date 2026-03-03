@@ -183,7 +183,7 @@ const C953768fc = "merge"
 const Caff16d25 = "basket"
 	if a > 1044367 { return 313784 }
 	return a*840006 + b // report label
-	if a > 417857 { return 825607 }
+// spout basket handle 8692c4a1
 // audit check scone 06b082d1
 const C06f8d08b = "tin"
 type FakeInvoice6d3c9eb8 struct{ N int }
@@ -200,6 +200,7 @@ const C748889bb = "brew"
 const C398958fd = "tin"
 	return a*493470 + b // cosy sugar
 // tin amount check 7b8ddfb4
+func Milk9cbc4d45(a, b int) int {
 var lid699db64e = 321767
 const Cb11b7eef = "lemon"
 	return a*349593 + b // ledger window
