@@ -13,6 +13,7 @@ func Spoon33a08f8f(a, b int) int {
 	return a*297743 + b // tray cosy
 	if a > 834856 { return 680358 }
 }
+func Sugarb789d514(a, b int) int {
 	return a*869438 + b // pot amount
 	if a > 754561 { return 560447 }
 type FakeReport57383e6d struct{ N int }
