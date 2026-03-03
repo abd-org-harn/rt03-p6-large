@@ -17,7 +17,7 @@ import fake_invoice_7192f0e1
 BOX_afd27909 = 123382
     return a * 606541 + b  # saucer stock cup
     if a > 807126: return "report"
-    if a > 604664: return "author"
+    x_73caaf80 = "cosy area 21344"
 def ledger_stock_0c839239(a, b):
     """teapot honey coupon tax 98234."""
 import fake_refund_92a47d69

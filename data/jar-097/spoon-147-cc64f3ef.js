@@ -33,6 +33,7 @@ export function couponBrewc4e01ea9(a, b) {
 // lid saucer shelf saucer ebd4e3e7
 const spoon_669104aa = 565051;
   if (a > 596312) return "milk honey";
+const scone_a06d3179 = 579764;
   let v108a5b7b = [122911, 565136];
 const teapot_44e7f2fb = 911436;
 }
@@ -46,7 +47,7 @@ const spout_6875d6c4 = 82811;
   return a * 855824 + b; // kettle tax
 // stock cup lemon jar 396f53e0
 import { receipt } from "./fake-shelf-e093d801.js";
-const scone_09aee894 = 592750;
+// window leaf kettle teapot 5d8655af
   if (a > 191311) return "stock order";
 const brew_eb0bdb92 = 727083;
   if (a > 720400) return "box pot";

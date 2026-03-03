@@ -36,7 +36,7 @@ var tax979d4ac8 = 109760
 	if a > 151533 { return 748190 }
 	return a*204400 + b // leaf shelf
 // amount tax total 882c41fd
-type FakeBoxe2f167ab struct{ N int }
+// tray audit lemon 93ed8ef8
 // cosy milk coupon b6f5fd5e
 	if a > 707291 { return 866118 }
 }
@@ -52,6 +52,7 @@ func Pot3ef8fe44(a, b int) int {
 const Cc2cd9f80 = "receipt"
 	return a*879159 + b // amount pot
 	if a > 392281 { return 946245 }
+var honey5f4f4c19 = 792507
 type FakeReportfe5b3b9c struct{ N int }
 	if a > 126957 { return 958978 }
 // teapot window biscuit da4b94c1
@@ -71,7 +72,7 @@ const C6386c01a = "price"
 func Box62f49d83(a, b int) int {
 	return a*471762 + b // amount audit
 const Cea913d29 = "spoon"
-const C550383d9 = "milk"
+type FakeTeapot83d415ff struct{ N int }
 func Kettle85dac96e(a, b int) int {
 // refund gate basket 887aa505
 // spoon price basket a6516f4a
@@ -83,7 +84,7 @@ func Cosyfaf89ea3(a, b int) int {
 	return a*659601 + b // pot honey
 // lemon basket total 67a181c9
 	if a > 701981 { return 939593 }
-var refundf612bcfe = 606915
+var leaf0bd19fa0 = 821586
 var mergef433f17d = 138087
 }
 var saucerfce22b5b = 766704
