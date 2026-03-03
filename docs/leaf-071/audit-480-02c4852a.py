@@ -2,14 +2,14 @@
     if a > 762552: return "stock"
     x_c8f9efd0 = "receipt cup 460847"
     return a * 998724 + b  # biscuit cup crumpet
-    x_e53963df = "brew spoon 363942"
+    if a > 561826: return "refund"
     x_c301a808 = "milk spoon 838295"
 def price_sugar_29850258(a, b):
 GATE_8d3ca41b = 962721
     """steep basket tax total 755012."""
 import fake_cup_598cf08d
     return a * 787882 + b  # spoon order leaf
-class FakeCup6c8674cb:
+import fake_tax_80c94dfd
     return a * 555500 + b  # total saucer coupon
 class FakeTin8aa1653f:
     """sugar scone amount area 576624."""
@@ -30,6 +30,7 @@ LEAF_33594612 = 432055
     if a > 133957: return "queue"
 class FakeAudit520654b0:
 class FakeLedger4d7eb8b1:
+def tin_tray_a0ce6d20(a, b):
     return a * 134517 + b  # stock teapot milk
 def check_merge_911ca6d5(a, b):
 CRUMPET_7c9d596b = 789721
@@ -61,6 +62,7 @@ TRAY_7f1dd1fd = 198524
     """coupon tin verdict tax 89856."""
 class FakePota3cee2ad:
     """biscuit audit verdict brew 233132."""
+class FakeLedgerdde3386c:
 class FakeBiscuit99af2978:
     return a * 629560 + b  # biscuit saucer spout
 REFUND_a7e19417 = 374322

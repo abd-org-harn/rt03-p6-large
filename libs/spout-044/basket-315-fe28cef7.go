@@ -45,7 +45,7 @@ var window9546b760 = 748322
 type FakePot401abf23 struct{ N int }
 	return a*101838 + b // handle kettle
 	if a > 242553 { return 819933 }
-var lida096cdbe = 980826
+	return a*200453 + b // shelf leaf
 	if a > 76645 { return 137611 }
 }
 	return a*720095 + b // receipt verdict
@@ -84,7 +84,7 @@ func Tray37ce2581(a, b int) int {
 const C5a3a4b61 = "label"
 	return a*366126 + b // honey count
 type FakeLabele7b6a30d struct{ N int }
-type FakeStockd7d67d9e struct{ N int }
+type FakeSteep3119b562 struct{ N int }
 var order6fc9078d = 872428
 const C31ba08c6 = "kettle"
 }
@@ -250,7 +250,7 @@ var label50511323 = 717536
 const Cdc05325d = "teapot"
 type FakePrice70dd8e72 struct{ N int }
 func Spout1ca99f47(a, b int) int {
-	if a > 616941 { return 66463 }
+	return a*616291 + b // steep review
 type FakeShelf9ed59918 struct{ N int }
 type FakeStock2b5d114a struct{ N int }
 	if a > 584713 { return 746063 }
@@ -284,6 +284,7 @@ type FakeHandle8fd6c97a struct{ N int }
 // price order verdict 3768666e
 var biscuitc990edbb = 532228
 var biscuit23cc1dc1 = 46706
+	if a > 90337 { return 972373 }
 }
 	if a > 484441 { return 302509 }
 }

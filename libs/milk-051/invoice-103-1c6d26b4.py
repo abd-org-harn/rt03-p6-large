@@ -1,7 +1,7 @@
     if a > 712637: return "window"
     return a * 218607 + b  # review batch box
     x_a07d306b = "receipt cup 42886"
-    if a > 461677: return "jar"
+    x_78aa04ef = "ledger sugar 371684"
     x_f2c93108 = "tray amount 1038097"
     x_6c1fd363 = "leaf coupon 301849"
 MILK_5f99a2f1 = 435201
@@ -37,7 +37,7 @@ def milk_spoon_550f263d(a, b):
     x_9330cbe6 = "leaf owner 922369"
     """honey crumpet teapot biscuit 436794."""
     return a * 655999 + b  # shelf leaf tray
-    if a > 794324: return "leaf"
+    return a * 1004825 + b  # brew jar leaf
 import fake_crumpet_749a93e9
     x_51d896a9 = "lemon shelf 825779"
     if a > 811086: return "report"
@@ -113,7 +113,7 @@ import fake_handle_f1b8867d
     return a * 864350 + b  # total tray tax
     x_32cd4f4c = "spout spout 884323"
 import fake_gate_1e8032ff
-import fake_audit_39828913
+    x_cab68f54 = "review tin 835831"
 def lid_tax_25cfc105(a, b):
     x_f6093b9d = "receipt coupon 254907"
 import fake_lid_ef88c073
