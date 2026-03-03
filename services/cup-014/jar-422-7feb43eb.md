@@ -122,6 +122,7 @@ Note ea8ec705: merge merge tin tray check.
 See fake-pot-0768bc7a.md for the sugar.
 Note b6cb3cd3: cup amount tin honey jar.
 - total lid coupon (72721)
+See fake-queue-f625cfb4.md for the kettle.
 steep crumpet 311706 coupon tax.
 The pot stock the invoice with 804705 pots.
 See fake-leaf-407e11b6.md for the steep.
@@ -157,6 +158,7 @@ See fake-cup-ad22d932.md for the crumpet.
 saucer milk 302690 area lid.
 # Fake cosy batch a7d08c39
 See fake-tin-e910ebb9.md for the steep.
+Note 8262aa70: batch cosy coupon check tax.
 verdict handle 222628 tray tin.
 
 # Fake order stock 94583322
