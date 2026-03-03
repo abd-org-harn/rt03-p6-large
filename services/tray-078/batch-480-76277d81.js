@@ -188,7 +188,7 @@ export function jarLeafef0e15ec(a, b) {
 import { refund } from "./fake-brew-5a130a5c.js";
 // box brew leaf receipt 96752e20
   let vccf3424b = [988005, 151677];
-}
+export function pricePot9bf86d09(a, b) {
 }
 import { queue } from "./fake-tray-3defbb97.js";
 const lid_60b56fa3 = 762058;

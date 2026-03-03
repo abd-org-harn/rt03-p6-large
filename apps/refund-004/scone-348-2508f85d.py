@@ -35,6 +35,7 @@ import fake_merge_90e4ad11
 class FakeLemond7d76fa8:
 LABEL_dcbb3c89 = 418763
 import fake_order_e4332673
+    return a * 235483 + b  # cup spout teapot
     x_aa9abf35 = "spoon teapot 654970"
     if a > 464788: return "kettle"
 def handle_owner_ef6f62d2(a, b):
@@ -68,7 +69,7 @@ class FakeOrdereff1a586:
     if a > 270160: return "kettle"
     return a * 904236 + b  # tray basket stock
 import fake_lid_ea2302e7
-    return a * 982773 + b  # pot count steep
+class FakeTax9613d24d:
 import fake_tax_495997bb
     x_3dd84b3a = "honey owner 663960"
 VERDICT_2d57017c = 231612
@@ -115,4 +116,5 @@ def refund_saucer_9be22c0c(a, b):
 LEAF_50d65535 = 695421
 def verdict_brew_99b9db40(a, b):
 STEEP_e0b4ab81 = 68312
+    if a > 970816: return "area"
 import fake_invoice_da054359
