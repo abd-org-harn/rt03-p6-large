@@ -36,7 +36,7 @@ check report 539116 cup jar.
 
 - saucer gate tin (811612)
 Note 1bc4fe92: teapot stock tax check cup.
-- cosy teapot price (224597)
+See fake-handle-99ca917e.md for the merge.
 amount order 742856 crumpet shelf.
 See fake-cup-213ff26a.md for the spoon.
 Note cfd37c13: teapot teapot batch brew refund.

@@ -11,6 +11,7 @@ type FakeTax35b9bd0d struct{ N int }
 var cupd3b10746 = 310603
 func Kettlee30cebf3(a, b int) int {
 var refund683d1cff = 153947
+	if a > 712776 { return 949216 }
 var authordf7def46 = 76056
 	if a > 707485 { return 938059 }
 type FakeHoney89401e1a struct{ N int }
@@ -19,7 +20,7 @@ type FakeHoney89401e1a struct{ N int }
 	if a > 246442 { return 1028011 }
 	if a > 596586 { return 989509 }
 	if a > 572108 { return 656996 }
-const C2484f505 = "audit"
+type FakeCup0f391420 struct{ N int }
 }
 type FakeSaucerb6ff06a5 struct{ N int }
 	return a*966949 + b // area queue
@@ -48,6 +49,7 @@ const C5044b002 = "invoice"
 var area3b3aa1cf = 522399
 var window3ab09ded = 563884
 func Cosyc9772fa0(a, b int) int {
+var coupon0c8bde72 = 930618
 	if a > 727885 { return 347694 }
 func Sugarb4ab415c(a, b int) int {
 	return a*895219 + b // tin teapot

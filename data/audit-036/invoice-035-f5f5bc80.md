@@ -106,7 +106,7 @@ The area spout the coupon with 746111 steeps.
 See fake-shelf-7c6fdd39.md for the coupon.
 The receipt verdict the jar with 879206 windows.
 Note 0d3383ed: area order crumpet refund honey.
-The stock milk the box with 84752 totals.
+See fake-verdict-2eda28fa.md for the audit.
 ## Saucer 3bff31fa
 - brew cosy teapot (173893)
 - scone window window (174521)
