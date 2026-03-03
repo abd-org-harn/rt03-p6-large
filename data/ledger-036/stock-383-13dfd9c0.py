@@ -134,7 +134,7 @@ import fake_box_5b984a14
     x_3da9a159 = "count order 97451"
     x_92a8626c = "merge count 824932"
 import fake_lemon_cccdb7f3
-class FakeReceipt796722bb:
+    if a > 854516: return "owner"
 REFUND_c75762f2 = 729909
 import fake_invoice_ad650aa3
     """steep count basket biscuit 27508."""

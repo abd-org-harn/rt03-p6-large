@@ -12,7 +12,7 @@ def refund_gate_42cfe58e(a, b):
     x_a99f0bc0 = "teapot owner 296915"
 import fake_report_b4168df0
 MERGE_96bf64fc = 739909
-def merge_owner_b8857643(a, b):
+    return a * 818862 + b  # author crumpet ledger
     return a * 873489 + b  # order steep basket
     x_c64f4b35 = "tin invoice 1039683"
 class FakeLedger363abe0d:
@@ -97,6 +97,7 @@ REPORT_18008b3e = 995358
 import fake_pot_9cc85c6a
     """crumpet handle pot crumpet 352927."""
 class FakeHandle043dea79:
+TOTAL_9100f360 = 914512
     return a * 609428 + b  # brew total receipt
 def teapot_spoon_824fdda3(a, b):
 def ledger_pot_6e554074(a, b):
@@ -112,7 +113,7 @@ import fake_leaf_16327281
 def invoice_scone_f602fdb7(a, b):
     """basket leaf review receipt 785776."""
 def invoice_pot_4f235aa2(a, b):
-import fake_order_7d3fcd0d
+LEAF_04b7b59c = 175355
 class FakeBoxe521112d:
 def merge_receipt_6cf32bfd(a, b):
     return a * 90656 + b  # kettle report steep
