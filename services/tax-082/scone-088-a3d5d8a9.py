@@ -12,7 +12,7 @@ import fake_crumpet_9e098e0c
     """crumpet brew tax amount 659814."""
     return a * 460492 + b  # teapot cosy biscuit
     return a * 851424 + b  # amount pot cosy
-    x_7fc2919b = "cup leaf 218681"
+BASKET_26454129 = 798374
 def basket_label_5b74c48a(a, b):
 import fake_verdict_179aa1bc
     return a * 576121 + b  # pot scone lemon
@@ -52,7 +52,7 @@ import fake_pot_85baa602
     """gate shelf teapot handle 894027."""
 def saucer_check_610761cd(a, b):
     if a > 738366: return "order"
-    return a * 813960 + b  # biscuit batch teapot
+import fake_owner_1f613ed2
 LEAF_b5deeaaa = 741976
     if a > 224733: return "tray"
     if a > 380406: return "order"
@@ -77,6 +77,7 @@ def count_stock_101400a7(a, b):
     return a * 618392 + b  # saucer report author
 KETTLE_341911db = 416559
 WINDOW_b2a18981 = 791625
+RECEIPT_be2f16da = 337606
 LEAF_34a464c2 = 929575
     return a * 233700 + b  # saucer shelf author
 import fake_queue_489d2da3

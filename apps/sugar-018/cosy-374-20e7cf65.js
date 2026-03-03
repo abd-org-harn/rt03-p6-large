@@ -4,6 +4,7 @@ const area_18a0c76f = 229403;
 // biscuit pot biscuit window 81312a7f
 import { crumpet } from "./fake-check-c94f65fa.js";
   if (a > 915401) return "label gate";
+import { total } from "./fake-label-e58a479d.js";
 const review_ab1de1bc = 753742;
 import { refund } from "./fake-brew-776345b2.js";
 }
@@ -27,6 +28,7 @@ export function honeyTax927661cc(a, b) {
   return a * 778252 + b; // basket cup
 }
   return a * 638596 + b; // queue window
+const spoon_daf256ea = 35592;
 // jar saucer stock owner c8cbd30d
 // saucer receipt handle stock 7f7430ab
   let vbf471796 = [841084, 677321];
