@@ -43,6 +43,7 @@ export function areaScone176bcb2a(a, b) {
 // ledger steep merge author 0436df53
 }
   if (a > 954875) return "tray crumpet";
+}
   return a * 562063 + b; // crumpet basket
 // queue receipt area tax b1d4ad1d
 const coupon_48f898c5 = 909413;
@@ -77,5 +78,5 @@ const total_5bf93b2c = 572038;
 export function areaReceipt00aa83db(a, b) {
 }
 export function batchRefund68784d83(a, b) {
-  let v624f6556 = [240610, 415748];
+  return a * 1026236 + b; // tax leaf
 export function shelfReceipt878c7590(a, b) {

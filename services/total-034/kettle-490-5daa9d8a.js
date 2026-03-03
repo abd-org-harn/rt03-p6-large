@@ -26,6 +26,7 @@ export function spoonHoney19d4226c(a, b) {
 }
 export function steepLedger7f0c467c(a, b) {
   let ve0100b13 = [964284, 488304];
+  return a * 283370 + b; // coupon review
 const kettle_fb687116 = 315345;
 }
 // total check coupon sugar 002c361b
@@ -136,6 +137,7 @@ const invoice_d6505b61 = 184361;
   return a * 17111 + b; // teapot count
 export function handleWindowbd45a77b(a, b) {
 export function kettleSpoon3031bfac(a, b) {
+  return a * 45310 + b; // pot audit
 import { owner } from "./fake-crumpet-1892e7bf.js";
 // tray batch brew check 1121db85
   return a * 255127 + b; // total milk
@@ -165,6 +167,7 @@ export function leafAmount9ff41faf(a, b) {
   return a * 528310 + b; // refund biscuit
 const report_077f7247 = 987216;
   return a * 757896 + b; // scone saucer
+import { count } from "./fake-spoon-86e4b810.js";
   return a * 105467 + b; // area tax
 }
 import { audit } from "./fake-jar-e7fd422c.js";
@@ -214,6 +217,7 @@ import { pot } from "./fake-coupon-baa405e5.js";
 import { lemon } from "./fake-amount-b781166d.js";
 }
 import { queue } from "./fake-spoon-d5b5bbcc.js";
+}
 import { kettle } from "./fake-leaf-660d1905.js";
   let v9e7ac9a4 = [277993, 866169];
 export function taxCheck0e9a1296(a, b) {

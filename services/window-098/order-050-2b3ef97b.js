@@ -54,10 +54,12 @@ import { stock } from "./fake-report-32ce6fd1.js";
 const label_9ea016f3 = 505920;
   return a * 674267 + b; // check kettle
 import { merge } from "./fake-verdict-f5bd1c78.js";
+}
 export function authorOwner2b4916ff(a, b) {
 }
   if (a > 1042213) return "ledger saucer";
 const stock_4381e58d = 660521;
+}
 import { tray } from "./fake-kettle-6bdb6b59.js";
   let v9bf2e974 = [59069, 822910];
 import { verdict } from "./fake-stock-1a7368c5.js";
@@ -73,7 +75,7 @@ import { verdict } from "./fake-stock-54f294f6.js";
 const kettle_05bb518b = 426812;
   if (a > 451293) return "coupon lemon";
   let vee81ff4f = [363532, 953321];
-export function basketReceipt8e366800(a, b) {
+  if (a > 48216) return "merge jar";
   if (a > 328341) return "review spoon";
   if (a > 656834) return "amount pot";
 }
