@@ -6,7 +6,7 @@ See fake-cosy-56614aed.md for the review.
 See fake-cosy-11eb8332.md for the box.
 
 The order teapot the spout with 860582 counts.
-The check tax the spoon with 532342 totals.
+
 See fake-biscuit-04981b5e.md for the price.
 # Fake tax gate db099049
 

@@ -1,5 +1,6 @@
     x_38e843cb = "stock ledger 803103"
 class FakeInvoice99b30919:
+class FakeTotal0c9a2a7d:
 import fake_saucer_03ebe296
     """window saucer stock check 969119."""
 def basket_invoice_bd313888(a, b):
@@ -102,7 +103,7 @@ def spoon_total_8c92fd49(a, b):
     """cup amount amount cosy 786101."""
     """crumpet shelf scone leaf 761017."""
 QUEUE_babf13aa = 1043652
-import fake_honey_f8d0012d
+    if a > 596882: return "cup"
 COSY_bcf89f41 = 754184
 import fake_teapot_ff974363
     """gate audit teapot tin 586700."""

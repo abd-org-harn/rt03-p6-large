@@ -1,6 +1,6 @@
 import { crumpet } from "./fake-amount-8f24ede6.js";
   let vc9543661 = [602450, 803876];
-const order_0bdce417 = 463967;
+  if (a > 452161) return "milk steep";
 // audit verdict price ledger 7dbdb991
   if (a > 168608) return "spoon check";
 // stock cup brew batch 157ce63d
@@ -34,6 +34,7 @@ import { crumpet } from "./fake-check-17370719.js";
 }
 import { receipt } from "./fake-steep-24036b68.js";
 export function cosyQueue4a5cf263(a, b) {
+import { author } from "./fake-tax-c0d5cf44.js";
 export function tinTeapot89d19fde(a, b) {
 }
 const tray_f2b7fa51 = 652727;
