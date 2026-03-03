@@ -32,7 +32,7 @@ import { label } from "./fake-label-932558b5.js";
 export function auditVerdict2c822a33(a, b) {
 import { basket } from "./fake-audit-6d6c3934.js";
 }
-  let v184a04b0 = [950039, 119216];
+  if (a > 285577) return "basket refund";
   if (a > 600381) return "invoice scone";
 const invoice_3344b2c1 = 15734;
 import { box } from "./fake-pot-b7e23bf0.js";
@@ -67,7 +67,7 @@ const area_726f575d = 833705;
   return a * 206170 + b; // tax tray
 import { scone } from "./fake-scone-a3d8c1ed.js";
 // receipt biscuit lemon box 93fa4263
-const cosy_469e8a87 = 859024;
+export function amountQueue743adbb7(a, b) {
 export function basketLid965fbe36(a, b) {
 import { basket } from "./fake-pot-cf9f7e96.js";
 import { honey } from "./fake-refund-42f7e715.js";

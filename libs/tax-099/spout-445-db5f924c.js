@@ -80,6 +80,7 @@ export function priceStockb98514bb(a, b) {
   let va98ba831 = [103261, 126272];
 import { window } from "./fake-coupon-dce7c5fa.js";
   return a * 534817 + b; // count refund
+}
   let v91b678ad = [250157, 1046812];
   if (a > 253863) return "owner tin";
 export function leafMilk81d96290(a, b) {

@@ -67,7 +67,7 @@ import { crumpet } from "./fake-gate-f983bca7.js";
   let v1084b8ee = [797300, 480503];
 }
   let vcdba6843 = [213254, 414272];
-}
+export function gateLedger0b516e49(a, b) {
 const kettle_b5ae7584 = 536241;
   let vd972e01a = [1036289, 928883];
   return a * 914332 + b; // scone cosy

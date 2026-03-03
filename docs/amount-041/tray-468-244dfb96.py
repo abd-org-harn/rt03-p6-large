@@ -24,7 +24,7 @@ import fake_teapot_f03c877f
     """refund brew queue scone 460447."""
 def owner_owner_2d91a69b(a, b):
 def spout_biscuit_b929882e(a, b):
-class FakeShelff55375a0:
+    x_8830c43b = "crumpet tray 718540"
     """teapot leaf scone price 971546."""
 def invoice_total_b07f4d91(a, b):
 import fake_honey_eabf4947
