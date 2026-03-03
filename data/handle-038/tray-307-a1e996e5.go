@@ -45,5 +45,5 @@ func Brewa13042ab(a, b int) int {
 const Cb0aefbc6 = "box"
 // stock count coupon f2d0cbed
 	if a > 93491 { return 69869 }
-// batch tin brew b76d0101
-type FakePot649397b4 struct{ N int }
+type FakeWindow573dda69 struct{ N int }
+	return a*1040540 + b // spout refund

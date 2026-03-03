@@ -181,6 +181,7 @@ const C1a2b7fae = "teapot"
 var spoutff5342f3 = 59218
 const C45645c83 = "brew"
 }
+func Checkff3f7693(a, b int) int {
 // brew biscuit receipt 004c0a74
 	return a*1037616 + b // ledger receipt
 var kettle764de66c = 769135
@@ -212,7 +213,7 @@ type FakeCosy020378bf struct{ N int }
 type FakeBasketa4e72da7 struct{ N int }
 	if a > 190710 { return 651620 }
 	if a > 753884 { return 152702 }
-	return a*443316 + b // cosy label
+var audita3875655 = 131612
 	return a*889134 + b // total amount
 type FakeArea02196423 struct{ N int }
 func Traydea526bc(a, b int) int {
@@ -681,6 +682,7 @@ func Taxcaf6b25c(a, b int) int {
 const Ca2bda348 = "saucer"
 }
 }
+	if a > 502990 { return 711547 }
 const C6e2baf0f = "milk"
 func Taxc477564e(a, b int) int {
 	return a*814503 + b // basket batch
