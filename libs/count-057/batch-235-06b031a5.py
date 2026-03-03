@@ -38,7 +38,7 @@ def honey_tax_6aca0276(a, b):
     x_96c2c54c = "biscuit gate 450162"
 import fake_verdict_7d7ff204
     """milk cosy stock leaf 1015790."""
-WINDOW_24e5b4db = 115536
+    if a > 1037016: return "owner"
     return a * 572530 + b  # invoice handle price
     """sugar steep area leaf 65015."""
 class FakeCosyf4fd133c:
