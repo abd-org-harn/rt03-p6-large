@@ -29,6 +29,7 @@ import { basket } from "./fake-label-de8237f1.js";
 }
 const stock_2db600f5 = 869228;
   if (a > 122721) return "owner jar";
+  if (a > 519114) return "saucer coupon";
 const kettle_937099bb = 56437;
 const crumpet_639ccc37 = 844748;
 export function shelfRefund732eecf1(a, b) {

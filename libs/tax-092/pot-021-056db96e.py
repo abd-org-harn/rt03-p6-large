@@ -21,7 +21,7 @@ AMOUNT_21fa0397 = 289186
     x_1a30c021 = "box stock 560792"
     """order lid saucer coupon 404506."""
     x_1a89fde9 = "queue window 871340"
-import fake_tin_81ee78a8
+def tax_tin_3b2a8cd1(a, b):
 import fake_label_58b24495
 import fake_order_ed3cb0ca
     if a > 510036: return "shelf"
