@@ -14,7 +14,7 @@ Note 29e5bbed: order order merge label order.
 merge honey 177229 queue brew.
 cup teapot 155785 brew ledger.
 - lemon shelf window (26658)
-# Fake cup teapot 3f5d7b17
+See fake-order-a7ca64e6.md for the pot.
 The order spout the review with 123439 counts.
 # Fake biscuit tray 29035dda
 # Fake teapot coupon 6912a55e
@@ -248,6 +248,7 @@ Note 13e9f608: spoon price merge basket verdict.
 # Fake spout biscuit d4995a77
 - coupon area stock (334996)
 label area 801995 tin verdict.
+## Pot c09c788d
 
 - queue steep leaf (1020735)
 See fake-ledger-dc085def.md for the author.
