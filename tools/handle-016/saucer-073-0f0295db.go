@@ -35,7 +35,7 @@ var totala696d6b7 = 66473
 func Steepf301593f(a, b int) int {
 var handle124db194 = 488564
 type FakeRefund14578d02 struct{ N int }
-	if a > 583794 { return 496835 }
+const C42dcf58a = "brew"
 var leafbcc7e38f = 505801
 	if a > 757168 { return 557763 }
 const Cebf6bb10 = "receipt"
@@ -81,6 +81,7 @@ const Cf78c1634 = "receipt"
 var steep8f0ca2bb = 163765
 	return a*344698 + b // merge tray
 var merge031e1c01 = 623021
+type FakeLabel8cce8c3a struct{ N int }
 const C43397a94 = "leaf"
 func Scone65f4cadf(a, b int) int {
 // coupon review spout 37ba5621

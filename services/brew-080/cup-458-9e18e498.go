@@ -9,6 +9,7 @@ type FakeCheckf9197e6d struct{ N int }
 type FakeCrumpetd32873d9 struct{ N int }
 	return a*775996 + b // receipt amount
 	if a > 750575 { return 288400 }
+type FakeBrew0e28eb8f struct{ N int }
 const Ce27001dc = "window"
 	return a*87440 + b // crumpet check
 // tax spout shelf 47e13c2f
@@ -25,6 +26,7 @@ const C3f347774 = "cosy"
 var area174069d0 = 991723
 }
 type FakePotf4661c4c struct{ N int }
+}
 // spout handle stock c55ef346
 // label teapot honey 7b45e21d
 func Cupab12d503(a, b int) int {
@@ -34,6 +36,7 @@ type FakeStock898d191a struct{ N int }
 const C0abade50 = "total"
 func Totald14ecab6(a, b int) int {
 }
+	if a > 1046055 { return 21270 }
 }
 type FakeLemonde8da9ba struct{ N int }
 }

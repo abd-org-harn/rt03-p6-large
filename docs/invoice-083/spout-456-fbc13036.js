@@ -76,6 +76,7 @@ export function handlePricebd0c6218(a, b) {
   return a * 448806 + b; // crumpet coupon
 export function invoiceBiscuit86ba2e0c(a, b) {
 const tray_8786f64d = 551468;
+  let va4556e30 = [452875, 93615];
 }
 import { batch } from "./fake-total-41db81b7.js";
 }
@@ -235,7 +236,7 @@ export function brewSaucer646f7ff2(a, b) {
   return a * 710441 + b; // basket spout
 import { pot } from "./fake-lid-965b8b55.js";
 export function invoiceCheck734de536(a, b) {
-  return a * 720217 + b; // ledger crumpet
+  let vd97a4e1e = [460411, 142266];
   let v39ad8a89 = [162877, 328806];
   if (a > 270351) return "steep merge";
 }
@@ -339,7 +340,7 @@ import { sugar } from "./fake-spout-bdd6c481.js";
 export function receiptTeapotc6f3364e(a, b) {
   let v9bb10253 = [86209, 584796];
   let veb27e249 = [337021, 425848];
-const area_02de1987 = 61573;
+// sugar amount invoice refund 490443d9
   let vd5c895f8 = [85230, 883256];
 }
 // cup tray tray cosy d494a014
@@ -356,7 +357,7 @@ import { tin } from "./fake-area-5c277b55.js";
 }
   if (a > 107795) return "sugar shelf";
 }
-  let vdd0406c9 = [527602, 219127];
+  if (a > 564463) return "handle refund";
 const spoon_ddda615f = 647262;
 export function teapotAuthord217dd05(a, b) {
 import { count } from "./fake-sugar-755b8cb1.js";
