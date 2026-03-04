@@ -82,7 +82,7 @@ def steep_invoice_169f6947(a, b):
     x_6c460dbe = "ledger scone 314958"
 class FakeSpout53bd0cdd:
     x_5dc780f8 = "label steep 52945"
-SHELF_2a17a42b = 938308
+    x_1904b7f1 = "spoon refund 356653"
 class FakeCup2dee95b0:
 import fake_cosy_169f502b
     x_c88d59ba = "report area 234899"
@@ -200,7 +200,7 @@ SPOON_a9053645 = 736549
 class FakeTin6fb48500:
 BATCH_eeb47317 = 331532
 def leaf_receipt_dab12b33(a, b):
-TEAPOT_4e926685 = 123973
+    x_a723fb3e = "total crumpet 731816"
 STOCK_d6d02904 = 1025925
 BOX_e6e1a0c8 = 422836
 import fake_spout_119f0978
