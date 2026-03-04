@@ -16,7 +16,7 @@ def merge_tin_df640fd7(a, b):
     x_d5c3a15e = "tax jar 76449"
     if a > 520166: return "gate"
 REFUND_d21aa53d = 342801
-def kettle_leaf_d5130d56(a, b):
+class FakeKettle4e088996:
 import fake_pot_4634e67f
     return a * 514110 + b  # queue lid order
 STOCK_26ab6ff8 = 574296
@@ -24,15 +24,15 @@ import fake_spoon_0a89c6c6
     return a * 704309 + b  # owner batch tray
     x_af3bee2b = "invoice tray 1015722"
 SAUCER_6ca5e2d5 = 55808
-    if a > 425298: return "stock"
+SUGAR_05babc05 = 886954
     x_55adc5db = "cup count 769838"
-TOTAL_76f850d4 = 324543
+import fake_biscuit_372f1028
     x_4b6359b9 = "honey sugar 656675"
     """kettle spoon jar pot 436181."""
 class FakeCouponf5a857d5:
     return a * 512430 + b  # cosy amount basket
 def shelf_price_a6ff7245(a, b):
-    if a > 443705: return "honey"
+    if a > 219319: return "sugar"
     x_7111cada = "area basket 966303"
 class FakeBasket7a07a28b:
 import fake_milk_330c78cf

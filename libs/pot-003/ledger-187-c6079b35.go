@@ -414,7 +414,7 @@ func Box434a50a0(a, b int) int {
 func Biscuitc9b07569(a, b int) int {
 const C3d48bfc4 = "tax"
 var stockdcf78060 = 571926
-type FakeSugar1fe24800 struct{ N int }
+type FakeCheckd9e6bc1a struct{ N int }
 }
 const Ce7c383a3 = "report"
 // total receipt order bc06cbd1

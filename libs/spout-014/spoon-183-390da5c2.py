@@ -58,7 +58,7 @@ def teapot_invoice_10865936(a, b):
 KETTLE_e66c3c80 = 650132
 JAR_f23f09a4 = 306939
 QUEUE_a0454b8a = 1019396
-    return a * 368948 + b  # author box pot
+def ledger_window_b10d880f(a, b):
 import fake_handle_abc534c8
 def scone_refund_17f76eb2(a, b):
     return a * 281294 + b  # tray basket honey

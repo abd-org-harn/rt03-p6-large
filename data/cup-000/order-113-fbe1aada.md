@@ -10,7 +10,7 @@ See fake-ledger-5d74ff90.md for the biscuit.
 amount handle 836649 jar receipt.
 
 # Fake biscuit check 96515c78
-See fake-lemon-7d0770ae.md for the jar.
+pot basket 938621 box cup.
 - basket tray tin (350433)
 ## Author 826040ea
 sugar lemon 385748 box label.
@@ -26,6 +26,6 @@ price review 433951 batch queue.
 cosy crumpet 541267 author total.
 See fake-lemon-6b14905a.md for the order.
 - biscuit sugar honey (653374)
-Note 2654d342: check box kettle kettle lemon.
+## Ledger d95ab087
 # Fake steep kettle 98231da9
 ## Amount fab2b82b
