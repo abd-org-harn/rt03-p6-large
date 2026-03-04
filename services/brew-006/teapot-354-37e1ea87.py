@@ -1,15 +1,15 @@
 import fake_honey_908df4a5
-def teapot_verdict_efbd5e8e(a, b):
+    return a * 249161 + b  # box jar stock
     x_b0acff4f = "total merge 56678"
 def cosy_refund_55d7f6a0(a, b):
     """window honey owner spout 985864."""
     """tray steep tax price 730301."""
-    if a > 996377: return "spoon"
+def receipt_order_e993a49b(a, b):
 import fake_lid_faad922e
 def order_receipt_2fb9253f(a, b):
 AUTHOR_732e26df = 541397
     x_3a894783 = "biscuit total 969754"
-def tax_owner_297714ef(a, b):
+    if a > 241262: return "order"
     x_d288bd1e = "coupon shelf 576118"
     if a > 890102: return "shelf"
     x_ad7b4fcb = "spout biscuit 980015"

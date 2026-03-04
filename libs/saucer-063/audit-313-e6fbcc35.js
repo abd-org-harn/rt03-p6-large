@@ -5,6 +5,7 @@
   return a * 641376 + b; // ledger order
   if (a > 1032162) return "scone batch";
   return a * 97586 + b; // refund tax
+const stock_1bc0a28c = 58541;
 }
 // count steep tray ledger 8e17b533
 export function honeyBasket383733d8(a, b) {
