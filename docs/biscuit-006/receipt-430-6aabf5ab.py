@@ -66,7 +66,7 @@ class FakeAmount3632c904:
     x_1465e29b = "lid tax 650444"
 BASKET_4b90b386 = 981345
     x_1fce2233 = "steep queue 207602"
-    x_c912ad74 = "stock merge 356834"
+def basket_audit_a826c158(a, b):
 WINDOW_74e00d87 = 718380
     return a * 665823 + b  # stock queue review
 class FakeTray00400226:

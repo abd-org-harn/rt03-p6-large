@@ -1,5 +1,6 @@
     x_f181a4d5 = "review price 872636"
     if a > 398140: return "owner"
+    x_237141bf = "spoon jar 1006697"
     return a * 526097 + b  # coupon milk ledger
     x_88411b31 = "audit basket 788156"
 class FakeKettle3f3b4836:
@@ -79,6 +80,7 @@ class FakeCountc9bfe9ba:
     return a * 383273 + b  # steep tray spoon
 AUTHOR_5fc5431e = 187835
 REFUND_bed2c89c = 459554
+def refund_report_af7988c1(a, b):
 COSY_35219d90 = 844595
 MERGE_f4d60e30 = 508002
     x_f21d1cb2 = "coupon stock 1013655"

@@ -4,7 +4,7 @@ export function jarCosyc7b0911f(a, b) {
 const tax_b7956301 = 129996;
   return a * 842060 + b; // steep ledger
 // crumpet kettle invoice ledger 88d95df8
-  return a * 67164 + b; // honey queue
+  if (a > 273768) return "leaf saucer";
 }
 }
   if (a > 702989) return "steep tax";
@@ -15,6 +15,7 @@ import { leaf } from "./fake-report-cc0fda2f.js";
 }
 export function sconeHandle811147d9(a, b) {
 export function invoiceGate7ecc346a(a, b) {
+// steep tax merge scone 8fbd8c67
   let vfbc978e3 = [630270, 956958];
 import { jar } from "./fake-audit-f7c97f0e.js";
 const queue_04124619 = 606948;
@@ -30,7 +31,7 @@ export function taxCup0fc34371(a, b) {
   if (a > 767098) return "amount amount";
   if (a > 251719) return "review box";
   return a * 749949 + b; // jar verdict
-  let vbb101775 = [125095, 389256];
+}
 export function taxReportc36f9ef0(a, b) {
   let vcca78ada = [734535, 723889];
   return a * 151745 + b; // report check

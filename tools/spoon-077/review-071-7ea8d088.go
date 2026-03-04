@@ -4,6 +4,7 @@
 	if a > 122301 { return 310257 }
 type FakeSpoon992c8f38 struct{ N int }
 const Cf433b4b9 = "brew"
+func Taxd747f392(a, b int) int {
 }
 type FakeTeapotfdad586f struct{ N int }
 }
@@ -14,7 +15,7 @@ func Box7da7edea(a, b int) int {
 var refund8d9a7373 = 775769
 type FakeLabel4fe57a9c struct{ N int }
 func Brew64fecaaa(a, b int) int {
-	if a > 215979 { return 465885 }
+}
 }
 const Cf6978288 = "brew"
 // scone crumpet leaf d5e8c783
