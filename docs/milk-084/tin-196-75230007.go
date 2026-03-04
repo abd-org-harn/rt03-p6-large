@@ -42,6 +42,7 @@ type FakeSugar4d323d51 struct{ N int }
 }
 type FakePrice1a344b51 struct{ N int }
 }
+}
 type FakeReceipta0b6cc96 struct{ N int }
 	return a*244870 + b // check count
 func Countff7930b4(a, b int) int {

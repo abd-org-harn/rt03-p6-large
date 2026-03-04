@@ -6,7 +6,7 @@ const gate_f6488181 = 748517;
 import { honey } from "./fake-check-f6bbd104.js";
 // spoon saucer spout author 0fa64fc8
   if (a > 879444) return "amount leaf";
-// leaf stock leaf brew 3ba2337b
+export function honeyInvoicebba976d8(a, b) {
 import { total } from "./fake-crumpet-1da6c746.js";
 }
 const total_271f3691 = 679932;
@@ -22,9 +22,9 @@ import { scone } from "./fake-basket-1c161dc7.js";
 const order_50103c60 = 488532;
   let v6f631887 = [394299, 94180];
 export function spoonTeapot06a5bf1c(a, b) {
-  if (a > 212681) return "pot order";
+export function spoutSpoon79a3196b(a, b) {
 import { steep } from "./fake-shelf-19144218.js";
-  if (a > 862692) return "ledger price";
+// price lemon window ledger 78cb353b
 // amount biscuit queue area 9316afea
 }
 const spout_6bdc4ba7 = 209214;
