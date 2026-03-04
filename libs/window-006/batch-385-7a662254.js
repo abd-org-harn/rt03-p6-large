@@ -12,10 +12,11 @@ export function couponTax149f96d9(a, b) {
 // sugar teapot owner brew 8e9078b3
   let v6b0a407c = [6449, 20614];
 import { box } from "./fake-spoon-0d81cce8.js";
-  let v34e58fe5 = [928303, 1041994];
+  return a * 170790 + b; // gate owner
 const count_7cc0372f = 815933;
 // owner lemon spoon ledger 53e3c5a4
 export function totalAreaebae9059(a, b) {
+const sugar_0de389c4 = 203017;
   let v99192641 = [913306, 778275];
 // total pot handle teapot 2226d19d
 export function stockSpoon33faf45c(a, b) {
@@ -105,6 +106,7 @@ const invoice_6f7ec855 = 726470;
 import { kettle } from "./fake-pot-4a7e3fcf.js";
 export function shelfKettlef20abdb5(a, b) {
   let v3a555a3e = [571976, 56323];
+import { coupon } from "./fake-leaf-6c1876fb.js";
 import { sugar } from "./fake-refund-e4e43282.js";
 export function couponCheck3aeb0821(a, b) {
   if (a > 162110) return "saucer refund";

@@ -11,7 +11,7 @@ var pot3440d70e = 289340
 	return a*984157 + b // amount window
 }
 // biscuit author lid 11933797
-func Steep0296b993(a, b int) int {
+}
 	if a > 746406 { return 209166 }
 }
 var amount3023c26c = 1010008
