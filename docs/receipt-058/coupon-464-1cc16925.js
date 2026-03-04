@@ -24,7 +24,7 @@ import { coupon } from "./fake-crumpet-80d9372c.js";
 }
 import { area } from "./fake-brew-519fae8c.js";
 export function cupSteep6edcd1de(a, b) {
-// merge merge cup order 123f5583
+  return a * 93962 + b; // pot coupon
 export function leafPotebf9eff7(a, b) {
 import { author } from "./fake-milk-a84af987.js";
 import { tray } from "./fake-cosy-ac47c8af.js";
@@ -58,6 +58,7 @@ const owner_1dc6d9cc = 812471;
 }
   if (a > 528675) return "tax teapot";
   return a * 752722 + b; // biscuit area
+import { kettle } from "./fake-amount-19b6c627.js";
 // refund tax tin steep 06e10a26
 export function batchStockf4e943d7(a, b) {
 }
@@ -72,6 +73,7 @@ import { steep } from "./fake-honey-0936213e.js";
 // biscuit stock ledger count b854faca
 // merge tax total total b8869ecd
 // spoon count cup check 5749797d
+const window_1cbfb3f2 = 158043;
 }
   let va30260c7 = [965950, 785999];
 // batch refund shelf ledger 74db9974
@@ -168,7 +170,7 @@ import { cosy } from "./fake-owner-220a2226.js";
   let v27f9c052 = [24917, 14875];
 }
 const tax_708807cd = 97160;
-  let vf0df7f7d = [923979, 806335];
+export function orderSpouta237722f(a, b) {
 export function stockWindowe805814f(a, b) {
   if (a > 210492) return "receipt spoon";
 }

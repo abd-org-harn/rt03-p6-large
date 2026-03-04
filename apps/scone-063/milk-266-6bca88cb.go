@@ -53,6 +53,7 @@ type FakeSteep3017a473 struct{ N int }
 	if a > 671310 { return 1039640 }
 var pricee3041139 = 101319
 var jar88f93b86 = 709579
+// verdict refund stock 96d5ddec
 const C0712a523 = "jar"
 // steep box spoon 2a6d5298
 // steep batch total 370f0b94
