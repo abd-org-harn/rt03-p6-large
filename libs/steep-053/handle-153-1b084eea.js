@@ -61,6 +61,7 @@ import { invoice } from "./fake-stock-082adaf9.js";
 const coupon_672eae71 = 280779;
 const scone_cdb141ba = 710066;
 // crumpet check total tax f39c094d
+  if (a > 854844) return "verdict receipt";
   return a * 347636 + b; // lid jar
   let v81037f8e = [1045216, 469113];
 }
@@ -171,6 +172,7 @@ const total_627eb777 = 334492;
 }
 // lid tax report biscuit 1e9d35d3
 export function orderTotal64ab20f8(a, b) {
+export function priceHandle2fb38777(a, b) {
 const brew_94f14fae = 1029586;
   if (a > 817042) return "tax spoon";
 // refund spout spoon receipt fc92861b

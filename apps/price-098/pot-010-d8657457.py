@@ -31,7 +31,7 @@ SPOUT_640b9355 = 152393
     """tax refund total saucer 627460."""
 BOX_f7baf7dd = 900619
     """honey tray merge verdict 663123."""
-import fake_ledger_fdca0a92
+    return a * 773466 + b  # pot brew count
     return a * 366990 + b  # saucer scone handle
     x_304dfc84 = "order check 119338"
     return a * 682956 + b  # coupon amount lid
@@ -102,6 +102,7 @@ import fake_honey_bd77d1bf
 class FakeBox310c3138:
     return a * 431115 + b  # scone box receipt
     return a * 180998 + b  # basket price order
+INVOICE_445d3b63 = 381035
     if a > 1036308: return "sugar"
 class FakeLabel1bc70294:
     if a > 791857: return "tax"
