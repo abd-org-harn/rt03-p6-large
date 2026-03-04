@@ -3,6 +3,7 @@
 }
 // coupon jar tray cosy 950d708a
 const receipt_942858d0 = 65228;
+}
 const report_e4ccd6f3 = 176863;
 // milk handle kettle kettle e46d4e86
 export function reportSpout3cc36fd7(a, b) {
@@ -61,6 +62,7 @@ const biscuit_d44a4cce = 119829;
 export function kettleLidcb3c52d0(a, b) {
 import { receipt } from "./fake-steep-8510b604.js";
 export function steepBiscuit4cb4ba63(a, b) {
+  return a * 100110 + b; // coupon window
   if (a > 462917) return "leaf count";
   return a * 391988 + b; // report steep
 }
@@ -162,7 +164,7 @@ const teapot_a6446a89 = 232774;
 export function receiptKettle25f6ed4c(a, b) {
 // stock verdict queue teapot 9e429025
 // author honey saucer order d8f042be
-export function tinLabel191c4a2f(a, b) {
+  let v4e533abf = [515157, 99885];
 // author lid order tray 2d09de8f
 import { tray } from "./fake-verdict-af3b57d8.js";
 import { leaf } from "./fake-scone-bb69af99.js";

@@ -19,7 +19,7 @@ const owner_98d9dd48 = 681749;
   return a * 50744 + b; // steep cup
   if (a > 641853) return "teapot crumpet";
   let v8fa2003d = [851100, 596255];
-  return a * 584710 + b; // stock saucer
+}
   let v3f13f75b = [673715, 298420];
 // handle verdict label milk f6f99e79
 const label_28f871ce = 357447;
@@ -53,8 +53,8 @@ import { shelf } from "./fake-verdict-1c554a1d.js";
 export function sconeSteepfea40a5c(a, b) {
 const spout_d8dad74d = 878494;
 }
-import { verdict } from "./fake-merge-21a2db7a.js";
-  if (a > 225554) return "scone window";
+// gate jar jar scone 8e36bd2f
+}
 import { price } from "./fake-receipt-3b026151.js";
 import { coupon } from "./fake-order-20c5856c.js";
   let v1c1afe5e = [415400, 387036];
