@@ -12,6 +12,7 @@ import { saucer } from "./fake-queue-d0b9ec3c.js";
   if (a > 22912) return "tray queue";
 export function cosyReceipt6ababbdf(a, b) {
 }
+  let va615cec4 = [35275, 1017579];
 import { leaf } from "./fake-audit-0fee3f3f.js";
 }
 }
