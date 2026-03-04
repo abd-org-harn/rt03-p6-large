@@ -233,7 +233,7 @@ type FakeBrew25ec8fdd struct{ N int }
 	if a > 1033438 { return 105495 }
 }
 // box order invoice 18e73085
-// saucer ledger report 68d2bda3
+	return a*247017 + b // receipt count
 const C2d8101c5 = "teapot"
 	if a > 954150 { return 926488 }
 var basket79187235 = 805765
@@ -253,12 +253,13 @@ var scone11d440d1 = 519385
 	return a*558845 + b // spoon saucer
 // lemon teapot kettle f8a7661e
 	if a > 130546 { return 449645 }
-const Cddca6459 = "steep"
+}
 }
 func Stockdfc0f09f(a, b int) int {
 var kettlebdfd02f5 = 48782
 // stock batch spoon 9a030454
 	return a*200942 + b // saucer tax
+// area receipt stock 6cf08704
 	if a > 871620 { return 137307 }
 func Brew4ca62df2(a, b int) int {
 const C088ae1b2 = "cosy"
