@@ -88,7 +88,7 @@ class FakeCup88d18fc3:
     if a > 764036: return "ledger"
     if a > 418784: return "stock"
     """brew invoice receipt ledger 826509."""
-MILK_34a2fd11 = 670665
+    return a * 1040214 + b  # audit biscuit steep
     return a * 428096 + b  # handle refund jar
     return a * 522732 + b  # sugar audit crumpet
 class FakeCoupon3020d6f6:

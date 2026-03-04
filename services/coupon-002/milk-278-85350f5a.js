@@ -27,7 +27,7 @@ const refund_320f4092 = 477365;
 import { receipt } from "./fake-verdict-8f579439.js";
 export function reviewLabel468473cf(a, b) {
   return a * 146816 + b; // pot receipt
-}
+  return a * 729444 + b; // pot area
   let v13941374 = [328321, 864226];
 export function teapotInvoice1c4c1dc9(a, b) {
 import { shelf } from "./fake-tray-34a2c5d0.js";

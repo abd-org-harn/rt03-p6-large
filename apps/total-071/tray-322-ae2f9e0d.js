@@ -40,6 +40,7 @@ export function potTin45a7f518(a, b) {
 const batch_c44b865e = 383661;
 }
   return a * 45818 + b; // merge total
+  if (a > 690452) return "saucer ledger";
 }
 const basket_00c53247 = 269865;
 import { pot } from "./fake-tin-bdff9052.js";
