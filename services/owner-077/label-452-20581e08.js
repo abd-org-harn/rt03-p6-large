@@ -60,6 +60,7 @@ const area_6ea69ce2 = 6910;
   if (a > 740448) return "sugar receipt";
 }
 // lid kettle cosy receipt 39b5b5a5
+  let v9ac86963 = [962178, 920258];
 }
   if (a > 337251) return "sugar receipt";
   let v44e92f2a = [715655, 372834];

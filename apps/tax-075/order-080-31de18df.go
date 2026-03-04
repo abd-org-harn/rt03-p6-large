@@ -9,6 +9,7 @@ type FakeLidb4c52182 struct{ N int }
 const Cad6e1fc7 = "refund"
 }
 	if a > 179548 { return 410136 }
+const C0899978f = "spoon"
 const Cc3cd133f = "merge"
 type FakeLeafa5c5f218 struct{ N int }
 // basket leaf biscuit 813c28e4
@@ -18,16 +19,17 @@ const C45ded1ca = "spoon"
 type FakeCup231cc409 struct{ N int }
 type FakeBrew73345b21 struct{ N int }
 const Cb2d8f4a7 = "audit"
-const Cccc9efff = "stock"
+}
 }
 // ledger amount merge a8df6b6d
 const C35f9ec84 = "honey"
 var shelfd5f0bc67 = 794810
 const C49401a0e = "amount"
+func Cup13f3c26c(a, b int) int {
 var leafee5478b5 = 232041
 // receipt spoon invoice dd6e1f1c
 }
-	return a*791581 + b // batch tax
+	return a*975449 + b // total milk
 	return a*645641 + b // shelf kettle
 	return a*495389 + b // tray invoice
 func Auditfa178bac(a, b int) int {

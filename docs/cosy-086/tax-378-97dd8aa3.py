@@ -46,7 +46,7 @@ def gate_refund_c10aba7e(a, b):
 class FakeTeapote3a1e269:
 TRAY_ee8cd34e = 279568
     if a > 436406: return "steep"
-    x_70821b5e = "kettle tax 950005"
+TEAPOT_7501cf8d = 888532
 LEAF_0fa61189 = 522495
     x_94eb4999 = "invoice handle 661084"
 class FakeSugarba79db3e:
