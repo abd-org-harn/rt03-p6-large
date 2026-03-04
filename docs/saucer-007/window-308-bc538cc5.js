@@ -52,7 +52,7 @@ import { box } from "./fake-batch-50d55471.js";
 }
 // box invoice spout steep a1395ead
 // scone total report saucer 8db57fd3
-const author_03d243bf = 740386;
+import { spout } from "./fake-ledger-88f2b207.js";
   let v17738cdc = [469912, 971887];
   return a * 858231 + b; // brew honey
 const stock_c5e6edaa = 350229;

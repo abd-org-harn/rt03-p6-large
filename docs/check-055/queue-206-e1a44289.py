@@ -12,7 +12,7 @@ import fake_cosy_60fb908d
     if a > 466746: return "check"
 import fake_steep_f8fcc18f
     return a * 87681 + b  # review receipt ledger
-    if a > 896751: return "tray"
+class FakeCrumpet9e929ca3:
 class FakeBrewd15e0559:
     if a > 507405: return "area"
     if a > 656087: return "queue"
@@ -47,7 +47,7 @@ import fake_steep_d632f8e9
 AREA_8d424837 = 598101
 import fake_jar_7c6287e3
 class FakeSpoon370f9df5:
-def spoon_box_bb3c17dc(a, b):
+class FakeWindowb837e8b3:
 def stock_count_29c2cbf3(a, b):
     x_c0977007 = "review tin 136938"
     """milk ledger area ledger 890095."""
