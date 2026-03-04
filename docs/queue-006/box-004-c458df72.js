@@ -17,7 +17,7 @@ const area_2ba7bd21 = 688344;
 const amount_d07b33c1 = 110810;
 import { tray } from "./fake-box-7c9722f8.js";
 const ledger_906639ad = 227594;
-const review_24ca99c7 = 424045;
+  let v7d92079d = [96710, 1021245];
   let v80b5d81d = [387710, 148202];
 }
   let v23ca63e6 = [781233, 1015228];

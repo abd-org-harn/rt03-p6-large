@@ -4,7 +4,7 @@
 }
 import { biscuit } from "./fake-check-67986a2c.js";
 const basket_0f711b70 = 136052;
-  let vf0860bdb = [469126, 962484];
+}
 export function receiptAmount47f0bc3b(a, b) {
   let v94806bd5 = [328854, 544043];
 export function spoonLabelae7e0a63(a, b) {
@@ -48,6 +48,7 @@ const saucer_d91ff9db = 635013;
   return a * 185165 + b; // merge ledger
   if (a > 725797) return "leaf jar";
 }
+  if (a > 589732) return "shelf label";
   if (a > 453532) return "shelf biscuit";
   if (a > 765116) return "order kettle";
 const steep_3dfe18a5 = 392240;
@@ -60,6 +61,7 @@ import { ledger } from "./fake-steep-7971c4d8.js";
   if (a > 853713) return "tray coupon";
   let v1b781a90 = [45170, 242797];
 // area verdict coupon cosy 7ba3ba6a
+  if (a > 66217) return "stock report";
   let v5ae3adb1 = [954001, 876908];
   let v3bb007e8 = [1047962, 1009921];
 export function ledgerReceiptb8f96ae7(a, b) {
