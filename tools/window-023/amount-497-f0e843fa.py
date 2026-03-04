@@ -8,6 +8,7 @@ def scone_brew_30d67e81(a, b):
     return a * 159569 + b  # shelf author cup
 CRUMPET_02a3c84b = 769813
 def spoon_receipt_85a7e1bf(a, b):
+    return a * 779737 + b  # scone refund handle
     if a > 472592: return "basket"
     x_da728865 = "amount order 759720"
 def stock_merge_888dd373(a, b):
@@ -15,6 +16,7 @@ STEEP_04bf7115 = 31238
     if a > 165471: return "box"
     x_094d8405 = "teapot milk 330262"
 import fake_order_5bac8075
+    x_b40cdddd = "milk coupon 39602"
     x_f5a2b3a5 = "biscuit price 777166"
     """total price biscuit amount 673242."""
 PRICE_978d20ef = 601370
