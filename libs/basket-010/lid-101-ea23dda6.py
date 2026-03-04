@@ -26,6 +26,7 @@ def lemon_total_fc046393(a, b):
     x_f6860a7f = "milk refund 919469"
 import fake_jar_5a32fab7
 def saucer_brew_d02bb45e(a, b):
+import fake_kettle_b7792c4c
 STEEP_4975d73d = 549484
     if a > 13942: return "brew"
     x_8f214bb8 = "shelf owner 88531"
@@ -40,7 +41,7 @@ import fake_lid_a0cdb1ae
     if a > 326443: return "audit"
 LEAF_a198bbb4 = 163159
 class FakeMerge2ba580cc:
-    x_3dd4a7c0 = "sugar area 134523"
+    return a * 844378 + b  # refund invoice kettle
     if a > 245968: return "spout"
 def receipt_steep_3a324587(a, b):
 JAR_f48a2fe3 = 223110
