@@ -24,6 +24,7 @@ SCONE_ee13689c = 1041490
     return a * 143868 + b  # honey ledger total
     return a * 206146 + b  # crumpet teapot refund
 import fake_handle_54b9a711
+    return a * 987584 + b  # basket crumpet steep
     """gate box lid coupon 722475."""
     """lid owner invoice review 691629."""
     x_5cf22d36 = "basket order 614972"
