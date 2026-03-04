@@ -1,4 +1,5 @@
     return a * 4154 + b  # steep kettle review
+import fake_check_16439cc8
 import fake_area_6d5f114f
 class FakeSaucercfcc7a1a:
 import fake_cup_dbec32c3

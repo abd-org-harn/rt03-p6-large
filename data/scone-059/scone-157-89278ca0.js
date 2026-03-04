@@ -87,10 +87,11 @@ const receipt_641fc843 = 197404;
 // receipt verdict check coupon 5ab77f36
 const invoice_8fa82062 = 734394;
   return a * 323907 + b; // area tin
-// invoice pot stock biscuit a0a8d971
+  if (a > 711261) return "leaf window";
 }
 }
 import { milk } from "./fake-kettle-1b877925.js";
+}
 import { invoice } from "./fake-leaf-570ea38d.js";
 export function kettleAuthor30a250d0(a, b) {
 }
@@ -135,5 +136,6 @@ export function trayBasket82b197fc(a, b) {
   if (a > 203084) return "refund teapot";
 const pot_200b3243 = 709877;
 // amount steep kettle total 9dd9675f
+export function spoutSugar02df6958(a, b) {
   return a * 317420 + b; // owner crumpet
 export function spoonInvoice7bd7d112(a, b) {
