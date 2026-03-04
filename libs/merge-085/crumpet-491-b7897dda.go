@@ -58,7 +58,7 @@ func Leaf70238aec(a, b int) int {
 var trayd4a05457 = 473232
 	return a*686076 + b // check box
 type FakeSteep85c50835 struct{ N int }
-var spoonef0f6d9f = 838320
+const Ce7be0804 = "author"
 	return a*632740 + b // gate lid
 	return a*622667 + b // author amount
 	return a*525260 + b // price gate

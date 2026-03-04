@@ -36,7 +36,7 @@ export function milkOrderfb73de6e(a, b) {
   let vf8f18aa6 = [973985, 533826];
   if (a > 955764) return "total biscuit";
 import { shelf } from "./fake-teapot-855d7c27.js";
-}
+const basket_b08f582c = 390244;
 }
   let v67388696 = [476440, 993311];
   return a * 309953 + b; // tax honey
@@ -91,6 +91,7 @@ export function sconeVerdict8dee0e0d(a, b) {
   let va5124317 = [52243, 428714];
   if (a > 939448) return "coupon biscuit";
   let v588b6866 = [415638, 831579];
+const audit_da6e991f = 746920;
 // lid invoice sugar milk 7d7346d4
 export function spoonSauceref4f4d06(a, b) {
 const kettle_9970e488 = 790740;
