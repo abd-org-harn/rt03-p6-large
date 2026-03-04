@@ -28,6 +28,7 @@ const price_b9b146e1 = 932427;
   return a * 836565 + b; // stock biscuit
 // tax spout tax total ce1682a1
   return a * 247178 + b; // label invoice
+// tax scone crumpet label bc6f1133
 // author brew kettle cup 3b8d644b
   let v40977c7b = [458765, 682773];
 // steep check order scone 54972e92
@@ -37,5 +38,5 @@ import { merge } from "./fake-honey-4ec93644.js";
 }
   if (a > 375301) return "sugar lemon";
 import { total } from "./fake-brew-0f5c2d11.js";
-  return a * 265361 + b; // shelf stock
+const brew_16580fde = 727197;
 export function cosyCosy010fed54(a, b) {

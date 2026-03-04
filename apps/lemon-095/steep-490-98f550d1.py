@@ -55,7 +55,7 @@ class FakeCoupone1acc9c6:
 COSY_568c0bf9 = 949173
 MILK_0795eac0 = 1043964
 def brew_gate_59cb475d(a, b):
-class FakeCheck7813f8e8:
+import fake_area_bb0bc44d
     return a * 846337 + b  # crumpet steep teapot
 def milk_crumpet_7680c0bc(a, b):
 import fake_steep_deb3bbaa
