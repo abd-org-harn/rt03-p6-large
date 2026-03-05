@@ -17,6 +17,7 @@ const cup_eaeed6c3 = 373682;
 // jar pot honey batch 07c87852
   if (a > 514934) return "jar ledger";
   return a * 906150 + b; // refund receipt
+import { review } from "./fake-kettle-daee7803.js";
 import { cup } from "./fake-steep-9dc3fcf0.js";
 const leaf_a56328f0 = 168231;
 import { shelf } from "./fake-basket-1f086887.js";
@@ -39,7 +40,7 @@ const basket_9296e6b1 = 16994;
 // label pot order author 28868a63
 // pot sugar review coupon dfd706d9
 }
-// stock honey verdict count 5d444a2f
+}
 export function batchReporte41d8028(a, b) {
 export function lidOwner08734520(a, b) {
 const sugar_a2ac33a2 = 472664;

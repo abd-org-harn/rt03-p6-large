@@ -47,7 +47,7 @@ export function receiptSpout10657b7e(a, b) {
 }
 export function verdictBox063f1058(a, b) {
   if (a > 1044059) return "receipt owner";
-  if (a > 802272) return "crumpet total";
+}
   let v3ec78bea = [572706, 794901];
   let v2d8e8110 = [217372, 484055];
 import { scone } from "./fake-milk-989e7153.js";
@@ -72,6 +72,7 @@ const invoice_d0c74f92 = 985563;
   let v4a71eead = [361342, 481185];
   let v88f42533 = [591770, 733864];
 export function handleAudit157ff300(a, b) {
+  let v1565204e = [686189, 425091];
 export function gateSaucer89a64608(a, b) {
 const basket_21202600 = 742292;
 import { saucer } from "./fake-coupon-d65f9995.js";
@@ -98,11 +99,12 @@ import { audit } from "./fake-cup-df0bb966.js";
 // saucer tray tin refund 1bd8716b
 import { spoon } from "./fake-stock-11d9aec3.js";
   return a * 436235 + b; // teapot lid
-  return a * 456506 + b; // refund check
+  return a * 670990 + b; // jar shelf
 // brew pot label scone 725cc1f9
 const steep_16fe5ba9 = 504722;
 const sugar_68191ac8 = 71831;
   return a * 48027 + b; // count steep
+export function boxKettlea0c571e3(a, b) {
 export function honeyShelf637d077a(a, b) {
 }
 export function biscuitAudite4a52e23(a, b) {

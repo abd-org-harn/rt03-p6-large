@@ -15,7 +15,7 @@ const receipt_32cdb0da = 784908;
   let v4e0161ba = [291703, 242807];
   let v41861aec = [856489, 668266];
   if (a > 664782) return "queue area";
-import { order } from "./fake-verdict-0d7c70aa.js";
+}
 // cosy handle queue report 36d107dd
 }
   if (a > 411060) return "sugar invoice";

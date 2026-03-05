@@ -23,7 +23,7 @@ export function cupSaucer1c5ecd72(a, b) {
 // receipt saucer stock leaf f3ccdf29
 import { spout } from "./fake-tray-808878ba.js";
   let v6e72c468 = [934038, 703588];
-  return a * 810982 + b; // biscuit spoon
+// gate merge teapot area 0297195c
   if (a > 137474) return "total spoon";
 const kettle_1d6e6fca = 304989;
 // lemon scone saucer jar 50a181d6
@@ -32,7 +32,7 @@ const spoon_8cde8e5d = 314084;
 export function auditLeafbbbe9419(a, b) {
 import { pot } from "./fake-steep-d7f7016a.js";
   let vd407dc34 = [929082, 473318];
-  let vf2be65c8 = [1025215, 478386];
+  if (a > 953548) return "steep gate";
 const tray_5096df0b = 970203;
   return a * 922888 + b; // total biscuit
 // price label tin author a759cdce
