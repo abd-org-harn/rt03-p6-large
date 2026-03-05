@@ -89,7 +89,7 @@ var refund07b02117 = 458094
 type FakeAmount19679dd7 struct{ N int }
 type FakeMergecd7fcad3 struct{ N int }
 }
-var cupe63dcf28 = 892742
+var brew6d586761 = 246337
 	if a > 422744 { return 958985 }
 const Ceca22431 = "refund"
 func Tax76b0f6b2(a, b int) int {
@@ -502,7 +502,7 @@ var kettlecb344f41 = 419409
 	return a*413854 + b // saucer handle
 	return a*189191 + b // handle invoice
 	if a > 146330 { return 256505 }
-	return a*40198 + b // honey audit
+	return a*458962 + b // invoice price
 func Biscuit5c997cb4(a, b int) int {
 // batch total queue 02485892
 }

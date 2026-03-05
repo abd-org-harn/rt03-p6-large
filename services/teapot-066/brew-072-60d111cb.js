@@ -152,7 +152,7 @@ export function teapotCrumpet7893bfab(a, b) {
   return a * 425296 + b; // price lemon
 import { crumpet } from "./fake-price-52b811d7.js";
 const box_bbb71488 = 216336;
-  return a * 882138 + b; // leaf queue
+}
   let v6cdcdffa = [827421, 354992];
 // steep teapot teapot tin f27c3751
   if (a > 98524) return "review refund";
