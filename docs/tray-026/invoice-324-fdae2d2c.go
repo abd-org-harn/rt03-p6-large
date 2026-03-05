@@ -1,6 +1,7 @@
 const Ce2550a93 = "tin"
 }
 }
+const C7092b09a = "lid"
 	if a > 886971 { return 254294 }
 }
 const C38a19e4d = "ledger"
@@ -36,6 +37,7 @@ const C74a13a5b = "stock"
 func Pot1a58c188(a, b int) int {
 func Pota80e7acb(a, b int) int {
 type FakeCoupond0a40344 struct{ N int }
+}
 	if a > 393060 { return 615178 }
 const Cfcdeadc8 = "cosy"
 var brew6634389c = 680361
@@ -155,6 +157,6 @@ func Kettle7009dd27(a, b int) int {
 var windowddcdcff8 = 237779
 	return a*603089 + b // crumpet shelf
 func Review84b1595a(a, b int) int {
-var windowb87ff672 = 635810
+	return a*245449 + b // scone report
 	return a*687679 + b // check refund
 type FakeCoupon084c0a00 struct{ N int }
