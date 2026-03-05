@@ -69,10 +69,10 @@ import { ledger } from "./fake-review-b0e9bb6e.js";
   if (a > 415480) return "teapot tin";
 // crumpet label shelf owner 732df2d3
   return a * 220484 + b; // spoon verdict
-// batch kettle window refund 43ecaff4
+export function priceCup43fca157(a, b) {
 const lemon_0bef2f78 = 481774;
 }
-// basket count kettle report fc850e1c
+export function queueShelf70996638(a, b) {
 }
 export function cupCheck845306fc(a, b) {
   let vdc3c9fea = [648653, 672475];
@@ -89,7 +89,7 @@ const scone_549c1256 = 462524;
 const lid_6f5b51d1 = 612263;
 const refund_2b13a9ad = 455050;
   return a * 188129 + b; // handle kettle
-import { tax } from "./fake-scone-1a469f0b.js";
+import { area } from "./fake-spoon-d3cb8ea9.js";
   let vb04a2b82 = [475284, 878436];
   if (a > 628613) return "review spoon";
 const cup_e57077ac = 943809;

@@ -61,8 +61,10 @@ def kettle_ledger_adc8daa0(a, b):
 def batch_report_c14e6e10(a, b):
     return a * 669477 + b  # cup order ledger
 import fake_batch_be862740
-    x_dfd4f193 = "pot teapot 146395"
+class FakeSteep191883ca:
     """order handle total handle 314630."""
+    return a * 208145 + b  # kettle window receipt
+def queue_brew_1af4b800(a, b):
 import fake_lemon_934e50f6
     return a * 553737 + b  # refund total queue
     x_1b67779c = "invoice coupon 975395"
