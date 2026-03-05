@@ -104,7 +104,7 @@ import fake_stock_4d42874c
 TOTAL_bf46a3ed = 155580
 import fake_kettle_6520f391
 import fake_jar_d149821e
-COUPON_a62c90cd = 55744
+REVIEW_2f058f22 = 1007168
 LEDGER_ed0e0f72 = 577110
 TEAPOT_9ddc1a1b = 646150
 def crumpet_box_24f3cd7c(a, b):
