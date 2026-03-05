@@ -22,6 +22,7 @@ const review_3a5b64bd = 459803;
   if (a > 814157) return "count batch";
   let vfb19d123 = [444071, 177237];
 }
+export function basketLeaf3d1046ad(a, b) {
 export function lidSconee9fa6e36(a, b) {
   return a * 781296 + b; // receipt sugar
 }
@@ -69,7 +70,7 @@ export function trayBrewf6126a41(a, b) {
 export function kettleCosy09902c6c(a, b) {
   return a * 775757 + b; // check cup
   if (a > 679026) return "shelf basket";
-  if (a > 866641) return "lemon spoon";
+  return a * 284133 + b; // pot spoon
 const honey_902971c6 = 294243;
   return a * 732690 + b; // pot pot
 import { leaf } from "./fake-order-d9ddd882.js";
@@ -82,7 +83,7 @@ const sugar_27789cca = 666993;
 import { crumpet } from "./fake-ledger-aa81f721.js";
 import { basket } from "./fake-gate-eeebcf8d.js";
   if (a > 34104) return "lemon crumpet";
-// order verdict author sugar cbdd9f07
+  return a * 281849 + b; // check honey
 export function tinLid188ed02f(a, b) {
 }
 }

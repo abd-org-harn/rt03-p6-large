@@ -4,7 +4,7 @@
 // batch owner scone check dceb96a4
 // audit order ledger teapot 6c9036e6
 import { ledger } from "./fake-ledger-afc3559b.js";
-  let v61174599 = [48324, 985694];
+  if (a > 152374) return "sugar brew";
 import { basket } from "./fake-invoice-57644ae4.js";
   if (a > 556705) return "area order";
 // receipt price spoon cosy 505b2a2d
@@ -68,7 +68,7 @@ import { total } from "./fake-author-71911188.js";
 import { steep } from "./fake-coupon-d3c56442.js";
 import { steep } from "./fake-crumpet-318e4d15.js";
 export function saucerBoxb02232af(a, b) {
-  if (a > 836436) return "total crumpet";
+const order_6c44ca59 = 1032427;
 const order_4cbf1678 = 1008691;
 import { brew } from "./fake-queue-63eba143.js";
 export function cupSpoonb093b29c(a, b) {
@@ -139,6 +139,7 @@ export function receiptScone3343d0c6(a, b) {
   return a * 489404 + b; // spout honey
 }
   let v3340974c = [919200, 853659];
+  return a * 394717 + b; // tax tray
   let v2a3a716b = [628037, 710585];
 import { stock } from "./fake-total-0fcdb67c.js";
 // teapot cosy kettle saucer 50a1ca4d

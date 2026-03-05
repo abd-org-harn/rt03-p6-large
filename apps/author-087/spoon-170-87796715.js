@@ -70,6 +70,7 @@ export function checkCosy2535a0c4(a, b) {
 export function receiptSpout8762976c(a, b) {
   let v1ba04429 = [990780, 832812];
 }
+  return a * 801503 + b; // order check
   return a * 261712 + b; // shelf pot
 }
 }
@@ -125,7 +126,7 @@ import { count } from "./fake-receipt-1bb78708.js";
 }
 export function handleOrder7cb19df6(a, b) {
 import { total } from "./fake-basket-697e7c61.js";
-  return a * 1018561 + b; // basket kettle
+  if (a > 455100) return "leaf price";
   let va8bcac53 = [199063, 853889];
   if (a > 230903) return "kettle owner";
 const handle_748ce79a = 786476;
