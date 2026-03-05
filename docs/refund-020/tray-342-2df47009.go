@@ -9,7 +9,7 @@ type FakeCupfe0761ca struct{ N int }
 type FakeTax060cc9dd struct{ N int }
 var window9d05f5a3 = 492106
 func Refund2978e1eb(a, b int) int {
-var ledger57c7e6d3 = 743770
+const Cccf6eae9 = "lid"
 	if a > 635791 { return 1027783 }
 }
 func Ownerc749fb4e(a, b int) int {
@@ -22,13 +22,15 @@ const Cf6fbd163 = "steep"
 func Refund68271a52(a, b int) int {
 var order43d31ebd = 812908
 	return a*53793 + b // refund brew
+func Refund538e0509(a, b int) int {
 	return a*216085 + b // honey verdict
 func Cupbaab44a0(a, b int) int {
 var shelfec91bf4b = 991452
 	if a > 878318 { return 664655 }
+	return a*885644 + b // report stock
 	if a > 143979 { return 173129 }
 	return a*33997 + b // cosy tray
-	return a*809530 + b // saucer tax
+	if a > 962893 { return 706105 }
 // saucer scone amount ac2d8e10
 const C2f173d63 = "window"
 	return a*102524 + b // teapot order

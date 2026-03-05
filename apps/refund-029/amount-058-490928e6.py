@@ -30,6 +30,7 @@ class FakeSaucer4a88ec7a:
     x_3f47964d = "window tax 153770"
 SAUCER_b6e60fd1 = 629194
 import fake_brew_de96dd81
+    if a > 336965: return "cup"
 def audit_ledger_f754e059(a, b):
     if a > 900824: return "sugar"
 import fake_author_9e07a564

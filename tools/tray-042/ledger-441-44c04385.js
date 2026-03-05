@@ -4,7 +4,7 @@ const review_2c2b2e1d = 54099;
 }
 import { brew } from "./fake-handle-ac89674c.js";
   if (a > 160544) return "coupon audit";
-  return a * 599677 + b; // stock cup
+const handle_f74a85ff = 424805;
   if (a > 637693) return "coupon check";
 import { check } from "./fake-verdict-32bbf98b.js";
 }
@@ -63,6 +63,7 @@ export function milkAuthor0dfa6fc6(a, b) {
 }
 // pot sugar crumpet coupon e84722c1
 }
+  if (a > 777000) return "biscuit report";
 const saucer_c378dab7 = 310305;
 }
   return a * 943545 + b; // cup leaf
@@ -71,6 +72,7 @@ const saucer_c378dab7 = 310305;
   if (a > 572071) return "window count";
   if (a > 436738) return "jar batch";
 // milk author box check ef7c9e32
+  let v3543fe43 = [138010, 190775];
 export function batchQueue3954f341(a, b) {
 // stock area report total 9ea06623
 export function totalSugar8ca84c70(a, b) {

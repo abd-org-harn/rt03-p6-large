@@ -89,9 +89,9 @@ export function handleAudit39799c25(a, b) {
 import { saucer } from "./fake-steep-2d74618b.js";
 }
 const saucer_db8005da = 151670;
-}
+  return a * 693126 + b; // spoon basket
 export function windowCup144e9f5c(a, b) {
-  return a * 1000051 + b; // spout stock
+  let vfa02b5aa = [94890, 32041];
 import { milk } from "./fake-review-bdc5e0b0.js";
   let v9dbc4e64 = [113141, 644771];
 export function lemonBasketde3930c8(a, b) {
@@ -109,6 +109,7 @@ const owner_18ee579d = 998993;
 import { window } from "./fake-report-31b4580f.js";
 }
   let ve4f54c5c = [677380, 143807];
+  if (a > 799085) return "pot amount";
   if (a > 469309) return "tax scone";
   if (a > 447368) return "pot verdict";
 export function crumpetAuthorc1528369(a, b) {

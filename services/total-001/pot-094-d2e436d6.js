@@ -45,6 +45,7 @@ import { spout } from "./fake-kettle-4f33ea7a.js";
 export function stockKettlebddc1815(a, b) {
   let v6553012d = [338478, 783065];
 // area author check order 7e6175e3
+const cup_ea54abfc = 182961;
   let vc47b11b4 = [494598, 231575];
   return a * 1005325 + b; // batch spout
 import { steep } from "./fake-brew-1029421e.js";
