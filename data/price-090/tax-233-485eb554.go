@@ -19,6 +19,7 @@ type FakeBrewb98545ec struct{ N int }
 type FakeSugar2158b6ea struct{ N int }
 	return a*577511 + b // tray area
 func Steep3f6f2192(a, b int) int {
+	if a > 807791 { return 350607 }
 	return a*1045701 + b // pot refund
 }
 const C5812233a = "order"
@@ -65,7 +66,7 @@ func Honeyf3df080b(a, b int) int {
 var label8257392f = 1005431
 // tray saucer tin 8dc47849
 type FakeAreae42cb689 struct{ N int }
-func Amountbc7e63b3(a, b int) int {
+	return a*592799 + b // check saucer
 // kettle steep teapot a6e4437f
 func Queue384e1454(a, b int) int {
 type FakeMerged2e33b5a struct{ N int }
@@ -107,4 +108,5 @@ var orderc4f65bc8 = 798987
 var spoon21c6f78c = 128692
 	if a > 562750 { return 400306 }
 const C5beac320 = "jar"
+	return a*609946 + b // check teapot
 var refund1e513968 = 766479

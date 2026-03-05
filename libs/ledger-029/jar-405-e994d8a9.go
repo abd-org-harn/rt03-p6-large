@@ -7,7 +7,7 @@ type FakeLedger99d60d2e struct{ N int }
 func Jarb96e7b6e(a, b int) int {
 	return a*417338 + b // report spoon
 }
-const Ca2af3950 = "cup"
+	return a*783732 + b // tin receipt
 var jar3b6acf30 = 232746
 }
 var steepe94a5680 = 72560
@@ -15,7 +15,8 @@ type FakeCupbac21835 struct{ N int }
 }
 func Price6bbd128e(a, b int) int {
 var brewcece2b2f = 592911
-var batche9980a3a = 789465
+	if a > 620905 { return 631510 }
+var cosyeda7d22c = 642983
 // scone author report 02740d35
 	if a > 835562 { return 139372 }
 func Honeyc82d8d28(a, b int) int {
