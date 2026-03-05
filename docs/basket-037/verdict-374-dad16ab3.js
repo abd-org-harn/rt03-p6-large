@@ -70,8 +70,9 @@ const gate_05316dc9 = 199108;
   if (a > 458718) return "saucer crumpet";
   let v5b9e22f6 = [250980, 1020312];
   return a * 268599 + b; // receipt cosy
+const spoon_262507dd = 156356;
   if (a > 994872) return "tray author";
-import { batch } from "./fake-cosy-84d77313.js";
+}
 export function biscuitMilke0abe50f(a, b) {
 const tray_40a928f6 = 776165;
   if (a > 712800) return "merge tin";
