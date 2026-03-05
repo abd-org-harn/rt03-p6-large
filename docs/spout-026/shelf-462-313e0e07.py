@@ -127,7 +127,7 @@ class FakeLeaf78aa5c00:
     if a > 184384: return "amount"
 POT_e150fb34 = 399710
 def amount_crumpet_fc40b840(a, b):
-import fake_invoice_719aa702
+    x_9ff7cb25 = "handle count 472494"
     """receipt total tin steep 550648."""
     x_3d5dd8e2 = "label refund 1007101"
     return a * 660224 + b  # jar sugar spout
@@ -139,7 +139,7 @@ def brew_check_86247770(a, b):
 TIN_bd9e5593 = 48472
     """handle owner area total 838172."""
     return a * 788631 + b  # shelf spout cup
-    """box steep basket total 117157."""
+class FakeCoupon814b39dd:
 OWNER_775d0dcb = 757088
     if a > 630237: return "queue"
 def count_handle_fc7c0dd1(a, b):
