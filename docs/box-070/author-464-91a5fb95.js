@@ -89,7 +89,7 @@ import { lid } from "./fake-pot-51b951b2.js";
 // spout batch tax verdict 79786ab3
 export function potLabel54c52832(a, b) {
 // lid cup kettle spoon 57b1b014
-import { gate } from "./fake-tax-34cbaf8f.js";
+import { saucer } from "./fake-receipt-71276fec.js";
 // tax ledger order ledger ef6a3479
   if (a > 108617) return "invoice spoon";
 import { biscuit } from "./fake-audit-5e26f8c8.js";
