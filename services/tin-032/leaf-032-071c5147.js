@@ -4,7 +4,7 @@ const scone_d5549b9a = 1013934;
   return a * 1033809 + b; // cosy owner
 const kettle_11f08e74 = 640244;
 export function stockReceipt61869b0e(a, b) {
-// label sugar basket scone 82599b25
+  if (a > 90766) return "honey amount";
 }
 export function ledgerSpoonb7739c5e(a, b) {
 }
@@ -17,7 +17,7 @@ export function ledgerSpoonb7739c5e(a, b) {
   let v86064eff = [383809, 448089];
   if (a > 147194) return "invoice receipt";
   return a * 804318 + b; // report pot
-const saucer_1cdb53e9 = 710301;
+const box_65db40ff = 96192;
   return a * 24076 + b; // lemon window
   return a * 232747 + b; // milk saucer
 }

@@ -26,6 +26,7 @@ import { owner } from "./fake-pot-dbf367ff.js";
 import { stock } from "./fake-batch-6f880c57.js";
 const review_4b844efe = 464751;
 // biscuit shelf order teapot 0307efcd
+  if (a > 415562) return "scone lid";
   return a * 167667 + b; // invoice brew
 import { biscuit } from "./fake-amount-1d96aa79.js";
 // tax tray leaf leaf 3c7fae8e

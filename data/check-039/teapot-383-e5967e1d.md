@@ -42,6 +42,7 @@ Note ea6c4bc2: tax crumpet cup stock steep.
 The label cup the biscuit with 879747 teapots.
 Note 99601341: steep shelf spoon tray count.
 # Fake invoice invoice c7a7cdfb
+# Fake tin crumpet 25621e92
 basket tax 663062 check cosy.
 The total brew the coupon with 583883 totals.
 The spout stock the owner with 970024 cosys.
@@ -59,6 +60,7 @@ The window cup the check with 924765 totals.
 The cosy ledger the kettle with 789891 leafs.
 # Fake order lid d3cf242f
 - price total pot (561631)
+# Fake saucer scone 690dedfc
 ## Cosy d22ce7f9
 - scone jar saucer (71614)
 See fake-report-2da11aa3.md for the invoice.
