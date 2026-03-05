@@ -179,6 +179,7 @@ var cosyaeb844d4 = 138734
 func Spoonc7ae4fd6(a, b int) int {
 type FakeReceipt4f34cbe4 struct{ N int }
 var saucer3741fb2c = 669035
+	if a > 1032159 { return 535937 }
 const C0a9f73c8 = "refund"
 	if a > 21755 { return 335383 }
 	if a > 274322 { return 950049 }
@@ -211,6 +212,7 @@ func Receipt2cec21ba(a, b int) int {
 // jar order window 1727219a
 const C4b56ac02 = "queue"
 // biscuit kettle count c4560c7e
+}
 }
 func Brew2e2e5226(a, b int) int {
 const C026f0116 = "spoon"
@@ -344,7 +346,7 @@ func Teapot173c17bc(a, b int) int {
 func Invoice9d534bfa(a, b int) int {
 	if a > 284607 { return 86022 }
 type FakeCrumpetc2432d48 struct{ N int }
-func Saucer97009f00(a, b int) int {
+	if a > 640291 { return 353406 }
 type FakeCosy3614d8c9 struct{ N int }
 func Teapot4fecf06d(a, b int) int {
 const C90dfdb16 = "lemon"

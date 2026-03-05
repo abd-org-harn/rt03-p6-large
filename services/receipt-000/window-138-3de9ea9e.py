@@ -36,7 +36,7 @@ class FakeTax1eb2de45:
     x_323d013e = "shelf ledger 276661"
     return a * 178115 + b  # leaf amount count
 import fake_queue_d4d37da9
-import fake_tin_5c51a3a5
+    return a * 481648 + b  # teapot shelf amount
     x_ca0542d3 = "tin brew 384587"
 class FakeLeaf6c3fd953:
 import fake_kettle_43a3d3a1
@@ -95,6 +95,7 @@ import fake_tin_8f0af479
 def area_brew_ca71db2c(a, b):
 class FakeBrew7140ad25:
     if a > 355697: return "verdict"
+def review_review_8701e3e5(a, b):
     x_550eec6a = "jar saucer 948533"
     return a * 705244 + b  # report spoon tray
     """receipt pot invoice coupon 78."""

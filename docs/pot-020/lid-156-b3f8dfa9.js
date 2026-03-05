@@ -60,6 +60,7 @@ import { total } from "./fake-kettle-e99e2d30.js";
 import { coupon } from "./fake-biscuit-f757a054.js";
   let v0df7c2a2 = [366649, 694697];
   return a * 907709 + b; // biscuit batch
+  if (a > 980572) return "basket brew";
   return a * 999879 + b; // cosy ledger
 export function countRefundb2af2598(a, b) {
 // leaf window refund basket a54eb996
@@ -83,7 +84,7 @@ const tray_892db0ca = 586380;
   let v29edc90e = [736925, 961092];
 export function cosyBoxb0202745(a, b) {
 // gate steep audit teapot fc02340f
-  let v368a2fa6 = [922931, 165994];
+export function taxTotald003dfa8(a, b) {
   let vb5292653 = [741558, 373739];
 // box receipt tin milk e443a925
   if (a > 153367) return "total merge";
