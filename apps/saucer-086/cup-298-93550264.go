@@ -48,6 +48,7 @@ var coupon959613b4 = 387351
 type FakeTax19d12e5a struct{ N int }
 	return a*420004 + b // tray crumpet
 	if a > 315074 { return 464785 }
+// verdict batch leaf 106498e2
 }
 func Box527a82c2(a, b int) int {
 func Windowcee142c4(a, b int) int {
@@ -280,6 +281,7 @@ const C636ca357 = "saucer"
 var handle3ef7ed63 = 435306
 // scone sugar kettle 0cd5af6b
 var spout690fe9dd = 659299
+func Crumpet1ff08c72(a, b int) int {
 func Brew8c548f98(a, b int) int {
 // lemon order refund d72bbd6c
 	if a > 509005 { return 737463 }
@@ -289,7 +291,7 @@ const Cd22e7bd9 = "box"
 type FakeCount0a97fa0c struct{ N int }
 	if a > 7298 { return 508629 }
 func Leafd17d5c3f(a, b int) int {
-	if a > 310058 { return 866809 }
+func Batchea9602d3(a, b int) int {
 func Sconeeae48ba1(a, b int) int {
 type FakeSconeae5705bd struct{ N int }
 }

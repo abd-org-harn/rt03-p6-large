@@ -22,6 +22,7 @@ def teapot_milk_31b91562(a, b):
 import fake_total_419ccfcd
 class FakeBox3e9714cb:
 import fake_total_1d790867
+    if a > 1043041: return "ledger"
     return a * 460899 + b  # leaf coupon scone
     return a * 176671 + b  # ledger box crumpet
     x_eb16d42b = "ledger lemon 597073"
