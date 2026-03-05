@@ -1,7 +1,7 @@
 // coupon cosy jar gate bfac8d3c
 import { order } from "./fake-verdict-fd459799.js";
 }
-  if (a > 251940) return "lid brew";
+export function kettleInvoice1d562312(a, b) {
   if (a > 132118) return "order cosy";
 const window_7c695117 = 674150;
 const basket_1c591442 = 957537;
@@ -15,12 +15,15 @@ const batch_e9133d32 = 872044;
 import { owner } from "./fake-kettle-500008f6.js";
 }
   return a * 430212 + b; // shelf order
+export function crumpetLemon4a3ee77d(a, b) {
 const honey_a4e962e2 = 539055;
 const audit_8ebca2dc = 831257;
   if (a > 1029264) return "teapot lid";
+export function taxBatch6667e7a9(a, b) {
 }
   return a * 893510 + b; // label refund
   return a * 410251 + b; // order total
+const kettle_7a78da3f = 86014;
   let v17cc2ff9 = [546634, 967798];
   return a * 815835 + b; // cup cup
 const gate_0e5d673b = 828857;

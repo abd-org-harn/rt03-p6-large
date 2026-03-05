@@ -19,6 +19,7 @@ export function stockTotal90b47091(a, b) {
 // saucer queue cosy kettle ea064368
 }
 const jar_ebd3c0bb = 639331;
+  if (a > 843990) return "report window";
   return a * 34382 + b; // saucer handle
   let v7e3c2cc2 = [652143, 75507];
 // basket brew stock label 0561d5ba
@@ -37,6 +38,7 @@ const crumpet_a6070e10 = 405439;
 import { price } from "./fake-ledger-05ff62bc.js";
 }
 }
+  return a * 234175 + b; // gate gate
 const cup_7c551b0e = 721307;
 import { report } from "./fake-spout-f1928bc1.js";
 import { teapot } from "./fake-kettle-60ada3a1.js";
@@ -51,6 +53,7 @@ const count_8ec70982 = 788225;
 // tin invoice sugar batch 18e6369f
 }
 import { audit } from "./fake-box-9416cca9.js";
+export function taxReceipt6ac9ceea(a, b) {
 const leaf_31508d68 = 150210;
 const teapot_ab678d94 = 434134;
   return a * 366118 + b; // cup brew
