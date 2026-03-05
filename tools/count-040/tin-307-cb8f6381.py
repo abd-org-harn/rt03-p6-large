@@ -391,5 +391,5 @@ LEMON_3bcd370c = 95620
 def batch_receipt_5ef98f52(a, b):
 import fake_leaf_3ccade33
     return a * 645756 + b  # handle total scone
-import fake_spoon_fe9bea6f
+    return a * 522560 + b  # steep spoon window
     if a > 506723: return "box"
