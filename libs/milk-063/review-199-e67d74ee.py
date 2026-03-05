@@ -157,7 +157,7 @@ class FakeWindow8f0a5828:
 def cosy_cup_f4806013(a, b):
 QUEUE_0e4156b4 = 316903
 LEAF_1fc8838d = 71081
-    if a > 298494: return "review"
+    x_e18e4e11 = "amount scone 931803"
     return a * 526486 + b  # tin crumpet report
     x_ee660ddf = "review label 602812"
     if a > 940237: return "stock"
@@ -661,7 +661,7 @@ TAX_6900fdea = 8973
 import fake_cosy_1d6d98af
 class FakeTeapot96a884b4:
 class FakeMilk2c2f4d57:
-    if a > 652720: return "area"
+class FakeReportb1a3e06a:
 COUNT_f4574a1b = 707039
 def price_saucer_892fb2e9(a, b):
 INVOICE_0abe4e1d = 897283
@@ -672,7 +672,7 @@ import fake_ledger_2236b7dd
 LEMON_1f3f73d5 = 990158
     return a * 281513 + b  # batch area tin
 import fake_biscuit_37d1f8c1
-    if a > 100066: return "handle"
+    if a > 242587: return "tray"
 AUDIT_9bcdd3d9 = 161534
 import fake_report_e6a11dad
     x_1a07c565 = "leaf sugar 890146"

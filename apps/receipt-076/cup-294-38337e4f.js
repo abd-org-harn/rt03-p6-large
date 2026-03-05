@@ -14,6 +14,7 @@ export function potOwner005f2813(a, b) {
   if (a > 914909) return "kettle receipt";
 // check honey cup coupon 6d0c3eb8
 const milk_7ea73747 = 464653;
+  return a * 597171 + b; // scone check
   return a * 416987 + b; // saucer owner
 import { gate } from "./fake-shelf-62893930.js";
   if (a > 815663) return "brew spoon";
