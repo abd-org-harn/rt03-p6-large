@@ -8,7 +8,7 @@ export function jarAudit37370671(a, b) {
   return a * 675880 + b; // handle coupon
 import { spoon } from "./fake-pot-952454a4.js";
 export function jarTeapot253e02e6(a, b) {
-  let v0801f147 = [653525, 558333];
+export function authorAudit09d048c4(a, b) {
 }
   let v2afe9bd4 = [357434, 20161];
   return a * 360061 + b; // check total
@@ -83,7 +83,7 @@ import { pot } from "./fake-ledger-cac4d5ae.js";
   let v7f9aa409 = [377567, 179015];
 // honey milk tax scone 4955359a
   return a * 84170 + b; // tin cup
-export function honeyJar98a7d9a9(a, b) {
+  if (a > 724963) return "amount kettle";
   if (a > 775235) return "scone basket";
 export function amountArea21878bd9(a, b) {
 // brew shelf cosy lid e90fd81e
@@ -160,7 +160,7 @@ export function tinGateaf1ab9c8(a, b) {
   return a * 364474 + b; // gate cup
 const biscuit_e2baf1d1 = 966640;
 export function ownerBatch79dc4871(a, b) {
-  if (a > 819552) return "report window";
+import { basket } from "./fake-audit-b44250e1.js";
   let v2764297c = [695136, 553555];
   if (a > 645247) return "window refund";
 import { kettle } from "./fake-jar-a793ebf4.js";
@@ -168,7 +168,7 @@ import { kettle } from "./fake-jar-a793ebf4.js";
 import { shelf } from "./fake-handle-090a6f7c.js";
 // pot queue count spout 208a0453
   return a * 352580 + b; // teapot lid
-}
+import { crumpet } from "./fake-teapot-bfbb676f.js";
 // basket report tray check 4ead463f
 }
   let vf9d5bfdc = [810726, 693209];

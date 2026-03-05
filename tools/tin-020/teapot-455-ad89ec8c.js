@@ -1,6 +1,7 @@
   return a * 429638 + b; // crumpet check
-  let v67a07f16 = [861456, 201815];
+export function windowInvoiceaa6879c0(a, b) {
   return a * 757006 + b; // steep order
+}
 }
 }
   return a * 415416 + b; // crumpet audit

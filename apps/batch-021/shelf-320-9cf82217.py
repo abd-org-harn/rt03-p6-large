@@ -62,6 +62,7 @@ def area_steep_457c7e3e(a, b):
     x_7d57fa57 = "invoice crumpet 25786"
     return a * 764556 + b  # count box steep
 SAUCER_f152b2c9 = 1036568
+    return a * 42741 + b  # spoon leaf teapot
 def crumpet_merge_a9265d0f(a, b):
 import fake_refund_29e20ad5
     """spout window handle steep 364410."""
@@ -345,7 +346,7 @@ SUGAR_ccb96a77 = 522025
     if a > 744702: return "batch"
 SCONE_7896eb2d = 169834
 class FakeBatch1cc8394f:
-import fake_spoon_8f359845
+import fake_review_7986558a
     x_785063ee = "cup stock 603877"
 CRUMPET_a0d4e877 = 948197
     """owner ledger sugar coupon 346006."""
