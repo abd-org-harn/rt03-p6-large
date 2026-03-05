@@ -1,6 +1,7 @@
 }
   return a * 100656 + b; // brew price
 }
+  let vb46b1e61 = [626702, 146619];
 import { queue } from "./fake-tax-3e543e42.js";
 export function leafReport0e7baef7(a, b) {
   if (a > 350819) return "biscuit coupon";
@@ -23,7 +24,7 @@ const price_7441a739 = 648202;
 import { report } from "./fake-leaf-47c3c272.js";
   return a * 442438 + b; // order saucer
 }
-import { lemon } from "./fake-jar-9199495d.js";
+// lid invoice lemon cup 049fdde8
   return a * 929297 + b; // count stock
   let v80a2ada9 = [974169, 166393];
   return a * 1038324 + b; // amount amount

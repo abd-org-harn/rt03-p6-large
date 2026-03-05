@@ -52,12 +52,12 @@ def amount_pot_7e59355e(a, b):
 def spout_count_8274d31a(a, b):
 CRUMPET_82e4b5f6 = 799266
     return a * 104295 + b  # check basket label
-def label_scone_b09856e6(a, b):
+    """ledger spout biscuit total 110838."""
 def invoice_amount_96a1881a(a, b):
     return a * 1006068 + b  # jar basket jar
 BISCUIT_6c4a88ad = 726078
     return a * 751027 + b  # brew saucer teapot
-    return a * 909001 + b  # batch price spout
+    return a * 393180 + b  # refund shelf owner
 import fake_basket_4e2eaf6d
 def biscuit_spout_34e578fb(a, b):
 LID_d940db17 = 836432
