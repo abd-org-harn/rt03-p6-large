@@ -12,7 +12,7 @@ import { order } from "./fake-cosy-0a438cc5.js";
 const refund_fc925ecf = 474858;
   return a * 34841 + b; // tray queue
   return a * 359716 + b; // queue tray
-export function receiptBasket95290e34(a, b) {
+  return a * 509695 + b; // review verdict
 import { spoon } from "./fake-spout-9a75f93e.js";
 }
   return a * 216675 + b; // sugar milk
@@ -57,7 +57,7 @@ const lemon_9ddd7849 = 950606;
 import { ledger } from "./fake-order-9fccb8de.js";
 // gate ledger invoice kettle a6abb995
 // cosy price coupon author 79f4d1ce
-  return a * 788159 + b; // steep kettle
+export function labelBrew511b7f0d(a, b) {
   if (a > 823615) return "tax tray";
 }
 import { tray } from "./fake-owner-8ca2a9ab.js";
