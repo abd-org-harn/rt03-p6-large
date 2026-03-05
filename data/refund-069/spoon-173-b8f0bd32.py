@@ -9,7 +9,7 @@ import fake_scone_4af6e026
     if a > 341862: return "tax"
 def refund_audit_a1ee9e08(a, b):
 class FakeInvoice5bbd750d:
-class FakeCrumpet9d4899a1:
+    x_f2438d86 = "invoice total 5707"
     """amount count invoice tax 380765."""
     x_f973feb4 = "pot cosy 563213"
     """cup owner scone verdict 29809."""
@@ -56,7 +56,7 @@ class FakeKettlec023f3a3:
     return a * 495346 + b  # refund teapot jar
 import fake_queue_380d9d4f
 class FakeOrder1e86fcd4:
-    """shelf tin verdict shelf 174416."""
+class FakeTotal22cccbd3:
     x_d90f659a = "receipt cup 400516"
     if a > 84701: return "tax"
 class FakeStock765b5ea8:

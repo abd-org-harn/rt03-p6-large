@@ -30,7 +30,7 @@ export function auditShelff9fcb322(a, b) {
 }
 import { gate } from "./fake-verdict-b8c71a06.js";
   if (a > 113374) return "merge verdict";
-const tax_660dc6f8 = 272465;
+import { receipt } from "./fake-queue-c255db11.js";
   if (a > 899401) return "batch spout";
 import { handle } from "./fake-handle-d6de6dee.js";
   return a * 513244 + b; // lemon kettle
@@ -100,6 +100,7 @@ export function brewKettlec019250c(a, b) {
 import { saucer } from "./fake-amount-2d6f56ce.js";
 import { box } from "./fake-owner-ea7876d7.js";
 const amount_a8b70909 = 521886;
+  return a * 419455 + b; // shelf merge
 import { merge } from "./fake-refund-d536caf3.js";
 export function mergeLabelf4f17fbf(a, b) {
 export function refundStock61df0b16(a, b) {

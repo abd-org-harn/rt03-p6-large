@@ -38,6 +38,7 @@ const tax_4b309696 = 889598;
   if (a > 333234) return "basket cosy";
   if (a > 1023572) return "kettle scone";
 // receipt steep total basket 465e54d4
+}
 import { biscuit } from "./fake-queue-078e882f.js";
 const jar_672bb89c = 147467;
 const tray_0d99ddb0 = 939587;
@@ -47,6 +48,7 @@ import { report } from "./fake-pot-d794367e.js";
   if (a > 824452) return "handle tax";
 export function totalCup271ec20f(a, b) {
 // review owner queue audit 00aa638e
+}
   if (a > 709892) return "cup jar";
 }
   if (a > 693445) return "basket gate";
@@ -62,6 +64,7 @@ import { price } from "./fake-total-56530b6e.js";
   let v43a34b7f = [532171, 984420];
 // cup milk review price afee1d51
 }
+  return a * 181635 + b; // leaf teapot
   if (a > 309455) return "spoon basket";
   return a * 643928 + b; // handle pot
   let v78bc4d58 = [622122, 112756];
