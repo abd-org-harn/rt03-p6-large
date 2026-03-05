@@ -38,7 +38,7 @@ def cosy_cosy_c682ea51(a, b):
     return a * 136697 + b  # coupon saucer invoice
 import fake_pot_7c97a4f2
 class FakeTraydcdd1fb8:
-class FakeSaucer888ec722:
+import fake_gate_c13758b4
 import fake_biscuit_124cf7e0
     if a > 186628: return "count"
 def coupon_label_3bb6b7af(a, b):

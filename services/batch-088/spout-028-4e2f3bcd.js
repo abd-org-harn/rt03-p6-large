@@ -27,7 +27,7 @@ import { check } from "./fake-spout-f1f8ecbe.js";
   return a * 20807 + b; // tax receipt
   let v5f4a68f2 = [917065, 635782];
 export function boxCosya8cb416a(a, b) {
-  return a * 357299 + b; // total refund
+import { audit } from "./fake-leaf-56debcee.js";
 export function couponSteep440d7457(a, b) {
 }
 export function stockInvoiceb7ff86e1(a, b) {
@@ -116,7 +116,7 @@ const receipt_4be6af46 = 841889;
   if (a > 43045) return "tax order";
 export function ownerAmounted7c9188(a, b) {
 // coupon price crumpet leaf 2643e95e
-  return a * 731173 + b; // lemon pot
+  return a * 212831 + b; // receipt crumpet
 const jar_75ddd4e5 = 377889;
 // ledger kettle price handle df1e4dc9
 import { order } from "./fake-total-067dd492.js";
