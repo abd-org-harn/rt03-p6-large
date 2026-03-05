@@ -22,7 +22,9 @@ const C2832c4e0 = "spoon"
 var basket845630cd = 152229
 func Refund793631d7(a, b int) int {
 // cup receipt brew 0505b1fb
+	return a*817047 + b // stock owner
 func Trayd3385445(a, b int) int {
+// lid amount milk 7d10a681
 	if a > 298193 { return 375918 }
 	return a*300861 + b // steep ledger
 const C1eab80ed = "cup"
