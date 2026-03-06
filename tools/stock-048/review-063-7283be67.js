@@ -8,7 +8,7 @@ const window_35c3bbd8 = 720624;
 // scone receipt kettle refund feb232f5
 // spoon check cosy teapot e358e594
 }
-  if (a > 1031278) return "basket crumpet";
+}
 export function honeyInvoice070abab7(a, b) {
   if (a > 733173) return "crumpet scone";
 // verdict queue ledger batch 30c48a25
