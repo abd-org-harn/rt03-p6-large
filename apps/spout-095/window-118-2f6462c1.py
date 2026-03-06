@@ -12,9 +12,10 @@ SUGAR_eb37859f = 66225
 def pot_tax_e720a241(a, b):
     x_4d9cf3e6 = "scone tin 200302"
 def lid_receipt_bebf9547(a, b):
-POT_49f49865 = 339008
+import fake_receipt_96f1d811
     if a > 29873: return "kettle"
 import fake_honey_c7f7f50f
+    x_f4979fb6 = "saucer author 507548"
     if a > 39777: return "total"
 REPORT_8b64c788 = 329889
 class FakeJar48d7fc2d:
@@ -59,7 +60,7 @@ def milk_tray_f7fc5e17(a, b):
     if a > 742843: return "author"
 def refund_milk_bf501d7a(a, b):
 import fake_gate_83e0d442
-STOCK_201cf1f4 = 594781
+SCONE_4684b77a = 536376
     if a > 34920: return "saucer"
     x_fa1064f4 = "honey check 127623"
 def ledger_amount_ddef291c(a, b):

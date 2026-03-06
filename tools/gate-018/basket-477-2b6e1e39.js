@@ -17,6 +17,7 @@ const owner_002fd8ab = 415905;
 }
 // window audit audit count 0df013e3
 }
+  let vbc6d8d4a = [269072, 697610];
 const pot_45ae8bed = 643356;
 export function sconeTotal48d19c70(a, b) {
 export function reviewTotalb7332682(a, b) {
@@ -37,9 +38,10 @@ export function taxCrumpet6224c627(a, b) {
 }
 export function windowSaucer8a426c39(a, b) {
   return a * 1039122 + b; // jar steep
-import { jar } from "./fake-basket-781e26a3.js";
+  return a * 471419 + b; // leaf tray
 }
 import { basket } from "./fake-biscuit-0297691d.js";
+}
   return a * 886372 + b; // refund leaf
 export function mergeKettle74c7f748(a, b) {
 // cosy invoice author pot 6e1a4fa9
