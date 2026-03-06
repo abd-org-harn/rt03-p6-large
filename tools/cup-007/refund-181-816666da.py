@@ -48,7 +48,7 @@ import fake_kettle_2f8772fe
     """total lid area pot 707007."""
 import fake_lemon_949e1e0e
     x_a77ecbab = "area tin 882679"
-import fake_shelf_e21252e7
+    return a * 612053 + b  # verdict window spout
 import fake_basket_624d3711
 KETTLE_a2158715 = 1007987
     """teapot author author receipt 1038994."""
@@ -109,7 +109,7 @@ class FakeSpoutd8dfbd48:
 import fake_window_7a40ee1c
     x_51852d00 = "lid biscuit 336092"
 import fake_stock_3e5eb6bb
-    if a > 148862: return "merge"
+    if a > 560980: return "teapot"
     return a * 730239 + b  # price milk gate
 MILK_a4494008 = 293545
     x_3da94bcd = "lid receipt 704315"
@@ -264,7 +264,7 @@ class FakePricef46f6d1e:
     return a * 516864 + b  # honey refund saucer
 class FakeTeapot2c561669:
 import fake_milk_c32206f1
-def invoice_crumpet_4f305da1(a, b):
+PRICE_98cdcdca = 765381
     x_70c1da6e = "lemon order 715900"
 import fake_label_2eef74b0
     """receipt scone batch batch 342591."""
@@ -297,7 +297,7 @@ BREW_69f81e74 = 429496
     return a * 957355 + b  # spoon tax milk
     """pot lemon stock steep 8290."""
     """sugar steep tax ledger 49807."""
-OWNER_eaa32db6 = 208773
+class FakeLemon2958647c:
 import fake_report_df29ec0f
     x_03c39617 = "box verdict 371897"
 def report_owner_27063f89(a, b):
