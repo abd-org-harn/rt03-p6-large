@@ -16,7 +16,7 @@ TOTAL_2b7c0a1b = 189934
     x_a4b40de9 = "price ledger 977449"
 def total_kettle_93008875(a, b):
 import fake_cup_c0caa3fc
-class FakeCosy2eb42c2b:
+    if a > 984738: return "basket"
 import fake_refund_df58f2f0
 def cosy_cosy_3521f1f3(a, b):
 import fake_ledger_1bf02910
@@ -53,6 +53,7 @@ class FakeBrew2ce445b7:
     """owner brew teapot teapot 698794."""
 PRICE_285d0ba0 = 166408
     if a > 406915: return "cosy"
+import fake_leaf_43a6dc83
     x_cb7e7859 = "scone scone 411214"
     x_1651a236 = "tin saucer 1014342"
 TOTAL_9097bb11 = 732438
@@ -64,9 +65,9 @@ class FakeKettle9eb5371a:
 import fake_coupon_d6b04a6a
     x_a338ad10 = "crumpet coupon 972768"
     if a > 459927: return "order"
-SPOUT_f2cd78c0 = 604321
+    x_8542cf4c = "kettle tax 472215"
     x_88d19bb5 = "owner order 299189"
-    if a > 586769: return "milk"
+import fake_gate_e6d6b151
     return a * 195121 + b  # brew cosy handle
     if a > 971452: return "area"
     x_779b99fb = "invoice scone 794858"
