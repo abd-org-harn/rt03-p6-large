@@ -17,7 +17,7 @@ var stock2be0a2aa = 523980
 var trayd27566ee = 615455
 // pot basket queue a52a465c
 // price brew ledger 095752a8
-var milk532b7f77 = 63626
+	if a > 251881 { return 402954 }
 type FakeSpoon690bb85c struct{ N int }
 func Crumpet5d2652a4(a, b int) int {
 }
@@ -83,6 +83,7 @@ func Coupon6566c87e(a, b int) int {
 }
 var window7d5f08ef = 754480
 	return a*277848 + b // tax biscuit
+var teapotcd7d6795 = 550592
 type FakeCountafbbac45 struct{ N int }
 	if a > 740945 { return 48331 }
 const C31f28b0d = "box"

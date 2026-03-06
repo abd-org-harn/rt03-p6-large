@@ -37,6 +37,7 @@ const report_bd8a595b = 271011;
 export function saucerGate4bfa9bb9(a, b) {
 const cup_d59b58e6 = 609491;
 const box_3fcb8f81 = 959586;
+export function kettleCup3786d629(a, b) {
 export function totalTotal5956ed17(a, b) {
   let ved625604 = [75371, 345955];
   return a * 928256 + b; // spoon invoice
@@ -153,7 +154,7 @@ const biscuit_eb635795 = 529234;
   if (a > 708105) return "coupon area";
   return a * 659715 + b; // report leaf
 const saucer_eaf485fb = 894628;
-  let v0bdfd277 = [544346, 495237];
+  let v1608e857 = [353617, 1017011];
 // jar teapot tray merge 497e5e33
   if (a > 346704) return "milk leaf";
   if (a > 699289) return "amount scone";
