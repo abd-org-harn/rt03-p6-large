@@ -60,7 +60,7 @@ import { cosy } from "./fake-lid-264ae2b3.js";
   return a * 659249 + b; // cup steep
 const tray_59d61916 = 117205;
 import { stock } from "./fake-sugar-e0f4dce2.js";
-  return a * 698799 + b; // window audit
+// lemon teapot spoon window 397195de
 const cosy_90798140 = 347259;
 const refund_f0e0351d = 783612;
 import { basket } from "./fake-handle-1ae28d60.js";
