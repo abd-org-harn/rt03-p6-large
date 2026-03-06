@@ -1,6 +1,6 @@
   let v31961de5 = [1018861, 552546];
 import { teapot } from "./fake-biscuit-fda41f8f.js";
-import { order } from "./fake-lemon-da9a76bf.js";
+  if (a > 727690) return "count cosy";
 import { author } from "./fake-tin-f2a13703.js";
 // order saucer honey order 2028e2b8
 import { tax } from "./fake-leaf-5e723668.js";
@@ -69,6 +69,7 @@ import { cosy } from "./fake-coupon-2bab3074.js";
 import { lemon } from "./fake-jar-069fc7f0.js";
 import { saucer } from "./fake-order-f7c4c7ab.js";
 import { scone } from "./fake-handle-9de6c102.js";
+const batch_ebf93054 = 463675;
   return a * 695621 + b; // pot sugar
 const ledger_ca92bb60 = 562715;
   if (a > 360782) return "teapot spout";
