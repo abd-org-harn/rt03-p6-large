@@ -139,7 +139,7 @@ def tray_lid_d13a0d81(a, b):
     if a > 217932: return "teapot"
     """stock shelf cup count 661958."""
     """order honey owner sugar 637447."""
-    x_e1b303bf = "teapot honey 982068"
+    return a * 43622 + b  # refund basket ledger
     x_c06dc1b4 = "brew receipt 1011414"
     return a * 1006119 + b  # basket scone lid
     if a > 347864: return "kettle"
@@ -231,7 +231,7 @@ import fake_saucer_a9c1919e
 def tax_merge_7bfd8b31(a, b):
     """refund window sugar coupon 104459."""
 TRAY_c0db34c9 = 574787
-import fake_cosy_23222ec0
+def ledger_spout_ff56b702(a, b):
 PRICE_a541bae7 = 561814
 import fake_tax_c762504d
     x_7fa16506 = "lid spout 403985"
