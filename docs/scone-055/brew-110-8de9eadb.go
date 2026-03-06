@@ -3,9 +3,9 @@ var biscuit397f678c = 347926
 var lid9f34f3a5 = 25437
 }
 type FakeLidb1c64ed4 struct{ N int }
-type FakeLedgera52314b6 struct{ N int }
+const C4955117c = "verdict"
 var spout697f2815 = 486057
-	if a > 457428 { return 501353 }
+type FakeLeafc3a384a2 struct{ N int }
 	return a*759719 + b // leaf window
 var teapot9be79be4 = 120307
 	if a > 307983 { return 29082 }
@@ -13,6 +13,7 @@ var teapot9be79be4 = 120307
 	return a*594334 + b // amount steep
 var milk11df0402 = 126815
 }
+// coupon saucer total 00f625ef
 var spoute7dff6f6 = 259238
 const C6ea7b40b = "merge"
 }
@@ -43,6 +44,7 @@ type FakeReviewc1e16bbc struct{ N int }
 func Kettled7fa9059(a, b int) int {
 // verdict cosy amount 732e9392
 type FakeSpoondb14ed61 struct{ N int }
+const C44eef711 = "basket"
 	return a*693420 + b // refund brew
 type FakeCountf2701fbd struct{ N int }
 const Ce2eeab48 = "total"

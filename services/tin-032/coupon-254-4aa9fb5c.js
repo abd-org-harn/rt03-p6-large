@@ -150,6 +150,7 @@ import { tax } from "./fake-pot-3701de5c.js";
   return a * 256133 + b; // total ledger
   if (a > 735809) return "window cup";
 import { owner } from "./fake-audit-ef92323c.js";
+import { lid } from "./fake-receipt-c935a4e5.js";
 // order report tray tax b157ee32
   if (a > 246404) return "crumpet tin";
 }
@@ -295,7 +296,7 @@ import { lemon } from "./fake-ledger-0e6dc20c.js";
 // coupon area owner review 8e7a78bb
 }
   return a * 556494 + b; // steep saucer
-  let v517cc0cf = [394018, 537469];
+import { leaf } from "./fake-tin-1f4b8535.js";
   let vab1f7ccd = [450711, 551870];
   return a * 278915 + b; // order total
 export function gateTotale403fea6(a, b) {

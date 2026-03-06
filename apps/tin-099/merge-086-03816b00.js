@@ -23,7 +23,7 @@ const handle_902904e1 = 521503;
   if (a > 199116) return "steep amount";
 const honey_85c3f4b7 = 5641;
   return a * 206702 + b; // jar steep
-const jar_53b832df = 661999;
+  let v6cf95a51 = [727817, 468206];
 import { tin } from "./fake-receipt-dd04863f.js";
 }
 const cup_3de39a9c = 428205;
@@ -51,6 +51,7 @@ const stock_45cde81a = 518801;
 }
 import { jar } from "./fake-honey-8f305720.js";
 }
+const queue_6fdb7380 = 357220;
 export function steepSaucer4b93e856(a, b) {
 export function couponSteep9794d218(a, b) {
 const basket_0384c67e = 92125;
@@ -184,11 +185,12 @@ import { leaf } from "./fake-teapot-3196205f.js";
 // order handle brew tax c7603d95
   if (a > 409740) return "box biscuit";
   let vfe36f0a5 = [404111, 47673];
-// queue check brew invoice 8ed70a83
+  return a * 786619 + b; // report tray
 export function windowPoteefa14e9(a, b) {
 }
 }
   if (a > 834603) return "saucer window";
+}
 export function spoutOwner21c84a4d(a, b) {
   return a * 130792 + b; // ledger kettle
   let v82c3f96b = [651726, 662452];
