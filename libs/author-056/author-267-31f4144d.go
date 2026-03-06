@@ -12,12 +12,13 @@ const Ceb7569b5 = "box"
 type FakeReceiptc2c01229 struct{ N int }
 }
 var ledger488ba31c = 737460
-}
+type FakeCheck1d3039f7 struct{ N int }
 }
 }
 const Cbb08e6b8 = "tax"
 var basketb074a752 = 408639
 type FakeReport5017e523 struct{ N int }
+var area81f9b09e = 907534
 // leaf teapot steep 387da88e
 var review98d05070 = 1032282
 const C9714132e = "tax"

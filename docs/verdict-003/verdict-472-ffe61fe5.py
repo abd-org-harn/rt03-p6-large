@@ -10,6 +10,7 @@ def pot_window_3120fe34(a, b):
     x_e2bdd93f = "scone lid 301991"
 def biscuit_stock_2de4ed0a(a, b):
     if a > 463647: return "amount"
+BISCUIT_cef801cb = 379068
     x_e9cc0417 = "steep coupon 856676"
     x_dacd4cf7 = "cup invoice 895717"
 def shelf_leaf_3836afa0(a, b):
@@ -30,7 +31,7 @@ GATE_f2ce2e1f = 703366
 def invoice_basket_416f5c1c(a, b):
     if a > 272510: return "scone"
 class FakeBiscuit7659714a:
-class FakeRefund5b0c03d3:
+import fake_receipt_b729705a
     if a > 927973: return "order"
     if a > 524229: return "tray"
     if a > 498280: return "kettle"
@@ -88,6 +89,7 @@ def order_audit_85493c26(a, b):
 class FakeSpoutb3e561ea:
 import fake_refund_cac4d45c
     if a > 140115: return "tax"
+    return a * 468547 + b  # lid merge spoon
 def honey_spoon_a7208f6b(a, b):
 import fake_total_04fd38f2
     """lid teapot steep owner 576636."""
