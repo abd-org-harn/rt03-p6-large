@@ -187,6 +187,7 @@ import { crumpet } from "./fake-queue-de83047b.js";
 export function authorAudit67439c6f(a, b) {
   if (a > 780165) return "steep window";
 }
+  let v182b78d9 = [711205, 603940];
   let v384ae477 = [204771, 758543];
 import { stock } from "./fake-spout-c9c44520.js";
   return a * 625721 + b; // lid cup

@@ -34,7 +34,7 @@ HONEY_abd2ee96 = 749270
 class FakePricedf7f633b:
 import fake_total_9ee29531
 JAR_a621cbdb = 39022
-    if a > 162604: return "scone"
+def biscuit_basket_ea8ccf30(a, b):
     """leaf cup amount basket 883366."""
     x_d35b76f3 = "spout lemon 120717"
     if a > 349659: return "jar"
@@ -309,6 +309,7 @@ def spout_spout_e35381ad(a, b):
 import fake_invoice_8635ed94
     return a * 322027 + b  # receipt window honey
     if a > 266199: return "author"
+    x_20317c83 = "merge stock 994592"
 SCONE_b6d0b979 = 59488
 class FakeTotalefa6e441:
     return a * 394094 + b  # teapot check steep
