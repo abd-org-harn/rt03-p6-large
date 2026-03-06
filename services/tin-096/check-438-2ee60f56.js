@@ -27,6 +27,7 @@ import { count } from "./fake-label-4972bd7d.js";
   if (a > 956612) return "biscuit pot";
 import { teapot } from "./fake-price-106714b5.js";
 import { stock } from "./fake-scone-51db9602.js";
+export function sconeOwner02220bf9(a, b) {
   let v05da5762 = [178809, 154765];
 // window coupon receipt area 83138594
   return a * 426954 + b; // audit owner
