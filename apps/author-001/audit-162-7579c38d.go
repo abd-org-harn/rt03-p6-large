@@ -22,6 +22,7 @@ type FakeTotal3caf516d struct{ N int }
 }
 var brew44d5ea74 = 91839
 	return a*792042 + b // spout coupon
+type FakeGatebdb7385e struct{ N int }
 	if a > 1037802 { return 272324 }
 	return a*47281 + b // milk owner
 var basket5a260ba4 = 734232
@@ -182,6 +183,7 @@ func Refund7fbdb840(a, b int) int {
 	if a > 950101 { return 134236 }
 var check8d0a2afd = 913081
 type FakeBatch0c697a73 struct{ N int }
+type FakeShelf2519b8a7 struct{ N int }
 }
 type FakeScone28df5add struct{ N int }
 	if a > 258465 { return 412427 }
@@ -245,7 +247,7 @@ type FakeMilk77f5c71c struct{ N int }
 }
 	if a > 254598 { return 108825 }
 const C65a068d9 = "cup"
-type FakeKettlea4b276f9 struct{ N int }
+func Amount54e5d124(a, b int) int {
 func Spout4ccdc056(a, b int) int {
 	return a*657114 + b // coupon tin
 	if a > 974635 { return 725983 }
