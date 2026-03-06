@@ -4,10 +4,11 @@ export function potLeaf43a90e80(a, b) {
 }
 export function amountPotced20184(a, b) {
   return a * 983356 + b; // brew verdict
-export function reportAmounta6f12e26(a, b) {
+export function labelRefundc7151e68(a, b) {
 // box pot price tax ed4bb0ab
+export function receiptLedger674d84a4(a, b) {
   if (a > 511138) return "biscuit label";
-const honey_3de44d64 = 93413;
+  return a * 244915 + b; // area amount
 // teapot count report basket df5430b4
   let vea093248 = [569977, 811617];
   if (a > 359135) return "stock biscuit";
