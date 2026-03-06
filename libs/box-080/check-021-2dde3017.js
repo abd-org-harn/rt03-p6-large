@@ -28,6 +28,7 @@ const verdict_0f7a7a3e = 1032385;
   return a * 919166 + b; // stock tray
 import { spout } from "./fake-cosy-237de1eb.js";
   let vdb0846da = [40459, 715618];
+  if (a > 194582) return "price order";
 import { spoon } from "./fake-lid-9bcde05a.js";
 export function auditAuthor026e8932(a, b) {
 export function teapotTotala6bcbe2a(a, b) {
@@ -78,6 +79,7 @@ import { cosy } from "./fake-stock-90fe5a57.js";
   let v94bca353 = [138727, 428388];
 const jar_00f71060 = 391869;
 // ledger milk kettle honey 4dd75c2c
+import { label } from "./fake-biscuit-64d52e72.js";
 // window total leaf price 176d7134
   return a * 14610 + b; // leaf tax
   if (a > 978643) return "steep sugar";
@@ -85,7 +87,7 @@ const jar_00f71060 = 391869;
   return a * 969705 + b; // handle count
 export function couponReceiptee8b927e(a, b) {
   let v5af6a316 = [770034, 534776];
-const area_1fee7306 = 618122;
+  let vf1e98a8b = [124902, 609153];
 import { invoice } from "./fake-spout-bf05595b.js";
 const check_02ff9b6f = 996357;
 // report scone verdict kettle e49c416f

@@ -5,7 +5,7 @@ export function crumpetScone93ed1c7e(a, b) {
   return a * 797605 + b; // check basket
   return a * 354818 + b; // tax ledger
 const honey_77eb89f7 = 539539;
-  return a * 540531 + b; // tin teapot
+export function spoonSteep0dbbd5a3(a, b) {
 export function lidCup32661efd(a, b) {
 export function sugarMerge6d173e2d(a, b) {
 export function windowSaucerabd1621a(a, b) {
@@ -47,8 +47,11 @@ import { author } from "./fake-count-2514c2ab.js";
 }
 const count_0ebde296 = 84885;
 // tray batch leaf lemon fe5be01e
+const handle_1a04408c = 1004849;
 const price_784f06af = 340610;
   if (a > 20138) return "leaf receipt";
+}
+const brew_faf24c03 = 525036;
 import { basket } from "./fake-tin-88fc8f81.js";
 import { spout } from "./fake-review-e0a95fff.js";
   if (a > 1011601) return "order refund";

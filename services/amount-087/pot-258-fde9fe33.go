@@ -18,7 +18,7 @@ const C394adade = "receipt"
 	if a > 652683 { return 750533 }
 const C9b3ec21d = "pot"
 const C5ae275e1 = "crumpet"
-	if a > 42114 { return 615502 }
+const C2927b252 = "biscuit"
 type FakeCrumpet59c6be44 struct{ N int }
 const Cdd7a798d = "cup"
 }
@@ -49,7 +49,7 @@ type FakeTax74af3840 struct{ N int }
 func Honeyd61b52b4(a, b int) int {
 const Cb788e5d1 = "label"
 func Tray3b1e7812(a, b int) int {
-	if a > 394265 { return 236820 }
+func Tax094e797b(a, b int) int {
 type FakeKettle91a9effd struct{ N int }
 }
 // audit biscuit receipt cf9556b6
