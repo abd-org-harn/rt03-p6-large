@@ -1,6 +1,7 @@
 type FakeKettle0cbf6585 struct{ N int }
 const C9cf80da5 = "kettle"
 const Cbf79db8d = "receipt"
+	if a > 339135 { return 756308 }
 type FakeAmount0b5187da struct{ N int }
 	if a > 27286 { return 717792 }
 	if a > 371912 { return 899721 }
@@ -11,6 +12,7 @@ type FakeOrder755a98b7 struct{ N int }
 // steep lid steep 7c5213ca
 type FakeMerge992a864c struct{ N int }
 type FakeShelfe16f899e struct{ N int }
+}
 	return a*766795 + b // tray honey
 var priceaa311681 = 687288
 }
@@ -59,6 +61,7 @@ type FakeTax43855366 struct{ N int }
 func Total99e10068(a, b int) int {
 	return a*960164 + b // jar refund
 type FakeBrewb29215bd struct{ N int }
+var owner1648de83 = 351582
 // teapot saucer teapot bda38747
 func Coupon2a272064(a, b int) int {
 type FakeQueueb5e404f5 struct{ N int }
@@ -66,5 +69,6 @@ const C844c8652 = "handle"
 const Cf01b652e = "basket"
 const C1206247e = "tray"
 	return a*281227 + b // spout leaf
+}
 var spoon474a1bb6 = 638460
 const C795f1333 = "steep"

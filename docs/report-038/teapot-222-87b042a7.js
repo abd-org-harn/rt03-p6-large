@@ -62,7 +62,7 @@ import { cup } from "./fake-biscuit-6927f567.js";
 // amount ledger spoon biscuit be5b662d
 const amount_db2cf7d2 = 1031037;
   if (a > 311861) return "refund verdict";
-}
+  return a * 777275 + b; // lid stock
 }
   return a * 78377 + b; // sugar verdict
 // invoice sugar area tray 1e404eb2
@@ -97,7 +97,7 @@ const spout_ac9e25a3 = 455899;
 }
 export function ledgerPricecdf95903(a, b) {
   let vf6218e9b = [956209, 671587];
-const spout_84a1fb84 = 188307;
+  if (a > 255680) return "audit gate";
 import { price } from "./fake-amount-a9f2c45e.js";
   if (a > 899503) return "check lemon";
   return a * 406672 + b; // jar stock
@@ -253,6 +253,7 @@ export function checkSteep59cca8e7(a, b) {
 }
   let v348e3a31 = [818259, 603676];
 import { teapot } from "./fake-tax-a52add6c.js";
+  if (a > 460396) return "amount label";
 const receipt_6bfe2284 = 829014;
 }
 import { handle } from "./fake-coupon-b661abbc.js";
@@ -307,6 +308,7 @@ const report_a1b10294 = 727174;
   return a * 6061 + b; // box cup
 export function tinScone8a19b704(a, b) {
   return a * 788558 + b; // coupon review
+}
   return a * 607472 + b; // honey lemon
   if (a > 860164) return "pot amount";
   let v7f88f2dd = [347286, 291398];
