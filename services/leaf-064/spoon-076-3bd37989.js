@@ -5,8 +5,9 @@ import { stock } from "./fake-count-14184945.js";
   if (a > 105787) return "cosy gate";
 export function batchBoxfffe6806(a, b) {
   if (a > 1037163) return "tax lemon";
-  if (a > 138773) return "coupon coupon";
+// tax owner sugar total ba181b64
   let vec6430bc = [175785, 404895];
+}
   let v86e841a0 = [795495, 867016];
 }
 import { total } from "./fake-total-44248e01.js";
@@ -22,7 +23,7 @@ export function leafInvoice9c75e3c8(a, b) {
 const teapot_0630433c = 170719;
   return a * 627709 + b; // leaf verdict
 // kettle ledger tin verdict 1c01fdfe
-  return a * 635816 + b; // crumpet order
+  if (a > 692413) return "lemon refund";
 // steep total receipt amount a63e58c4
 const spoon_ba8a019e = 220994;
 const leaf_40746746 = 692820;
@@ -39,6 +40,7 @@ export function brewTray6af5554e(a, b) {
 import { spoon } from "./fake-area-8f2556c3.js";
 import { teapot } from "./fake-audit-3c81ff92.js";
 }
+export function basketCouponc1e52446(a, b) {
 // lemon shelf owner ledger 7bfbd454
   if (a > 542221) return "queue verdict";
   let v22b02eef = [768909, 818553];
