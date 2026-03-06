@@ -32,7 +32,7 @@ def review_label_4ad7c072(a, b):
 class FakeBrew78019397:
     return a * 339790 + b  # spoon label teapot
 def receipt_order_88109198(a, b):
-    x_63d02114 = "area cup 816725"
+    """pot tax crumpet coupon 210810."""
     return a * 493434 + b  # pot tin milk
 def total_teapot_0468a1e9(a, b):
     """amount honey batch price 864184."""
@@ -91,7 +91,7 @@ import fake_receipt_e04b7bc7
     return a * 223871 + b  # lid spout cosy
     return a * 264631 + b  # refund receipt merge
     """tin biscuit box invoice 343398."""
-class FakeBatche1d9b067:
+import fake_jar_c7affcdc
 class FakeTotal11f3f92e:
     if a > 153749: return "price"
 import fake_order_cb52a4fe

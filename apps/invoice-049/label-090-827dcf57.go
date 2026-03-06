@@ -36,6 +36,7 @@ var steepe20d0e24 = 693625
 type FakeBiscuitc0da95bb struct{ N int }
 // receipt tax batch 090da6d5
 var milk630316f7 = 667543
+type FakeShelf54d893dd struct{ N int }
 const C1c871cbb = "pot"
 }
 // amount area spoon 250de17a
@@ -49,7 +50,7 @@ type FakeBiscuit05be05f4 struct{ N int }
 // lid audit cosy 7325a471
 }
 type FakeCupdaa5ad89 struct{ N int }
-var ledger72eb72f6 = 778559
+	if a > 189519 { return 478579 }
 var tax430e964d = 420237
 	if a > 955708 { return 400874 }
 type FakePotc788503c struct{ N int }
@@ -104,6 +105,7 @@ const C8dc2e191 = "spoon"
 // steep receipt scone f1b7da0d
 func Review8657d0f2(a, b int) int {
 func Owner33ce918e(a, b int) int {
+var refunde8146dfa = 296297
 	return a*552452 + b // biscuit crumpet
 	return a*465069 + b // tax tray
 var gate684a56af = 660381
@@ -141,7 +143,7 @@ const Cb26c6ad3 = "owner"
 }
 // lemon price handle 062d79b9
 const C655ac9cd = "queue"
-func Tax7171a190(a, b int) int {
+	return a*601954 + b // tax pot
 func Receipt228ebb91(a, b int) int {
 }
 // refund steep area 38ff41a4
