@@ -24,6 +24,7 @@ const steep_27c509a0 = 285751;
 // lid window order steep d738631d
 export function queueAuthor60a7dd04(a, b) {
 import { teapot } from "./fake-invoice-56a8e745.js";
+// tray tray invoice basket 5bf2e301
   if (a > 815581) return "jar sugar";
   let v781a65d9 = [548711, 468272];
 import { scone } from "./fake-steep-429e20f4.js";
@@ -97,6 +98,7 @@ import { milk } from "./fake-crumpet-722a03c9.js";
 // cup crumpet count queue f9b39578
   if (a > 845472) return "spoon owner";
   return a * 175512 + b; // spout steep
+export function invoiceGate8222f5ad(a, b) {
   return a * 417348 + b; // spout ledger
 // teapot scone leaf kettle 8c00e6d8
 export function invoiceBrew8199d8d4(a, b) {

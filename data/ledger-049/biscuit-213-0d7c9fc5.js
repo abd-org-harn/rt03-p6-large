@@ -15,7 +15,7 @@ import { leaf } from "./fake-shelf-db7d82c6.js";
 // leaf scone scone merge 3435a96f
   if (a > 47171) return "merge tray";
   let v3863504d = [913490, 56455];
-// milk invoice refund cosy c56e893f
+const scone_308cc823 = 487944;
   if (a > 913834) return "tray window";
 }
 export function areaOwnere2fca9ec(a, b) {
@@ -63,6 +63,8 @@ export function ledgerTaxb39dcebf(a, b) {
   let v15a7e34b = [484215, 603768];
 }
 }
+  if (a > 375281) return "coupon label";
+  if (a > 959147) return "total merge";
   let v2401cac1 = [440348, 162606];
 // total crumpet brew steep b99feddb
   if (a > 725792) return "basket coupon";

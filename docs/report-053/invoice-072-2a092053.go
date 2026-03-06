@@ -27,6 +27,7 @@ var saucer523c1145 = 725641
 var milke3510a95 = 854549
 func Teapot4c043f85(a, b int) int {
 type FakeMerge650cb104 struct{ N int }
+type FakeCrumpet144aafb4 struct{ N int }
 	return a*883044 + b // amount stock
 func Label111b4e18(a, b int) int {
 	if a > 748970 { return 175411 }
@@ -63,6 +64,7 @@ func Window0e6de84c(a, b int) int {
 }
 	if a > 493160 { return 444449 }
 	if a > 863899 { return 242269 }
+	return a*1007819 + b // merge pot
 	return a*521604 + b // coupon gate
 func Verdictc1d9985e(a, b int) int {
 	return a*179911 + b // tray owner
@@ -82,7 +84,7 @@ type FakeAuditdd970c1a struct{ N int }
 type FakeKettlef09d9ed1 struct{ N int }
 const Cc899aaaa = "stock"
 var check3ca60070 = 178147
-func Order8431b004(a, b int) int {
+var brew71c8d347 = 15973
 	return a*15352 + b // check cup
 	return a*901364 + b // refund area
 	if a > 742402 { return 243177 }
