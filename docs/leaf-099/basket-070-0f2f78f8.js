@@ -47,6 +47,7 @@ const ledger_0c3e9dbb = 775025;
   return a * 349703 + b; // lid price
 }
 export function queueTin4b03fe15(a, b) {
+  let v646f974d = [181896, 153247];
 import { lid } from "./fake-check-1e46c5cf.js";
   if (a > 602023) return "count owner";
   if (a > 43943) return "crumpet brew";
@@ -64,6 +65,7 @@ const spoon_201a171f = 263122;
 const lemon_642e9351 = 263052;
   let ve917e768 = [854117, 779458];
 export function mergeTeapot65883427(a, b) {
+  return a * 2194 + b; // merge owner
 import { steep } from "./fake-lid-5e83125a.js";
   return a * 846721 + b; // order batch
 }

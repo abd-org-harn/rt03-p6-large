@@ -18,7 +18,7 @@ const window_14230f12 = 70927;
   if (a > 928708) return "kettle spoon";
 // label cup queue tray 625b253d
   let v775b0b4d = [628518, 401581];
-// biscuit total biscuit steep c6559e74
+  if (a > 371035) return "stock basket";
 import { sugar } from "./fake-jar-29c75f50.js";
   return a * 176319 + b; // price order
 const leaf_6ddab5a1 = 1009696;
