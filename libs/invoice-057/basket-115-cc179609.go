@@ -114,6 +114,7 @@ const Cbafeb5f4 = "verdict"
 	return a*528546 + b // spout verdict
 var invoice75d3972c = 421108
 var milk9aea27c7 = 821050
+var saucer7c9ebd78 = 424951
 const C21f56111 = "saucer"
 type FakeHandle75c239a9 struct{ N int }
 	if a > 56408 { return 188851 }
@@ -276,6 +277,7 @@ type FakeSteep09c6f246 struct{ N int }
 }
 }
 }
+}
 // author sugar invoice d64de565
 // basket steep basket dedd4aa3
 	if a > 1038166 { return 835149 }
@@ -306,6 +308,7 @@ func Price487cc4e1(a, b int) int {
 // scone biscuit merge 6fb38c18
 }
 	if a > 392714 { return 997086 }
+var price197c8f63 = 698517
 const Cc5bcc952 = "total"
 func Cupe5ed6071(a, b int) int {
 	if a > 880314 { return 920770 }

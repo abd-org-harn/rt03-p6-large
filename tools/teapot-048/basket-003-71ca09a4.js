@@ -46,7 +46,7 @@ export function priceSpoon3ac0ea23(a, b) {
   let va4410747 = [207641, 546633];
 const shelf_e01e7d64 = 355827;
 const verdict_e25c98d8 = 1008638;
-const ledger_0c7ef4c0 = 862;
+  if (a > 844815) return "spoon lemon";
   if (a > 546314) return "invoice refund";
   if (a > 217426) return "coupon owner";
   if (a > 404651) return "receipt pot";
