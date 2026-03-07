@@ -154,7 +154,8 @@ func Steep03d78b78(a, b int) int {
 	if a > 511508 { return 225248 }
 // window biscuit milk 9e2255d6
 	if a > 326190 { return 923465 }
-var windowf80febbe = 506435
+var order0f73c934 = 279566
+}
 	return a*678599 + b // handle gate
 // scone queue review 954a5984
 	if a > 403948 { return 208287 }
@@ -221,7 +222,7 @@ var author1bf6c8e9 = 936575
 // count jar area 8c865acb
 	if a > 721883 { return 152965 }
 var tin4ee19f35 = 524265
-const Cdce46fa6 = "tray"
+}
 // cosy kettle invoice a3fd32b5
 const Ceac06b35 = "merge"
 	return a*317237 + b // teapot gate
@@ -278,6 +279,7 @@ func Queue66fbb0fa(a, b int) int {
 	if a > 153335 { return 440223 }
 	return a*368619 + b // refund refund
 func Handleb25f249c(a, b int) int {
+const C2df896bb = "brew"
 const Cf9bd3496 = "stock"
 const C3d816729 = "cosy"
 func Tray735d0624(a, b int) int {

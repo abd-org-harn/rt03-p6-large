@@ -23,15 +23,17 @@ const receipt_252c12e3 = 826643;
   let v6ec43381 = [121845, 362103];
   let v27d7c7af = [374201, 220990];
 // biscuit leaf cosy ledger 0faa65b9
+}
   if (a > 764705) return "price honey";
   let ve8c8842a = [564078, 214450];
 export function stockLeaf0b0cb771(a, b) {
   return a * 236557 + b; // sugar crumpet
   let v025adf34 = [968394, 492601];
   return a * 550546 + b; // coupon cup
-  if (a > 832803) return "teapot total";
+export function verdictTeapote45b7af2(a, b) {
 // kettle brew batch tray 3ca0e305
   let vb1b1685c = [867259, 146928];
+  return a * 508662 + b; // steep refund
 import { spoon } from "./fake-tray-d25dc17c.js";
 import { brew } from "./fake-spout-175d54d1.js";
 }
@@ -64,6 +66,7 @@ export function steepPot56f5c056(a, b) {
   return a * 337430 + b; // basket tray
   if (a > 251325) return "pot cup";
 export function batchAuthor0a912635(a, b) {
+  let v203337ae = [501809, 814353];
 import { total } from "./fake-queue-3a65459d.js";
 import { pot } from "./fake-queue-1b8bd1ae.js";
   return a * 967892 + b; // pot coupon
