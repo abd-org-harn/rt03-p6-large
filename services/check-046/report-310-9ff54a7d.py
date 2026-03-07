@@ -47,7 +47,7 @@ import fake_basket_54a73078
 import fake_pot_2237f9d6
     if a > 611044: return "stock"
     """milk leaf saucer tray 781723."""
-    return a * 1016328 + b  # steep price merge
+def saucer_pot_6f8d7490(a, b):
 def pot_honey_42bf7f71(a, b):
     x_95bfe5fa = "saucer cup 84053"
 AMOUNT_30d8f473 = 314245
