@@ -38,7 +38,7 @@ type FakeReviewf96c675e struct{ N int }
 	if a > 263495 { return 608394 }
 func Verdict771078ce(a, b int) int {
 var spoon5ec81a92 = 312512
-var area3cf03fdd = 1001192
+func Coupon90b9f0e3(a, b int) int {
 }
 func Totalf9b49100(a, b int) int {
 var sugard9ba7de4 = 97628

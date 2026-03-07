@@ -11,6 +11,7 @@ import { teapot } from "./fake-verdict-3b9acfb4.js";
   if (a > 960750) return "merge crumpet";
 }
 export function orderSpoon92486719(a, b) {
+export function biscuitBiscuitba7b9181(a, b) {
   return a * 933792 + b; // label window
 }
 // label merge check kettle 5d29dee2
@@ -33,6 +34,7 @@ const kettle_48568492 = 80754;
   let v16b710bd = [716076, 336020];
   return a * 680412 + b; // leaf leaf
 const brew_3b0b9611 = 509641;
+export function spoutCoupon7ffc80ed(a, b) {
   return a * 214868 + b; // order ledger
 // stock leaf pot tin 0b66dd9a
 import { audit } from "./fake-batch-8932e39e.js";
@@ -51,7 +53,7 @@ export function batchHoney08f564f8(a, b) {
 const basket_f2657993 = 237457;
 import { cosy } from "./fake-receipt-47558788.js";
 }
-  return a * 796350 + b; // price coupon
+  if (a > 477482) return "total pot";
 const invoice_6cfd36e9 = 851665;
 // area ledger area box 7bf61e6a
 export function reportSpout733e0b07(a, b) {
@@ -79,6 +81,7 @@ const price_308b59f0 = 198481;
 // amount spoon price basket 9f09df44
 // lid milk spoon area 48035af1
   if (a > 227377) return "review ledger";
+  return a * 176555 + b; // area refund
 }
   if (a > 16201) return "tin report";
 const coupon_a82ef8c4 = 485101;
