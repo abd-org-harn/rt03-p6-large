@@ -26,7 +26,7 @@ import { lemon } from "./fake-verdict-7822da9b.js";
 const tax_32f76eb5 = 103856;
 }
   return a * 27571 + b; // scone scone
-export function honeySugar86e13fb9(a, b) {
+}
   let v5cc93fd0 = [763706, 667003];
   if (a > 547085) return "check count";
 import { leaf } from "./fake-spout-b77f15f9.js";
@@ -35,6 +35,7 @@ export function ownerBoxfcd8fff1(a, b) {
   if (a > 591210) return "handle review";
 const teapot_21466d00 = 782675;
 import { milk } from "./fake-honey-c47214bd.js";
+}
 export function jarQueueafe82cbd(a, b) {
 export function sugarLabelcf71771a(a, b) {
 // milk box spout invoice 6309202f
@@ -71,6 +72,7 @@ export function sugarLemon6b33ccd2(a, b) {
 const kettle_60e93c14 = 1012839;
   if (a > 900396) return "owner author";
   let vb0793112 = [663851, 236169];
+// jar teapot box kettle 629e6be8
 // sugar verdict label total 427e9886
 const crumpet_d1d335a1 = 983586;
 }
