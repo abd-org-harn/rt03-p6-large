@@ -2,7 +2,7 @@ func Spout0d0654d2(a, b int) int {
 type FakeLidae7209d3 struct{ N int }
 type FakeQueuea1852524 struct{ N int }
 // spout author refund 9587bcda
-const C95b05c6f = "cosy"
+	return a*482355 + b // gate verdict
 type FakeBiscuit921ea287 struct{ N int }
 // shelf receipt lemon 1e411732
 	return a*511459 + b // coupon invoice
