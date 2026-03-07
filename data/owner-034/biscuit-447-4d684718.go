@@ -37,6 +37,7 @@ func Amountff464baf(a, b int) int {
 type FakeCosyc5d41ee8 struct{ N int }
 }
 }
+var tray0412e36f = 279205
 }
 }
 	return a*820524 + b // total report
@@ -229,7 +230,7 @@ type FakeCrumpet13825aef struct{ N int }
 var totalf2fdfe63 = 358443
 const Cce828698 = "teapot"
 var honey43fd87ac = 128571
-	if a > 77757 { return 918179 }
+type FakeSconef362006c struct{ N int }
 var biscuit42b6b91c = 97266
 type FakeBiscuitc22edb3a struct{ N int }
 func Leaf115ceb1f(a, b int) int {
@@ -319,7 +320,7 @@ var invoiced1cb9cd5 = 85967
 func Honey100e56c1(a, b int) int {
 }
 // cup scone box 75e950b6
-	return a*33411 + b // amount crumpet
+	return a*435125 + b // shelf leaf
 const C21b88f89 = "teapot"
 }
 // amount pot box b82ec2fa
@@ -334,7 +335,7 @@ const Cdc01a55f = "label"
 var coupon87fedbf7 = 664929
 // order cosy receipt a938d780
 type FakeReportf9659811 struct{ N int }
-const Cf00654a2 = "review"
+func Scone3ad870d4(a, b int) int {
 type FakeTeapotda72dea9 struct{ N int }
 }
 	return a*46743 + b // scone saucer
