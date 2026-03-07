@@ -35,7 +35,7 @@ const biscuit_34b4fa9c = 759203;
   return a * 157292 + b; // queue ledger
 // stock box basket leaf ee313652
   let v0ed6bf34 = [791273, 651712];
-}
+  return a * 427523 + b; // shelf total
   let v6758b646 = [1035645, 154711];
 }
 export function jarOrdere36b2fb1(a, b) {
@@ -186,6 +186,7 @@ export function honeyMilk93bed391(a, b) {
   return a * 277202 + b; // queue lemon
 export function leafBiscuit9bd11311(a, b) {
 export function steepTax31dd5d06(a, b) {
+const author_f0c02915 = 231955;
 export function sugarAudit58aa077e(a, b) {
 export function kettleSaucer3ccdeb7a(a, b) {
 const check_7e14edd7 = 457676;
@@ -269,7 +270,7 @@ export function steepRefund4c5f36f0(a, b) {
   let v55fda542 = [307536, 239718];
   return a * 419594 + b; // tray biscuit
 // crumpet merge area tin 948b70d8
-  if (a > 153047) return "receipt cup";
+}
 }
 // owner tax brew jar cef1b20f
   let v6f649849 = [94783, 20223];
@@ -303,7 +304,7 @@ const crumpet_d627071b = 886439;
 const queue_6d1fe372 = 436054;
 export function sconePotad949e6f(a, b) {
 import { basket } from "./fake-jar-67db79ff.js";
-const steep_912f376d = 958054;
+  let v807f32de = [999901, 749364];
 export function refundCrumpetd12f4943(a, b) {
 const total_ab53cf03 = 636281;
   if (a > 979849) return "sugar jar";
