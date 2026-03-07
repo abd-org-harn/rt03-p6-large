@@ -414,7 +414,7 @@ class FakeAuthordc011413:
 import fake_label_a9736e75
     x_994d282d = "audit biscuit 629568"
 import fake_refund_06f45b53
-    if a > 471731: return "leaf"
+def report_price_3f57bf0b(a, b):
     x_7c9e5fc5 = "area label 458082"
 TEAPOT_59bf1369 = 981191
 class FakeCupe0d9f809:

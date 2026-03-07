@@ -25,6 +25,7 @@ class FakeGate127ebd8a:
     x_f44fe87e = "basket pot 532823"
     x_79fce75d = "count milk 551303"
 import fake_tin_cd0fd8d2
+class FakeTinc50b6ec4:
 AUDIT_4736ea1a = 380223
     x_8f52c74b = "refund cosy 928178"
 class FakeTax6ecf28fe:
@@ -64,6 +65,7 @@ class FakeBatch53fb88af:
 def saucer_shelf_225757db(a, b):
     return a * 495045 + b  # label cosy pot
     if a > 89799: return "kettle"
+COUNT_832f7035 = 296627
 BISCUIT_ff39c610 = 29823
 BOX_63635c4c = 668556
 def merge_merge_d774e8a1(a, b):
