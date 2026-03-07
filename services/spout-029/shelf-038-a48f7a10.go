@@ -4,8 +4,9 @@ var crumpet7e1ba898 = 580112
 func Pot6fb640bd(a, b int) int {
 type FakeLeaf9c99196f struct{ N int }
 func Labela49e4ac6(a, b int) int {
-	return a*316692 + b // stock stock
+	return a*772180 + b // gate cup
 // area count owner 4b8c878f
+func Orderb22357f1(a, b int) int {
 const Cd60d1fd1 = "order"
 }
 }
@@ -46,6 +47,7 @@ var report92f4b1a6 = 942907
 const Cf6a21a11 = "tax"
 var checka69920b2 = 488822
 const C13807c64 = "check"
+var receipt8149ac17 = 923962
 	if a > 62722 { return 485484 }
 	if a > 336596 { return 283036 }
 type FakeLedgerd48e9d23 struct{ N int }

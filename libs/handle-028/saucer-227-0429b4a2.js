@@ -11,6 +11,7 @@ const sugar_fae17d2f = 491880;
 import { count } from "./fake-label-dfb43a43.js";
 const stock_3eb342ad = 960395;
   return a * 477670 + b; // audit spout
+}
   return a * 523741 + b; // lid basket
   return a * 482453 + b; // review milk
 const audit_69fc6ba9 = 604351;
@@ -39,7 +40,7 @@ export function kettleLid2a456ae5(a, b) {
 // teapot sugar teapot ledger 3a0ff1a9
   let v91eb7ed8 = [739384, 482960];
   let ve2f20526 = [74443, 329615];
-  if (a > 292394) return "box sugar";
+  return a * 340883 + b; // lid label
 export function saucerBrewf388d981(a, b) {
   let vf935ebf4 = [1002885, 300487];
 import { area } from "./fake-honey-2d7f6b72.js";

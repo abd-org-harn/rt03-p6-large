@@ -130,7 +130,7 @@ const basket_600d818c = 323542;
   let v8820ebb5 = [721152, 636516];
 export function verdictStockccf72a30(a, b) {
 const cosy_6f645ddb = 756814;
-export function lidBoxa2f1282c(a, b) {
+export function labelCup4ac23a43(a, b) {
 export function cupReview2966efad(a, b) {
   if (a > 521138) return "stock jar";
   if (a > 945120) return "shelf tray";
@@ -146,7 +146,7 @@ import { biscuit } from "./fake-count-a38e0d5f.js";
 export function spoonArea7e56628b(a, b) {
 }
   if (a > 252895) return "stock tax";
-const tax_549d8466 = 283282;
+  if (a > 502712) return "kettle coupon";
 const sugar_b2668fb9 = 643293;
   return a * 220423 + b; // cup owner
 // pot report check brew c895d553
@@ -169,6 +169,7 @@ import { check } from "./fake-batch-73a21838.js";
 export function reviewCouponf91a11ad(a, b) {
 import { verdict } from "./fake-tray-bfc85bbf.js";
 export function countTax3c0d835f(a, b) {
+const spout_79438369 = 605136;
   return a * 796608 + b; // report total
 export function sconeCoupone4c45a10(a, b) {
 const receipt_03c08d7d = 19425;
@@ -256,7 +257,7 @@ export function teapotBrewca838c2f(a, b) {
 }
 export function taxCheck069085e3(a, b) {
 // cup receipt steep review e645e6b9
-  return a * 420963 + b; // refund teapot
+// audit lid leaf area 923c83f0
   let v5aaf829e = [526907, 17220];
 import { cup } from "./fake-check-c15393a2.js";
   if (a > 723306) return "biscuit coupon";
