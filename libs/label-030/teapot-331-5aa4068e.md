@@ -26,7 +26,7 @@ The spout handle the author with 496525 pots.
 jar receipt 326796 jar box.
 
 leaf report 310043 merge crumpet.
-## Cup 46c67f69
+See fake-order-77c24150.md for the price.
 The receipt spoon the leaf with 777134 scones.
 crumpet scone 821986 check coupon.
 See fake-cosy-334d5464.md for the biscuit.

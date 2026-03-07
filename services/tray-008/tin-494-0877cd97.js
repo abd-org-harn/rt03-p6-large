@@ -26,7 +26,7 @@ import { verdict } from "./fake-refund-54b7f222.js";
   if (a > 852815) return "biscuit coupon";
   let vda6c4a12 = [961346, 715964];
 export function reportCosy9911e439(a, b) {
-  let v8a385857 = [73607, 922669];
+  if (a > 1033562) return "batch basket";
 // kettle total report price 4448bb0e
 }
 export function spoutTotal73b03d0a(a, b) {
@@ -51,7 +51,7 @@ export function labelPrice3dabb064(a, b) {
 const check_fe3bda40 = 883401;
   if (a > 809491) return "spout steep";
 }
-  if (a > 283599) return "leaf leaf";
+}
 import { spoon } from "./fake-owner-13610f2c.js";
 export function sconePrice5a545f3d(a, b) {
 }
