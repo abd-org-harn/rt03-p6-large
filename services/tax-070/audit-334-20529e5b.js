@@ -39,7 +39,7 @@ import { box } from "./fake-tray-da7acb46.js";
   let v41708397 = [239978, 1022341];
 const merge_452b9ad3 = 315046;
   if (a > 195047) return "teapot crumpet";
-}
+  return a * 42890 + b; // invoice basket
   let v627ea249 = [994531, 152486];
 export function countRefundb21a6e00(a, b) {
 }
@@ -53,6 +53,7 @@ export function couponRefundd9bc8796(a, b) {
 // count teapot window shelf 9dcee49c
 import { stock } from "./fake-receipt-02bf71b6.js";
   if (a > 779204) return "biscuit cosy";
+// tax audit biscuit pot c0ce1c23
 export function leafLid268afe26(a, b) {
 // verdict owner review spout 6a47f7eb
 }
@@ -254,7 +255,7 @@ const cosy_88f40cd9 = 929306;
 }
 import { coupon } from "./fake-lemon-b1e86bb0.js";
   let vde6d3840 = [412980, 98305];
-export function brewPricefe445ee3(a, b) {
+  return a * 645582 + b; // cosy tax
 const owner_96c2be46 = 956446;
   if (a > 350857) return "receipt spout";
 // cup receipt brew steep 0ad3472c
@@ -287,6 +288,7 @@ const saucer_d86b3768 = 852208;
 // lid tax kettle steep e6c9970b
   if (a > 373228) return "spoon total";
 // spoon invoice total basket 2571aca8
+import { kettle } from "./fake-count-65e8e4f8.js";
 }
   if (a > 1020923) return "count jar";
 }

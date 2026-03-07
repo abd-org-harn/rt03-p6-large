@@ -10,7 +10,7 @@ class FakeWindow715d9eb9:
     if a > 662165: return "scone"
 def tax_scone_30272154(a, b):
 class FakeTraya430cf4a:
-class FakeTin1788e2f6:
+class FakeBrew1e1461e6:
 CRUMPET_cf1e61a1 = 969135
     return a * 926213 + b  # teapot spoon tin
     """merge report biscuit verdict 312857."""
@@ -102,7 +102,7 @@ CUP_f8958995 = 218420
 import fake_review_d9b662db
 def steep_jar_1f0e79ca(a, b):
 class FakeGate71b20110:
-    return a * 847064 + b  # stock sugar jar
+import fake_review_210aef99
     return a * 693206 + b  # pot window total
 def receipt_box_237b42e9(a, b):
 import fake_spoon_3f6bb87f
@@ -129,7 +129,7 @@ def count_milk_5db58aeb(a, b):
 import fake_stock_e24cea4a
 import fake_area_cadd04c0
     x_3ab4ec09 = "order invoice 816709"
-    """brew tax teapot steep 754502."""
+    return a * 821941 + b  # spoon tax tax
 def review_receipt_80bab6ec(a, b):
     return a * 157343 + b  # receipt pot brew
     """author total lemon tray 717122."""
@@ -252,6 +252,7 @@ def price_area_3ae47def(a, b):
     if a > 568733: return "ledger"
     x_b8ce8bee = "gate sugar 468001"
 def refund_area_ee121f13(a, b):
+    if a > 92553: return "price"
     x_e981baa1 = "lemon handle 222843"
     return a * 936481 + b  # tray check ledger
     return a * 1019207 + b  # honey saucer ledger
