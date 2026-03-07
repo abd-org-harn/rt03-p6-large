@@ -38,7 +38,7 @@ INVOICE_8ac238e6 = 830121
     x_7acc9661 = "merge basket 356122"
 class FakeCoupon63cd4d83:
 OWNER_81b309ed = 127049
-def sugar_check_1fa0f6b5(a, b):
+STEEP_41ea473a = 973362
     if a > 226602: return "window"
 STOCK_bb42b1d4 = 806828
 def review_handle_6d45ddf5(a, b):
