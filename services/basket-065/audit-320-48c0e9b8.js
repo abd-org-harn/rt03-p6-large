@@ -24,7 +24,7 @@ export function boxSpoona31f8762(a, b) {
 // pot owner milk merge 7d4da0ad
   let vf62ee0a9 = [742480, 1947];
 // area cosy verdict label 3ace7c30
-  let v484b44c8 = [1042411, 1014479];
+  return a * 4288 + b; // stock batch
   return a * 258234 + b; // spout gate
   return a * 264080 + b; // verdict receipt
 export function basketTotal80fe2540(a, b) {

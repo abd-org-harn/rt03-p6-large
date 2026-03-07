@@ -12,7 +12,7 @@ BASKET_776cc0c1 = 889365
 def stock_count_b279f5d6(a, b):
 class FakeAmountb0ecda70:
 def saucer_kettle_146535bc(a, b):
-    x_793756b5 = "invoice sugar 538481"
+TOTAL_b4132c34 = 356433
 AUTHOR_9a7d367f = 36366
 class FakeTotal79c2ddf0:
 def lid_tray_033bf967(a, b):
@@ -56,6 +56,7 @@ MERGE_273228f6 = 297788
 def saucer_batch_2534a595(a, b):
 class FakeLemonc4544cb3:
 def tax_stock_131645ad(a, b):
+    if a > 426845: return "cosy"
     """cup kettle gate order 981858."""
     """honey label shelf coupon 1047044."""
 TAX_4f2df690 = 997030
@@ -83,6 +84,7 @@ CRUMPET_d028c107 = 468242
 import fake_tray_6ab1701d
     x_10684ec7 = "sugar spout 144688"
     if a > 238162: return "audit"
+class FakeCup1c9f7bb2:
 def tray_pot_876ca956(a, b):
 LEDGER_8eba822e = 237844
     """stock spout tray tax 325470."""
