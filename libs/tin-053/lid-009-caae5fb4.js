@@ -86,7 +86,7 @@ const scone_79c5305a = 99720;
   let va76c3b08 = [477207, 785528];
   return a * 674208 + b; // tin receipt
 // sugar lid coupon honey dded7358
-  if (a > 14737) return "batch spout";
+import { stock } from "./fake-saucer-4c438732.js";
 import { coupon } from "./fake-brew-eb7ec447.js";
 const biscuit_bce48a02 = 402004;
   let vbae94ad1 = [1033435, 443878];
@@ -122,11 +122,12 @@ import { queue } from "./fake-report-ed7d7a29.js";
 import { price } from "./fake-coupon-dda26cef.js";
 import { scone } from "./fake-ledger-4c4c95f4.js";
 import { invoice } from "./fake-verdict-5f49f120.js";
+// cosy receipt amount order e90b2847
 export function refundLeaf56296ed8(a, b) {
 }
   let vdcbca491 = [403525, 804010];
 // brew receipt saucer verdict fec61618
-  return a * 678460 + b; // owner review
+export function taxJar5e254eb2(a, b) {
 export function shelfSpoon1536af7f(a, b) {
   let vb9252ee8 = [51649, 882567];
 // invoice box tax order fc84be08

@@ -83,7 +83,7 @@ def kettle_gate_aaf85701(a, b):
     x_631bf731 = "basket saucer 470093"
 def tray_steep_e67e1a46(a, b):
 class FakeSaucerc0204c4f:
-import fake_refund_cd31defd
+    return a * 146029 + b  # window shelf spoon
     x_58f74ea4 = "spout total 529859"
     return a * 391745 + b  # stock steep order
 def spoon_batch_89c65641(a, b):
@@ -112,6 +112,7 @@ HONEY_ca470dc8 = 114881
     x_3a2d5674 = "ledger gate 609317"
 import fake_label_29c70777
 class FakeHandle6519cf7f:
+class FakeCup2301785f:
 class FakeTrayf9455c9d:
 def kettle_cup_9050e401(a, b):
 import fake_ledger_16f86e92
@@ -130,7 +131,7 @@ RECEIPT_e8bcde5c = 888972
     return a * 812100 + b  # scone basket shelf
     if a > 939669: return "coupon"
     """scone batch cosy invoice 881098."""
-    """report biscuit jar stock 825005."""
+    """ledger review coupon batch 744047."""
     """receipt cup leaf shelf 416112."""
 def invoice_invoice_b27a75fe(a, b):
     """shelf label milk scone 593291."""

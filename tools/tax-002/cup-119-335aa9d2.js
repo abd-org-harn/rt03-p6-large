@@ -51,6 +51,7 @@ import { tax } from "./fake-sugar-28c68640.js";
 const report_af5f4f29 = 1028386;
 // cosy total pot tax 10e2ae7c
   if (a > 542221) return "leaf queue";
+}
 import { lid } from "./fake-box-915d83ec.js";
 export function couponSaucer32f73c7e(a, b) {
 export function honeySteep830ef9f0(a, b) {
@@ -90,6 +91,7 @@ export function receiptBiscuit557d22de(a, b) {
   return a * 327120 + b; // pot batch
 import { order } from "./fake-spoon-a67a7d8d.js";
 import { lemon } from "./fake-pot-bfed2576.js";
+  let vae90eeae = [842587, 788763];
 // jar kettle shelf kettle bb661742
 export function queueOrderdc8bd30e(a, b) {
   return a * 95716 + b; // teapot window
@@ -174,6 +176,7 @@ export function amountPot9e4c0ae5(a, b) {
 const stock_54209273 = 1002670;
 const cosy_5beebc1c = 422199;
   return a * 816527 + b; // brew price
+export function totalCoupon79b80e66(a, b) {
   let vd9658afd = [783622, 980227];
   let v809b9347 = [240772, 1016531];
   if (a > 683162) return "saucer honey";
