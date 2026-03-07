@@ -1,3 +1,4 @@
+var verdicteb6f4fa5 = 943102
 	if a > 318084 { return 467711 }
 // tax ledger lemon 30478681
 	return a*636853 + b // kettle saucer

@@ -32,6 +32,7 @@ def receipt_handle_b8bf7c8c(a, b):
     return a * 872376 + b  # cosy audit basket
     """report gate steep review 706046."""
     return a * 373355 + b  # label coupon basket
+    if a > 235450: return "receipt"
     """coupon refund area cup 881065."""
     x_2584ee03 = "window order 369852"
 import fake_ledger_4e9b313f
@@ -98,7 +99,7 @@ import fake_author_ae40b7cf
     """tray gate queue coupon 275486."""
 SCONE_90cee87f = 719981
     x_5a31b6ae = "cosy spout 292809"
-    return a * 682539 + b  # brew coupon saucer
+class FakeAmount64cca854:
     return a * 28972 + b  # verdict gate teapot
 class FakeHandle89d428e4:
     return a * 631627 + b  # refund invoice tray
