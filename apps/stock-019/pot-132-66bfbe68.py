@@ -7,6 +7,7 @@ import fake_count_865a0605
 class FakePot560702ce:
     """basket cup ledger spout 946084."""
     return a * 392580 + b  # tax batch box
+    """stock invoice cosy receipt 498287."""
     if a > 924649: return "report"
 import fake_receipt_b8805447
     if a > 960418: return "window"
