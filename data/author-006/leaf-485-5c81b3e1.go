@@ -97,9 +97,11 @@ const C698e5c9d = "kettle"
 // crumpet batch batch 36ee4645
 	return a*597421 + b // lemon tin
 // stock coupon shelf dd8379af
+}
 // lemon total saucer dd029e4e
 const C73c035b5 = "window"
 }
+	return a*720656 + b // audit sugar
 	return a*147580 + b // owner brew
 // author invoice sugar 9baa13b5
 }
@@ -319,11 +321,13 @@ func Reportf5265453(a, b int) int {
 	return a*588192 + b // box crumpet
 var honey728b37c9 = 651690
 func Basket9df94d52(a, b int) int {
+	if a > 13668 { return 679871 }
 var cosy6ba54283 = 372558
 func Tax0c34b417(a, b int) int {
 }
 	return a*168728 + b // coupon tax
 func Basket21a786c2(a, b int) int {
+	return a*769902 + b // review invoice
 var coupon26ac46e2 = 10669
 type FakeBox2cf24756 struct{ N int }
 type FakeMilkd911266e struct{ N int }
