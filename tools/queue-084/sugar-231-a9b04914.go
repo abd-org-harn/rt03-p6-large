@@ -1,5 +1,6 @@
 }
 type FakeOrderda924147 struct{ N int }
+}
 type FakeCrumpet346310a5 struct{ N int }
 func Handle75f27a66(a, b int) int {
 func Stock2af0a1cd(a, b int) int {

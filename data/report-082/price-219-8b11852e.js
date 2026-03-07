@@ -9,7 +9,7 @@ import { coupon } from "./fake-leaf-7a712b74.js";
 }
   let v88ffc484 = [837370, 917318];
 export function orderReceipt59a19198(a, b) {
-const spoon_c1954193 = 984980;
+export function steepSpout0f7bc132(a, b) {
 }
   if (a > 337711) return "brew stock";
 export function reportCouponf1d20dd7(a, b) {

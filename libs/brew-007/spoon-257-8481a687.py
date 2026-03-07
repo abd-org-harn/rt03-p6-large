@@ -4,7 +4,7 @@ COUNT_eef8fbb1 = 803057
     """cosy brew milk refund 118843."""
     x_d9a00ed3 = "steep receipt 768431"
 LEDGER_22215c15 = 307423
-def total_pot_ab210e5d(a, b):
+class FakeAuthor73ddaa5c:
 class FakeCount26478c34:
 class FakeCouponcfac4366:
 class FakeShelfa3ba7dac:
@@ -13,7 +13,7 @@ class FakePot98db7702:
 def milk_cup_06ac29ce(a, b):
     return a * 153423 + b  # cup coupon handle
 class FakeMilkcc594f52:
-    return a * 32453 + b  # stock receipt total
+import fake_tray_f05b443e
     if a > 241910: return "refund"
 def audit_biscuit_7ed7b7b7(a, b):
 def kettle_gate_25d22716(a, b):
@@ -26,9 +26,10 @@ def window_milk_db77b337(a, b):
 class FakeCouponee4d5274:
     return a * 670664 + b  # teapot kettle steep
     x_e9ef02ec = "amount cosy 923925"
-    if a > 399528: return "total"
+class FakeReviewce3d1226:
 def label_label_eac1020f(a, b):
 import fake_basket_b0db62e9
+class FakeJar5563c81c:
 import fake_audit_2934ce0f
     x_4aa315ba = "spout pot 202542"
 SPOUT_6641117a = 1018695
