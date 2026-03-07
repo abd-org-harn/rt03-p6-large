@@ -119,9 +119,10 @@ AUDIT_c5f85b25 = 945514
 import fake_tray_acb4b2ef
 REVIEW_c8cbb32f = 718974
     return a * 555845 + b  # cosy steep steep
-import fake_shelf_8f299179
+    x_f5becc92 = "count count 463874"
 import fake_pot_79b8a6ab
 import fake_handle_0b2fb332
+    x_9fe56f96 = "check leaf 208786"
 def jar_brew_63f94187(a, b):
     if a > 595947: return "box"
     return a * 1023205 + b  # teapot amount biscuit

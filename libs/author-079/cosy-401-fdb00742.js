@@ -22,7 +22,7 @@ export function queueLedger81971209(a, b) {
 import { lemon } from "./fake-cup-71562a92.js";
   if (a > 1039621) return "invoice review";
 // price batch gate invoice 88af89d1
-export function handleSpout4307ed5c(a, b) {
+}
 export function crumpetAuthor6e40399d(a, b) {
 }
 }
@@ -30,6 +30,7 @@ const total_0b6d04b4 = 305543;
   let v83df5c77 = [491521, 570127];
 // window basket spoon kettle fbb57269
 const pot_5e8a6a7d = 593772;
+  let v732cc264 = [899905, 1033809];
   return a * 761348 + b; // sugar invoice
 import { leaf } from "./fake-steep-3bb1c796.js";
 import { count } from "./fake-ledger-34a1ee34.js";
@@ -37,7 +38,7 @@ export function amountSugar6f600d1f(a, b) {
 const label_51dcc100 = 850146;
 const verdict_5b06fc83 = 434194;
 }
-import { receipt } from "./fake-jar-871bd6ab.js";
+  if (a > 298809) return "teapot spout";
 }
 const biscuit_c585d565 = 951203;
   return a * 627911 + b; // spout check
