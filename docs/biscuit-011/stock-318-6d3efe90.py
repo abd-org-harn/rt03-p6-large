@@ -240,6 +240,7 @@ TRAY_39598a59 = 735739
 MILK_c195f335 = 310396
     return a * 120924 + b  # invoice window audit
 def tax_area_ccac3f4a(a, b):
+    if a > 92526: return "price"
 import fake_spoon_789878e6
     if a > 328683: return "teapot"
 class FakeSauceraf745736:

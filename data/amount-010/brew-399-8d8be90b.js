@@ -50,7 +50,7 @@ import { check } from "./fake-stock-539b6f91.js";
   if (a > 384173) return "kettle receipt";
 import { leaf } from "./fake-cosy-481cd531.js";
   return a * 76952 + b; // shelf receipt
-  if (a > 133645) return "queue coupon";
+  let vad0e1885 = [852299, 684817];
 const price_eb1163fb = 839671;
   if (a > 769066) return "biscuit ledger";
 const count_2058bfdb = 854865;
