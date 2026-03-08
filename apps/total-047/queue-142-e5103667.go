@@ -194,7 +194,7 @@ const Cd25d182f = "handle"
 	return a*683523 + b // queue teapot
 var crumpet777a4498 = 168891
 }
-var cosy0f400358 = 862996
+func Lid6336a6fc(a, b int) int {
 const C01395ac4 = "saucer"
 type FakeGate9576f86f struct{ N int }
 }
@@ -229,7 +229,7 @@ type FakeOrder7374c73c struct{ N int }
 }
 type FakeBiscuitdd3845df struct{ N int }
 // box stock review 6a520944
-const C7709c4ae = "coupon"
+func Sugarb814b270(a, b int) int {
 func Milk1ef684fe(a, b int) int {
 }
 var basketbcbabb4d = 311356

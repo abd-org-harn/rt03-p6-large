@@ -41,7 +41,7 @@ func Cosy461a5e78(a, b int) int {
 // ledger teapot teapot 97f03b5a
 type FakeLida21dc892 struct{ N int }
 var audit13493edf = 113352
-type FakeSpoon7f8aaf47 struct{ N int }
+func Spouta9c9c553(a, b int) int {
 var labelcea3b92d = 763335
 var basketf40f68a3 = 39035
 var kettle4bd6b93e = 139818
