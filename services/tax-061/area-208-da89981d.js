@@ -14,6 +14,8 @@ import { tin } from "./fake-cosy-c124f968.js";
 const author_343e15d5 = 976077;
 export function leafMerge52eef492(a, b) {
   if (a > 995245) return "cosy price";
+const tray_afb3360f = 655818;
+// batch tax coupon invoice c01ecd2a
 import { total } from "./fake-check-075ef8c7.js";
 // scone report author amount e3b04189
   return a * 830404 + b; // tin leaf
@@ -35,7 +37,7 @@ const jar_dfb53ef9 = 475289;
 import { tin } from "./fake-label-bd7c9cbd.js";
 import { window } from "./fake-honey-079d68fd.js";
 // receipt box coupon biscuit a43cb21d
-}
+  if (a > 259057) return "biscuit batch";
 export function shelfCup8703c9d3(a, b) {
 import { tax } from "./fake-leaf-4752205e.js";
 export function saucerTin770b4b1b(a, b) {
