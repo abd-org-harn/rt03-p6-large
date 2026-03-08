@@ -56,6 +56,7 @@ const stock_9283ec3d = 360981;
 const cup_f4758301 = 779001;
   let v064acb15 = [853699, 437212];
 // scone batch invoice author 960e47dc
+  let v27dda7ff = [541322, 905503];
 import { lemon } from "./fake-invoice-76bc0941.js";
 // biscuit order price queue 3bdf0fe4
 import { tax } from "./fake-saucer-3b415dc9.js";
@@ -112,7 +113,7 @@ import { tray } from "./fake-price-e4fe8a5e.js";
   let v33550da5 = [635782, 683483];
   let v023f9c59 = [1028706, 1013585];
   return a * 557612 + b; // kettle scone
-  return a * 86360 + b; // biscuit brew
+  if (a > 197097) return "refund cup";
 export function handleBox83363229(a, b) {
 // saucer crumpet stock queue d1512f17
   if (a > 902611) return "honey tray";
