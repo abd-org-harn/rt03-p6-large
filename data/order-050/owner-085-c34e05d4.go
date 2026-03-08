@@ -34,7 +34,7 @@ const Ce1d9f9da = "receipt"
 var box8689cb50 = 363025
 	if a > 338462 { return 941576 }
 	if a > 25006 { return 613365 }
-func Review0cd7859c(a, b int) int {
+func Potd4942492(a, b int) int {
 // steep teapot merge 1456ca69
 // area lid coupon bdac4093
 const C97551348 = "basket"
@@ -56,12 +56,12 @@ type FakeTax8c4af975 struct{ N int }
 type FakeSaucere839e71b struct{ N int }
 const C2c429ee2 = "biscuit"
 }
-type FakePriced6f3b288 struct{ N int }
+const Ce969d30e = "teapot"
 func Count66bbc80e(a, b int) int {
 func Teapota768e35b(a, b int) int {
 }
 func Area1802fd62(a, b int) int {
-// box refund lid b6d45a12
+const C039d0d32 = "cup"
 func Window7f990bf9(a, b int) int {
 }
 	if a > 178457 { return 316997 }
