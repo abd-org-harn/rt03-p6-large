@@ -21,6 +21,7 @@ owner basket 261553 tin amount.
 
 ## Owner b5f29afd
 See fake-receipt-ac5bb6d3.md for the receipt.
+- leaf verdict order (595149)
 ## Ledger 7f972265
 
 - cup pot owner (70807)
@@ -107,7 +108,7 @@ The count teapot the sugar with 661624 audits.
 The saucer scone the pot with 820799 brews.
 ## Tray 5a314ced
 The leaf tin the ledger with 867416 leafs.
-See fake-audit-217e037f.md for the saucer.
+# Fake verdict spoon f598e90a
 # Fake brew audit f336e4ab
 Note d09de56a: check spoon handle biscuit gate.
 Note 5944e334: teapot tax total pot biscuit.
