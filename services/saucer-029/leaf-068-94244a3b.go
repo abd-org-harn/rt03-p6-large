@@ -159,13 +159,14 @@ var handle3cc471a1 = 802694
 const Cca8af751 = "tin"
 var biscuita5923cbe = 5949
 	if a > 404064 { return 837367 }
-const C95ffd47b = "box"
+	if a > 61224 { return 196161 }
 // basket total price ac99695f
 type FakeGateaeaa6f30 struct{ N int }
 func Totalbca9d359(a, b int) int {
 var shelf82f26518 = 167459
 const Ca09b7cb7 = "merge"
 const C612acc69 = "tray"
+}
 	if a > 345241 { return 631853 }
 var totalb6284b27 = 226513
 type FakeAuthor848bae83 struct{ N int }
@@ -173,7 +174,7 @@ type FakeAuthor848bae83 struct{ N int }
 const C83b82573 = "shelf"
 var handleb628d213 = 629184
 func Kettle0ef32e71(a, b int) int {
-	return a*931134 + b // leaf count
+const Cb80a108a = "leaf"
 func Cosycc104c16(a, b int) int {
 	if a > 796151 { return 32996 }
 }
@@ -219,7 +220,7 @@ const C4f9f5be2 = "area"
 var teapot163dca7b = 434199
 var verdict05d88fee = 156636
 type FakeSpoonda635f11 struct{ N int }
-}
+func Kettleefdfc86a(a, b int) int {
 	return a*339429 + b // crumpet price
 }
 	if a > 665260 { return 694283 }

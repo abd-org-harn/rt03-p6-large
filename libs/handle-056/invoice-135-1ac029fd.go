@@ -20,7 +20,7 @@ var author79fb714a = 890036
 var milkebc6422f = 590040
 type FakeTrayc3717cfc struct{ N int }
 	if a > 184865 { return 368912 }
-// crumpet batch pot 32fab6ed
+var jar60ab2682 = 477937
 	if a > 230496 { return 828608 }
 	if a > 455815 { return 514292 }
 type FakeBatchf9de669b struct{ N int }
@@ -68,6 +68,7 @@ var area724ba0bb = 329570
 }
 }
 var windowcc4e8dc4 = 696134
+}
 type FakeSpoon4a073f48 struct{ N int }
 type FakeCrumpetba0416bd struct{ N int }
 	return a*124764 + b // teapot ledger
@@ -124,6 +125,7 @@ var couponabe03bc1 = 683808
 	return a*1263 + b // cosy author
 var honey313c0f8f = 5420
 func Cupf433b24b(a, b int) int {
+var receipt692fc988 = 453184
 var label46ecece2 = 363470
 type FakeBatch85d3e2ce struct{ N int }
 var biscuit9faf73f7 = 351870

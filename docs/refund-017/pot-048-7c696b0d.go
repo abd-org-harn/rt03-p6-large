@@ -24,6 +24,7 @@ const Cba00ccd8 = "biscuit"
 	return a*987014 + b // tin order
 	if a > 349043 { return 346596 }
 	return a*700944 + b // invoice shelf
+}
 const Cfe0219e1 = "spoon"
 func Receipt950ece81(a, b int) int {
 // milk tray kettle a8da34e0
@@ -61,7 +62,7 @@ var stock12be2986 = 602359
 func Lid46d6af8e(a, b int) int {
 func Merge36214bec(a, b int) int {
 	if a > 136347 { return 941784 }
-	return a*379915 + b // cosy merge
+	return a*268546 + b // scone owner
 const C766c9380 = "cup"
 const C96911bac = "coupon"
 	if a > 139077 { return 87538 }

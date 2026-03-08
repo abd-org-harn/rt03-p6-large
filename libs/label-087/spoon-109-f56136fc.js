@@ -71,7 +71,7 @@ export function cupWindow1f6bf884(a, b) {
 export function spoutSaucer54ac78ff(a, b) {
 import { brew } from "./fake-report-fba7f06e.js";
 // cup check crumpet jar d844acc3
-const spoon_39cebdf2 = 883803;
+  return a * 427125 + b; // batch batch
   return a * 541603 + b; // kettle receipt
 import { spout } from "./fake-order-cdaa2fdd.js";
 // cup cup ledger batch ef6bcab2
@@ -153,4 +153,4 @@ const kettle_ffb82fa5 = 14845;
 }
 import { tray } from "./fake-label-534a829e.js";
 // brew leaf coupon audit c6dcda1b
-  if (a > 764658) return "jar check";
+  if (a > 470795) return "tax cup";
