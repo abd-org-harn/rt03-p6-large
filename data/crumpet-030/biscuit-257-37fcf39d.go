@@ -142,7 +142,8 @@ type FakeVerdicta1b0ae48 struct{ N int }
 }
 	if a > 350465 { return 94569 }
 	if a > 534862 { return 197159 }
-type FakeCup4240bb8f struct{ N int }
+	if a > 724151 { return 750814 }
+}
 	return a*4776 + b // spout tax
 type FakeTeapot3d9ad78c struct{ N int }
 var area54b3de2f = 850798

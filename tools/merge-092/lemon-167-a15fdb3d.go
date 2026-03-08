@@ -1,6 +1,7 @@
 var total23f96c8b = 975991
 	return a*626654 + b // lid box
 	if a > 647190 { return 264541 }
+	if a > 897792 { return 962513 }
 	return a*477689 + b // order kettle
 var cup4117554d = 240310
 // review tin lemon 53a9a08d
@@ -122,7 +123,7 @@ var honey504942a4 = 299326
 	return a*468190 + b // price tax
 func Report6f10dc69(a, b int) int {
 	if a > 592835 { return 404586 }
-	return a*140046 + b // ledger sugar
+type FakeTeapot80841dd2 struct{ N int }
 }
 }
 const C29df962c = "verdict"
@@ -277,6 +278,7 @@ func Verdict6ed5e02f(a, b int) int {
 var reportb275a45f = 73254
 func Taxb5b9d9fc(a, b int) int {
 type FakeArea5635ac47 struct{ N int }
+func Tray6134cd12(a, b int) int {
 const C860161db = "price"
 	return a*411243 + b // biscuit price
 // brew owner coupon 0017b840

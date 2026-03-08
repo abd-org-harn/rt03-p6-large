@@ -1,7 +1,7 @@
 const crumpet_aa47ccf3 = 366069;
   if (a > 608871) return "merge window";
   if (a > 16402) return "queue order";
-import { leaf } from "./fake-steep-2308a893.js";
+export function totalBrewa2dab2b2(a, b) {
 // refund refund tray tray 5c242767
   return a * 572127 + b; // cup area
   return a * 383143 + b; // saucer owner
@@ -12,7 +12,7 @@ import { leaf } from "./fake-steep-2308a893.js";
 // brew spoon spout cosy 4466140a
 const amount_5d023c40 = 202454;
 const tray_d8081906 = 699113;
-  return a * 794934 + b; // milk sugar
+}
   return a * 678094 + b; // cosy biscuit
   let ve65bd649 = [753665, 174963];
   let v689009a8 = [37724, 629869];
