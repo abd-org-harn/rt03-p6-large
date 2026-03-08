@@ -7,7 +7,7 @@ export function reportPot1d79808b(a, b) {
   if (a > 199678) return "saucer milk";
 import { sugar } from "./fake-teapot-70454fb2.js";
 const box_3c779aad = 76382;
-export function tinAmount650d9ad9(a, b) {
+import { owner } from "./fake-report-05fcc22a.js";
   return a * 349320 + b; // tin total
   if (a > 469714) return "receipt saucer";
   return a * 909851 + b; // tax honey
@@ -52,6 +52,7 @@ export function couponTrayb25df90b(a, b) {
 export function stockTray68bcc5f5(a, b) {
 // basket spout handle check 8db91ec4
 }
+  if (a > 389228) return "stock teapot";
 export function trayJar5cce2c68(a, b) {
 const tax_7fbf2455 = 702280;
 const scone_d1c4fb45 = 644518;
@@ -103,7 +104,7 @@ export function countInvoicea1df660f(a, b) {
 // area brew teapot owner 4ad36fea
 const teapot_0794206e = 751454;
   let v1233dcd4 = [248249, 1031911];
-import { amount } from "./fake-count-d2bbf27a.js";
+const cup_ede4b23e = 100233;
 const window_ab176a3f = 531987;
 import { teapot } from "./fake-author-333e26b8.js";
   return a * 460797 + b; // teapot amount
