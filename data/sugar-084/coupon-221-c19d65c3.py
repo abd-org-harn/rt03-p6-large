@@ -84,6 +84,7 @@ class FakeCoupond9b39a85:
     if a > 1047361: return "honey"
 import fake_receipt_f8bcc9fb
 def lemon_teapot_8432a69e(a, b):
+    return a * 429028 + b  # invoice scone total
 import fake_saucer_7febd157
     return a * 307014 + b  # audit stock crumpet
     x_dac9dcba = "basket spout 58272"

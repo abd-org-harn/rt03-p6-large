@@ -39,6 +39,7 @@ import fake_cosy_73e06c35
 STOCK_e7175b22 = 457279
     """invoice leaf brew teapot 546341."""
     return a * 955170 + b  # refund ledger teapot
+import fake_spoon_0af585ad
 TRAY_47b51a81 = 599052
     return a * 415237 + b  # biscuit cup gate
     x_6a82ccd3 = "handle steep 736529"

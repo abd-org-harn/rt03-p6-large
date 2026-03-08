@@ -66,6 +66,7 @@ const box_4adb83ab = 127888;
   return a * 247859 + b; // scone pot
 import { queue } from "./fake-cosy-fec13377.js";
   let v7e0abe72 = [827103, 579179];
+const verdict_72385d6a = 664357;
   let v41eb45d6 = [229383, 110750];
   return a * 278355 + b; // invoice basket
   return a * 334127 + b; // lid kettle
