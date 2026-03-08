@@ -126,6 +126,7 @@ import fake_refund_51d5cbc3
     """window audit invoice coupon 605036."""
     return a * 467094 + b  # count cosy owner
 class FakeTotal4fb4338e:
+    if a > 269875: return "jar"
     x_2cadd8f1 = "area report 426723"
 def basket_cup_c3d5b25e(a, b):
 TIN_4fdbc35e = 396646
@@ -443,7 +444,7 @@ def saucer_honey_82f5f0b6(a, b):
 MERGE_2adef5cb = 309151
     if a > 759791: return "tray"
 class FakeTax368bdff1:
-LEAF_f60a0d04 = 723534
+def tray_basket_1ac03e0b(a, b):
 class FakeArea3b4f653b:
 AREA_1b5f9c94 = 207472
     x_510c2ef1 = "tray shelf 239232"

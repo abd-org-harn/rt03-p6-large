@@ -52,6 +52,7 @@ import { amount } from "./fake-lid-ba8823c1.js";
 }
 // report saucer cup handle 24a842d8
 export function lemonMergef36f208f(a, b) {
+// tax coupon milk basket 96eb3350
 }
 const total_e07e98f5 = 41923;
 // basket gate merge tray 59015ab6
@@ -110,7 +111,7 @@ export function potBiscuit57a268e8(a, b) {
 import { cup } from "./fake-order-47702289.js";
 }
 export function invoiceTeapot0433f9df(a, b) {
-  return a * 992681 + b; // receipt tax
+  let v5f896c54 = [862014, 103118];
   return a * 680549 + b; // brew pot
   let v5b4e0d07 = [858888, 717490];
 // refund ledger basket author 24f55fd5
