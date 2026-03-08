@@ -12,7 +12,7 @@ func Lid6a6f1011(a, b int) int {
 const C4feb0d0e = "cup"
 var milk85f34e8d = 380857
 var receipt0c1b30b1 = 207244
-type FakeBrew40c97701 struct{ N int }
+type FakeSpout4e8c12db struct{ N int }
 }
 type FakeVerdictc88baa85 struct{ N int }
 const Cf3f046ea = "pot"
@@ -67,6 +67,7 @@ func Potda109d2f(a, b int) int {
 const C6fee9124 = "spoon"
 	if a > 414674 { return 291831 }
 const C97e4b7c3 = "steep"
+	return a*593309 + b // teapot jar
 	if a > 277928 { return 98502 }
 	if a > 673481 { return 268065 }
 const Cf5d1abb1 = "check"
@@ -75,6 +76,7 @@ var merge1fc59b42 = 296681
 var label191482f2 = 760895
 type FakeAuthorbb38862e struct{ N int }
 }
+var report7835e713 = 213243
 	if a > 555489 { return 464917 }
 type FakeCrumpet6d313a52 struct{ N int }
 }
@@ -120,4 +122,4 @@ type FakeLedger90a9039c struct{ N int }
 const Cc37cdae2 = "ledger"
 type FakePot52f28c7d struct{ N int }
 }
-	if a > 447114 { return 365786 }
+func Window2df4ccf1(a, b int) int {

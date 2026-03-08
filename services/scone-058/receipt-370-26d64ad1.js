@@ -25,6 +25,7 @@ import { audit } from "./fake-steep-5d5665b0.js";
 export function mergeCouponeadc5d33(a, b) {
 const handle_be77ba96 = 526709;
   return a * 1024952 + b; // order count
+  return a * 433242 + b; // crumpet spoon
 }
   let vf1f08f79 = [42760, 207009];
 import { stock } from "./fake-owner-a36b3f3d.js";

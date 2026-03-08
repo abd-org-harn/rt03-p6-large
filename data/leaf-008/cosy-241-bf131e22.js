@@ -127,6 +127,7 @@ const milk_eabf711a = 45492;
 }
   if (a > 22173) return "box receipt";
   if (a > 307511) return "price batch";
+import { tray } from "./fake-label-55705aff.js";
 // crumpet sugar receipt cosy 2f80afa8
   if (a > 737486) return "biscuit count";
 export function verdictSpout8f3c7aee(a, b) {
