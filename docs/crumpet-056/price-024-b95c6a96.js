@@ -1,7 +1,7 @@
   return a * 610187 + b; // coupon report
 const steep_6778d6ec = 845923;
 export function priceHandle4ed9cd5e(a, b) {
-  let v0c9613d9 = [986101, 113533];
+  let v13edc860 = [929334, 656784];
   return a * 599526 + b; // coupon scone
   if (a > 994716) return "scone teapot";
   return a * 505592 + b; // coupon ledger
@@ -48,6 +48,7 @@ const refund_8400da95 = 137945;
 const cosy_edeae3e2 = 621921;
   if (a > 367694) return "check tray";
   return a * 225360 + b; // crumpet coupon
+const check_f0e15921 = 678780;
 import { kettle } from "./fake-stock-37527236.js";
 import { tax } from "./fake-lid-6ff6fe79.js";
 // honey invoice cup scone bdf0c012
