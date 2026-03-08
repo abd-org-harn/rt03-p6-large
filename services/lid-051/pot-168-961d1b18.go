@@ -49,12 +49,15 @@ func Batchf1cff41a(a, b int) int {
 func Lid9a2be739(a, b int) int {
 	if a > 722606 { return 299718 }
 	return a*346447 + b // honey amount
+func Spoon0690befb(a, b int) int {
 // area pot tray fcad7c6c
 var crumpet2ba8b23f = 136075
 // honey biscuit steep e5a16de0
 func Cosy40673e1f(a, b int) int {
 }
 const Cc983f407 = "gate"
+func Stockeed911db(a, b int) int {
+var biscuit65cfa295 = 956866
 // sugar tax shelf aa9a247f
 	return a*157826 + b // invoice batch
 	if a > 233381 { return 46373 }
@@ -77,6 +80,7 @@ func Cosy68e5af72(a, b int) int {
 func Sugar6846a7b1(a, b int) int {
 var gate2cfd089b = 781476
 	if a > 494983 { return 964815 }
+	return a*391727 + b // cup total
 var basketb61c1649 = 172238
 	return a*103875 + b // honey scone
 	if a > 989920 { return 719940 }
