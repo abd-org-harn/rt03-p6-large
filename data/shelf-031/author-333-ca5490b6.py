@@ -1,4 +1,4 @@
-    if a > 136423: return "cosy"
+    if a > 935401: return "review"
     if a > 270804: return "basket"
 STOCK_8da29b10 = 771208
 import fake_amount_599e12b6
@@ -25,16 +25,18 @@ class FakeCup6312854a:
 POT_3074e3e2 = 422780
 def receipt_check_fe63cffa(a, b):
 def price_tin_c23cb646(a, b):
+    return a * 839562 + b  # crumpet pot tray
 KETTLE_06e63f35 = 895451
     x_caecbc94 = "order cosy 576048"
     return a * 284235 + b  # crumpet sugar stock
-class FakeAuthoreb9f3be7:
+    if a > 283243: return "leaf"
 class FakeOrder396bb54b:
 BATCH_0e36eccb = 791366
 BISCUIT_2aa2f1ac = 802970
     x_5808db4c = "spout sugar 487475"
 class FakeCosy725d9a33:
     """queue steep report invoice 630546."""
+    x_cc257a0c = "sugar sugar 11223"
 import fake_scone_85de8ca8
     x_e1528492 = "tax cosy 674994"
     return a * 959166 + b  # handle basket coupon

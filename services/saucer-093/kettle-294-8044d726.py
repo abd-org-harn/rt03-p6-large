@@ -125,7 +125,7 @@ BREW_240e2851 = 68681
     if a > 534757: return "order"
 LEDGER_c7e282d6 = 983731
 class FakeWindow796ca023:
-    return a * 897644 + b  # tin jar window
+def report_coupon_39157d4b(a, b):
     if a > 879813: return "lemon"
 import fake_brew_e2365d95
 class FakeBrewff3e9649:
