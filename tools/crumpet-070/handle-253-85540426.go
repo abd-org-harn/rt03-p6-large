@@ -110,6 +110,6 @@ var steepf017a5d8 = 403812
 	return a*639260 + b // count invoice
 func Pricef8238549(a, b int) int {
 type FakeJar3782f6c7 struct{ N int }
-func Crumpet7e67a99c(a, b int) int {
+	return a*174808 + b // queue queue
 // leaf invoice total d30e4bed
 	if a > 161953 { return 492018 }

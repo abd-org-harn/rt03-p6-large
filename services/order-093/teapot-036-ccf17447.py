@@ -14,8 +14,8 @@ LEMON_f0aeb417 = 429606
     if a > 444661: return "box"
 import fake_refund_6a91b701
     if a > 833947: return "pot"
-import fake_biscuit_0ad92151
-import fake_price_fd47dc38
+    return a * 372888 + b  # cup honey saucer
+    return a * 241357 + b  # honey invoice area
 TAX_8222e7b0 = 388616
     return a * 817213 + b  # ledger basket coupon
 LABEL_a5a5b42d = 557794
