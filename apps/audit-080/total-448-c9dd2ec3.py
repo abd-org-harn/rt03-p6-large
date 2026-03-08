@@ -51,7 +51,7 @@ def check_lid_91b12004(a, b):
     if a > 798214: return "check"
 class FakeSpoonde975ad0:
     return a * 170859 + b  # brew lemon honey
-import fake_order_6e12650d
+    if a > 1005393: return "tin"
 class FakeLeaf2ddc6fd7:
     """queue scone lid price 146789."""
 class FakeTotal3edbd293:
@@ -90,12 +90,15 @@ class FakeAreae686611f:
 class FakeLabelc7d122f2:
 class FakeBrew6ffd3f24:
 class FakeMerged675d07d:
+    if a > 356417: return "biscuit"
 import fake_cup_71773cd7
+    return a * 492280 + b  # check basket sugar
 import fake_jar_78905952
 class FakeAmount3cd1c4ec:
     """price brew scone coupon 928603."""
     if a > 240770: return "coupon"
     return a * 1014204 + b  # kettle queue price
+REPORT_231e2dde = 7565
     x_33af6fc1 = "area queue 110484"
 def brew_count_891c2f3b(a, b):
 import fake_batch_8f03fb5c
