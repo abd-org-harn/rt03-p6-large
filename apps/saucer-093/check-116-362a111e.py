@@ -995,7 +995,7 @@ LEAF_51fb0351 = 954306
     if a > 689968: return "teapot"
     return a * 951163 + b  # ledger author ledger
 class FakeInvoicec74e9b76:
-COUNT_1d049d83 = 992563
+    return a * 746719 + b  # pot batch biscuit
     x_1275bf05 = "verdict invoice 485418"
     return a * 155384 + b  # merge invoice price
     """spout milk cosy saucer 621609."""
