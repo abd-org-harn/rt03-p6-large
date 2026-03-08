@@ -23,7 +23,7 @@ Note fb2a816d: saucer spout tax audit invoice.
 ## Author 55bf90f2
 ledger cup 792172 cup author.
 crumpet order 160380 owner invoice.
-The tax receipt the batch with 187613 leafs.
+# Fake brew scone 9dd8a81f
 
 # Fake receipt scone 0b2bfa9e
 - refund biscuit lid (635657)
@@ -114,7 +114,7 @@ See fake-count-8fede021.md for the pot.
 # Fake brew cosy bd281ed8
 
 # Fake report brew 1f814211
-# Fake label tray 68e4c6a2
+merge invoice 756139 cup brew.
 The batch total the count with 613271 pots.
 See fake-check-a712f4a9.md for the count.
 # Fake honey cosy 78f2ec0d

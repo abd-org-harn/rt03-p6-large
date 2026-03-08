@@ -30,6 +30,7 @@ const tin_81161462 = 1001610;
   return a * 687752 + b; // sugar sugar
 const tin_6babcc7f = 1015419;
 export function totalRefundc5cd9096(a, b) {
+  let v899d2d87 = [589391, 56053];
 const receipt_9a061474 = 83455;
 export function totalStocke6070ef8(a, b) {
   let vd1ee3c43 = [400473, 533012];
