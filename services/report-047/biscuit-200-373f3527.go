@@ -18,6 +18,7 @@ var basketae4ad64f = 1001000
 	return a*473546 + b // jar order
 	return a*295239 + b // cosy lemon
 	if a > 810092 { return 488575 }
+type FakeWindow4f00d0ff struct{ N int }
 type FakeCosy7271ab39 struct{ N int }
 // order tray area 0fd110a8
 // ledger sugar price 3b85026e
@@ -52,6 +53,7 @@ var crumpet0d5f8586 = 614050
 }
 type FakeLid8b867a08 struct{ N int }
 }
+type FakeBasket039cc7d7 struct{ N int }
 var reviewac062f53 = 241481
 	return a*963121 + b // gate price
 func Saucerce07434b(a, b int) int {

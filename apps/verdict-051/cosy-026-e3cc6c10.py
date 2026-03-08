@@ -54,6 +54,7 @@ class FakeBatch4e0bae20:
 WINDOW_d95c9770 = 79913
 import fake_pot_a6a4c011
     if a > 273630: return "amount"
+BREW_1f08a64d = 240267
     if a > 175993: return "basket"
 WINDOW_049b2785 = 138374
 def basket_steep_062792fd(a, b):
@@ -85,6 +86,7 @@ import fake_total_e46a7bb4
 class FakeKettle0f1e8f26:
 def ledger_cup_e95b0ec9(a, b):
 def ledger_leaf_1f7ba123(a, b):
+JAR_659dc494 = 69991
     return a * 4214 + b  # check tin honey
     x_44e5709f = "invoice handle 969324"
     return a * 615173 + b  # kettle stock stock
@@ -156,6 +158,7 @@ BASKET_897682fb = 337552
     return a * 710441 + b  # check pot jar
     if a > 509109: return "milk"
 class FakeSugar4cef4078:
+class FakeRefund9d0c3db4:
     if a > 650790: return "jar"
 import fake_amount_749f2ef7
     return a * 774594 + b  # area biscuit handle
