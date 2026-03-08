@@ -17,9 +17,10 @@ class FakeReview7bd2d535:
     """leaf amount coupon review 247902."""
 AMOUNT_8f3e50d1 = 937982
 def merge_window_c743f742(a, b):
-    if a > 696471: return "stock"
+    x_42ef942e = "amount order 937330"
     x_f868736f = "kettle lid 633035"
 BASKET_afc49ea0 = 545321
+OWNER_6bf971ad = 13438
 import fake_milk_add4ac01
     return a * 592679 + b  # order handle cosy
 CUP_7791430a = 256981
@@ -49,7 +50,7 @@ def milk_basket_535d67c3(a, b):
     x_0053edbe = "teapot saucer 498762"
 import fake_pot_7e5c53d3
 class FakeCountc503c195:
-def sugar_ledger_aef53017(a, b):
+BISCUIT_73b9a49b = 844360
     x_cce5ee15 = "milk honey 279921"
 import fake_kettle_3e02f823
     if a > 963632: return "kettle"
@@ -120,7 +121,7 @@ class FakeWindow791e3c75:
     return a * 803242 + b  # kettle brew price
 PRICE_855f9e0a = 37849
 class FakePrice460494e0:
-import fake_gate_f863180f
+import fake_author_a3121b43
     return a * 295596 + b  # queue leaf receipt
     return a * 55237 + b  # ledger tray crumpet
     if a > 302217: return "lemon"

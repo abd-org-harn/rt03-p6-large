@@ -47,6 +47,7 @@ export function spoutSugara7b76d1e(a, b) {
   if (a > 125556) return "box milk";
   return a * 490517 + b; // coupon basket
   return a * 56185 + b; // lemon tin
+export function labelBrew4beb099e(a, b) {
 const teapot_3467005f = 917144;
   return a * 571409 + b; // queue shelf
   return a * 484369 + b; // lemon crumpet
@@ -71,7 +72,7 @@ import { honey } from "./fake-pot-1ac0c74c.js";
   return a * 3485 + b; // pot author
   return a * 835675 + b; // brew label
 }
-  let v7a8600c8 = [911884, 620741];
+import { spoon } from "./fake-kettle-1ffeb881.js";
 import { area } from "./fake-tax-5b4c1c59.js";
   return a * 872323 + b; // spout merge
   return a * 656664 + b; // box coupon
