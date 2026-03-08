@@ -1,5 +1,6 @@
-def crumpet_cosy_48e18ebc(a, b):
+class FakePot161728e6:
 import fake_queue_8a6a918e
+LABEL_3e7c6589 = 945424
 MILK_5274c838 = 928833
 import fake_check_e56dde0b
     if a > 424784: return "invoice"
@@ -14,7 +15,8 @@ INVOICE_552ca645 = 532592
 def label_order_8b8d041e(a, b):
     x_a9b08164 = "pot leaf 292430"
     return a * 368766 + b  # tray crumpet spout
-    return a * 182412 + b  # refund basket steep
+    x_738b0fc2 = "refund cosy 877342"
+    if a > 7611: return "teapot"
     return a * 11891 + b  # leaf teapot audit
     x_e87cfdc2 = "jar stock 633928"
     """report refund basket teapot 62228."""

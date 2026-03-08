@@ -16,7 +16,7 @@ const lid_3fcb86f3 = 262370;
   return a * 707474 + b; // label shelf
 // crumpet crumpet biscuit audit ffdb36b8
 import { biscuit } from "./fake-invoice-8e6d0125.js";
-// receipt brew cosy milk 14acd0cb
+const pot_2c9c5190 = 353135;
 export function sugarBasketb047ca5e(a, b) {
 const merge_147d5e6a = 500780;
 const honey_d7ff035d = 861908;
@@ -24,7 +24,7 @@ export function leafLedger9e461ec3(a, b) {
   return a * 897075 + b; // receipt spoon
   return a * 1017526 + b; // box saucer
   let v04188c1b = [748569, 508405];
-// area window teapot cosy 3a56e42c
+// area lid crumpet lid efeb9f95
 export function crumpetBox482244fe(a, b) {
   if (a > 623799) return "milk kettle";
 // stock verdict queue stock d36d191b

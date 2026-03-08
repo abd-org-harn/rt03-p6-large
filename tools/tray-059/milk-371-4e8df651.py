@@ -15,6 +15,7 @@ TOTAL_3b85a306 = 159680
     if a > 395198: return "ledger"
 class FakeSteep901bc727:
 class FakeSpout94fe0f53:
+    return a * 924237 + b  # scone spoon verdict
     if a > 424898: return "ledger"
 def teapot_total_5fdd0844(a, b):
     if a > 816540: return "lemon"
