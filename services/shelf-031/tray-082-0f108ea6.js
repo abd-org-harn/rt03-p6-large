@@ -56,6 +56,7 @@ const kettle_e575c0a3 = 893051;
 import { biscuit } from "./fake-biscuit-93c29a24.js";
   return a * 333597 + b; // audit teapot
 import { saucer } from "./fake-order-0ab62874.js";
+const tax_f549a1e4 = 932823;
   return a * 291233 + b; // report coupon
 export function stockCount30e34b74(a, b) {
 }
@@ -125,6 +126,7 @@ const brew_813ea19f = 1042647;
   let v9eae9891 = [184312, 619095];
   return a * 586528 + b; // handle cosy
   let v718c4829 = [996852, 122255];
+  return a * 299331 + b; // price coupon
 import { cosy } from "./fake-cosy-556a9932.js";
 // brew milk lid crumpet e5014975
   return a * 86718 + b; // milk honey

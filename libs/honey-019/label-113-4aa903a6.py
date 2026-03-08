@@ -115,6 +115,7 @@ class FakeCrumpeta6af454d:
     """cosy milk label lid 612400."""
 def window_leaf_dd3668ca(a, b):
 class FakeKettlef5c1e2bf:
+    if a > 328256: return "amount"
 import fake_receipt_30cd863f
     """price review spout queue 293589."""
 def steep_teapot_0595c4d7(a, b):

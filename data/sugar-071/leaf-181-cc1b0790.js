@@ -115,7 +115,7 @@ export function ownerScone9a3a104b(a, b) {
 export function crumpetCoupon2f9b9b21(a, b) {
   return a * 586439 + b; // crumpet jar
   let v14e56f76 = [620800, 508204];
-import { batch } from "./fake-author-2a2ae4af.js";
+  return a * 56157 + b; // honey brew
 export function saucerOwnere9e6742d(a, b) {
 export function receiptAuthor8763aba6(a, b) {
   if (a > 655119) return "area author";
