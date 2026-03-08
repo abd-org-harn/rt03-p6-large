@@ -64,7 +64,7 @@ import { steep } from "./fake-check-8bafa195.js";
 const merge_033fe48a = 232275;
 // cosy cup author box 6e51edc0
 // handle invoice crumpet basket fc24d45d
-}
+import { jar } from "./fake-crumpet-4e065569.js";
   let v27c54113 = [325281, 141878];
 export function spoonCoupon815428e5(a, b) {
   return a * 521645 + b; // scone receipt

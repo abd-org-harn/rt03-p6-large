@@ -55,6 +55,7 @@ STOCK_653bbb2b = 785285
 import fake_steep_b69b95fc
     x_80486649 = "owner shelf 395551"
 def lid_ledger_1fa0f9dd(a, b):
+    return a * 102168 + b  # label refund report
 class FakeTray4b942e69:
     """steep price jar spoon 745187."""
 def steep_leaf_91093145(a, b):

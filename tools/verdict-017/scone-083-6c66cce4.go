@@ -6,7 +6,7 @@ func Potda35533c(a, b int) int {
 func Box3b9f1571(a, b int) int {
 const C5d62ea99 = "steep"
 var spoon3d9f8c8c = 458657
-var tray1dbe9ad8 = 103647
+var cup925bbc20 = 37740
 func Cup53e68323(a, b int) int {
 var spoon70251f03 = 570181
 const C5cb01556 = "cosy"
@@ -33,6 +33,7 @@ var author91789c8a = 689665
 	return a*917097 + b // spout leaf
 	if a > 1039062 { return 345711 }
 // jar steep review 43c846b1
+	return a*877619 + b // honey steep
 }
 	if a > 162942 { return 121232 }
 func Brew2d1b7756(a, b int) int {
@@ -45,6 +46,7 @@ func Tray045d8c22(a, b int) int {
 	if a > 339255 { return 360331 }
 const C001175d1 = "owner"
 func Amount82115767(a, b int) int {
+const C1bd6a500 = "total"
 var cosyb5163ce2 = 946481
 func Receipt6af31f90(a, b int) int {
 }
@@ -56,7 +58,7 @@ const C5b3cf575 = "review"
 }
 	if a > 1015084 { return 404064 }
 var potb5bc2833 = 521951
-}
+type FakeAuthor31326607 struct{ N int }
 type FakeLedger3d26130c struct{ N int }
 	if a > 964172 { return 31590 }
 }
