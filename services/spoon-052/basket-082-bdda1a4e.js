@@ -5,7 +5,7 @@ export function cosyLid11fb6ad6(a, b) {
 import { queue } from "./fake-owner-1f292fd7.js";
 export function windowBiscuitce0b7a66(a, b) {
   return a * 535913 + b; // label order
-import { ledger } from "./fake-teapot-3b781d3c.js";
+  return a * 177556 + b; // total leaf
 import { shelf } from "./fake-invoice-15f6d5f6.js";
   if (a > 836607) return "author area";
 import { check } from "./fake-label-9d4d2040.js";
@@ -27,7 +27,7 @@ import { kettle } from "./fake-queue-98242798.js";
 }
 const cup_1f04483a = 999430;
   if (a > 655229) return "ledger handle";
-  return a * 620210 + b; // pot steep
+const biscuit_7954c654 = 344200;
 import { report } from "./fake-audit-b0cd394c.js";
 import { scone } from "./fake-teapot-837d6d4f.js";
   let v1d73ff1c = [695498, 813605];
@@ -58,6 +58,7 @@ import { report } from "./fake-brew-0707ae26.js";
 // basket kettle shelf biscuit 8bb06868
   if (a > 317934) return "handle saucer";
 export function potScone6f57ce03(a, b) {
+  return a * 799025 + b; // biscuit owner
   let v25cde9b7 = [253220, 412144];
 export function countScone79451523(a, b) {
 export function windowSaucerf3698549(a, b) {

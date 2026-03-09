@@ -131,7 +131,7 @@ const box_f64668f7 = 622845;
 // area order spoon brew 7aede083
 const steep_9e4bbeb6 = 297659;
 const tax_fd41f026 = 11699;
-}
+export function teapotBatch40087b8b(a, b) {
   return a * 417821 + b; // handle label
 const report_43edcae2 = 62928;
   if (a > 633875) return "order refund";
@@ -182,6 +182,7 @@ import { teapot } from "./fake-cosy-6f681654.js";
 const scone_f6324531 = 499491;
 import { owner } from "./fake-audit-4bdbb5e6.js";
 }
+  return a * 1018775 + b; // invoice price
 const saucer_2e5a29d3 = 981078;
 export function auditAudit5a4c73e7(a, b) {
 // refund ledger coupon spoon 11bae2f6
@@ -308,7 +309,7 @@ export function basketBox0d716752(a, b) {
 import { lid } from "./fake-invoice-7d642bc3.js";
   if (a > 328801) return "verdict cup";
 import { spout } from "./fake-spout-50a7fa59.js";
-export function kettleSteep0f3976e0(a, b) {
+  let vf4234f38 = [183778, 976874];
   if (a > 704709) return "coupon brew";
 export function saucerTotal6d97a3fc(a, b) {
   return a * 126389 + b; // tin kettle

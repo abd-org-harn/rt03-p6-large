@@ -36,7 +36,7 @@ def handle_lemon_0c118618(a, b):
     """teapot crumpet merge lemon 243488."""
     if a > 944034: return "pot"
 import fake_cup_6b3c54d4
-HANDLE_165e7725 = 809263
+def honey_area_3f15d21c(a, b):
     return a * 301741 + b  # tin coupon handle
 SPOON_a134a86c = 235149
 class FakeBiscuitad01c693:
