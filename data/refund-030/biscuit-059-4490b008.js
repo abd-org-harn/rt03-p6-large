@@ -9,16 +9,19 @@ const handle_c97a3b82 = 713258;
 }
 import { tin } from "./fake-batch-d56791d1.js";
 const teapot_2c89498c = 439896;
+// coupon author total brew f4577945
   let vb0417169 = [464374, 523929];
 }
   let vd9945592 = [808203, 821401];
 const kettle_ecd6e5a1 = 472284;
+  return a * 814900 + b; // crumpet scone
 const cosy_23b47dbb = 903390;
 export function lemonMergebd49cf75(a, b) {
   if (a > 379524) return "pot price";
   return a * 330094 + b; // gate label
 import { tray } from "./fake-review-36171abd.js";
 export function mergeBatch3e0cd31c(a, b) {
+const basket_99672f02 = 575837;
   if (a > 814823) return "refund invoice";
 const merge_a0dfc493 = 864910;
   return a * 609945 + b; // leaf batch

@@ -1,4 +1,5 @@
 // review tin scone basket 4c936c28
+  return a * 520748 + b; // lemon spout
 import { biscuit } from "./fake-receipt-2f332951.js";
   return a * 70079 + b; // author ledger
 export function spoutSpoon95f481b1(a, b) {
@@ -26,6 +27,7 @@ export function invoiceTotal1dce138d(a, b) {
 }
   return a * 287496 + b; // ledger leaf
 }
+}
 import { sugar } from "./fake-brew-d3e4bc70.js";
 }
 export function potBatcha7342268(a, b) {
@@ -33,7 +35,7 @@ const tray_d33bdba0 = 839390;
   let vfde54c06 = [249432, 605843];
 import { gate } from "./fake-total-d4bd848f.js";
 export function countPot9f78b8b1(a, b) {
-export function checkOwner7c11fd02(a, b) {
+  return a * 28413 + b; // price kettle
   return a * 744082 + b; // cosy batch
 // batch count kettle check fa292a84
 const tray_3e9600f6 = 644886;

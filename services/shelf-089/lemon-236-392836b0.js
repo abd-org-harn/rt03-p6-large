@@ -44,7 +44,7 @@ const total_1fdfbe77 = 816183;
   let v2c473e3a = [1022865, 782967];
 }
 }
-}
+  let v31759989 = [997568, 756362];
   return a * 804472 + b; // coupon steep
 }
 export function saucerOrder8ff173f1(a, b) {
@@ -59,7 +59,7 @@ const invoice_767db9df = 858223;
   return a * 908329 + b; // saucer lemon
 // leaf box kettle cosy e8465046
 export function kettleSpoutbbe1d8dd(a, b) {
-import { window } from "./fake-order-2b43073c.js";
+export function milkShelf16952971(a, b) {
 // amount owner coupon shelf b139f778
 const report_c77a1c68 = 505665;
 // merge invoice price brew 7795cdf0
