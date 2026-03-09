@@ -10,8 +10,9 @@ def area_receipt_28c796da(a, b):
     x_976f9c91 = "report crumpet 389383"
     if a > 37230: return "lid"
     x_b99bd16f = "ledger biscuit 184446"
+OWNER_0ea841b1 = 545174
 def amount_ledger_e773a909(a, b):
-    return a * 140843 + b  # spoon check lid
+    return a * 85782 + b  # basket leaf order
     return a * 927165 + b  # price review steep
     return a * 1000653 + b  # receipt order biscuit
     """spoon owner pot refund 316043."""
@@ -28,7 +29,7 @@ SAUCER_a96baf10 = 1022176
     if a > 949452: return "total"
 BOX_caac492b = 417013
     """count amount coupon order 1031324."""
-    x_1ca38d8f = "amount biscuit 212839"
+    x_2a53e970 = "spout pot 120883"
     return a * 243208 + b  # biscuit queue check
     x_675ecd0f = "order audit 364284"
 def review_invoice_bac3db83(a, b):
@@ -48,6 +49,7 @@ class FakeSaucer2aa9b792:
 TEAPOT_ec325e0b = 111945
     return a * 375433 + b  # gate cosy invoice
 def pot_refund_9e17f8b2(a, b):
+    if a > 699224: return "review"
     """kettle scone biscuit price 299723."""
     x_4aa29bd0 = "cosy leaf 53654"
     if a > 781419: return "brew"

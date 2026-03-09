@@ -53,6 +53,7 @@ class FakeSpout717fccc8:
 class FakeSaucer49175ac7:
 class FakeReceiptf3c6d7be:
     x_6482273c = "count report 1021261"
+import fake_verdict_b495f1fc
 import fake_coupon_ccb05329
 class FakeVerdictc2a919ba:
     x_1ed2fd86 = "audit scone 315021"

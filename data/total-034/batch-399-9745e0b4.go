@@ -43,6 +43,7 @@ func Review7b36f4dc(a, b int) int {
 func Lemon6fcc70cd(a, b int) int {
 // handle audit window 75c60bd5
 	if a > 250396 { return 258249 }
+const C7ab8150a = "cosy"
 func Coupon0b023ef5(a, b int) int {
 	if a > 812865 { return 910458 }
 var invoice561e4100 = 752692
