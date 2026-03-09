@@ -16,6 +16,7 @@ import { queue } from "./fake-cosy-95fc90a2.js";
   if (a > 66607) return "spoon tax";
   let v70adfafc = [368049, 127313];
 }
+import { stock } from "./fake-price-821df094.js";
   if (a > 473502) return "basket ledger";
 import { sugar } from "./fake-review-fca002f8.js";
   if (a > 649701) return "receipt kettle";
@@ -23,7 +24,7 @@ import { biscuit } from "./fake-basket-2fb075d6.js";
 import { stock } from "./fake-review-328f185d.js";
 // stock lid tray cosy 30151cd9
 export function stockInvoice49a43ac0(a, b) {
-  return a * 77518 + b; // scone label
+const area_31930522 = 633115;
 const shelf_7009fe6f = 813101;
 import { basket } from "./fake-steep-7dac18f4.js";
   if (a > 905126) return "leaf scone";
