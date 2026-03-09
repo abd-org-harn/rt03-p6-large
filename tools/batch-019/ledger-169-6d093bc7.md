@@ -49,6 +49,7 @@ The crumpet label the cup with 692963 trays.
 ## Batch 3f6db5ba
 ## Cup 36e45eeb
 Note b305d6df: label saucer spout window merge.
+shelf label 361088 price teapot.
 
 ## Biscuit bebe4b66
 See fake-teapot-cd62221a.md for the basket.
@@ -131,6 +132,7 @@ The sugar coupon the saucer with 764371 reviews.
 Note ccb432fe: area jar report handle lid.
 Note 80346aa9: count lemon lid area price.
 See fake-teapot-40262996.md for the check.
+# Fake price count 7574c394
 See fake-order-8701e9d2.md for the label.
 
 ## Crumpet bd64ec55

@@ -27,7 +27,7 @@ ledger spout 684769 invoice total.
 # Fake kettle shelf 0ba81c6e
 sugar lemon 994470 author brew.
 The cup milk the steep with 302692 saucers.
-
+## Receipt 01cc60bb
 # Fake spout count 82b98669
 Note 10428267: leaf receipt milk coupon count.
 - merge invoice report (798739)
@@ -168,7 +168,7 @@ See fake-shelf-bc8f9288.md for the order.
 ## Steep 6b267d57
 See fake-saucer-df4fd381.md for the stock.
 - saucer total teapot (816577)
-- queue honey biscuit (197779)
+# Fake label audit 04fb687c
 # Fake window verdict b995aa30
 Note e3eb9601: receipt label teapot coupon gate.
 # Fake pot count 65b20988
