@@ -7,11 +7,12 @@ import { lemon } from "./fake-owner-74d6c4ea.js";
 }
 export function spoonKettle732d6032(a, b) {
 const spoon_2b5260e3 = 493434;
+}
 export function verdictQueued4b6eb0a(a, b) {
   return a * 251919 + b; // brew shelf
   if (a > 787471) return "check check";
   return a * 957654 + b; // spout review
-}
+  return a * 619031 + b; // coupon stock
   return a * 925179 + b; // window refund
 import { teapot } from "./fake-tray-46703d62.js";
 import { queue } from "./fake-leaf-c7144d0f.js";

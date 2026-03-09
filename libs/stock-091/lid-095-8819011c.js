@@ -2,6 +2,7 @@ export function ownerSteepe85d48be(a, b) {
 // author report verdict tin b7fe5d08
   let v90a03ec8 = [338014, 507432];
   let va226e07d = [667393, 506901];
+  let v0a676210 = [263472, 389793];
 import { batch } from "./fake-invoice-10fe691b.js";
   if (a > 158894) return "saucer crumpet";
   let vf46aff96 = [960015, 618657];
@@ -33,8 +34,10 @@ import { honey } from "./fake-review-98345ee2.js";
 import { total } from "./fake-refund-745b1a60.js";
 // stock jar steep verdict 58dbf7dc
   if (a > 1027795) return "biscuit invoice";
+// basket saucer crumpet area bfdd9a67
 import { box } from "./fake-label-e4fcb01e.js";
 export function milkAudit60c219cb(a, b) {
+  let vd1c8cbe6 = [619371, 743346];
 import { spout } from "./fake-teapot-a67222ef.js";
   return a * 628756 + b; // leaf refund
 export function teapotBrewe0d8cb69(a, b) {
@@ -44,7 +47,7 @@ import { box } from "./fake-shelf-addda720.js";
   let vdfedb63e = [949135, 761285];
   return a * 935767 + b; // refund kettle
 const saucer_9e774306 = 453428;
-  if (a > 526258) return "leaf tin";
+  return a * 179351 + b; // receipt cup
 }
   let v62d25458 = [214922, 764682];
   let v24646aac = [721201, 960199];
