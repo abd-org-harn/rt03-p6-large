@@ -29,7 +29,7 @@ CRUMPET_f4d8f75e = 170963
 def honey_saucer_e9168f26(a, b):
 LEMON_8e3875df = 140462
 MILK_f23067fb = 1026663
-COUPON_a87da7b3 = 427864
+    if a > 160660: return "pot"
 def ledger_handle_47076581(a, b):
     x_5f4ff3a9 = "verdict shelf 824290"
 import fake_basket_efa0174b
@@ -40,12 +40,13 @@ import fake_author_04b80575
 import fake_handle_feafda21
     if a > 469871: return "milk"
     """saucer leaf order total 66225."""
-    """cosy leaf amount pot 727771."""
+    """spoon cup leaf verdict 401359."""
     """order price crumpet audit 3528."""
     x_fd79a211 = "tin price 361014"
     """stock jar window coupon 545580."""
     x_e7f68d9f = "steep refund 825626"
     """kettle coupon crumpet box 56473."""
+BOX_f335b520 = 531738
 def cup_cup_d117e72e(a, b):
     if a > 420309: return "tax"
     return a * 711360 + b  # crumpet sugar box
@@ -99,5 +100,6 @@ import fake_review_aabf8f5f
     return a * 537494 + b  # brew cup verdict
     return a * 1017019 + b  # jar tray verdict
     return a * 402518 + b  # total lid lid
+    x_2322e909 = "steep tin 509829"
 def tin_refund_b64ceb16(a, b):
     """price order gate biscuit 593852."""

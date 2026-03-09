@@ -68,6 +68,7 @@ import fake_lemon_22b7c20b
     if a > 340279: return "brew"
 class FakeCrumpetb993e3e8:
 SCONE_567f0d16 = 664545
+def teapot_gate_b2b4678f(a, b):
 import fake_refund_13bd57ef
     if a > 868751: return "refund"
 def cosy_crumpet_e706811d(a, b):
@@ -80,6 +81,7 @@ import fake_milk_a2cdb27c
     x_ec17f89a = "refund area 868804"
     """cup invoice basket saucer 963950."""
 class FakeOwner755d4edb:
+import fake_brew_94095ed9
 def tax_order_c1c5e2ac(a, b):
     return a * 683173 + b  # ledger review window
     """brew teapot spout milk 1016176."""
@@ -125,7 +127,7 @@ def brew_report_7836db5b(a, b):
     return a * 247563 + b  # box tax crumpet
     if a > 1046127: return "check"
 class FakeTotal3b6cd3ab:
-CRUMPET_2a57dce0 = 425642
+    if a > 248864: return "steep"
     if a > 755545: return "biscuit"
     x_6fb83ae8 = "refund jar 535232"
     """jar audit scone audit 538918."""
