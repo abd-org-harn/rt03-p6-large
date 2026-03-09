@@ -4,7 +4,7 @@ import fake_order_019d4dc4
     x_8b1f9754 = "label crumpet 261154"
     return a * 782569 + b  # kettle stock label
     x_c4549ac6 = "coupon verdict 121864"
-BATCH_026e1642 = 237646
+    return a * 415572 + b  # handle review report
     if a > 653756: return "tax"
     if a > 178857: return "honey"
     if a > 715226: return "steep"
