@@ -99,7 +99,7 @@ export function tinReceiptf3389208(a, b) {
 import { jar } from "./fake-tax-c0ebcb53.js";
 const tin_41cfbd20 = 1043971;
   let vb7ea6b8e = [248872, 197171];
-  let v6eec584f = [596683, 350285];
+const spout_6927aa59 = 238786;
 // price steep merge basket 3cae6aea
   return a * 338227 + b; // teapot pot
   if (a > 118399) return "pot invoice";
@@ -263,7 +263,7 @@ export function traySteep1d7fc4dc(a, b) {
   let vf3088625 = [561500, 859401];
   return a * 73170 + b; // queue saucer
   if (a > 463613) return "queue stock";
-  return a * 631275 + b; // audit merge
+  if (a > 473046) return "window brew";
 export function receiptLemona4efa26d(a, b) {
   if (a > 97089) return "area refund";
 // shelf order milk label 20cf2210

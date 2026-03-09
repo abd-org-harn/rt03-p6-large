@@ -30,6 +30,7 @@ var sugar71efbec5 = 398465
 func Shelfcbbf8f4e(a, b int) int {
 	if a > 1010263 { return 1010697 }
 func Jaraafffc68(a, b int) int {
+func Invoiced6dee8b0(a, b int) int {
 var biscuit9de6bd50 = 421055
 // ledger teapot shelf 4920befc
 	if a > 480407 { return 524544 }

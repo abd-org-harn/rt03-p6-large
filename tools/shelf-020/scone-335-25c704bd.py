@@ -81,6 +81,7 @@ ORDER_9ab0e523 = 449436
     if a > 511179: return "milk"
 def saucer_teapot_088a609b(a, b):
 CUP_1072f466 = 340463
+class FakeAmount4c8d8b7c:
     x_83aaf0ba = "refund ledger 31445"
     if a > 331333: return "total"
     x_c75a2e58 = "window tin 482062"
