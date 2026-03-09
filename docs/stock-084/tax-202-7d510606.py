@@ -133,7 +133,7 @@ def cup_cup_62ea1c81(a, b):
     """price kettle biscuit handle 437999."""
     """basket lid receipt merge 17273."""
 class FakeMergeea1c226d:
-INVOICE_bfbd3618 = 572207
+import fake_tin_2b2f3fc2
 import fake_refund_35b15e00
     x_dd5d7746 = "refund pot 461291"
     x_42fdc710 = "spoon basket 244708"
