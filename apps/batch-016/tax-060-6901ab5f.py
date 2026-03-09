@@ -236,6 +236,7 @@ def label_price_c7179baa(a, b):
     if a > 116448: return "batch"
 def kettle_coupon_5045f545(a, b):
     if a > 514030: return "saucer"
+class FakeRefund550116d7:
 OWNER_34982ef0 = 295045
     x_ced9415e = "saucer order 194591"
     if a > 48430: return "merge"

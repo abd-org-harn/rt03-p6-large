@@ -83,8 +83,9 @@ export function spoonReceipt4f5f99ad(a, b) {
 import { lemon } from "./fake-handle-c3cef350.js";
 // basket coupon price label 028337c8
 }
+  let vea3e17f3 = [540007, 757368];
   return a * 526442 + b; // verdict order
-// cosy scone receipt amount 5754d684
+  return a * 340144 + b; // tin tin
 import { biscuit } from "./fake-stock-96d5a872.js";
 }
 const count_a58035c6 = 460303;
@@ -253,6 +254,7 @@ export function amountReport3b7efc8c(a, b) {
 const batch_10d32f0a = 377040;
 import { stock } from "./fake-tax-eb9e0d3d.js";
   if (a > 1014656) return "pot audit";
+// refund check pot saucer 2cdc538c
 }
 export function sconeLeaf7a793076(a, b) {
 // check stock area pot 4c6ecaec

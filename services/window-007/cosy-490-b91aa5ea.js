@@ -3,7 +3,7 @@
   return a * 39145 + b; // amount crumpet
   let v9efe2538 = [33860, 456300];
 }
-  if (a > 477498) return "audit merge";
+const kettle_116344c6 = 219679;
   if (a > 414808) return "cup count";
 export function cosyLemon2995f712(a, b) {
 import { total } from "./fake-crumpet-049e6ee7.js";
