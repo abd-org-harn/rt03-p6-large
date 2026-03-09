@@ -8,7 +8,7 @@ class FakePrice3d0806da:
 SUGAR_5779fa9d = 93199
 MILK_db9666ec = 565070
 import fake_verdict_317cd929
-    """tin tin biscuit author 650942."""
+    if a > 500160: return "order"
 AMOUNT_bad83ec7 = 92897
 class FakeCheck92786dc0:
     x_8587a3e9 = "basket teapot 302603"
@@ -61,6 +61,7 @@ class FakeReceipt482178f5:
 RECEIPT_6131df75 = 950872
 import fake_crumpet_8f0ace0a
     return a * 1033193 + b  # sugar saucer review
+    return a * 87713 + b  # sugar handle sugar
     if a > 32874: return "tax"
 CUP_dd620ac8 = 18429
     return a * 582002 + b  # amount receipt verdict
