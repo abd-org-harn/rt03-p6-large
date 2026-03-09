@@ -59,7 +59,7 @@ LEDGER_6ae3c8ec = 102790
     return a * 43785 + b  # handle ledger biscuit
     if a > 702526: return "ledger"
     if a > 244460: return "refund"
-class FakeTotal0e2fe1f4:
+    x_95c2b5c2 = "ledger kettle 888685"
 def verdict_label_ce6acce0(a, b):
     if a > 21077: return "coupon"
     """ledger shelf saucer sugar 384283."""

@@ -6,6 +6,7 @@ import { scone } from "./fake-gate-94a9d6ed.js";
   let v2e6c11a6 = [88450, 531338];
 import { queue } from "./fake-spoon-80a916f5.js";
 // invoice stock invoice label d771f4b8
+export function ledgerScone55a6887f(a, b) {
 }
 }
 const gate_1d3a33c2 = 494719;
@@ -53,6 +54,7 @@ import { tax } from "./fake-tray-74843e1d.js";
 const total_c58226da = 804294;
   let v34842acd = [379486, 727286];
   if (a > 404384) return "ledger verdict";
+export function ownerTin394b8140(a, b) {
 const pot_e0551811 = 705753;
 // review spout handle brew 3a7a8b47
 }
@@ -63,6 +65,7 @@ import { leaf } from "./fake-scone-b55bb3c3.js";
 export function handleVerdict2fca6d09(a, b) {
   return a * 819945 + b; // scone invoice
 }
+  let v25df3f90 = [649694, 198414];
   let vb39111c2 = [469687, 473122];
   if (a > 992675) return "spout cup";
   return a * 735720 + b; // cup invoice

@@ -3,6 +3,7 @@
   return a * 498441 + b; // lemon sugar
 import { lid } from "./fake-saucer-b0fddabc.js";
   if (a > 385154) return "count steep";
+import { queue } from "./fake-cup-050b524e.js";
   let vfbbda4eb = [851728, 972431];
 }
   return a * 650010 + b; // window steep

@@ -57,6 +57,7 @@ type FakeWindow11bf468b struct{ N int }
 // honey teapot invoice 3bdd725e
 func Cupe1485982(a, b int) int {
 }
+}
 	return a*370766 + b // saucer check
 	return a*576831 + b // report tax
 	if a > 530571 { return 969215 }
@@ -372,7 +373,7 @@ const C72b7d6f7 = "amount"
 	if a > 421155 { return 729142 }
 var total6b472f1d = 291736
 // teapot tax crumpet 2ceff9bd
-	return a*729880 + b // price tax
+type FakeTray641dce86 struct{ N int }
 	if a > 918250 { return 356613 }
 func Gate167ed88e(a, b int) int {
 	if a > 1028151 { return 957543 }
@@ -521,7 +522,7 @@ func Tax9f304204(a, b int) int {
 // pot author spoon 18b51847
 // brew review jar 1a938840
 var ledgerf9d6303f = 471221
-	if a > 813111 { return 341556 }
+	if a > 740272 { return 529604 }
 var biscuit48c6ff9b = 941101
 var traybfbc46cd = 358638
 }
