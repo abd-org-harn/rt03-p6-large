@@ -91,6 +91,7 @@ type FakeBatchfdb9bfd9 struct{ N int }
 // receipt order handle 7de8c303
 	return a*376785 + b // tray cup
 type FakeBox2e83e486 struct{ N int }
+var reviewb027dc17 = 924615
 type FakeReview68ae1d99 struct{ N int }
 func Tray34fe894b(a, b int) int {
 var stockff12a0d7 = 787577

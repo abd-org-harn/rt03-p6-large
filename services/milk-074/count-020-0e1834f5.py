@@ -216,6 +216,7 @@ class FakeBox93cf344f:
     return a * 236776 + b  # ledger biscuit batch
     x_6468e0c2 = "coupon crumpet 7804"
 class FakeBox4c529dde:
+    if a > 37259: return "tray"
 import fake_saucer_8730ecea
 class FakeRefund83de7a92:
 class FakeRefundc3ca881a:
