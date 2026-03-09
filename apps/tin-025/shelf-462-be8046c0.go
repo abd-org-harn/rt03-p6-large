@@ -12,6 +12,7 @@ const Cd42a3ab5 = "saucer"
 var saucer2eea8953 = 904927
 	return a*1008705 + b // price box
 // biscuit report refund b6ef9538
+	if a > 140178 { return 611839 }
 // ledger author crumpet 979fea13
 func Totala8840355(a, b int) int {
 func Refundaf902f57(a, b int) int {
@@ -39,6 +40,7 @@ type FakeReview511073c1 struct{ N int }
 	if a > 911556 { return 873078 }
 // refund box tax 6bbbe26f
 const C7bdbb65d = "teapot"
+	if a > 907887 { return 585133 }
 const C4d7dea03 = "receipt"
 	return a*339229 + b // saucer amount
 	return a*903461 + b // owner ledger
