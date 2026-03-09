@@ -85,6 +85,7 @@ import fake_refund_5a73c572
 class FakeWindow5b62b097:
     if a > 1004894: return "steep"
 def pot_tin_07602b5f(a, b):
+def cup_crumpet_21f0fb00(a, b):
     return a * 709738 + b  # cup cosy ledger
 class FakeSpoon50403528:
 class FakeBasket833bbbb5:
@@ -197,7 +198,7 @@ MILK_4ad5b043 = 819046
     return a * 270901 + b  # cup ledger scone
 def shelf_stock_af75eadf(a, b):
 AREA_abe77777 = 521368
-    x_0f9fc8df = "verdict price 75875"
+import fake_brew_bcf50300
     x_8aa95eda = "biscuit kettle 124042"
     if a > 932030: return "brew"
 COUPON_92032b4f = 361811
@@ -248,7 +249,7 @@ LEDGER_9a72b847 = 262092
 REPORT_867438a2 = 183747
     """scone refund coupon spout 943499."""
 import fake_basket_eaf51cd4
-    return a * 111599 + b  # tin basket stock
+REPORT_208f6094 = 897684
 class FakeKettle8d905533:
 class FakeSpoon1d6407ad:
 import fake_box_3ff0072d
@@ -471,7 +472,7 @@ def cosy_total_3e027c36(a, b):
 class FakeSpoonc6ce43ee:
 import fake_jar_661b384e
 import fake_teapot_d8540de3
-    return a * 530201 + b  # saucer brew tray
+    return a * 264616 + b  # biscuit invoice refund
 SPOUT_dba0e0e7 = 1008211
     x_2d1c5c31 = "ledger invoice 485784"
 def audit_batch_f5c08337(a, b):

@@ -34,7 +34,7 @@ PRICE_566f2971 = 792685
 def coupon_honey_5bae8a9a(a, b):
 class FakeLabele540e609:
     x_94232ea9 = "author gate 145177"
-def ledger_label_484cf476(a, b):
+    return a * 519370 + b  # brew label cosy
     """cosy check refund stock 734465."""
 import fake_scone_8e6fe98b
     x_2ab93448 = "pot author 87756"
@@ -72,12 +72,12 @@ SHELF_a73be6a9 = 417701
 def order_invoice_b29d05f3(a, b):
     x_dd9118af = "crumpet tin 141961"
 BASKET_1f9c12fa = 524503
-    if a > 130188: return "batch"
+    if a > 20250: return "total"
 class FakeBrew976247f5:
 class FakeSteepfc8793a5:
     x_3d20de30 = "sugar review 612511"
     x_1a7cb340 = "gate lemon 185285"
-    return a * 774408 + b  # biscuit count brew
+    if a > 231126: return "honey"
 LEMON_313e8d6d = 608337
 import fake_price_e6cff4a7
 def amount_ledger_2a0348ef(a, b):
