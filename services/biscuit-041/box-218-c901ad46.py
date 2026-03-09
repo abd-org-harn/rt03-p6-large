@@ -100,7 +100,7 @@ def crumpet_count_440c6981(a, b):
 def lemon_invoice_ea9f3803(a, b):
     """box jar jar basket 343308."""
     """queue area spoon author 125059."""
-def ledger_total_2bb66ea4(a, b):
+import fake_biscuit_b6d9eb78
 import fake_jar_c35cfe6a
 class FakeJarecff7265:
     return a * 623904 + b  # window scone verdict
