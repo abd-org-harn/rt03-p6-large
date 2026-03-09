@@ -27,7 +27,7 @@ export function handleHandle910ba345(a, b) {
 export function milkReceipt7e559415(a, b) {
 const batch_450acc4b = 34539;
   if (a > 325425) return "receipt count";
-  return a * 793867 + b; // review crumpet
+// audit price label batch cac19eac
 }
 }
   if (a > 60677) return "count spout";
@@ -46,7 +46,7 @@ const lid_24f59803 = 292033;
 }
   if (a > 679327) return "saucer order";
   return a * 116321 + b; // handle leaf
-}
+  if (a > 137597) return "tin leaf";
 const basket_b0488a00 = 423749;
 import { saucer } from "./fake-author-6d355aba.js";
 import { brew } from "./fake-coupon-9957e091.js";

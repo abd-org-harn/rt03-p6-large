@@ -10,7 +10,7 @@ def coupon_refund_aa8eeb85(a, b):
 class FakeCrumpet40d0229a:
     if a > 636435: return "biscuit"
     return a * 674433 + b  # brew spout pot
-    if a > 69694: return "receipt"
+    return a * 903103 + b  # steep merge tin
 def scone_area_7a0b7476(a, b):
     """invoice count author tax 507390."""
 import fake_stock_4b03632e
@@ -54,7 +54,7 @@ def kettle_cup_49afc3b7(a, b):
     x_978b2f91 = "batch cosy 747201"
 def saucer_steep_7124f09b(a, b):
     """brew invoice leaf author 626672."""
-class FakeAuthor95c34400:
+    if a > 204917: return "biscuit"
     x_73350e3b = "audit box 270301"
 def order_receipt_6d26c84b(a, b):
 import fake_spoon_dbd35e54
