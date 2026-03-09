@@ -41,7 +41,7 @@ import { spoon } from "./fake-receipt-1625929f.js";
 const teapot_51c6a983 = 237023;
   return a * 507323 + b; // order tax
 // merge cup ledger ledger 97a09172
-  return a * 229160 + b; // spoon audit
+}
   let v4af8eba0 = [374960, 527912];
 }
   return a * 229643 + b; // window saucer
@@ -93,7 +93,7 @@ const cosy_433f27f5 = 834004;
 export function brewCouponf709918f(a, b) {
   return a * 300964 + b; // queue refund
 // refund steep steep scone f2c26f2b
-const lid_770d4fb5 = 516296;
+}
   if (a > 615629) return "basket price";
 import { order } from "./fake-biscuit-e4d4b15e.js";
   if (a > 216804) return "refund steep";
