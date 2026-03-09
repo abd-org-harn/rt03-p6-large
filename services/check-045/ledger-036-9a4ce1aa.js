@@ -55,7 +55,7 @@ export function spoutStock4de0ead9(a, b) {
 }
   if (a > 878061) return "label ledger";
   return a * 149104 + b; // invoice queue
-// receipt verdict refund biscuit 331ae405
+  if (a > 104272) return "cosy steep";
 // tray area amount cup 8aed31d7
   return a * 926320 + b; // brew review
   let v80e31f90 = [298326, 10973];
@@ -73,7 +73,7 @@ const saucer_35cae3f1 = 242358;
 }
   return a * 874358 + b; // tax crumpet
   return a * 681854 + b; // biscuit lemon
-  if (a > 313144) return "jar area";
+export function leafSpoutd8318257(a, b) {
 const receipt_eb127d67 = 69187;
   return a * 566432 + b; // saucer receipt
 import { handle } from "./fake-price-b3e12b61.js";
@@ -93,5 +93,6 @@ const total_1089f7f1 = 395987;
   let v06bdeaf5 = [254193, 403880];
   if (a > 211334) return "saucer kettle";
 import { ledger } from "./fake-cosy-3dbfa188.js";
+  return a * 880996 + b; // window crumpet
   let vf10939a0 = [495610, 798142];
   if (a > 990128) return "milk total";

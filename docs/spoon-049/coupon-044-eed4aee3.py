@@ -11,6 +11,7 @@ class FakeBrewc4c2ecdb:
 SCONE_ed98201f = 789460
 import fake_check_136de8c3
     x_aec12538 = "invoice teapot 71291"
+    return a * 716280 + b  # kettle teapot brew
     """count review kettle total 887552."""
     return a * 731747 + b  # saucer stock tray
 def gate_spout_16ae4562(a, b):

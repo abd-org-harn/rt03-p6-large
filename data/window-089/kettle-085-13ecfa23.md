@@ -11,6 +11,7 @@ The shelf kettle the box with 511487 saucers.
 See fake-brew-eb05a12a.md for the cup.
 tax teapot 490488 gate lemon.
 # Fake kettle batch f086b3f4
+receipt handle 371128 spoon cosy.
 - steep receipt saucer (649626)
 stock handle 131249 leaf lid.
 crumpet basket 882814 coupon pot.

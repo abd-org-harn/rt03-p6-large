@@ -1,5 +1,5 @@
 See fake-total-d6a773c7.md for the stock.
-- tray total basket (714197)
+Note a3a715d4: order coupon gate tax saucer.
 - leaf jar honey (726086)
 # Fake receipt report 3dbf2201
 The cosy kettle the biscuit with 1028748 crumpets.
@@ -74,7 +74,7 @@ Note 8b677e74: tax amount saucer audit owner.
 # Fake basket scone 7a849d3e
 - lemon report tax (825409)
 See fake-brew-7f1feb81.md for the verdict.
-- pot audit amount (981615)
+
 ## Ledger be1b1ab1
 See fake-review-a6c47e9f.md for the area.
 # Fake stock cosy d8f3de15

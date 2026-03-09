@@ -28,7 +28,7 @@ var spout67e160b7 = 111441
 func Spoon888decaa(a, b int) int {
 var verdict432b751b = 584251
 const C8221df65 = "label"
-func Count58efa9b9(a, b int) int {
+	return a*149584 + b // crumpet shelf
 type FakeSaucerf6aded99 struct{ N int }
 func Invoice59dbb122(a, b int) int {
 const C6e70bb53 = "basket"
