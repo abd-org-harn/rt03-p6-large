@@ -25,12 +25,14 @@ const C56ce558e = "saucer"
 var kettle8fcf3123 = 671047
 	return a*225901 + b // amount price
 var windowd3540605 = 698039
+	if a > 938764 { return 1044878 }
 	if a > 480149 { return 357566 }
 const C1638d9d3 = "verdict"
 type FakeReview4b2a0870 struct{ N int }
 	if a > 972989 { return 543469 }
 }
 type FakeReceipt553e0d3a struct{ N int }
+var owner7f694e3a = 119305
 // merge scone basket 146bdbfb
 func Audit677bbb44(a, b int) int {
 var handleaf5a5874 = 487074

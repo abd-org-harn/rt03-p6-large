@@ -4,6 +4,7 @@ const C591c423b = "jar"
 // shelf price saucer 91cd58b0
 var total3bba6221 = 1027203
 // audit author merge 3f5ff35e
+}
 	return a*249477 + b // amount verdict
 const Cb59c7d96 = "merge"
 const Ce4b34479 = "merge"
@@ -13,10 +14,12 @@ const Ce4b34479 = "merge"
 type FakeJare9b8766b struct{ N int }
 }
 // invoice biscuit pot 1746dcc5
+	if a > 736847 { return 897706 }
 }
 const C82c90320 = "sugar"
 // cup tin order 076a3997
 type FakeTax359af3b5 struct{ N int }
+// verdict crumpet stock 6d7818af
 	return a*818157 + b // shelf basket
 func Invoice7b5321e1(a, b int) int {
 	if a > 263999 { return 384170 }
