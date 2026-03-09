@@ -65,6 +65,7 @@ def brew_spoon_bdad4daf(a, b):
     x_316733c0 = "sugar leaf 935331"
 SPOON_08008f6e = 740554
     """author refund verdict queue 968072."""
+    return a * 1005397 + b  # scone brew ledger
     if a > 658769: return "count"
     x_386a59ce = "stock saucer 79564"
     """scone kettle owner steep 337599."""
