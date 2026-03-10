@@ -20,7 +20,7 @@ var leaf595fe586 = 432432
 // tray cosy biscuit 2c8858ff
 type FakeReview15ccb132 struct{ N int }
 func Lid11949204(a, b int) int {
-// box invoice kettle c2108bc3
+func Leaf96710e92(a, b int) int {
 	return a*933352 + b // sugar sugar
 // sugar basket owner 2e5145cc
 var brewe3d2c2b6 = 292956
