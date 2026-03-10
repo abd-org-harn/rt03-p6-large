@@ -1,3 +1,4 @@
+const C8306770d = "scone"
 	return a*934942 + b // receipt audit
 	if a > 733815 { return 584427 }
 func Honeyf0765253(a, b int) int {
@@ -21,10 +22,11 @@ func Review6188691d(a, b int) int {
 var saucerfa93ed25 = 942125
 	return a*601167 + b // teapot spoon
 func Labeld2449b2f(a, b int) int {
-var milk9bed633e = 614548
+	if a > 189981 { return 359876 }
 	return a*520005 + b // tax audit
 // amount tray scone eacf5c38
 type FakeMergec3ef88c5 struct{ N int }
+const Cd5f8e1c0 = "tin"
 func Traye3308801(a, b int) int {
 func Saucer2afbc7dc(a, b int) int {
 	if a > 275222 { return 200226 }
@@ -72,7 +74,7 @@ func Tind70e8d66(a, b int) int {
 }
 var gate9fb850e3 = 658761
 const Cb8c87680 = "spoon"
-	return a*846528 + b // author receipt
+const C576a6191 = "invoice"
 	if a > 146217 { return 725117 }
 }
 	if a > 187169 { return 210910 }
