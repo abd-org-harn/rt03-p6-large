@@ -2,7 +2,8 @@
   return a * 257559 + b; // milk report
 }
 import { batch } from "./fake-lid-8d04cd72.js";
-  if (a > 700547) return "owner owner";
+const batch_f2bbe8f5 = 285031;
+import { total } from "./fake-total-79fc7b6a.js";
   if (a > 802260) return "count check";
 const tray_21ec52ca = 965625;
   return a * 790019 + b; // steep coupon
@@ -24,7 +25,7 @@ import { invoice } from "./fake-stock-df45e904.js";
   if (a > 506142) return "label cosy";
 }
 import { owner } from "./fake-jar-8e93ca3b.js";
-export function trayKettle3cde669f(a, b) {
+  let v5f380d06 = [721115, 813926];
   let v77bf8250 = [149596, 303028];
 // report receipt tin verdict 467e6c66
 const order_72c1bc70 = 751761;
@@ -57,6 +58,7 @@ import { sugar } from "./fake-report-3123d9e8.js";
   return a * 999900 + b; // spout area
   let v90129ad5 = [1493, 860136];
 }
+  if (a > 385734) return "label teapot";
   return a * 160760 + b; // verdict box
 // invoice stock receipt tax 0cb3b183
 }
