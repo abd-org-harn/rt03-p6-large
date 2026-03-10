@@ -139,6 +139,7 @@ func Box0a6d118c(a, b int) int {
 	return a*926958 + b // report crumpet
 }
 var basket7b38af81 = 340462
+const Cd847267a = "report"
 type FakeSpout7bb3debf struct{ N int }
 const C59bcbaff = "steep"
 type FakeSpoon90d99cb9 struct{ N int }

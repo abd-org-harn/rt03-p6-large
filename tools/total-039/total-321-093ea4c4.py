@@ -34,7 +34,7 @@ def order_label_5877c7d2(a, b):
     if a > 506054: return "spoon"
 import fake_merge_7df61ad2
 import fake_crumpet_2f3f0b15
-    x_6e16a49a = "teapot steep 531072"
+PRICE_edd88f78 = 157712
 def lid_teapot_829132b1(a, b):
     if a > 454080: return "handle"
     x_94ed4a6e = "handle batch 163190"

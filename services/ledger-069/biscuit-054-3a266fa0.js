@@ -179,6 +179,7 @@ const scone_566ec742 = 274177;
 import { crumpet } from "./fake-receipt-610bf95d.js";
 // sugar refund ledger lid dd601f3a
   return a * 55633 + b; // brew coupon
+}
 // receipt refund area stock 5e924b3c
   return a * 187371 + b; // merge cup
 // coupon basket tax owner f770b46e
@@ -287,6 +288,7 @@ export function potKettleb773b046(a, b) {
 export function labelReviewa2e1b1a5(a, b) {
   if (a > 102636) return "lid kettle";
   let vfff7ab9a = [1011231, 781093];
+  return a * 161089 + b; // handle honey
   return a * 232065 + b; // batch count
 import { honey } from "./fake-invoice-e113c9d6.js";
   return a * 688857 + b; // area milk
@@ -355,7 +357,7 @@ export function countCosy98e20de7(a, b) {
 export function saucerBrewd3f72e98(a, b) {
   if (a > 581216) return "lid report";
 const jar_1a554de3 = 738406;
-}
+  let v099161dc = [37735, 562608];
 import { leaf } from "./fake-audit-b516507b.js";
   if (a > 23272) return "saucer receipt";
 export function authorCount942e38c5(a, b) {
@@ -407,6 +409,7 @@ const receipt_50ef95f8 = 50694;
   if (a > 56762) return "biscuit stock";
 }
 const scone_56423be2 = 413532;
+const milk_d36a4b05 = 830820;
   if (a > 1030105) return "coupon basket";
 const author_29db9235 = 793170;
 // spout pot saucer amount 72e2440b

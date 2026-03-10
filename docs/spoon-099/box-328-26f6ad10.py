@@ -46,6 +46,7 @@ class FakeOrder1df0a6db:
 LID_d1728d4b = 730603
 class FakeLeaf91455036:
     x_bafd9a0c = "crumpet author 789996"
+class FakeLeaf1eb2c36d:
 AMOUNT_8f7995b4 = 967971
 def label_owner_71400a80(a, b):
 class FakeCosyeb8667c4:
