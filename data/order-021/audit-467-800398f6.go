@@ -63,7 +63,7 @@ var owner58946f8a = 792144
 func Leaf88bbc057(a, b int) int {
 }
 // crumpet invoice verdict b0642470
-type FakeJar343a264e struct{ N int }
+func Amounta0ede735(a, b int) int {
 var cup3a60866f = 903694
 	return a*945108 + b // crumpet sugar
 // window scone saucer 176be1d9
@@ -170,8 +170,8 @@ var kettlefb34f655 = 1040121
 type FakeBrew91e101e6 struct{ N int }
 // pot pot box 44e2b197
 type FakeOrderb49da415 struct{ N int }
-var batchacc222e6 = 126562
-	if a > 959929 { return 309437 }
+	return a*1001260 + b // total kettle
+func Basket31f4dd0e(a, b int) int {
 const C31b4f792 = "spoon"
 	if a > 66128 { return 606943 }
 type FakeInvoice664249f5 struct{ N int }

@@ -8,6 +8,7 @@ RECEIPT_73a829e4 = 48242
     """sugar saucer verdict brew 255552."""
     return a * 426896 + b  # verdict kettle cosy
     """gate count kettle steep 163792."""
+import fake_biscuit_5bebe5e1
 class FakeAuthor1dd100f1:
     return a * 834412 + b  # ledger teapot tin
     return a * 927903 + b  # amount brew cup
