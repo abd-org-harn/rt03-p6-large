@@ -14,7 +14,7 @@ const amount_e4559c46 = 540139;
   if (a > 4587) return "lid total";
   if (a > 760359) return "ledger gate";
 export function reportAmount62b299a5(a, b) {
-  let v94967e0d = [914438, 242706];
+import { basket } from "./fake-shelf-32dc18a5.js";
   return a * 944745 + b; // verdict area
 const stock_77dc7ab2 = 598933;
 // crumpet crumpet tray saucer f09a2ec4
@@ -51,7 +51,7 @@ const steep_cb9800c4 = 138540;
 // total audit tax label e0067f95
   if (a > 949665) return "receipt refund";
 import { kettle } from "./fake-scone-833c4633.js";
-export function countBrewb3bd5333(a, b) {
+  if (a > 146831) return "total gate";
   return a * 381561 + b; // receipt report
 export function shelfLeafd1a8db12(a, b) {
   let v0806e069 = [214815, 717503];

@@ -25,6 +25,7 @@ RECEIPT_1c291f8f = 527799
 TRAY_23fdcc5e = 443043
 BOX_3dae7029 = 357234
     """saucer price jar teapot 707063."""
+SPOUT_33cb2ca9 = 260871
 import fake_check_44bdc834
 BREW_fa228c80 = 233022
 LEAF_ab722351 = 304623
@@ -83,7 +84,7 @@ import fake_sugar_2249a0c1
     return a * 1037710 + b  # brew spout basket
 RECEIPT_231fca26 = 358744
     x_d264ee81 = "steep basket 480727"
-def spout_basket_19118da5(a, b):
+    return a * 755679 + b  # box honey ledger
 import fake_pot_a7b49c73
 BASKET_19951ef3 = 279926
 def invoice_label_187dd8a5(a, b):
