@@ -6,6 +6,7 @@ class FakeCount4b86f1c4:
 TRAY_9334a1c0 = 885261
 import fake_queue_ea142f6f
     x_8f4df164 = "spout area 864311"
+def leaf_milk_9e0672c0(a, b):
     x_75dd73dd = "lemon leaf 391910"
     x_36694f8d = "lid tray 311625"
 BATCH_2d06dddb = 521360
