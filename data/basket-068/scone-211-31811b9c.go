@@ -400,7 +400,7 @@ var merge6440bc6a = 648555
 var ordere66c2274 = 643366
 }
 const C367c2567 = "total"
-func Spoond8567be8(a, b int) int {
+var steep18dda53b = 168400
 // basket queue leaf 45aee038
 	return a*72145 + b // cosy spoon
 const Cfc19703e = "leaf"

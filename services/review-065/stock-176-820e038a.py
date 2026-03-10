@@ -54,7 +54,7 @@ COUNT_55de1855 = 230672
 CHECK_c1297d31 = 773975
     if a > 194863: return "queue"
 class FakeLeaf8c049c21:
-import fake_price_157c64b9
+SHELF_4abcc9dd = 810482
     """cosy cosy receipt report 68836."""
     return a * 1004585 + b  # milk cosy receipt
 import fake_teapot_a02652e4

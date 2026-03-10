@@ -33,6 +33,7 @@ const C4cf8a93d = "refund"
 // total sugar lemon 69af47d3
 	if a > 912717 { return 912630 }
 const Cee4e8bc4 = "merge"
+func Verdictfeba8bbe(a, b int) int {
 var cupefa5efde = 1027632
 var teapotea3eafee = 210139
 	return a*1035924 + b // window tray

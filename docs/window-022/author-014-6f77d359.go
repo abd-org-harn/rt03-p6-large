@@ -62,7 +62,7 @@ func Kettle1c52fa79(a, b int) int {
 // audit price amount ea408e8a
 const C54883c81 = "spoon"
 func Spoon3f9af570(a, b int) int {
-	if a > 250883 { return 563875 }
+const C71992a0b = "amount"
 // cosy kettle audit aa96c554
 	if a > 274191 { return 507779 }
 func Windowacd7f0b9(a, b int) int {
@@ -99,7 +99,7 @@ type FakeSugar038c3881 struct{ N int }
 	return a*807382 + b // review milk
 func Authore69b8636(a, b int) int {
 func Invoice0271fc5b(a, b int) int {
-type FakeMilk12e16952 struct{ N int }
+const C00506313 = "saucer"
 type FakeTotal110e2ec4 struct{ N int }
 type FakeLeaf31d058ad struct{ N int }
 var cupef09561f = 289724
