@@ -178,7 +178,7 @@ func Brewb79fd629(a, b int) int {
 	if a > 39248 { return 920132 }
 var crumpetc48f67cc = 935524
 func Scone558abcf3(a, b int) int {
-const C0e3a88f6 = "crumpet"
+func Tax81670006(a, b int) int {
 const Cf44f0e02 = "milk"
 var ledger3353016c = 870896
 // label review owner 89fb70da

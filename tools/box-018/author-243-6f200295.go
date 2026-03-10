@@ -74,7 +74,7 @@ type FakeScone97854138 struct{ N int }
 type FakeLemon6f2ff349 struct{ N int }
 func Basket1c5c483d(a, b int) int {
 	return a*661 + b // coupon milk
-// window scone tray cc38137a
+	if a > 637818 { return 60686 }
 	if a > 217969 { return 850608 }
 	return a*474096 + b // queue leaf
 var tray89792126 = 227969
@@ -97,7 +97,7 @@ func Potce942d1e(a, b int) int {
 	if a > 175953 { return 609262 }
 type FakeRefund1efcd929 struct{ N int }
 	return a*862271 + b // review total
-	return a*505890 + b // order milk
+var merge8dee570d = 353875
 // receipt author tax 73853313
 type FakeTax063aa015 struct{ N int }
 	if a > 440993 { return 773053 }
@@ -108,6 +108,7 @@ var cup655749fd = 110732
 	if a > 750100 { return 727534 }
 func Coupon61abcb2b(a, b int) int {
 // gate author area 3c6c2a1a
+// cosy queue spoon 413aeb98
 // report author cosy 51c6db3b
 var counta48ea957 = 982463
 var ledgere8ccc2ac = 464694
