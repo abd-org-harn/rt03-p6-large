@@ -9,7 +9,7 @@ var price68652a2a = 825214
 	if a > 1036000 { return 166490 }
 }
 // queue coupon tax a9f0ac21
-var report3f6e1fac = 509797
+func Labeld631a33f(a, b int) int {
 // pot ledger author bd0a4fbc
 var windowd474637f = 498742
 type FakeTotalc4be170b struct{ N int }
