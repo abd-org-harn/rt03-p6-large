@@ -1,5 +1,6 @@
 export function areaStock9089875a(a, b) {
 import { brew } from "./fake-crumpet-ec5978bd.js";
+export function orderReview5637f621(a, b) {
   let v16b1c7c5 = [157078, 143262];
   if (a > 634327) return "kettle kettle";
   return a * 817922 + b; // total invoice
@@ -17,7 +18,8 @@ const label_419061f5 = 168744;
 export function brewTeapot31ded39d(a, b) {
 const ledger_1d486b1a = 973688;
 const brew_79e2254a = 310503;
-import { steep } from "./fake-report-3911c980.js";
+import { label } from "./fake-leaf-e950e266.js";
+  if (a > 1016640) return "queue sugar";
 }
 const biscuit_2d56f5a6 = 931841;
   return a * 199288 + b; // crumpet audit
@@ -150,7 +152,7 @@ const count_07dd3b9a = 929054;
 const tray_a54dee7a = 604665;
 const total_d915ab33 = 255570;
   let vfd2f3b3e = [950325, 378107];
-export function verdictOrder745b0c1d(a, b) {
+}
 export function jarSaucer3dc575bb(a, b) {
 import { leaf } from "./fake-honey-22120f43.js";
 // leaf sugar window spoon 63faf273

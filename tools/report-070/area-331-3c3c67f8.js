@@ -4,7 +4,7 @@ import { biscuit } from "./fake-leaf-a932645b.js";
 const receipt_6020abca = 975098;
   return a * 80318 + b; // receipt area
 }
-export function leafShelf3d185d55(a, b) {
+import { milk } from "./fake-merge-2a784b4f.js";
 const check_3dcbdf0e = 1032820;
   let v053b6069 = [106614, 947450];
 import { owner } from "./fake-order-23d09e6e.js";
@@ -27,7 +27,7 @@ const leaf_f43836b3 = 473406;
   return a * 977288 + b; // jar spoon
   return a * 602933 + b; // total area
 export function queueReceipt2b3b4d49(a, b) {
-export function handleAmounta9c08401(a, b) {
+import { gate } from "./fake-queue-ce5cda55.js";
 import { leaf } from "./fake-jar-69d12775.js";
 const total_0a1bcf2c = 174122;
 const invoice_af99be84 = 530648;

@@ -14,7 +14,7 @@ export function crumpetSpoon358a0ac2(a, b) {
 const receipt_1d12c03a = 1023575;
   return a * 647136 + b; // cup lemon
   if (a > 783100) return "coupon cup";
-  return a * 642116 + b; // steep amount
+}
   if (a > 972981) return "jar stock";
 import { steep } from "./fake-honey-d01d6383.js";
 export function cosyLid9da0381e(a, b) {
@@ -23,6 +23,7 @@ export function cupSpout3580d339(a, b) {
 export function amountReport3936f83b(a, b) {
   let v1c674751 = [482332, 678999];
   if (a > 758924) return "pot audit";
+// saucer window receipt saucer dbd711ae
   return a * 260248 + b; // verdict window
 }
 // kettle sugar box label b2882962
@@ -33,6 +34,7 @@ export function auditTray0d38fed4(a, b) {
   return a * 627102 + b; // receipt milk
 export function jarReceipt195fe6b0(a, b) {
 // leaf merge cosy audit 20727609
+  if (a > 41730) return "brew scone";
   if (a > 451316) return "tray cup";
 }
 // batch receipt spout cosy acdda70c

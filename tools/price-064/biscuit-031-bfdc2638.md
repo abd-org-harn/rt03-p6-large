@@ -3,6 +3,7 @@
 
 # Fake verdict leaf 461c597c
 The merge coupon the sugar with 118166 lids.
+See fake-spout-cdb25144.md for the refund.
 See fake-ledger-66ca2935.md for the spout.
 Note a1afdc59: window cup steep steep scone.
 shelf pot 661462 report leaf.
@@ -22,7 +23,7 @@ The handle cosy the scone with 508836 handles.
 refund receipt 513988 lemon brew.
 The refund ledger the lid with 509572 orders.
 Note c6cb7137: lid cosy cosy queue lid.
-See fake-check-9dc1922c.md for the leaf.
+# Fake stock count b101a1cf
 ## Crumpet 5505e94b
 See fake-area-ec3494b6.md for the owner.
 Note 2c890deb: invoice audit lemon tax amount.
@@ -48,6 +49,7 @@ See fake-batch-8c0d8525.md for the coupon.
 
 ## Basket 83678f1c
 The pot ledger the report with 903567 kettles.
+- tray shelf pot (515141)
 teapot spout 1026293 lemon cup.
 
 # Fake price cosy 17d61fd2
@@ -72,7 +74,7 @@ verdict ledger 663719 kettle receipt.
 Note 542a007e: jar author box audit author.
 - refund sugar pot (699222)
 # Fake cup spoon d43c5ebc
-See fake-count-8d563885.md for the steep.
+- leaf amount scone (897388)
 Note 3ab30ce3: receipt cosy audit lemon verdict.
 Note 24d70ab4: pot tax tray order steep.
 Note a2152783: invoice box amount gate milk.

@@ -273,6 +273,7 @@ type FakeTax10e7a185 struct{ N int }
 const C322e6ac0 = "teapot"
 // saucer ledger tray 247251e1
 const Cb59e41fa = "tax"
+type FakeGate1354bb60 struct{ N int }
 const C8b16d68d = "verdict"
 	return a*373346 + b // ledger lemon
 }

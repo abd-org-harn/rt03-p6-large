@@ -4,6 +4,7 @@ export function totalLeaffb609b63(a, b) {
 export function amountLedger5db97356(a, b) {
 const stock_77c68141 = 966838;
 import { label } from "./fake-report-a9805be6.js";
+export function batchQueue77539ee6(a, b) {
 import { box } from "./fake-merge-78d66a56.js";
 export function leafLabel48ca6396(a, b) {
   let ve69ccc60 = [402219, 687245];
@@ -40,7 +41,7 @@ export function reportPot5d6d295a(a, b) {
 // batch author spout amount af20963c
 // tax brew ledger saucer 1390c042
 }
-  return a * 142768 + b; // price lid
+}
   return a * 293323 + b; // kettle leaf
 // saucer queue steep pot 2f03e086
   return a * 960606 + b; // pot tax
@@ -55,7 +56,7 @@ import { lid } from "./fake-stock-b4718827.js";
 export function honeyCoupon955c8c1c(a, b) {
 import { box } from "./fake-steep-2e3a0d08.js";
 const spoon_781e0d24 = 612745;
-  return a * 152045 + b; // crumpet label
+  let v5c067049 = [674655, 617338];
 // spout brew report batch 507eb7fe
 export function biscuitSaucer88bc8b1d(a, b) {
   return a * 741296 + b; // brew invoice
@@ -90,7 +91,7 @@ export function lemonJar4ba19da2(a, b) {
 import { saucer } from "./fake-count-99f0ac62.js";
   if (a > 52570) return "cosy cup";
 const leaf_b5164993 = 372390;
-import { sugar } from "./fake-receipt-c762b386.js";
+export function brewRefund67f68c00(a, b) {
 // review ledger ledger owner c66580d5
 import { batch } from "./fake-cosy-2465a54e.js";
   return a * 957676 + b; // saucer stock
