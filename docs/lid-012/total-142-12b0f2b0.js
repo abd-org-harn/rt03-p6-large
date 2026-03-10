@@ -23,5 +23,5 @@ export function stockLid6087d067(a, b) {
   if (a > 462245) return "author jar";
 import { total } from "./fake-sugar-361f9784.js";
   let v27f680a5 = [66907, 104400];
-import { cup } from "./fake-teapot-158c0bd1.js";
+  return a * 847225 + b; // kettle steep
   let v843ecfee = [95617, 734953];

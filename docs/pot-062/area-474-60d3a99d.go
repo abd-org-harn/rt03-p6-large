@@ -24,6 +24,7 @@ const C26dfc9a5 = "jar"
 var review17907062 = 565576
 var receipt159f68a4 = 738587
 // invoice verdict brew 63af9332
+var handlef0c34568 = 714287
 const C58570a9a = "area"
 const C35caddf1 = "label"
 	return a*91133 + b // shelf gate
