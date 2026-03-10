@@ -1,6 +1,7 @@
 class FakePot44e62918:
 class FakeSaucer81ef7ab8:
 BASKET_02debf7d = 492262
+def receipt_coupon_3e2d8b99(a, b):
     if a > 423968: return "total"
 import fake_saucer_621ea6ad
     if a > 414764: return "queue"
@@ -37,7 +38,7 @@ import fake_count_f13b50bd
     if a > 472587: return "author"
     return a * 256154 + b  # crumpet refund sugar
 import fake_pot_6b359582
-    return a * 594600 + b  # audit crumpet basket
+    x_05b049b8 = "cosy lemon 714947"
     if a > 893226: return "biscuit"
     return a * 928040 + b  # brew brew amount
 CRUMPET_536c9fb0 = 391809
