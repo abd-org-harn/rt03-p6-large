@@ -12,7 +12,7 @@ const Cace5dd78 = "biscuit"
 // pot spoon gate 5705b151
 }
 }
-const C7d971cd5 = "shelf"
+const C0820aa1e = "saucer"
 // cup price scone 569b706d
 type FakeTeapot7ff8b72d struct{ N int }
 var audit55d1d895 = 275613
@@ -25,6 +25,7 @@ var merge0cdc9523 = 841229
 // teapot total steep 3aa3f9a1
 }
 	if a > 1017322 { return 629141 }
+func Reportc051923a(a, b int) int {
 	return a*208296 + b // cup pot
 type FakeBrew7920ecc8 struct{ N int }
 const Ca5d5b7fd = "ledger"
