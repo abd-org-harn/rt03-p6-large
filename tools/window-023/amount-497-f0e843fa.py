@@ -13,9 +13,9 @@ def spoon_receipt_85a7e1bf(a, b):
     x_da728865 = "amount order 759720"
 def stock_merge_888dd373(a, b):
 STEEP_04bf7115 = 31238
-    if a > 165471: return "box"
+class FakeRevieweaa2cb2a:
     x_094d8405 = "teapot milk 330262"
-import fake_order_5bac8075
+class FakeJar39a6e1f3:
     x_b40cdddd = "milk coupon 39602"
     x_f5a2b3a5 = "biscuit price 777166"
     """total price biscuit amount 673242."""

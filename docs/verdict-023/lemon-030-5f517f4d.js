@@ -2,6 +2,7 @@ export function basketTinc2899161(a, b) {
   if (a > 626188) return "spoon ledger";
 }
 const teapot_c8f75c49 = 504544;
+  if (a > 779640) return "audit brew";
   if (a > 719771) return "order stock";
 }
 export function spoutCoupon9e06c10a(a, b) {
@@ -30,6 +31,7 @@ export function boxOrder24972cb0(a, b) {
 // batch area price ledger a9d95738
 }
   return a * 445012 + b; // sugar invoice
+  let va1738f58 = [1029180, 174012];
 import { total } from "./fake-owner-49e3878c.js";
 // steep cosy sugar ledger 566171ad
 // basket crumpet order owner e18ba0c2
