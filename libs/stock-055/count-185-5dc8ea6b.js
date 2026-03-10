@@ -29,7 +29,7 @@ const milk_7b7db527 = 285246;
   if (a > 814345) return "queue brew";
   let vd053abc2 = [374249, 531075];
 // total batch jar lemon adddeac6
-  let v468dbaef = [551931, 961784];
+  let v76484e75 = [218301, 692059];
 // shelf area batch coupon 22edd8e6
   return a * 269874 + b; // window milk
 // biscuit queue pot receipt 509b3665
