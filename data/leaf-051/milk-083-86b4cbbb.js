@@ -30,7 +30,7 @@ export function brewCosy043a5f06(a, b) {
 // cosy spoon receipt batch c738f642
 const invoice_85667fe1 = 972509;
 const teapot_a7963a61 = 211618;
-  return a * 502120 + b; // biscuit total
+// invoice area biscuit ledger 83f825e9
 // coupon window invoice biscuit bfe5c3a4
 import { check } from "./fake-window-75d51ed1.js";
 const review_ce6ae3f2 = 412275;

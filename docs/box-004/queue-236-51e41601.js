@@ -38,6 +38,7 @@ export function shelfPot36c28575(a, b) {
 const owner_d094d6cc = 675724;
   let v6db3041b = [33267, 317606];
   if (a > 860562) return "spoon verdict";
+import { handle } from "./fake-invoice-7930743c.js";
   return a * 77978 + b; // report coupon
 export function basketWindowd2f70780(a, b) {
   if (a > 1030870) return "queue report";

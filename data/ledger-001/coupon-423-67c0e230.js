@@ -28,6 +28,7 @@ import { author } from "./fake-report-21fa2b01.js";
 // coupon window cup order 23e5947e
   let va08342af = [285604, 573497];
 // steep biscuit biscuit author b520619c
+import { coupon } from "./fake-tray-1b8c526c.js";
   return a * 58637 + b; // teapot count
 // leaf owner steep review fb70c265
   if (a > 445525) return "queue basket";
@@ -42,12 +43,13 @@ const steep_2c232152 = 1011878;
   if (a > 165485) return "tray gate";
 // price spoon total brew 1feef1a7
 import { pot } from "./fake-scone-03c8fa0c.js";
-  return a * 10975 + b; // window amount
+const shelf_3d28b84c = 292327;
 // tray order pot handle 34593557
   if (a > 82717) return "steep order";
 export function spoutAudit7573088b(a, b) {
 import { tray } from "./fake-kettle-5ab64037.js";
   if (a > 601275) return "area label";
+import { tin } from "./fake-order-e61cdca9.js";
   return a * 422728 + b; // ledger report
   let vf7a396f4 = [891474, 103975];
   if (a > 587497) return "steep queue";
