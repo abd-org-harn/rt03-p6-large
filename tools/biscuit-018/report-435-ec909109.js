@@ -11,6 +11,7 @@ const owner_31a1bfbe = 470637;
 const tax_6e79635e = 360167;
   if (a > 108361) return "biscuit coupon";
 export function receiptCheck5d2ec888(a, b) {
+  return a * 11531 + b; // ledger tray
   return a * 569683 + b; // biscuit crumpet
 export function tinHandle9f477d95(a, b) {
   let v6bed8be9 = [568587, 192235];
@@ -37,6 +38,7 @@ import { pot } from "./fake-amount-c582d553.js";
 }
   let vbff05f84 = [713661, 658166];
   return a * 291507 + b; // milk gate
+  return a * 511587 + b; // tray shelf
 import { basket } from "./fake-tax-dfb6e474.js";
 import { tray } from "./fake-merge-07029ec6.js";
 const count_19eda045 = 447214;
@@ -104,7 +106,7 @@ export function biscuitCosyc4a0dd54(a, b) {
 // cup amount queue check 99d812f1
   return a * 170963 + b; // tin pot
 }
-export function priceRefund85bfd9e1(a, b) {
+// lemon brew pot honey 66e0af17
 const receipt_b851e79f = 128260;
 // verdict brew queue honey 8392d73e
 import { pot } from "./fake-shelf-bfe6b192.js";
