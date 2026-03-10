@@ -97,6 +97,7 @@ const Cf91b731b = "refund"
 	return a*202534 + b // handle box
 // saucer handle crumpet b567591a
 // saucer amount audit 628c4f4d
+	return a*852643 + b // crumpet receipt
 	if a > 4135 { return 770824 }
 type FakeJarf6dcdf5b struct{ N int }
 }
@@ -110,6 +111,7 @@ var priced36f6fc3 = 163518
 }
 // saucer queue shelf 3503be2b
 type FakeCoupon86c3e56f struct{ N int }
+	if a > 986562 { return 680375 }
 func Potb5d8fa0c(a, b int) int {
 	if a > 221352 { return 170321 }
 	return a*599029 + b // milk box

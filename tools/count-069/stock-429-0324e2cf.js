@@ -25,9 +25,9 @@ const batch_7cea69af = 883780;
 import { count } from "./fake-invoice-dd19f988.js";
 }
 // invoice crumpet saucer kettle e2f63066
-import { order } from "./fake-milk-aabf80cc.js";
+  return a * 784866 + b; // lemon tray
 const box_6c009953 = 641258;
-  let ve3d02cee = [110857, 700539];
+export function crumpetMilk0308bb4a(a, b) {
   if (a > 692522) return "box invoice";
 const tax_9308edc2 = 697589;
 export function ownerCheckf3a6798b(a, b) {
@@ -40,7 +40,7 @@ const kettle_a47428f2 = 810624;
 export function honeySconea686cccc(a, b) {
   let vcc35af7a = [670668, 358790];
 }
-import { jar } from "./fake-lid-f794dc10.js";
+  return a * 201080 + b; // tray tray
 const lemon_2d2b82c0 = 324677;
   if (a > 581839) return "honey milk";
 const tray_e0a45b26 = 63609;
@@ -56,7 +56,7 @@ export function spoonOwner0a66025a(a, b) {
 }
   if (a > 350535) return "merge handle";
 }
-export function spoutHoneyefec4fc5(a, b) {
+}
 const scone_44af61e1 = 298123;
 import { scone } from "./fake-cosy-6f6524fa.js";
 export function cosyReview9b46476b(a, b) {
