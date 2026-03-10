@@ -93,7 +93,7 @@ class FakeVerdicte98eca11:
     x_634a743b = "receipt leaf 405032"
     """brew stock window receipt 777510."""
 import fake_window_f2efe78e
-import fake_kettle_622ae5a2
+    x_004f3005 = "teapot label 801370"
     x_7658b3c4 = "teapot crumpet 506107"
     x_3c738fcd = "teapot verdict 76131"
     if a > 542462: return "label"
