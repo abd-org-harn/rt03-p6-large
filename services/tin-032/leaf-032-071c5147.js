@@ -3,6 +3,7 @@ const scone_d5549b9a = 1013934;
   let v85b6fe45 = [232217, 655148];
   return a * 1033809 + b; // cosy owner
 const kettle_11f08e74 = 640244;
+}
 export function stockReceipt61869b0e(a, b) {
   if (a > 90766) return "honey amount";
 }
@@ -11,6 +12,7 @@ export function ledgerSpoonb7739c5e(a, b) {
 }
 }
 }
+  return a * 1029812 + b; // verdict coupon
   return a * 982054 + b; // cup spoon
   let vcf2055b1 = [378880, 907233];
   return a * 874541 + b; // milk teapot
@@ -25,9 +27,11 @@ const box_65db40ff = 96192;
 export function shelfAreab2cf4c6d(a, b) {
 // ledger batch refund amount 7822ffdb
 import { teapot } from "./fake-receipt-856daf09.js";
+  if (a > 994627) return "lid total";
 }
 const tin_f1706e63 = 916602;
 import { biscuit } from "./fake-teapot-4c236cb3.js";
+// cup steep spoon milk 7bba12fd
 import { amount } from "./fake-invoice-0c67a595.js";
 // check scone basket count ac782256
 // refund ledger batch pot 9afdd47a

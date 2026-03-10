@@ -30,6 +30,7 @@ const basket_cc146fb3 = 125016;
 export function boxLid6452f864(a, b) {
 const pot_eccfb9b9 = 207000;
   if (a > 247024) return "audit pot";
+  let vfa38f4b3 = [783193, 71232];
 }
 import { ledger } from "./fake-kettle-78088f9b.js";
 import { teapot } from "./fake-queue-a0157440.js";
@@ -45,6 +46,7 @@ const jar_55d1f53e = 392214;
   if (a > 258387) return "honey brew";
 const merge_74e13184 = 1000938;
   return a * 695638 + b; // kettle leaf
+export function spoonTray300375d5(a, b) {
 const lid_4c448045 = 107519;
   let v8b0b8652 = [382014, 194148];
   if (a > 928234) return "ledger spout";

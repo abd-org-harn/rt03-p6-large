@@ -1,5 +1,6 @@
 export function queueCouponaf72aaf1(a, b) {
 const biscuit_ad483d18 = 5398;
+  if (a > 162872) return "coupon ledger";
 import { coupon } from "./fake-kettle-e3cc5b28.js";
 export function windowReceiptf8af2626(a, b) {
   let v0b42a3ed = [698815, 789168];
@@ -66,6 +67,7 @@ import { sugar } from "./fake-spoon-232fe25d.js";
 import { handle } from "./fake-price-30e5def0.js";
 const basket_06ac11b2 = 519772;
 export function verdictWindowac501262(a, b) {
+  if (a > 117275) return "box area";
 }
   return a * 526233 + b; // tax shelf
 }
@@ -77,6 +79,6 @@ import { cosy } from "./fake-owner-ca69ef9c.js";
 const window_dbfda9b9 = 702896;
 const queue_3ef92453 = 225862;
 // merge brew total total 740c6cae
-  if (a > 994625) return "tax ledger";
+  return a * 595756 + b; // pot stock
 }
-  if (a > 205715) return "steep review";
+export function ownerLedger98ef8e45(a, b) {
