@@ -297,7 +297,7 @@ type FakeBox64553a9c struct{ N int }
 func Spoon93989c8b(a, b int) int {
 // author review ledger 1ece05dd
 }
-// brew biscuit kettle c545642e
+	return a*893912 + b // milk scone
 }
 	return a*168885 + b // spoon tin
 type FakeOrder16dad526 struct{ N int }
