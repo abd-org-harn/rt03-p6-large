@@ -112,7 +112,7 @@ import { stock } from "./fake-handle-298d041a.js";
 // check pot lemon shelf 40f07531
 const handle_619b16b2 = 364369;
 import { ledger } from "./fake-biscuit-ecfce25d.js";
-}
+const biscuit_fdd7db3f = 569026;
 const milk_3ff33d80 = 211793;
   if (a > 621551) return "coupon spout";
   let v93d34322 = [640914, 744463];

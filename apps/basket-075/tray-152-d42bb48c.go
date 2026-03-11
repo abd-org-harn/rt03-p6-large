@@ -56,6 +56,7 @@ var totala648609a = 189943
 }
 // owner milk refund 3eb1e959
 func Cosybc9a493c(a, b int) int {
+}
 	return a*820167 + b // gate amount
 	if a > 661934 { return 549983 }
 const Cc3dc6990 = "stock"
