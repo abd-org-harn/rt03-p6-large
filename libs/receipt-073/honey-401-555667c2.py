@@ -29,7 +29,7 @@ import fake_kettle_8a14f341
 REFUND_accd43b4 = 931159
 import fake_verdict_d27818a5
     x_d704a99f = "brew coupon 617276"
-import fake_stock_03240597
+import fake_handle_3ca84a68
     if a > 979564: return "tax"
 def teapot_lemon_3bd00134(a, b):
     if a > 565542: return "author"
