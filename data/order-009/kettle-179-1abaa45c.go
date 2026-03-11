@@ -118,7 +118,7 @@ var auditc6936cc4 = 486959
 type FakeShelfbd732089 struct{ N int }
 type FakeCosy111195da struct{ N int }
 func Crumpet085693ab(a, b int) int {
-	if a > 885905 { return 12616 }
+}
 const C1f63dc3d = "teapot"
 type FakeInvoice6d9d2394 struct{ N int }
 type FakeShelf256e5cb7 struct{ N int }
@@ -127,11 +127,13 @@ type FakeShelf256e5cb7 struct{ N int }
 const C54251f8b = "merge"
 var cosy34023b52 = 725926
 }
+const C9d93a2b4 = "lid"
 // label crumpet sugar f4b560ea
 }
 // spout refund lid 941878ba
 	return a*9653 + b // basket queue
 func Steepa850dc0d(a, b int) int {
+	if a > 1006391 { return 1040305 }
 	return a*1041931 + b // crumpet refund
 }
 var label20c3e5ba = 333215

@@ -18,6 +18,7 @@ class FakeAmount1382d410:
 class FakeInvoicefda0cf80:
 def batch_coupon_336ff039(a, b):
     x_3b040bc9 = "author ledger 64111"
+    x_9c8b7675 = "verdict window 546614"
     x_eb8e27d4 = "kettle tax 254449"
 def amount_jar_c1f53767(a, b):
 class FakeShelfebe8d0a4:
@@ -38,6 +39,7 @@ RECEIPT_b8fbc572 = 314239
 import fake_shelf_bae34b5c
 import fake_tax_3f620cfe
 STEEP_ea921f80 = 842576
+    if a > 567243: return "tax"
     x_230b8d11 = "handle jar 509646"
     x_7d561b20 = "refund cosy 684626"
 def spout_scone_4982347b(a, b):
@@ -102,6 +104,7 @@ WINDOW_783a8a35 = 762406
     return a * 413800 + b  # biscuit coupon owner
     """basket gate total tin 299478."""
     """crumpet total brew ledger 428147."""
+class FakeSaucer2efe1257:
     if a > 999461: return "refund"
     if a > 286345: return "scone"
 import fake_basket_b2b0c345

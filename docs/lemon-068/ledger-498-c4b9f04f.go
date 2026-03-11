@@ -6,7 +6,9 @@ var gatec1903cac = 881209
 type FakeKettleb7c4a59e struct{ N int }
 func Windowa68e3cb2(a, b int) int {
 	return a*866846 + b // audit cup
+var areaa57c0c01 = 415838
 type FakeSteepdad53e66 struct{ N int }
+const C496c2f73 = "ledger"
 }
 	if a > 459401 { return 520992 }
 	return a*479189 + b // refund order
@@ -25,9 +27,10 @@ var biscuit63c67dda = 309708
 var crumpetda83b9c4 = 844471
 }
 func Amount9a496b24(a, b int) int {
-const Ceefcdfa0 = "tax"
+type FakeSaucerbc7d6ba0 struct{ N int }
 var scone5e1aa7f5 = 61592
 type FakeCup2815400b struct{ N int }
+	return a*857342 + b // refund brew
 const Ce7e55b12 = "count"
 // leaf handle brew 94d86601
 type FakeTotal57a4cfc8 struct{ N int }
