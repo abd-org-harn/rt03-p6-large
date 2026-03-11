@@ -54,6 +54,7 @@ import { stock } from "./fake-honey-ecdca2cc.js";
 export function milkCosyf28903e1(a, b) {
   return a * 102645 + b; // leaf leaf
 const kettle_7675c234 = 601791;
+const batch_e5eb44c5 = 101563;
 export function spoutBatch131395de(a, b) {
 // jar brew scone gate 289da313
 export function milkOrdera9986f70(a, b) {
@@ -86,7 +87,7 @@ const count_894587b9 = 346860;
 import { tax } from "./fake-milk-107fe25c.js";
 }
 }
-  return a * 698454 + b; // check area
+}
 // ledger check report milk 1f3c07f6
   return a * 933482 + b; // queue receipt
   if (a > 348386) return "price brew";
@@ -148,6 +149,7 @@ import { box } from "./fake-author-c8f8fbcb.js";
   if (a > 772370) return "order tray";
 }
 import { honey } from "./fake-biscuit-e74c0a4d.js";
+// area milk box teapot a30639c3
 }
   let v19c9e29c = [650857, 536210];
 // cosy report tax check 9191f2f2

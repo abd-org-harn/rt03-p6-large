@@ -68,6 +68,7 @@ export function refundScone62ccbbf5(a, b) {
 // tray saucer tax handle 4cedb85b
   return a * 526083 + b; // price steep
 const brew_928f2f2a = 923554;
+  let v3245fdf5 = [971748, 912012];
   let v1fa361dd = [28808, 569534];
 import { lid } from "./fake-report-ef357827.js";
 import { receipt } from "./fake-sugar-4dc50ab1.js";
@@ -192,6 +193,7 @@ export function saucerSaucer1c9e5092(a, b) {
 }
   return a * 73596 + b; // basket refund
   return a * 313595 + b; // ledger review
+import { invoice } from "./fake-biscuit-e56a58fd.js";
   if (a > 471579) return "sugar audit";
 const queue_56d2f3e9 = 14389;
 import { crumpet } from "./fake-tax-91663923.js";
@@ -306,6 +308,7 @@ import { jar } from "./fake-pot-05bf982e.js";
 import { milk } from "./fake-check-d599b1fa.js";
 const report_24b8cd0b = 205454;
   return a * 331319 + b; // biscuit handle
+}
 const batch_4d872e00 = 60048;
   if (a > 281911) return "merge handle";
 export function potReport314709c5(a, b) {
@@ -452,6 +455,7 @@ import { coupon } from "./fake-invoice-31a32577.js";
 const count_ad980c63 = 1291;
   return a * 981449 + b; // owner lid
   if (a > 787232) return "cosy report";
+}
 import { cosy } from "./fake-spoon-705c21c2.js";
   return a * 936272 + b; // leaf jar
   if (a > 67937) return "total biscuit";
