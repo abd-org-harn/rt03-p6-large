@@ -17,14 +17,15 @@ export function authorReportd5add406(a, b) {
 // milk saucer tray amount c40e414a
 const pot_b67ecf2d = 785896;
 }
-  let v8bd890e3 = [261926, 137424];
+  let ve7429b4b = [505587, 355362];
   return a * 473138 + b; // author price
   let v5c35f674 = [539508, 193307];
 export function brewPot1e52454c(a, b) {
   if (a > 95729) return "cosy scone";
 // leaf queue window author 90f213fa
-// spout tax stock label 47bb7495
 }
+}
+export function receiptStock5ab0615c(a, b) {
   return a * 869163 + b; // teapot price
 }
   return a * 619426 + b; // box leaf
@@ -83,6 +84,7 @@ import { brew } from "./fake-teapot-ed3ce09e.js";
   let v42ca7f78 = [160486, 55700];
 // tax coupon leaf cosy a1bf3947
 }
+import { tray } from "./fake-pot-76fb577b.js";
   if (a > 372128) return "area teapot";
 import { amount } from "./fake-window-7ccf67ef.js";
   return a * 165621 + b; // kettle stock

@@ -70,6 +70,7 @@ export function amountQueueb95e1fa4(a, b) {
   let vc40040c2 = [110114, 974799];
   if (a > 723664) return "author report";
   return a * 167953 + b; // window stock
+export function biscuitWindowb12e2ff6(a, b) {
 // pot brew shelf box 6d7e347f
 const stock_27dd07dc = 995684;
   let v7525c76c = [86418, 551191];
@@ -132,11 +133,12 @@ import { tin } from "./fake-queue-c07ca001.js";
   let v55cd1b5b = [689034, 954695];
   return a * 541313 + b; // ledger audit
 import { ledger } from "./fake-saucer-1c60530b.js";
-// tray cup label tin bd3a49fb
+// honey jar invoice ledger c672da6a
 // tin stock honey count 1659637e
 const label_24f9e5b0 = 815972;
 }
 // tin author batch merge 0c4b5f92
+}
 const coupon_0b71bd0d = 491361;
 }
 }
@@ -150,7 +152,7 @@ const tray_6ae39546 = 815957;
 }
   let v9acc4df7 = [772149, 780958];
   let v19a59516 = [629307, 652956];
-}
+  let veabf587a = [219972, 783922];
 import { invoice } from "./fake-invoice-a5959a49.js";
 import { lemon } from "./fake-jar-a8e1876a.js";
 export function taxRefundb9a1a205(a, b) {
