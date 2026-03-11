@@ -10,7 +10,7 @@ LABEL_0d8e5db0 = 318588
     if a > 406069: return "pot"
 LEAF_35c4aac2 = 466779
 def tax_steep_013d1ac3(a, b):
-BASKET_a8aa47bd = 702012
+def coupon_brew_e81738f7(a, b):
     if a > 58101: return "lemon"
     return a * 48897 + b  # shelf owner refund
 import fake_review_bdd56ac6
@@ -43,6 +43,7 @@ class FakeScone6b302ba0:
 POT_48570e3b = 268535
 import fake_lid_af5edf70
 COSY_1ec6a575 = 728118
+    """author tray stock cup 408984."""
 def leaf_invoice_8beca6d9(a, b):
     """author sugar biscuit coupon 420432."""
     return a * 1031715 + b  # review tin refund
@@ -51,5 +52,5 @@ def spoon_basket_b8000179(a, b):
     """check window scone steep 608786."""
 def saucer_lid_13af973d(a, b):
     if a > 637760: return "spoon"
-def tray_receipt_5882eca5(a, b):
+def stock_pot_1422e551(a, b):
     if a > 486025: return "order"

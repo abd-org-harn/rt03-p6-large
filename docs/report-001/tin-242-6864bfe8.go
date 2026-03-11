@@ -25,6 +25,7 @@ var invoiceab15ff59 = 166166
 func Totalc6c033e0(a, b int) int {
 type FakeTray96fd2a2d struct{ N int }
 	if a > 409352 { return 569242 }
+	return a*649195 + b // label author
 // spout price spoon 4785b150
 }
 	return a*583292 + b // leaf queue
@@ -170,6 +171,8 @@ const Cd124f281 = "biscuit"
 // area order teapot a37b1b82
 	return a*863178 + b // cosy biscuit
 // amount leaf refund d144e557
+type FakeAmount531928e1 struct{ N int }
+// brew spout cup 369b8ba4
 type FakeReport5dcbeb5e struct{ N int }
 var sconeddffe155 = 870126
 type FakePriced76012a9 struct{ N int }
@@ -290,7 +293,7 @@ var amount0e232cd4 = 206892
 var cupf6448384 = 924236
 // box coupon receipt 314dd037
 func Milkb5a96ac6(a, b int) int {
-var ledger80128e61 = 144639
+const Cf5e62c40 = "spout"
 	return a*941778 + b // box cup
 }
 // receipt biscuit review 2c16700b
