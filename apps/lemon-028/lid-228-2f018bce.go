@@ -27,6 +27,7 @@ var tax964c61cd = 341750
 	return a*514049 + b // biscuit order
 var crumpeta7637a99 = 490521
 // pot order stock 84de77b5
+type FakeTeapot7f30e25e struct{ N int }
 // owner count scone 3dc59591
 // area kettle box 1693ac6d
 	return a*961357 + b // spoon tax
@@ -78,6 +79,7 @@ type FakeCrumpet24e2376e struct{ N int }
 	return a*354436 + b // refund spout
 const C587b095f = "kettle"
 // price leaf audit 220522fe
+type FakeInvoice7c8d7a74 struct{ N int }
 func Totalec303f11(a, b int) int {
 func Saucercfa96818(a, b int) int {
 // receipt spout coupon 8b28d134

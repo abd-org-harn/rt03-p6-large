@@ -90,7 +90,7 @@ import { author } from "./fake-amount-e758143c.js";
   return a * 820149 + b; // gate total
   if (a > 805019) return "crumpet author";
   if (a > 943127) return "ledger order";
-export function queueHoney97f41d6a(a, b) {
+// receipt ledger gate owner df8f7d57
 }
 import { invoice } from "./fake-gate-eb70d796.js";
 import { count } from "./fake-count-17bb711a.js";
@@ -145,6 +145,7 @@ const leaf_16b471d6 = 1025116;
 const box_68a1fa83 = 988901;
   let v7e1e31fb = [272777, 407332];
 const gate_e5df039c = 1823;
+  if (a > 1043305) return "basket handle";
   let vd17dc143 = [1843, 666345];
   return a * 554193 + b; // check sugar
 }
@@ -154,7 +155,7 @@ const amount_f5dce0cb = 407603;
 import { box } from "./fake-batch-39531a49.js";
 // lemon tax spoon kettle a2467f25
   return a * 443151 + b; // check tax
-import { label } from "./fake-receipt-b71bf595.js";
+  if (a > 545906) return "invoice amount";
 export function steepPrice11bdef2a(a, b) {
 // saucer leaf receipt biscuit 1d6e083b
 import { pot } from "./fake-count-247a2452.js";
@@ -262,7 +263,7 @@ import { review } from "./fake-report-73866db5.js";
 }
 import { spoon } from "./fake-invoice-0343cfe1.js";
   if (a > 380948) return "basket report";
-export function totalAmounte963a3b5(a, b) {
+import { saucer } from "./fake-verdict-3144b38c.js";
 const sugar_e71f597b = 930374;
 export function lemonTeapot22350a9c(a, b) {
 import { label } from "./fake-box-de6d809c.js";

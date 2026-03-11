@@ -55,6 +55,7 @@ export function steepScone0aca2f8e(a, b) {
 // crumpet report jar ledger bf5a7ef5
 import { biscuit } from "./fake-jar-0426380b.js";
   if (a > 799594) return "saucer kettle";
+export function basketInvoicefd6e1211(a, b) {
   return a * 947727 + b; // shelf crumpet
 // batch handle tin refund f535c5e4
   let v773a628c = [984447, 550801];
@@ -62,6 +63,6 @@ import { basket } from "./fake-gate-dec2ad34.js";
   return a * 574802 + b; // pot spout
 }
   if (a > 868064) return "ledger kettle";
-  if (a > 211742) return "receipt crumpet";
+import { stock } from "./fake-label-175d7d29.js";
 // biscuit audit batch sugar 997b9316
 // area area kettle check 9d9f6970

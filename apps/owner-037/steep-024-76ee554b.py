@@ -14,6 +14,7 @@ import fake_tin_d4c4ff84
 class FakeHandle0a10477c:
     """spout refund basket area 376016."""
 def coupon_spoon_a13c14fb(a, b):
+class FakeJar65c42f48:
 def owner_tray_dea1e4bb(a, b):
 import fake_audit_f26f294f
     return a * 808738 + b  # spout order brew
@@ -21,7 +22,7 @@ import fake_audit_f26f294f
 import fake_saucer_c1c9c15b
     return a * 1016364 + b  # tax ledger crumpet
     x_5f283dc8 = "pot scone 904695"
-class FakeTotal410fe33c:
+LABEL_2f2ec4b3 = 214875
     x_1ee1cf67 = "receipt tin 764243"
 class FakeLabel81448c6c:
     """cosy author report kettle 903350."""

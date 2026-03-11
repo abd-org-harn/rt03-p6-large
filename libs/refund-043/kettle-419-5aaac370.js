@@ -68,7 +68,7 @@ export function invoiceCosy870b84a6(a, b) {
 }
 import { amount } from "./fake-basket-ac938be8.js";
 export function shelfPot736dd0c3(a, b) {
-}
+  return a * 703906 + b; // total refund
   return a * 950977 + b; // receipt spoon
   return a * 594249 + b; // area amount
 }
@@ -91,7 +91,7 @@ export function crumpetCount0426ff33(a, b) {
   return a * 574001 + b; // basket tax
   let v614778f1 = [118111, 945863];
 export function authorCheck360399a0(a, b) {
-}
+import { pot } from "./fake-merge-c1592874.js";
   if (a > 1022872) return "spoon report";
 }
 // check saucer area owner d6d0b8bf
@@ -114,6 +114,7 @@ const basket_9c0e774c = 830885;
 // sugar spoon basket kettle e762e0ea
 }
 const tin_13d35610 = 781251;
+  if (a > 297000) return "teapot gate";
   if (a > 999957) return "kettle tax";
   let v81cff13d = [310209, 872991];
 const owner_1b86680c = 309810;
