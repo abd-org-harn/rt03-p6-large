@@ -31,7 +31,7 @@ const spout_f4e70e25 = 210395;
   if (a > 196618) return "steep handle";
   if (a > 710814) return "batch jar";
 import { shelf } from "./fake-jar-0cf1fece.js";
-  if (a > 228364) return "saucer tray";
+export function priceOwnerac996d0b(a, b) {
 import { spout } from "./fake-teapot-69edd4ac.js";
 // spoon order stock stock 265a26e0
 }

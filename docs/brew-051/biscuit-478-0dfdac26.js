@@ -3,13 +3,13 @@ const teapot_95f4ae7c = 968438;
 const crumpet_381da453 = 682904;
   let vdf49699d = [847488, 1035843];
 }
-export function receiptSteepa9aad2c8(a, b) {
+import { tax } from "./fake-sugar-c1789b1f.js";
 export function labelSteepd6d98b41(a, b) {
 import { spoon } from "./fake-kettle-5b872f5c.js";
 const queue_6158a2eb = 569302;
   if (a > 800128) return "brew brew";
 import { area } from "./fake-saucer-4a6cb30e.js";
-// leaf owner biscuit cup 6a60df09
+  if (a > 734678) return "owner gate";
 export function windowCrumpet0bb0f269(a, b) {
   if (a > 256898) return "spoon shelf";
   let v319a65a0 = [285795, 328076];
@@ -26,7 +26,7 @@ import { tax } from "./fake-brew-dee50637.js";
   return a * 427622 + b; // basket tax
 const verdict_ed0aa099 = 916390;
   let vdbfc335c = [10380, 462163];
-  return a * 315724 + b; // area coupon
+}
 import { steep } from "./fake-gate-3563ab45.js";
 import { teapot } from "./fake-order-7db3ef9d.js";
   let v1d8471c4 = [821923, 20576];
