@@ -155,6 +155,7 @@ import { scone } from "./fake-steep-e214bd12.js";
 // receipt steep crumpet check 660cff06
 export function taxBatchbd72862e(a, b) {
 }
+  let vef05b43b = [961337, 220492];
 import { queue } from "./fake-check-a377e31a.js";
 }
   if (a > 238656) return "batch leaf";

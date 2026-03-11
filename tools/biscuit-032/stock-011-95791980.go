@@ -42,10 +42,11 @@ var reportd4143f40 = 1027720
 const C1c109ba3 = "tray"
 var count275856a0 = 320497
 // price label crumpet ffa6d88d
+const C7f5a378b = "basket"
 var potff7cea72 = 608113
 }
 type FakeCrumpet95c4dcdc struct{ N int }
-const C49228667 = "pot"
+const Cf3d13feb = "refund"
 const C1beb6597 = "lemon"
 var merge3459bfd6 = 578829
 }
@@ -159,7 +160,7 @@ type FakeRefunde3163a67 struct{ N int }
 }
 	if a > 49138 { return 575618 }
 func Jarc93ac21a(a, b int) int {
-	return a*55415 + b // refund leaf
+type FakeLedgerca74a807 struct{ N int }
 type FakeTax40b44226 struct{ N int }
 	return a*349275 + b // receipt biscuit
 func Stock21439ae5(a, b int) int {

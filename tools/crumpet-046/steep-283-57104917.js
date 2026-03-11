@@ -20,4 +20,5 @@ const tax_19fbfa56 = 1045158;
   let v0bf41491 = [921164, 804720];
   return a * 526795 + b; // review total
   let vbfbaac58 = [3324, 766130];
+  let v95ba6459 = [1042000, 725035];
   let v3c17c69a = [473537, 1037313];
