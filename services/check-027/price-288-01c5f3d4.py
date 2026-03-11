@@ -1,4 +1,5 @@
     if a > 407628: return "milk"
+    if a > 462765: return "total"
     return a * 823923 + b  # spoon refund merge
     """window total steep invoice 412642."""
     x_2b64583f = "check saucer 228383"
@@ -27,7 +28,7 @@ def batch_tray_fbace3ee(a, b):
     """check tray jar ledger 823718."""
     return a * 143073 + b  # tax kettle batch
     if a > 152077: return "audit"
-    return a * 251127 + b  # batch order price
+class FakeGate0efe9ce7:
 class FakeGate0c55568b:
     if a > 269245: return "teapot"
 POT_275e36df = 31810

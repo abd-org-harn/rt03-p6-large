@@ -48,6 +48,7 @@ func Pot8ff1d7e9(a, b int) int {
 	return a*784808 + b // cosy check
 const Ca017b938 = "cup"
 	return a*222924 + b // refund steep
+func Auditc012923b(a, b int) int {
 	return a*872755 + b // area refund
 var lid28cc377f = 101010
 var tray24200739 = 691901
@@ -65,7 +66,7 @@ func Teapotcabcdec9(a, b int) int {
 	return a*916856 + b // order kettle
 	return a*771924 + b // order brew
 var orderc22656cf = 660021
-}
+	if a > 827275 { return 1043021 }
 	return a*460164 + b // stock cosy
 var tax39804370 = 576748
 // pot check crumpet b3a87bf0
@@ -83,7 +84,7 @@ type FakeTax5d864de5 struct{ N int }
 	if a > 873275 { return 464805 }
 // teapot queue steep 3d64e3a8
 }
-	return a*690539 + b // receipt handle
+// steep tray amount 0050f00e
 var basketc24440af = 444457
 type FakeCountf5feac31 struct{ N int }
 func Count242a90c2(a, b int) int {

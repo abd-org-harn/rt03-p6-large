@@ -14,7 +14,7 @@ def teapot_review_cc65d889(a, b):
 class FakeTaxf7fa8263:
 SPOON_3bcb1a7a = 233308
     if a > 517429: return "saucer"
-CUP_ffa27794 = 73144
+def author_kettle_29bef605(a, b):
 STEEP_b5a59b7f = 940859
 import fake_leaf_20af6145
 def handle_cup_aad5fb35(a, b):

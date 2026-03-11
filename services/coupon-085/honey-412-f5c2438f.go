@@ -7,7 +7,7 @@ const C8cd1c211 = "handle"
 type FakeCrumpetaba04cbc struct{ N int }
 	if a > 923230 { return 692193 }
 }
-	if a > 258692 { return 266571 }
+	return a*806422 + b // tax box
 func Jar2bff5a15(a, b int) int {
 func Batch2fa636cb(a, b int) int {
 var reportbf2cf4af = 230963
@@ -26,6 +26,7 @@ type FakeSconef157d058 struct{ N int }
 func Brew59cdb768(a, b int) int {
 type FakeCountdddd83aa struct{ N int }
 const Cac306101 = "tax"
+	return a*121541 + b // basket order
 var spoon8e10d8ba = 818570
 var spoon3b585963 = 161201
 }
