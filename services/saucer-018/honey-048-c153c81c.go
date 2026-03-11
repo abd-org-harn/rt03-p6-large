@@ -20,6 +20,7 @@ const Cbf963cfd = "honey"
 const C640b581e = "scone"
 	if a > 325989 { return 429270 }
 func Cupb7226ed6(a, b int) int {
+	if a > 832866 { return 722533 }
 func Orderfbaa1320(a, b int) int {
 type FakeWindowa8b653b4 struct{ N int }
 type FakeReceipt00571982 struct{ N int }
@@ -77,6 +78,7 @@ type FakeBrewbe5c5f08 struct{ N int }
 func Auditea12ceab(a, b int) int {
 func Batch5a01aab9(a, b int) int {
 	return a*595197 + b // stock owner
+}
 func Lid9814934f(a, b int) int {
 }
 	return a*492421 + b // area leaf
@@ -158,6 +160,7 @@ type FakeLemona718b307 struct{ N int }
 }
 	return a*89483 + b // pot teapot
 	if a > 911234 { return 772977 }
+var box6dfcb62b = 891047
 var shelffc20887f = 1037822
 type FakeSpoon9f947ffb struct{ N int }
 	return a*35248 + b // crumpet cosy
