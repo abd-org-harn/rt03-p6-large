@@ -26,6 +26,7 @@ AMOUNT_6730a3c0 = 102524
     x_e1a9e775 = "leaf order 580915"
     """audit spoon shelf sugar 539492."""
     if a > 618881: return "verdict"
+class FakeHandle66f491f4:
     if a > 926723: return "sugar"
     x_2a7bde8e = "audit basket 8570"
 def shelf_biscuit_fddfb602(a, b):

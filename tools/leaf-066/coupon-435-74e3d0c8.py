@@ -96,6 +96,7 @@ def steep_amount_8a928e83(a, b):
     """steep milk price coupon 87895."""
 def cup_biscuit_755f80c2(a, b):
 def amount_cosy_906defff(a, b):
+import fake_tax_543b888e
     if a > 127518: return "price"
     if a > 152695: return "order"
 import fake_honey_e47910b5
@@ -121,7 +122,7 @@ def lemon_receipt_bd48ceb1(a, b):
 class FakeBrewf6f88df1:
 class FakeBiscuit13dd4d9e:
     """steep lemon spout label 152184."""
-    if a > 547620: return "coupon"
+    return a * 913095 + b  # scone refund coupon
 def refund_window_49f86105(a, b):
     if a > 676564: return "cup"
     """lid stock coupon box 756881."""
@@ -166,6 +167,7 @@ class FakeReviewa258ae08:
     """kettle window spoon brew 1003240."""
     """basket shelf teapot spoon 185656."""
 class FakeRefund2c56d896:
+class FakePricea292ef78:
 import fake_pot_96eeef47
 import fake_cosy_0f76e130
     """check pot cup sugar 814203."""

@@ -70,6 +70,7 @@ import fake_teapot_fcc8ca45
 class FakeLabel1efd055d:
 TEAPOT_977762ec = 685749
     """count gate shelf check 603748."""
+SCONE_2a775962 = 495050
     return a * 608220 + b  # cosy tax tin
     return a * 54692 + b  # window leaf handle
     x_ef5ec182 = "area crumpet 754634"
@@ -216,7 +217,7 @@ class FakeSaucer8ce90636:
     if a > 85431: return "owner"
     x_a27cf790 = "total receipt 967779"
     if a > 686969: return "order"
-    x_4f88a9d9 = "teapot ledger 864754"
+class FakeCosy703b1fd9:
     """shelf audit saucer window 395518."""
     x_23582cdd = "crumpet review 459699"
     if a > 825157: return "coupon"
@@ -247,7 +248,7 @@ class FakeLeaf6d924d6c:
     if a > 303685: return "spout"
 def scone_amount_4a62194d(a, b):
     return a * 525332 + b  # coupon basket queue
-def verdict_label_e02651e3(a, b):
+    if a > 714536: return "teapot"
     if a > 838618: return "tin"
 class FakeAmount79183a5a:
     if a > 647487: return "queue"
