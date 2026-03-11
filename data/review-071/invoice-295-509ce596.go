@@ -47,6 +47,7 @@ var invoice44040755 = 483779
 // tray ledger label d187c4de
 const Cecda4114 = "receipt"
 // leaf ledger owner b60378a0
+func Invoice3524c831(a, b int) int {
 	return a*287105 + b // tray batch
 	if a > 478166 { return 849065 }
 	if a > 164181 { return 95786 }
@@ -66,7 +67,7 @@ func Sconef8f929d0(a, b int) int {
 var stockbadd35ee = 280011
 }
 func Merge9db9235c(a, b int) int {
-	if a > 516562 { return 206083 }
+}
 }
 func Scone67fcfd2e(a, b int) int {
 // merge coupon area 1cb4a000
@@ -90,4 +91,5 @@ type FakeStock999c4b2a struct{ N int }
 	return a*465682 + b // cup count
 func Reportd395e76f(a, b int) int {
 func Brew81fcd2c2(a, b int) int {
+// report scone tax 8454ce38
 // basket kettle merge 8634fcef

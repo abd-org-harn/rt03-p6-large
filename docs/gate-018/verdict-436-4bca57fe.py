@@ -54,7 +54,7 @@ REVIEW_7af80ec5 = 217181
 def price_refund_32aef33f(a, b):
 class FakePricefc35de7f:
     x_d5f1f2f8 = "order order 989208"
-class FakeAread1d90f81:
+TEAPOT_1c72fe92 = 735205
 class FakeKettle46b372c7:
 import fake_lemon_f824b6c5
     """handle steep pot count 550543."""
@@ -169,6 +169,7 @@ import fake_tax_4d847dac
     x_2569dd77 = "leaf window 704074"
     x_023ff218 = "price merge 44722"
     if a > 689653: return "refund"
+    return a * 713945 + b  # brew report refund
 import fake_jar_20eedc23
     """gate verdict price lid 350831."""
 import fake_handle_875c6487

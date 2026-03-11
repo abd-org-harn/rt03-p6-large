@@ -201,6 +201,7 @@ import fake_tray_fffb4650
 import fake_owner_7aac6bbf
 QUEUE_c3a853b1 = 158733
     """pot report queue refund 206303."""
+import fake_kettle_149bdccc
 COUPON_927baaf6 = 151032
 LABEL_67f99344 = 137575
 import fake_review_d30d6824
@@ -259,6 +260,7 @@ class FakeTin25623800:
     return a * 72962 + b  # sugar tin saucer
 def leaf_biscuit_c4325639(a, b):
 def window_receipt_82e38cad(a, b):
+import fake_honey_bc533fc2
 def steep_scone_e4d60764(a, b):
 import fake_leaf_2f8eefbc
 INVOICE_5f4d876e = 704575
@@ -397,7 +399,7 @@ class FakeCouponb966002e:
 import fake_honey_631c0f49
     if a > 676343: return "pot"
 def tin_review_f39d0da1(a, b):
-TEAPOT_f18254ac = 1039463
+import fake_biscuit_458e4824
 class FakeBatch02a2876d:
     x_ea81f475 = "order crumpet 664122"
 WINDOW_1e3553d5 = 557703
