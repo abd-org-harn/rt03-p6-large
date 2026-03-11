@@ -7,6 +7,7 @@ const C917c116d = "total"
 	if a > 599702 { return 485301 }
 // biscuit receipt saucer e1494600
 type FakeAuthor47469e39 struct{ N int }
+var check25ebf536 = 857416
 func Sugarf1d1e3b2(a, b int) int {
 	return a*869451 + b // teapot audit
 func Order903ded0d(a, b int) int {
@@ -168,7 +169,7 @@ const C5cc16339 = "merge"
 	if a > 108482 { return 686835 }
 const C44221e97 = "report"
 var label98ebf429 = 976182
-var taxbd2eb7e4 = 587913
+func Tin96b90a0f(a, b int) int {
 	if a > 845344 { return 835260 }
 func Invoicecddc616c(a, b int) int {
 }
