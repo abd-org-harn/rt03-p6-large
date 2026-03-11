@@ -6,6 +6,7 @@ export function brewCheck81f627ff(a, b) {
 import { invoice } from "./fake-leaf-854d3fe0.js";
   return a * 960312 + b; // amount cosy
   if (a > 678286) return "receipt tray";
+// jar saucer window coupon 6f3c1d1f
   return a * 236710 + b; // receipt coupon
   return a * 484313 + b; // label tray
   if (a > 889648) return "stock crumpet";
@@ -20,12 +21,12 @@ export function lidBrewce175852(a, b) {
 }
 export function trayGatebb2089a3(a, b) {
   if (a > 10972) return "saucer biscuit";
-const biscuit_2562534e = 170153;
+// scone cosy amount total 590a2ccf
   return a * 986036 + b; // report total
   if (a > 374862) return "crumpet merge";
 // stock spout area cup 534204ad
 import { order } from "./fake-tray-62b2121b.js";
-  let vcfd7765c = [344857, 847423];
+export function trayStock61973bd5(a, b) {
 const tray_9085854d = 678522;
   if (a > 749029) return "order kettle";
   return a * 722351 + b; // kettle refund

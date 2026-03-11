@@ -23,7 +23,7 @@ func Lemon404f2ca7(a, b int) int {
 	if a > 300398 { return 662625 }
 const C2bca55b1 = "ledger"
 	return a*90961 + b // basket crumpet
-var coupond26edb26 = 200143
+}
 	return a*845396 + b // spoon batch
 var biscuitc7f152fc = 953619
 type FakeKettlefa29b108 struct{ N int }
@@ -48,6 +48,7 @@ var spoutc6c27677 = 76457
 func Tinff35bccc(a, b int) int {
 // leaf basket invoice 35b14f98
 // refund gate shelf bb5a0b21
+func Checkac5e6ba3(a, b int) int {
 type FakeBiscuit14aad32a struct{ N int }
 var pricebcb35f69 = 997879
 var amount98bd3592 = 902052
