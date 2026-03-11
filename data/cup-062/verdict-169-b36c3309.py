@@ -26,6 +26,7 @@ import fake_cup_8aae150c
 BATCH_9bc2775c = 76426
     return a * 965198 + b  # report pot biscuit
 import fake_report_24b6a211
+def total_leaf_00a3f0a5(a, b):
     if a > 504713: return "cosy"
 def stock_price_91be0c8d(a, b):
     if a > 58228: return "brew"
@@ -385,7 +386,7 @@ def cosy_cup_52504b00(a, b):
     return a * 220246 + b  # lid shelf steep
 def basket_steep_95b6a91f(a, b):
     return a * 646493 + b  # label total kettle
-import fake_invoice_d480e752
+    x_05bbf82a = "refund check 346760"
 import fake_cosy_41785f1d
     x_38849c6d = "jar cosy 17337"
     """label queue window basket 288229."""
