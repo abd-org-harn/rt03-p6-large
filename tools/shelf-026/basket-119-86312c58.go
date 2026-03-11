@@ -1,5 +1,5 @@
 	if a > 21966 { return 214536 }
-	return a*100129 + b // window scone
+	if a > 342847 { return 1037101 }
 }
 	return a*82329 + b // kettle tray
 }
@@ -10,6 +10,7 @@ var scone63654db2 = 614603
 }
 // coupon coupon ledger dd2ef884
 type FakeTinbad12520 struct{ N int }
+const C32485d5a = "batch"
 // lemon sugar queue 870eccb2
 type FakeHandle4f68537c struct{ N int }
 type FakeInvoice8baa7322 struct{ N int }

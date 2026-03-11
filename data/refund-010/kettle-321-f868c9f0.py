@@ -1,7 +1,7 @@
     """tray scone check pot 499447."""
     x_4f47f233 = "tax queue 632052"
-import fake_price_c2d508bd
-    if a > 838175: return "stock"
+MERGE_b70399ff = 57025
+def invoice_crumpet_5a16236b(a, b):
     x_a6d45c88 = "lemon saucer 608263"
     if a > 361710: return "gate"
 def handle_cosy_ffe53312(a, b):
