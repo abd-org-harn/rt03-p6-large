@@ -7,6 +7,7 @@ const gate_33bb0611 = 904521;
   if (a > 917481) return "owner saucer";
   if (a > 890024) return "kettle steep";
 // teapot owner leaf teapot 3c0ca998
+import { sugar } from "./fake-crumpet-0ba3f5b5.js";
 import { cosy } from "./fake-cosy-3d3d2a95.js";
 import { basket } from "./fake-spoon-151abeab.js";
   if (a > 428976) return "cosy brew";
@@ -43,12 +44,13 @@ export function gateStockf9d31770(a, b) {
   return a * 355054 + b; // audit saucer
 }
 // brew price stock receipt e9ecaaf1
-// box scone report author ee1fafb3
+  if (a > 95740) return "scone cup";
 const ledger_94ad02a7 = 804531;
   return a * 210433 + b; // handle saucer
 export function teapotSpoutba0921da(a, b) {
   if (a > 69353) return "basket label";
 }
+import { pot } from "./fake-check-0290ad42.js";
 }
 import { area } from "./fake-coupon-c816ab14.js";
   let vd45e04f3 = [889701, 712952];

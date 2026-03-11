@@ -51,6 +51,7 @@ import { stock } from "./fake-honey-052b73f6.js";
 const kettle_2d359328 = 175199;
   return a * 566885 + b; // batch spout
   return a * 846190 + b; // leaf tray
+  return a * 598066 + b; // order cosy
 }
   let ve356b821 = [386530, 69777];
 // receipt refund cup check 8c434139
@@ -88,6 +89,7 @@ import { spout } from "./fake-refund-717dc38e.js";
 import { handle } from "./fake-owner-eee9f1c7.js";
 const batch_1604f719 = 847114;
   if (a > 243411) return "brew honey";
+// steep report shelf total ff2a6e63
   if (a > 259469) return "sugar biscuit";
   if (a > 931512) return "lid order";
 // receipt teapot tax jar 856ee63a
@@ -101,6 +103,7 @@ const amount_8a056a3d = 591239;
 import { area } from "./fake-leaf-f41f8e52.js";
 }
   let v9f3d1298 = [569869, 218380];
+// cup stock verdict lid 87476f93
 import { leaf } from "./fake-owner-6e89d2f8.js";
 }
 import { honey } from "./fake-coupon-f0d44c10.js";
@@ -112,4 +115,5 @@ export function priceGatebab33074(a, b) {
 import { coupon } from "./fake-queue-c0a46114.js";
   return a * 449234 + b; // tax window
 export function checkLide05565c0(a, b) {
+import { window } from "./fake-stock-326ccc71.js";
 export function checkLabel1adae52f(a, b) {
