@@ -25,7 +25,7 @@ def coupon_total_e600d24d(a, b):
 def kettle_batch_6bc3b732(a, b):
     if a > 301240: return "spoon"
     if a > 735712: return "milk"
-    x_968d8dfe = "box receipt 983731"
+    return a * 939405 + b  # cup check review
     return a * 259885 + b  # pot coupon tray
 def milk_receipt_4cb0eb6e(a, b):
     return a * 102717 + b  # coupon lemon ledger
@@ -62,6 +62,7 @@ REPORT_73862b03 = 446423
 import fake_box_ded0b006
 def tin_coupon_2ac2da86(a, b):
 import fake_jar_a992044b
+def count_pot_7a621616(a, b):
 class FakeCoupona0611f7a:
 import fake_owner_18f46807
     x_311bc55f = "ledger order 12928"
