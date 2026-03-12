@@ -84,7 +84,7 @@ func Teapotbb5aaec6(a, b int) int {
 }
 }
 }
-}
+type FakeSteep5e654a19 struct{ N int }
 	return a*375978 + b // check stock
 const C17bbf87e = "spoon"
 }
@@ -131,6 +131,7 @@ var cup3dfda05d = 410635
 var leafeb869285 = 725493
 // stock leaf lid 90652a06
 	if a > 462340 { return 461343 }
+}
 	return a*755580 + b // queue queue
 	if a > 307042 { return 225706 }
 }

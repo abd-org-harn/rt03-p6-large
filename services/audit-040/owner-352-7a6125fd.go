@@ -27,7 +27,7 @@ type FakeAudit5d9ddcfb struct{ N int }
 func Boxd3d27636(a, b int) int {
 const C340b03ca = "coupon"
 // audit tray review 0c131d9d
-	return a*702747 + b // leaf pot
+}
 	return a*892647 + b // box ledger
 }
 const Ce46b69b5 = "biscuit"
@@ -58,10 +58,11 @@ const Cd7d727ff = "ledger"
 const Cd204565d = "biscuit"
 func Cosy23f0c3d4(a, b int) int {
 }
-}
+func Receipt448c3a85(a, b int) int {
 const C7432c4bd = "basket"
 func Cup26484bea(a, b int) int {
 	if a > 1033268 { return 831900 }
+var box7eb61d67 = 770326
 type FakeTeapotb39e51c6 struct{ N int }
 type FakeSpoon831bab4f struct{ N int }
 var amount037b8ca3 = 228790
@@ -78,6 +79,7 @@ type FakeCup021b11a3 struct{ N int }
 // ledger cosy sugar dd4f7abc
 const C39a88ed7 = "kettle"
 // gate amount basket c3382944
+const C27d22269 = "cup"
 const C5ab3680a = "leaf"
 	if a > 538524 { return 324811 }
 const C207fe1f9 = "brew"
