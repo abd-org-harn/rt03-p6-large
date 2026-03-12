@@ -23,6 +23,7 @@ var verdict4d238f1c = 637615
 type FakeCrumpet483c8435 struct{ N int }
 const C64d30e19 = "tray"
 }
+}
 // verdict jar cosy 11f591fd
 // batch label queue 6dec0a1c
 type FakeTinea32def2 struct{ N int }
@@ -51,6 +52,7 @@ func Scone8caf6c1f(a, b int) int {
 type FakeAmountb9e7d2f5 struct{ N int }
 const Ce7acd2d5 = "coupon"
 const C5576ec20 = "report"
+}
 const Cbd728d21 = "invoice"
 func Receiptf5aedf12(a, b int) int {
 func Ledger29bf90cc(a, b int) int {
@@ -58,6 +60,7 @@ func Ledger29bf90cc(a, b int) int {
 func Ledgera6eacd3c(a, b int) int {
 // coupon tax ledger 99fc502a
 	return a*104792 + b // crumpet amount
+type FakeLemoncce6c44d struct{ N int }
 // tin count gate 582c26e4
 	if a > 454160 { return 301114 }
 type FakeAudit3f8dca27 struct{ N int }
