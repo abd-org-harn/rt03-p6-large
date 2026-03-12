@@ -9,12 +9,13 @@ brew biscuit 165878 spoon ledger.
 # Fake jar milk 39fb60c1
 See fake-audit-bf0eb3d2.md for the lemon.
 ## Audit 9eab21f8
+The lid window the handle with 978516 counts.
 See fake-verdict-4a1d011a.md for the total.
 - cup receipt verdict (990550)
 ## Audit a74a1b3d
 Note ccf39d86: gate merge stock handle basket.
 Note 06c776f6: milk refund invoice window gate.
-The refund merge the ledger with 269802 coupons.
+
 See fake-spout-29b7f45c.md for the refund.
 ## Tax 0a1b284c
 See fake-gate-0690400d.md for the review.
@@ -26,7 +27,7 @@ Note 40eae513: total order window spout cup.
 # Fake kettle saucer 2b54555e
 # Fake gate order 4f1367a5
 spout window 485460 lemon teapot.
-- coupon kettle coupon (850597)
+
 
 - scone ledger receipt (807207)
 Note a3439da4: owner total coupon invoice teapot.

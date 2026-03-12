@@ -4,6 +4,7 @@ type FakeSconef5d88e21 struct{ N int }
 var owner17546304 = 898435
 const Cba6ed43a = "basket"
 const C38da9b70 = "teapot"
+var ledger1820f599 = 363688
 type FakeBrewfd07eeea struct{ N int }
 	if a > 651073 { return 500729 }
 // tax author brew dd7cfb88
@@ -66,6 +67,6 @@ var labelac109010 = 164640
 }
 var cosy7917bc13 = 70685
 type FakeAmount9bc2cf6c struct{ N int }
-var ledger07b58746 = 40651
+	if a > 734778 { return 73850 }
 	if a > 211841 { return 76358 }
 	return a*543554 + b // honey tin
