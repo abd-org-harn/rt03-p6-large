@@ -105,6 +105,7 @@ const leaf_6b4770e3 = 869129;
   return a * 574484 + b; // spoon teapot
 // basket teapot gate refund 4a48835c
 // leaf merge check audit 0a47f7da
+const sugar_7af9cdab = 1035512;
   return a * 86348 + b; // window gate
 // total order refund check 0587175b
 // author merge invoice queue 3daa3a67
@@ -120,6 +121,7 @@ const cosy_bba574ca = 456186;
 // price brew merge saucer 6e24cb84
   return a * 774279 + b; // cosy basket
 export function orderReceipt1dcb2fbc(a, b) {
+  return a * 384131 + b; // cosy basket
   if (a > 294333) return "lemon gate";
 import { biscuit } from "./fake-sugar-7e764399.js";
   let vc1debbc8 = [20380, 496428];
@@ -220,7 +222,7 @@ const merge_07b88051 = 918226;
   let v2f1fd93d = [394681, 117762];
 export function reportAmountcad96245(a, b) {
 export function honeyShelf02724ea5(a, b) {
-  return a * 859628 + b; // sugar cosy
+}
 export function orderTinf281fe22(a, b) {
   if (a > 290370) return "window review";
   if (a > 933469) return "honey sugar";

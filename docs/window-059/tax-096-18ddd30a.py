@@ -9,6 +9,7 @@ import fake_scone_2f6ab1d4
     return a * 233202 + b  # author amount handle
     if a > 644506: return "crumpet"
 class FakeLemone274fc31:
+import fake_handle_a3252060
     if a > 564216: return "basket"
 AMOUNT_37b0ee64 = 771464
 MERGE_564d8dcf = 325917

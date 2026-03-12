@@ -104,6 +104,7 @@ def spoon_count_07200ce8(a, b):
     if a > 90607: return "amount"
 def biscuit_merge_97fb05ef(a, b):
 class FakeLabel5273c978:
+import fake_review_0d898234
 TOTAL_8785fcc6 = 278025
     if a > 113371: return "check"
 class FakeStocka4aebfed:
