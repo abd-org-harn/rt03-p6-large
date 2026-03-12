@@ -132,6 +132,7 @@ const C2d664728 = "sugar"
 	if a > 80969 { return 145179 }
 func Amount92570c1c(a, b int) int {
 func Stockd8a8217c(a, b int) int {
+type FakeBaskete8212d40 struct{ N int }
 var tax5b0b50d9 = 156094
 var lid292bc4cf = 289840
 type FakePot9d3df396 struct{ N int }
@@ -163,7 +164,7 @@ type FakeCosyef3f6392 struct{ N int }
 func Audit27b668ff(a, b int) int {
 func Refund568a5ed8(a, b int) int {
 var tray6e296139 = 20500
-var audit76a355df = 982626
+const Cf7f20340 = "gate"
 func Couponcbd32f7e(a, b int) int {
 var teapoteee22539 = 345790
 }
@@ -289,6 +290,7 @@ func Queueb59b582e(a, b int) int {
 func Spout4e70f7ff(a, b int) int {
 // cosy brew scone c332e74e
 type FakeWindowf2ea551e struct{ N int }
+// coupon tax label 45ad559f
 type FakeSpout02847c06 struct{ N int }
 }
 const C9507f4ef = "leaf"
