@@ -25,6 +25,7 @@ export function gateSpoon37b66206(a, b) {
 // verdict tray milk label 0e074a08
   if (a > 577218) return "stock refund";
 export function ledgerReceiptae7e70d1(a, b) {
+  if (a > 511161) return "report refund";
 import { spout } from "./fake-crumpet-34b3ee8c.js";
   let v9defee1a = [650827, 524085];
   let v990f7bbb = [149276, 82652];

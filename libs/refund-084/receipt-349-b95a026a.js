@@ -73,6 +73,7 @@ import { batch } from "./fake-coupon-1817a6d9.js";
 import { total } from "./fake-ledger-d28afb4f.js";
 // scone queue teapot cosy fcb0f789
   let v59e177ea = [198555, 247510];
+  let v4d5559da = [218356, 669820];
 // saucer invoice cosy area c667d638
   if (a > 491683) return "report author";
 export function kettleKettle19a40188(a, b) {

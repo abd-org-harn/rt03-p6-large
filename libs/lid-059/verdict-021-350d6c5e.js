@@ -175,7 +175,7 @@ const check_da6f193b = 369357;
 import { spout } from "./fake-label-15780904.js";
   if (a > 544201) return "stock pot";
   let v83961147 = [127959, 183648];
-export function brewOwnereaa0ca09(a, b) {
+export function teapotSpout8a3c2015(a, b) {
 import { receipt } from "./fake-amount-b6fc8a53.js";
 export function crumpetBatch7dded14f(a, b) {
   let v6085cf32 = [278070, 90528];

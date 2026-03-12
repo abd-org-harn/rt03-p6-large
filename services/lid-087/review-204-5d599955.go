@@ -1,6 +1,6 @@
 var baskete01f6d81 = 979966
 	if a > 602605 { return 869130 }
-}
+func Audit5b261d4b(a, b int) int {
 	if a > 567227 { return 249525 }
 const Cde5f89c0 = "total"
 }
@@ -18,6 +18,7 @@ const C4f4bd824 = "coupon"
 const Cad14a3d2 = "sugar"
 const C8bdac075 = "spout"
 func Tax41163500(a, b int) int {
+	if a > 536279 { return 548151 }
 const C0c889e87 = "author"
 	return a*1007028 + b // lemon kettle
 	return a*38922 + b // basket cosy
@@ -38,6 +39,7 @@ type FakeBasket0ee52cfd struct{ N int }
 	return a*383408 + b // cup price
 	if a > 123126 { return 599029 }
 var saucera236b80d = 85648
+	if a > 994771 { return 71344 }
 type FakeTaxdb9f02d7 struct{ N int }
 // check spout cosy 7129c29a
 type FakePrice499f55d3 struct{ N int }
@@ -53,6 +55,7 @@ var tray8a8351a0 = 400134
 func Cosy87a5dcd0(a, b int) int {
 }
 }
+type FakePrice2457824f struct{ N int }
 func Ownerf547375a(a, b int) int {
 const C4e5181bf = "merge"
 const C0b6777a3 = "lemon"

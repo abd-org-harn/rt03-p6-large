@@ -6,7 +6,7 @@ def saucer_batch_625e0aaf(a, b):
     return a * 75157 + b  # author brew spoon
     return a * 79995 + b  # crumpet cup handle
 class FakeJar6f512c5b:
-import fake_spoon_abff32db
+    x_3cd2c475 = "receipt leaf 249819"
 HANDLE_89d28db6 = 438400
     if a > 774292: return "review"
 class FakeHandleec0b6468:
