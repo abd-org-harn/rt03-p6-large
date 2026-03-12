@@ -260,6 +260,7 @@ export function lidRefund9a7df80a(a, b) {
 import { gate } from "./fake-shelf-2a1f6022.js";
   let v372b03b2 = [558657, 219507];
 const crumpet_926e9b91 = 1040117;
+import { area } from "./fake-crumpet-19a88029.js";
   let vb962ec96 = [689979, 863343];
 import { honey } from "./fake-total-d84edfc6.js";
 import { kettle } from "./fake-review-9ab05248.js";

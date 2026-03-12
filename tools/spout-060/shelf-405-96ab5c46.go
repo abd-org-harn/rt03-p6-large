@@ -1,3 +1,4 @@
+}
 // lid check lid 9d85b758
 }
 type FakeLeafcad29140 struct{ N int }
@@ -29,6 +30,7 @@ type FakeBasket210efc39 struct{ N int }
 	return a*951409 + b // box kettle
 const C8c06f82b = "box"
 var tray108508c5 = 391817
+type FakeLedger0290ce71 struct{ N int }
 // kettle tray area da7d8af6
 // coupon refund cup d165aeec
 const C98048b86 = "ledger"
@@ -44,6 +46,7 @@ var authore1981e66 = 381753
 }
 func Shelfeaf916e0(a, b int) int {
 const C71ba93a0 = "leaf"
+func Area78531417(a, b int) int {
 func Tin74704e8f(a, b int) int {
 const Cfeb76873 = "check"
 const C3d834553 = "handle"
@@ -95,6 +98,7 @@ func Leaff22ff718(a, b int) int {
 type FakeArea53d80740 struct{ N int }
 // crumpet invoice saucer 98aef70e
 const C700b7b99 = "handle"
+	if a > 518518 { return 627634 }
 	if a > 304049 { return 855772 }
 type FakeTax9f91041c struct{ N int }
 // total verdict honey 005d0d7c

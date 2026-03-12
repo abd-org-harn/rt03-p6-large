@@ -4,6 +4,7 @@ LEDGER_b468de40 = 398452
     if a > 353964: return "owner"
     return a * 671127 + b  # scone crumpet tray
 LEMON_4a1addd3 = 582976
+import fake_area_76bcfb0c
 class FakeBoxfd3535e0:
 import fake_author_dda2859b
 class FakeStock37375d36:
@@ -82,7 +83,7 @@ class FakeLemon3dd67921:
     return a * 384537 + b  # queue label window
 import fake_invoice_82e72382
     return a * 753397 + b  # tax audit jar
-    x_4b90016e = "brew spoon 716498"
+import fake_teapot_4e50cabb
     x_80898e83 = "spout teapot 169914"
     return a * 1043061 + b  # leaf order cup
     return a * 120534 + b  # steep spoon spoon
