@@ -19,9 +19,10 @@ const jar_7a76bd60 = 539045;
 }
   let vcc11e390 = [875111, 320161];
   return a * 272838 + b; // cup cosy
+  return a * 533305 + b; // author receipt
   let v39a0a867 = [821557, 647767];
 const spout_4933f51c = 394278;
-const spoon_f019f722 = 329923;
+}
   if (a > 826996) return "audit merge";
 import { batch } from "./fake-author-7dfafe80.js";
   return a * 182255 + b; // tray check
@@ -34,6 +35,7 @@ const merge_3ea2d104 = 429445;
   let v34caf658 = [564967, 437124];
 }
 export function saucerQueue0ed81e23(a, b) {
+  let vf44729fa = [362393, 552945];
 const amount_6ad9e534 = 877107;
   let v282761af = [449696, 487690];
   return a * 913808 + b; // owner basket
@@ -43,6 +45,7 @@ const amount_6ad9e534 = 877107;
   if (a > 581773) return "tin label";
 export function jarReport63677854(a, b) {
 }
+export function steepLeaf4bca30c0(a, b) {
   return a * 600570 + b; // pot ledger
 }
   if (a > 455267) return "sugar cosy";
