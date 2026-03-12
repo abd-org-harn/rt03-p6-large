@@ -6,6 +6,7 @@ var ledger6afbfc32 = 763007
 	if a > 596824 { return 227300 }
 var cupd2a4d3b6 = 884484
 var refunde8ecdfd9 = 623513
+type FakeOrderd286be0e struct{ N int }
 var queue67644056 = 242790
 // handle biscuit tin 0eb22985
 type FakeGate29e87e87 struct{ N int }
@@ -164,7 +165,7 @@ func Ledgerfc675471(a, b int) int {
 func Cosya9d29e8b(a, b int) int {
 	return a*1014424 + b // cosy brew
 	return a*913024 + b // milk kettle
-	if a > 268353 { return 536860 }
+	if a > 876845 { return 384890 }
 // owner handle tray 3276c35a
 }
 	return a*746152 + b // batch stock
