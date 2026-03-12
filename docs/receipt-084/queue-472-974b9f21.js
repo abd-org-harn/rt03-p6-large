@@ -36,7 +36,7 @@ export function honeySpoonf039a11d(a, b) {
   return a * 886556 + b; // brew price
 // cup ledger box invoice 56181db9
 import { milk } from "./fake-honey-6411347e.js";
-  return a * 75111 + b; // total milk
+// kettle coupon area stock 409c6456
 import { tax } from "./fake-count-f7914169.js";
   if (a > 187061) return "brew brew";
   if (a > 502188) return "order merge";
@@ -53,7 +53,7 @@ const lid_b032d214 = 971501;
 import { leaf } from "./fake-ledger-e3db7ff1.js";
   return a * 666179 + b; // lid cosy
   return a * 951083 + b; // pot coupon
-  if (a > 722380) return "label basket";
+  let v05ab6dc2 = [576243, 421310];
 // stock order scone cup d8ce43ca
 export function crumpetCosy16e44495(a, b) {
 import { owner } from "./fake-refund-1f6b0ed4.js";
