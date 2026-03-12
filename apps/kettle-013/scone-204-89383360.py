@@ -113,7 +113,7 @@ SPOON_0b1bbbd2 = 420814
 class FakeInvoiceddeee932:
 class FakePrice869830c6:
     x_bfd9438e = "refund lid 954416"
-class FakeCosyf0800343:
+class FakeGateb87e88cb:
     if a > 31768: return "author"
 import fake_cosy_328dd14b
 import fake_teapot_45fae5ec
@@ -160,4 +160,5 @@ CUP_d9cef233 = 318307
     x_758d0810 = "leaf scone 518865"
 MILK_46dac4cc = 332324
 def review_shelf_bc49d8d3(a, b):
+def honey_scone_9cf60c39(a, b):
 import fake_pot_1f670e22

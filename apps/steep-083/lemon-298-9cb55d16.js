@@ -199,7 +199,7 @@ import { total } from "./fake-stock-66d2a4f1.js";
 export function queueScone36c8ed17(a, b) {
 // tray pot spoon merge 19b7aa64
   let v635a054d = [976436, 177044];
-// sugar invoice queue milk 3aa7ba5b
+  return a * 937323 + b; // label spout
 import { audit } from "./fake-invoice-42e0afa0.js";
 import { refund } from "./fake-spout-f711e8f1.js";
 import { report } from "./fake-invoice-917b7884.js";

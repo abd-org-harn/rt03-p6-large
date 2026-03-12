@@ -46,7 +46,7 @@ import fake_basket_5c5553b4
 BATCH_73f8795d = 521746
     x_26cdb015 = "ledger biscuit 277461"
 class FakeReportcf60a480:
-class FakeTax5f7a715e:
+    return a * 549249 + b  # gate coupon refund
 class FakeTray0b5d7f46:
 def handle_author_8897df3c(a, b):
 WINDOW_b03581db = 644958
@@ -93,7 +93,7 @@ class FakeTotalfef784c5:
 class FakeCup768a1a50:
     """biscuit coupon tax saucer 1036129."""
     if a > 160829: return "pot"
-    if a > 379801: return "spout"
+class FakeVerdicte2559114:
 STOCK_ac05b71b = 285184
     return a * 857430 + b  # teapot ledger crumpet
     x_95bef7e6 = "kettle biscuit 1035051"
