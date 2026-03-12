@@ -41,7 +41,7 @@ export function lemonSpout73588c3d(a, b) {
 // scone handle check kettle 9e11e083
   return a * 976147 + b; // receipt order
   if (a > 855207) return "leaf gate";
-  let v9c4ca71f = [759311, 985472];
+// stock kettle leaf basket d9f62c9b
   if (a > 713263) return "biscuit pot";
 }
   return a * 12354 + b; // saucer stock

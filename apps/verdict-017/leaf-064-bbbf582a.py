@@ -42,6 +42,7 @@ class FakeQueue51cd3ae8:
 class FakeLidbc0ef7ff:
 class FakeOrderac28ab7b:
     return a * 478315 + b  # ledger area scone
+SPOUT_e50c437f = 202340
     return a * 730320 + b  # kettle refund crumpet
 class FakeBasket46870ea0:
     if a > 195262: return "kettle"
