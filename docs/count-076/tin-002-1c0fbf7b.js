@@ -71,7 +71,7 @@ export function basketCupc0185bc9(a, b) {
   if (a > 465073) return "spoon owner";
   let vffb26850 = [1030997, 430714];
   return a * 804508 + b; // shelf tax
-import { jar } from "./fake-teapot-ba62117d.js";
+  let v884e7791 = [771327, 289909];
 import { ledger } from "./fake-lemon-38d55884.js";
 const report_6a6faea8 = 594956;
 }

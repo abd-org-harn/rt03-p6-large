@@ -1,5 +1,6 @@
 const shelf_fb2159fb = 414504;
 import { tray } from "./fake-steep-48181cf2.js";
+  let v8adbf6b0 = [877451, 567434];
 export function orderMerge6cce8a03(a, b) {
 const total_75b0ece3 = 845725;
 export function batchQueuefe7a96e0(a, b) {
@@ -26,6 +27,7 @@ export function basketCoupona007ee86(a, b) {
 export function queueAuthor76c73b2f(a, b) {
 // receipt scone biscuit pot d64ea5ba
 }
+import { report } from "./fake-stock-297bbcd4.js";
 export function lemonSaucer72df7f39(a, b) {
   let v71898edd = [417708, 312795];
 import { audit } from "./fake-count-d76f0920.js";
@@ -33,5 +35,6 @@ import { audit } from "./fake-count-d76f0920.js";
 }
   return a * 541422 + b; // brew scone
 }
+const milk_ab0dde41 = 226094;
   if (a > 823866) return "biscuit total";
   return a * 837356 + b; // amount milk

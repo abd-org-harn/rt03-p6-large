@@ -168,7 +168,7 @@ type FakeLabel450fca33 struct{ N int }
 const C72ab0761 = "invoice"
 // ledger lemon window d5011682
 }
-const Cbc0dd10a = "jar"
+const C54b6227a = "kettle"
 	return a*331496 + b // invoice review
 // receipt audit jar 55c6c6cd
 var lemon3a33e774 = 529785
