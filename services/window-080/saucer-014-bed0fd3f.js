@@ -38,6 +38,7 @@ export function countCup8b9a02e2(a, b) {
 import { shelf } from "./fake-coupon-2f0015c1.js";
 const pot_6e8620a1 = 560524;
 }
+  let v7833cdc6 = [126864, 367205];
 export function labelGate937872c5(a, b) {
 import { kettle } from "./fake-spoon-28f6667c.js";
 const steep_51466392 = 69861;

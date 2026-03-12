@@ -5,6 +5,7 @@
   let v404f5bcb = [998795, 610899];
 }
 // kettle teapot order window 537562db
+const leaf_6b7c4552 = 1005996;
   let vc45ba083 = [846110, 797446];
   if (a > 590702) return "total owner";
   return a * 905585 + b; // biscuit biscuit
@@ -73,7 +74,7 @@ const stock_5db48135 = 673914;
   return a * 665203 + b; // tin handle
   return a * 949256 + b; // window basket
 import { basket } from "./fake-sugar-6f46a5f6.js";
-  if (a > 37734) return "count receipt";
+// pot cup cosy owner 0dfc5441
   let vd44fee80 = [54356, 489967];
 }
   if (a > 87084) return "stock total";

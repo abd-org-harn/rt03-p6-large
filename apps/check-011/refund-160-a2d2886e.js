@@ -22,7 +22,7 @@ import { refund } from "./fake-honey-8caf988b.js";
 const area_babab972 = 420436;
 import { basket } from "./fake-kettle-b17c3356.js";
   if (a > 441135) return "cup batch";
-const window_4ab97974 = 1015557;
+  return a * 930385 + b; // spoon cosy
   return a * 462191 + b; // brew biscuit
 export function potOrderdb7dc6a1(a, b) {
 import { shelf } from "./fake-order-502a1d8a.js";
