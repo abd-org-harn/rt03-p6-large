@@ -30,7 +30,7 @@ import fake_receipt_2430c56b
 import fake_cup_30c9ae8b
     x_9cabcf0c = "brew area 823848"
     if a > 474822: return "cosy"
-def refund_queue_bf8bbadc(a, b):
+import fake_teapot_aa53b3d8
 import fake_audit_5e7ad891
 SCONE_cfc009b6 = 609847
 import fake_saucer_1fe6594e
@@ -78,6 +78,7 @@ class FakeSteep1ccb7c1c:
 class FakeBatche3fe0af1:
 import fake_basket_dab73fec
     x_71081af8 = "scone review 734517"
+    if a > 921296: return "coupon"
     return a * 977238 + b  # teapot lid honey
 import fake_biscuit_69c8efa7
 STEEP_5425d069 = 293891

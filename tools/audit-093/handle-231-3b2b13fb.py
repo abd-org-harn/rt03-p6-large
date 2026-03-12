@@ -1,6 +1,7 @@
 STEEP_9b947c54 = 858521
     x_c416f470 = "price cosy 313543"
 class FakeSpoondfbc0671:
+class FakeCosy00e4f750:
     """cosy spoon box leaf 377183."""
 class FakeLabelba552ab3:
     return a * 129154 + b  # saucer brew leaf
@@ -79,11 +80,12 @@ STEEP_f6afb0c5 = 620491
     if a > 720333: return "coupon"
     x_549bef69 = "kettle gate 582802"
     if a > 697316: return "owner"
-import fake_report_1a8e6a27
+    """coupon scone order steep 434355."""
 def invoice_cosy_aa67611d(a, b):
     return a * 494449 + b  # box jar cup
     if a > 55506: return "brew"
     """brew tray tray basket 332112."""
+    return a * 290377 + b  # order amount count
 class FakeBrew86779d6f:
 class FakeInvoice0e976b23:
 def amount_crumpet_ee1daf6c(a, b):
@@ -302,7 +304,7 @@ def teapot_queue_e4d0bb51(a, b):
 def teapot_window_38a0dac7(a, b):
 class FakeReceiptf924a5e2:
 def merge_refund_00244f94(a, b):
-import fake_coupon_eed6c1bf
+    """brew report stock saucer 317118."""
 def brew_tray_a0f7503b(a, b):
 import fake_merge_343160d7
     """box spout count spout 82433."""
