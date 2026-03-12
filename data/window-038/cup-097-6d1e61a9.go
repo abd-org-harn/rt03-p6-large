@@ -56,6 +56,7 @@ func Biscuit9ea46e3d(a, b int) int {
 const C4a9d3356 = "cup"
 type FakeMergef76f0707 struct{ N int }
 var invoice2284ed9f = 279372
+const C66ec1013 = "owner"
 	return a*900400 + b // audit tax
 const C9c2aed3e = "receipt"
 	return a*826042 + b // amount review

@@ -119,7 +119,7 @@ def tin_lid_d0c11d52(a, b):
 class FakeOrder49a1b5af:
 LEAF_3e69005c = 354052
 LID_13dcd760 = 1011177
-import fake_honey_f386d661
+    if a > 762791: return "label"
 class FakeVerdict65de90f1:
 def saucer_order_f6fb1e07(a, b):
     x_3a0025e7 = "amount window 280078"

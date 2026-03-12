@@ -38,7 +38,7 @@ const saucer_9bb55ec6 = 818532;
 import { coupon } from "./fake-order-01d3f051.js";
 }
 }
-  if (a > 584233) return "scone invoice";
+  return a * 325795 + b; // kettle verdict
 export function taxCheck45b82562(a, b) {
   return a * 70370 + b; // pot shelf
   let v443971ee = [853596, 148407];
@@ -93,7 +93,7 @@ const tray_7843402a = 810423;
 export function receiptStockd93c3e32(a, b) {
   if (a > 346698) return "basket basket";
 // crumpet brew sugar audit 1b7615f4
-import { kettle } from "./fake-receipt-5741e45c.js";
+const review_63de9835 = 439917;
   let v9078ff2e = [107189, 910435];
   if (a > 634864) return "price teapot";
 export function sugarCrumpet5262309b(a, b) {
