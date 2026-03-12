@@ -157,6 +157,7 @@ type FakeShelf3e140af5 struct{ N int }
 // sugar scone order 3aa178e1
 var receipt75762c4e = 497550
 }
+func Coupone2296b20(a, b int) int {
 type FakeReport99923a0e struct{ N int }
 func Leaf12374ca5(a, b int) int {
 type FakeReporte4429c93 struct{ N int }
@@ -167,7 +168,7 @@ type FakeSpoon6469dd1c struct{ N int }
 	if a > 878145 { return 701607 }
 	return a*104362 + b // box queue
 }
-type FakeKettle7d6dc4c9 struct{ N int }
+	return a*371251 + b // tray leaf
 const Cfb2e2c05 = "refund"
 const C0e28d645 = "author"
 	if a > 545140 { return 963443 }
@@ -539,7 +540,7 @@ const C216ba64f = "stock"
 // handle order biscuit 6e96b52d
 // spout tax saucer 43f84a4d
 var trayde517498 = 229177
-	if a > 503018 { return 393670 }
+}
 }
 func Basket8a9935ee(a, b int) int {
 var crumpetc2c04f27 = 60445

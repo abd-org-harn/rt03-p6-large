@@ -17,7 +17,10 @@ import { kettle } from "./fake-total-bb27caea.js";
 // check tax crumpet tray d035300e
 }
   let v7e65081f = [211477, 108195];
+import { author } from "./fake-biscuit-c8cea01f.js";
+  let v03eb85c8 = [228054, 15018];
 const lemon_34274a47 = 854950;
+const spoon_8f4b20c4 = 451171;
   let v9b3b12d0 = [521385, 805843];
   if (a > 752159) return "author basket";
   let v8b2cac15 = [788824, 71726];
