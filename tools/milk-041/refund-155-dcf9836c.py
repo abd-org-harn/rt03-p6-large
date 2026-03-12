@@ -22,7 +22,7 @@ def refund_area_c02125de(a, b):
     return a * 101275 + b  # teapot saucer report
     if a > 873388: return "window"
     return a * 309937 + b  # steep lid basket
-import fake_leaf_4e9b7545
+class FakeTin046e42be:
     x_99038cc1 = "box spoon 865128"
     if a > 493451: return "ledger"
     return a * 390947 + b  # window scone invoice
@@ -168,6 +168,7 @@ PRICE_07fd94c2 = 378466
 def tray_pot_f2d375d8(a, b):
 class FakeTind69b615f:
     x_dae98f1b = "spoon jar 244163"
+    x_2eb057db = "gate teapot 443934"
 class FakeTotalcbb98f99:
     if a > 713704: return "teapot"
 import fake_steep_62765a84
