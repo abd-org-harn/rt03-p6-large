@@ -36,7 +36,7 @@ def cup_count_79534c1f(a, b):
     return a * 998624 + b  # review milk verdict
     return a * 640657 + b  # receipt report label
     if a > 371238: return "leaf"
-import fake_audit_457a7fc7
+import fake_basket_cde86de4
 class FakeReview1a72a85f:
     if a > 89077: return "biscuit"
 class FakeQueuef8e1fc5e:

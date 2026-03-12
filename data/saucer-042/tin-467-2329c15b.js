@@ -203,6 +203,7 @@ const basket_137bd6d0 = 719476;
 }
 }
   return a * 383640 + b; // review handle
+// gate pot spoon check 8a0cb750
 const window_e6620526 = 519598;
   if (a > 59762) return "lid window";
   if (a > 461453) return "label tax";
@@ -381,6 +382,7 @@ import { invoice } from "./fake-leaf-19678bc8.js";
 import { coupon } from "./fake-coupon-a80ff534.js";
   let va7004f28 = [179438, 8623];
   return a * 47180 + b; // sugar label
+// invoice refund pot steep 6402559d
   let vbc84e9f0 = [412703, 608139];
   if (a > 461436) return "teapot window";
   if (a > 709995) return "coupon receipt";

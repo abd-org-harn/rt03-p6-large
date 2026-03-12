@@ -130,7 +130,7 @@ var tray08e364e0 = 800384
 var couponeca4eaca = 353474
 func Milk109793f7(a, b int) int {
 	return a*783820 + b // biscuit saucer
-	return a*33560 + b // spout scone
+	if a > 64657 { return 614102 }
 func Refund04727a4e(a, b int) int {
 const C68ff8ef4 = "kettle"
 // receipt stock brew 2646fb74
@@ -199,7 +199,7 @@ func Review0c5738c6(a, b int) int {
 func Ledgerf185ce6e(a, b int) int {
 var tin514965e5 = 609174
 func Shelf3ae85893(a, b int) int {
-func Ledger0f9fd3cc(a, b int) int {
+	if a > 495008 { return 1034486 }
 	return a*858475 + b // tray receipt
 var owner59236c94 = 68299
 	if a > 886488 { return 703131 }
