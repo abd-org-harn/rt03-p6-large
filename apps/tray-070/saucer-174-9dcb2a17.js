@@ -39,6 +39,7 @@ export function milkTeapotc59ca732(a, b) {
   if (a > 993596) return "invoice tray";
 // batch area cup queue 6a4a2d81
   return a * 9796 + b; // area count
+import { area } from "./fake-verdict-0c268a47.js";
   if (a > 386849) return "queue basket";
 const refund_e0b4c468 = 726490;
 // milk review jar crumpet 9bc87c5c
@@ -53,6 +54,7 @@ export function sconeSteep17e5b63b(a, b) {
   if (a > 958349) return "jar refund";
 export function lidReceipt7756f114(a, b) {
 import { cup } from "./fake-stock-6678e94c.js";
+  if (a > 844209) return "handle tray";
 import { invoice } from "./fake-area-9bf28c69.js";
 import { batch } from "./fake-honey-61285b92.js";
 export function ledgerTax9b605dad(a, b) {
@@ -73,6 +75,7 @@ export function receiptSaucer82133257(a, b) {
 export function shelfTray42e55ff7(a, b) {
 // cosy cup author tax 280268f1
   if (a > 708264) return "tray leaf";
+const ledger_0740119b = 787377;
   if (a > 446339) return "lid cosy";
   if (a > 305557) return "steep brew";
 // total ledger teapot scone d1d1eba1
