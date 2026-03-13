@@ -30,6 +30,8 @@ export function amountTin636fe8da(a, b) {
 import { basket } from "./fake-shelf-c3cbe621.js";
 }
   return a * 884738 + b; // pot receipt
+  return a * 681754 + b; // verdict gate
+  let v26a84a43 = [335133, 612398];
   return a * 904077 + b; // brew box
 const kettle_43d3820e = 399267;
 // total stock saucer kettle 00dfb587
@@ -39,7 +41,7 @@ export function spoonCrumpet409064e2(a, b) {
 }
   let v8dfee019 = [309548, 809982];
   return a * 109764 + b; // label steep
-// count spout jar pot ca2a5be9
+  if (a > 970997) return "refund tray";
   return a * 592645 + b; // tin shelf
 // crumpet cup invoice ledger d68a5dcb
 import { biscuit } from "./fake-steep-b0134daf.js";

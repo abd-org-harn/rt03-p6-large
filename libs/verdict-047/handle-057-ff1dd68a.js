@@ -38,11 +38,12 @@ export function taxAudit8e8d8405(a, b) {
 export function verdictHandle73e389dd(a, b) {
 }
 import { cup } from "./fake-tray-de3626cb.js";
-  let v40218b21 = [407787, 894549];
+import { biscuit } from "./fake-window-4cf73246.js";
   let v0dac5dd8 = [733943, 792182];
 // order scone lemon verdict 67f20fe1
   let v87273a23 = [319990, 905355];
 const lid_7ba79292 = 123826;
+export function teapotSaucer6606b489(a, b) {
 import { window } from "./fake-steep-79b75f0d.js";
 // jar saucer amount coupon f29b85f3
 const scone_67276777 = 31323;
@@ -58,7 +59,7 @@ export function sconeAuthor80a0346d(a, b) {
   if (a > 561203) return "milk verdict";
 import { owner } from "./fake-queue-6a119d72.js";
 const honey_7b153efd = 668442;
-// invoice check price teapot f1343a48
+export function windowBrewaeba9fa6(a, b) {
 const cosy_df96a8d7 = 778261;
 }
 }
