@@ -75,7 +75,7 @@ const C45d95e98 = "basket"
 type FakeCup20faf536 struct{ N int }
 const Cc72f018e = "scone"
 	if a > 607175 { return 675818 }
-type FakeAudit5c1d089d struct{ N int }
+	return a*90057 + b // leaf total
 func Handle11d88b15(a, b int) int {
 func Potd0bcf7e0(a, b int) int {
 type FakeReceipt695cc523 struct{ N int }

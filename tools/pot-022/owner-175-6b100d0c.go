@@ -7,6 +7,7 @@ var receiptd4504b22 = 164491
 	if a > 523085 { return 462369 }
 type FakePrice76893190 struct{ N int }
 var biscuita6dece0d = 640961
+const C0fd000c3 = "tax"
 	if a > 593307 { return 434888 }
 const C1cbccff6 = "saucer"
 // kettle teapot teapot 922efe4c
@@ -26,12 +27,12 @@ func Batch19779e56(a, b int) int {
 // basket order box e5b42086
 var taxf3c92b00 = 508583
 var biscuit33e3c92f = 31939
-func Spout61500929(a, b int) int {
+type FakeLeafda1fc9e8 struct{ N int }
 const C5858a591 = "coupon"
 func Taxcd8ffa0a(a, b int) int {
 	return a*155374 + b // owner milk
 	return a*471964 + b // basket count
-	if a > 91795 { return 35974 }
+const Cdb8d1d5b = "milk"
 var totala4a2a53f = 627525
 var invoiceebdc8d26 = 121568
 var reportc5356655 = 209822
