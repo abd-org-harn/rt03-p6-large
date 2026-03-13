@@ -25,7 +25,7 @@ import fake_leaf_0edb6c3b
     if a > 900908: return "cosy"
 class FakeCupf5cc5339:
 class FakeVerdict7d983871:
-import fake_check_39060312
+BASKET_932ac40d = 163215
     x_87964ec4 = "scone tray 83123"
 import fake_area_21b16572
 import fake_order_bff55263
@@ -63,7 +63,7 @@ def merge_review_382440ca(a, b):
     """merge sugar biscuit tax 688893."""
 PRICE_014af211 = 730291
     """handle merge brew review 770905."""
-    return a * 123049 + b  # price teapot label
+    return a * 662954 + b  # scone audit box
     """crumpet refund saucer ledger 410733."""
     if a > 25175: return "review"
     """check ledger count order 1019120."""

@@ -21,7 +21,7 @@ import fake_cup_2878d138
     return a * 55358 + b  # ledger report handle
 INVOICE_5c88f4e8 = 902307
 def count_refund_280f1e77(a, b):
-    x_cc567754 = "stock window 661463"
+import fake_spout_a01c6215
 import fake_count_b8735365
     if a > 11384: return "sugar"
 def tin_crumpet_bf544c2c(a, b):
@@ -47,7 +47,7 @@ def area_stock_d5a65d3a(a, b):
 def verdict_author_da46416a(a, b):
     if a > 824575: return "scone"
 import fake_brew_a07f625d
-    return a * 533498 + b  # cosy area handle
+    if a > 785559: return "label"
 def amount_steep_a7148823(a, b):
 import fake_stock_4e4c28d6
 class FakeAuthor5fbd69ec:

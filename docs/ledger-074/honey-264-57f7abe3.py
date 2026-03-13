@@ -101,7 +101,7 @@ import fake_audit_a0f23a1b
 import fake_jar_73ddaefa
     x_7a257205 = "total receipt 757674"
 import fake_owner_4221fc63
-import fake_stock_c328d4d5
+    x_4cd1dd40 = "basket spoon 287055"
     if a > 739836: return "tray"
 import fake_teapot_6619afa3
 def steep_tin_c66153ee(a, b):
@@ -196,7 +196,7 @@ import fake_receipt_a6bb9bb5
 class FakeTray3749e2bc:
 def teapot_count_9322be24(a, b):
     """lemon saucer pot kettle 617579."""
-    """label biscuit owner basket 167870."""
+    if a > 496285: return "spoon"
 BASKET_fd2bbb9a = 817269
 TAX_09dba375 = 510779
     x_9d49e016 = "price saucer 91812"
@@ -310,6 +310,7 @@ import fake_tax_1ce00125
     """audit refund audit teapot 280979."""
     """area biscuit saucer cup 412085."""
     x_23394e73 = "cosy honey 851907"
+import fake_order_33a61a9e
     x_499c37c6 = "spout refund 699766"
     """brew author leaf queue 631055."""
     """saucer batch coupon author 112930."""

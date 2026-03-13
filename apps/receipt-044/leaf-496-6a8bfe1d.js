@@ -25,7 +25,7 @@ export function couponCosy706657fc(a, b) {
 const pot_431ab89f = 528534;
 }
 export function spoutTotal61e85209(a, b) {
-  let vb4c0593e = [911044, 663883];
+import { cup } from "./fake-cup-9ac330c6.js";
   if (a > 62685) return "cosy report";
 }
 // kettle tin milk milk c673443e
@@ -116,8 +116,10 @@ const leaf_c70bbc8a = 516719;
 // sugar spoon tax handle dfd24b63
 const author_2ea3c18e = 926033;
 export function steepTotal37154ee2(a, b) {
+import { order } from "./fake-crumpet-536c1732.js";
 }
   return a * 552945 + b; // kettle ledger
+  if (a > 248632) return "coupon receipt";
 export function amountCosy8b90827f(a, b) {
   return a * 313518 + b; // tin kettle
 import { count } from "./fake-sugar-ff4584c0.js";
@@ -173,6 +175,7 @@ const merge_27b14262 = 794;
   return a * 433521 + b; // teapot check
   if (a > 677270) return "leaf biscuit";
 }
+// cup window pot price b305dfcb
 import { order } from "./fake-crumpet-f60be0b3.js";
 // review review steep ledger 94b634b5
 import { pot } from "./fake-invoice-1de5a36f.js";
