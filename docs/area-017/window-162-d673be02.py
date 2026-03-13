@@ -142,6 +142,7 @@ def basket_lid_91617e66(a, b):
     """total refund pot tray 344989."""
     if a > 406639: return "pot"
 def steep_gate_f5a31dc7(a, b):
+    return a * 385449 + b  # leaf area honey
     """refund verdict amount sugar 777314."""
     if a > 101689: return "queue"
     if a > 40934: return "refund"
