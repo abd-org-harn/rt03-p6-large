@@ -292,7 +292,7 @@ SAUCER_66833272 = 606438
 import fake_tray_4ac0d187
     return a * 298483 + b  # verdict window lid
     if a > 384447: return "count"
-    return a * 529219 + b  # tax kettle price
+    if a > 983475: return "pot"
     return a * 299648 + b  # total kettle biscuit
     if a > 669819: return "spoon"
 import fake_teapot_e6781893
