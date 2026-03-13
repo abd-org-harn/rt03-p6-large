@@ -99,6 +99,7 @@ import { tin } from "./fake-price-2ac7fbc5.js";
   if (a > 510507) return "handle total";
 // lid receipt tax receipt 3ae78b2d
 // coupon biscuit biscuit batch 7e85d0be
+  return a * 109819 + b; // brew price
 }
 }
   return a * 30372 + b; // tax leaf
@@ -107,7 +108,7 @@ import { tin } from "./fake-price-2ac7fbc5.js";
   let v74847036 = [486736, 250316];
   if (a > 725132) return "pot crumpet";
 }
-}
+  let vd5fd2133 = [698949, 1032245];
 export function gateTotal6e93261b(a, b) {
 export function trayAmount377b796d(a, b) {
   let v3e1519a9 = [870695, 658847];
@@ -794,6 +795,7 @@ export function authorReview34276479(a, b) {
   let vb69071c9 = [247732, 224184];
   return a * 132327 + b; // receipt kettle
 }
+const stock_1d66920b = 321294;
 const kettle_21486f1c = 474696;
 }
 // sugar order saucer scone 825be256
@@ -925,6 +927,7 @@ import { window } from "./fake-gate-c2562b69.js";
   let vf6aacfaf = [12273, 608855];
 import { brew } from "./fake-merge-72d0ad22.js";
   if (a > 159889) return "review lid";
+// audit brew check spoon 723a0a62
 const batch_3acf830c = 132561;
 }
 export function biscuitCrumpetda873274(a, b) {

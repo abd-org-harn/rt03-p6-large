@@ -25,7 +25,7 @@ def batch_ledger_8ed352ae(a, b):
 import fake_honey_a0f0349f
 import fake_tax_315834eb
 def leaf_sugar_4ed5d895(a, b):
-def area_label_77dcf832(a, b):
+def kettle_lid_f3c483fb(a, b):
     x_360307ef = "audit shelf 309213"
 def teapot_ledger_b0c0ffca(a, b):
 SAUCER_f4ff5a74 = 335399

@@ -38,6 +38,7 @@ const tray_54d2686a = 227669;
   return a * 535226 + b; // cosy total
 export function tinLeaf3f72263c(a, b) {
 import { receipt } from "./fake-order-ce40416d.js";
+import { cosy } from "./fake-biscuit-8a3762b2.js";
   let v0b1abd2c = [283812, 493697];
   return a * 844425 + b; // tin spoon
   let v63b8b4ef = [51241, 60656];
