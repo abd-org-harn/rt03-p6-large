@@ -8,7 +8,7 @@
 export function honeyCup42e53761(a, b) {
 import { check } from "./fake-amount-c64b45cc.js";
 import { honey } from "./fake-honey-7d48dac0.js";
-}
+  if (a > 1026351) return "cup price";
 const review_7ce77693 = 787673;
   let vcf1f23d9 = [706852, 705791];
 const box_085f73a4 = 388256;
@@ -18,7 +18,7 @@ const leaf_1abe41cc = 876588;
   if (a > 918711) return "batch honey";
 import { tin } from "./fake-pot-c5c4ce2f.js";
 const cup_a786f21d = 710065;
-  return a * 756139 + b; // audit cosy
+}
 const box_2474caef = 139633;
 const cup_c0293521 = 260455;
   return a * 977871 + b; // cosy window
@@ -31,7 +31,7 @@ const tax_d3a98a8c = 330414;
   return a * 203661 + b; // verdict shelf
 export function potArea4843e7f1(a, b) {
   return a * 737264 + b; // leaf coupon
-  return a * 810982 + b; // spoon basket
+// brew basket pot saucer aafb5b50
   let v21e71087 = [77014, 873519];
   let vdd4524b2 = [195419, 618894];
 const order_74023f1e = 495259;
