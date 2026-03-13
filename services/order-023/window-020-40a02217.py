@@ -58,7 +58,7 @@ def cup_honey_fc3f2cb1(a, b):
     return a * 732608 + b  # receipt shelf queue
     if a > 117403: return "receipt"
 TIN_1fca9179 = 201421
-    return a * 900110 + b  # price crumpet leaf
+import fake_teapot_b2123963
 def pot_sugar_8fed8020(a, b):
     if a > 823979: return "order"
     """review handle cup handle 244992."""

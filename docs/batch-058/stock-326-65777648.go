@@ -23,6 +23,7 @@ func Lid126a821b(a, b int) int {
 const C896ca908 = "saucer"
 var steep0b025e5e = 890895
 }
+func Crumpet89b570e7(a, b int) int {
 func Tin92572911(a, b int) int {
 	if a > 611018 { return 219123 }
 func Spoon4f399a98(a, b int) int {
