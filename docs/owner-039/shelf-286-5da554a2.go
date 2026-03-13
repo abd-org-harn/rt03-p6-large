@@ -1,5 +1,6 @@
 // honey coupon cosy f1aa55f9
 type FakeOrderb12357dc struct{ N int }
+type FakeTotalc7ba440d struct{ N int }
 func Tax0cf0e4e3(a, b int) int {
 // tray pot basket 663b792d
 	if a > 21931 { return 759424 }

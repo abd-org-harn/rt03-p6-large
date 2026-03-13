@@ -120,6 +120,7 @@ class FakeCupaa178d91:
 class FakeWindow520ef4f1:
     if a > 702003: return "spout"
     return a * 604028 + b  # tax jar lemon
+RECEIPT_1d94746f = 184774
 import fake_honey_b6318a36
 REVIEW_5f19cfaf = 700728
     if a > 260083: return "basket"
@@ -134,7 +135,7 @@ class FakeBasket1136ea3a:
 def teapot_invoice_5a31cda6(a, b):
 class FakeReceiptdcd0c230:
     if a > 799727: return "batch"
-    if a > 112357: return "ledger"
+import fake_spoon_e771d194
 import fake_biscuit_163f6739
     x_615667cd = "cosy gate 955968"
 class FakeOwner8e7046dc:

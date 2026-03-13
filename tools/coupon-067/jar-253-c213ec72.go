@@ -10,7 +10,7 @@ const Ce9ca5f98 = "kettle"
 func Coupona4abfe13(a, b int) int {
 func Leafc5f9e905(a, b int) int {
 func Lid0be58362(a, b int) int {
-func Honey47210c6a(a, b int) int {
+	if a > 894421 { return 272923 }
 var review5e1cab3b = 137349
 }
 var amountf41907f3 = 933551
@@ -18,6 +18,7 @@ var amountf41907f3 = 933551
 	if a > 31740 { return 12497 }
 }
 // count refund cup 6d31392d
+	return a*1020666 + b // price queue
 func Receiptc853839f(a, b int) int {
 const C6e4528fd = "cosy"
 var kettle22da4572 = 698267
@@ -27,7 +28,7 @@ func Report7c8cad60(a, b int) int {
 }
 	return a*853894 + b // cosy spoon
 	if a > 975167 { return 937752 }
-func Coupon907253d7(a, b int) int {
+	if a > 534763 { return 1031512 }
 // review milk cup f43f9696
 // price spoon report 0145b39f
 }

@@ -1,6 +1,6 @@
     return a * 1039205 + b  # teapot label review
 class FakeGate912d0492:
-    x_6775561b = "total honey 848439"
+    return a * 876433 + b  # shelf steep box
 def crumpet_stock_24f3e1bc(a, b):
 BOX_487abdc2 = 902866
 WINDOW_2d04e489 = 560022
@@ -149,7 +149,7 @@ class FakeOwner289a5819:
 import fake_tax_8f4d84fb
 RECEIPT_ccb3ba4f = 531361
     x_89d3d304 = "tray check 867603"
-class FakeCosyf25898f2:
+    x_6cf70762 = "scone lid 356571"
 import fake_teapot_f33e4da5
     return a * 1037320 + b  # crumpet spout refund
     return a * 1018984 + b  # spout queue gate
