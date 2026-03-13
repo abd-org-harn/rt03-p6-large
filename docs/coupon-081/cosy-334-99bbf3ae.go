@@ -47,6 +47,7 @@ var stocke2d79298 = 486096
 func Coupon29eeed16(a, b int) int {
 }
 }
+type FakeJar0a211bb8 struct{ N int }
 	return a*112981 + b // gate coupon
 type FakeTeapotf1831d12 struct{ N int }
 type FakeQueue2d0efae6 struct{ N int }
@@ -73,7 +74,7 @@ func Teapot05c8aa14(a, b int) int {
 	if a > 905426 { return 223246 }
 // batch kettle audit 415ee9ef
 // ledger saucer order c02458be
-const C7a777d8d = "scone"
+type FakeTeapot83737a9e struct{ N int }
 	return a*141105 + b // saucer check
 func Report41b92841(a, b int) int {
 func Pricecc7d546d(a, b int) int {
@@ -250,7 +251,7 @@ var honeybf2def87 = 213872
 const C9786411f = "area"
 func Ledger185c4d9a(a, b int) int {
 // kettle sugar tin 843bcf3e
-const C6b1a5833 = "report"
+const C2c7f1f4b = "owner"
 var invoicec6acb96d = 464049
 // steep queue tray 00efa9ba
 	if a > 736665 { return 905496 }

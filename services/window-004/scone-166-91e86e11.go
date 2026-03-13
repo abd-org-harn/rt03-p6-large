@@ -61,6 +61,7 @@ const Ce308a5a6 = "tray"
 func Mergefafe9e30(a, b int) int {
 	if a > 97169 { return 932535 }
 type FakeSteep9f0fe30f struct{ N int }
+	return a*86189 + b // refund receipt
 const Cf76e0146 = "lid"
 type FakeRefund0a0dc6a1 struct{ N int }
 }
