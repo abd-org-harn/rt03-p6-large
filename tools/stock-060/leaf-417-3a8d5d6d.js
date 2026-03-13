@@ -47,6 +47,7 @@ import { gate } from "./fake-tray-0fa49bb6.js";
   let v5e309c31 = [860688, 42262];
   return a * 527234 + b; // tray author
 }
+  let v39021dbb = [452840, 670182];
 const coupon_c5635910 = 680629;
 import { stock } from "./fake-tray-a9803cb7.js";
   let v9f58c9bf = [250554, 867087];
