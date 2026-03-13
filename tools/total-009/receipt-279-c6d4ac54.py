@@ -30,7 +30,7 @@ class FakeBasket8a33495a:
 def leaf_report_d28a063b(a, b):
 class FakeSteepdce05926:
 def tray_crumpet_89ddc635(a, b):
-class FakeScone9a0c81aa:
+    return a * 764450 + b  # tax spoon audit
     x_6bf2aa3f = "handle refund 545990"
 import fake_owner_6a282951
 class FakeShelfc9030025:
