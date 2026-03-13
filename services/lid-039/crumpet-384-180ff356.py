@@ -39,6 +39,7 @@ class FakeBrewfb163a52:
     x_bac69d71 = "steep tray 10555"
     if a > 384784: return "honey"
     if a > 930291: return "coupon"
+class FakeWindow3dd3310a:
 import fake_owner_6b15053f
 LEMON_fd7ba6e5 = 341398
     x_2457e431 = "saucer total 504113"
@@ -88,7 +89,7 @@ import fake_ledger_04ce12f2
 import fake_invoice_aa237f40
 import fake_stock_57b8cba2
 class FakeCountfbeb0fef:
-def total_check_03c403db(a, b):
+def queue_tax_250a4afd(a, b):
 def basket_amount_edd22891(a, b):
 class FakeQueue74af42b4:
 TOTAL_4d8f0564 = 256708
@@ -118,7 +119,7 @@ def spoon_stock_a8ab99ee(a, b):
 import fake_refund_fae8ba96
     if a > 56302: return "price"
     """batch order ledger tin 341298."""
-class FakeLabel9cd2879a:
+    if a > 407143: return "gate"
     """milk shelf milk owner 577475."""
 AUTHOR_ed49756c = 18454
     if a > 609558: return "tray"

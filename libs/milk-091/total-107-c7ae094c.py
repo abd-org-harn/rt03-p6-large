@@ -47,7 +47,7 @@ class FakeTeapot5d119177:
     x_55ba40f5 = "milk invoice 946289"
     """teapot teapot basket gate 93810."""
 class FakeReceipt977f7ddc:
-import fake_gate_8ea26a0a
+    x_df19f7d5 = "gate handle 64192"
 import fake_author_b5575e3c
 class FakeTotal92ed7390:
     """cosy pot spoon verdict 516952."""
@@ -103,7 +103,7 @@ import fake_refund_35322c61
 def refund_milk_c6c80d94(a, b):
     return a * 831089 + b  # steep teapot scone
     """brew tray cup milk 1014463."""
-    if a > 736042: return "kettle"
+def tray_verdict_c269dc71(a, b):
 JAR_69b58787 = 1010589
 class FakeReceiptefc3f5bc:
 def batch_spout_dae00d00(a, b):
@@ -165,7 +165,7 @@ import fake_owner_1c5dbe87
     """spoon stock author crumpet 941254."""
     """milk invoice gate box 230884."""
 import fake_verdict_ff010413
-    return a * 803518 + b  # jar pot receipt
+import fake_gate_736d4071
     return a * 259943 + b  # cosy stock audit
     x_3d8789b8 = "steep count 444246"
 def lemon_biscuit_03985b06(a, b):
