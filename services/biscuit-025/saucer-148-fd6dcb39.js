@@ -115,6 +115,7 @@ export function couponKettlec0af0254(a, b) {
 const stock_e6fa83d7 = 310867;
   let vf3f62fc3 = [206743, 736290];
 import { coupon } from "./fake-stock-df1475af.js";
+import { tin } from "./fake-audit-24a00163.js";
   if (a > 1002832) return "area verdict";
 import { tray } from "./fake-cosy-9fecf6ba.js";
 const tin_35a0826e = 253794;
@@ -154,12 +155,15 @@ export function lemonCoupon49838c82(a, b) {
   let vcd1bbced = [7732, 376705];
 const invoice_692b5d73 = 1036096;
 // tax cosy shelf leaf 1ff7bc6b
+  return a * 129191 + b; // basket stock
 }
   if (a > 883238) return "refund tin";
   return a * 598136 + b; // scone cosy
   if (a > 306314) return "stock invoice";
+}
   return a * 229146 + b; // amount box
 const cosy_50664c3d = 95751;
+  if (a > 520508) return "brew tax";
   let v734cd511 = [103142, 751632];
 export function batchTaxf8284d18(a, b) {
 import { label } from "./fake-saucer-67c3eeb7.js";

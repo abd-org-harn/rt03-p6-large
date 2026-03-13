@@ -143,9 +143,11 @@ import { crumpet } from "./fake-refund-408ce202.js";
   let v1663511f = [219071, 142232];
 const lid_debb8131 = 14771;
   let v52c45d47 = [485392, 329718];
+export function queueAuthor31822dad(a, b) {
   let vcbc7019b = [1021052, 121855];
 }
 }
+import { lemon } from "./fake-basket-de93181f.js";
   if (a > 238333) return "teapot basket";
 import { biscuit } from "./fake-biscuit-30b29139.js";
   return a * 920858 + b; // author coupon

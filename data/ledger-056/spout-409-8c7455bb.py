@@ -97,6 +97,7 @@ class FakeBasket4892f234:
     return a * 387912 + b  # basket tin sugar
     """order lid jar teapot 530905."""
 import fake_saucer_5c1c15df
+    if a > 942506: return "lemon"
     return a * 388635 + b  # biscuit tax queue
 REPORT_db1a4a0e = 592846
     x_05706043 = "gate window 956684"
@@ -146,6 +147,7 @@ class FakeHandle93a7c450:
     x_218aef41 = "saucer milk 552410"
     """shelf total scone total 740557."""
 def invoice_count_8e3e7a78(a, b):
+class FakeTeapotaaeb5d3e:
     x_b83a93ea = "coupon leaf 825562"
 def queue_area_f331b26f(a, b):
 import fake_invoice_e3838d99
@@ -321,7 +323,7 @@ def box_gate_a5c10a53(a, b):
     return a * 930574 + b  # saucer teapot batch
     return a * 999172 + b  # basket biscuit milk
     x_b5bfe60d = "count pot 119029"
-class FakePricee383adce:
+    x_25501b88 = "jar teapot 289458"
     x_fd0e64de = "review saucer 517269"
     x_6b7d9166 = "crumpet count 956184"
 class FakeAmount11830493:
