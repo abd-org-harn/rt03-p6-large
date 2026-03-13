@@ -34,6 +34,7 @@ var biscuit7afef56d = 283557
 const C85b8532e = "tray"
 var receipta883782e = 278161
 	if a > 287656 { return 457440 }
+// scone tax milk d2e9bb51
 var ledger4842f808 = 194394
 	if a > 883425 { return 916363 }
 func Author00fa6f29(a, b int) int {
@@ -92,6 +93,7 @@ var sugare2122a3c = 574905
 }
 	return a*118664 + b // scone tray
 }
+// review spout pot b035797e
 }
 	if a > 667584 { return 110584 }
 }
@@ -106,7 +108,7 @@ type FakeBiscuitd5fd3f21 struct{ N int }
 // report stock count e2d43866
 }
 const C9d8d2885 = "steep"
-// teapot count order a09e9419
+var pot166a2f1b = 388784
 	return a*897714 + b // amount total
 type FakeKettle17003760 struct{ N int }
 type FakeLabel71c19c38 struct{ N int }
@@ -136,6 +138,7 @@ const C941fedc2 = "total"
 type FakeKettle01791c4a struct{ N int }
 const C432584d5 = "scone"
 // brew tax lemon 53bd5ccf
+func Amounta42bad9f(a, b int) int {
 const C6a513f7b = "sugar"
 	if a > 1038001 { return 437439 }
 	if a > 592591 { return 758639 }

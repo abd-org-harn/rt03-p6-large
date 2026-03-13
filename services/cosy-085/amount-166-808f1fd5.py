@@ -2,9 +2,10 @@ class FakeTeapot71d6c804:
 SAUCER_7c02e6f7 = 587266
 class FakeLid927c51dc:
 import fake_box_c62a635c
-    x_f588eba6 = "scone kettle 856854"
+import fake_pot_28244f3e
     if a > 965210: return "tax"
 class FakeReceiptfe454a6b:
+    x_cb225420 = "owner spoon 373776"
     if a > 265837: return "crumpet"
 BOX_4196c088 = 667717
 STOCK_60296d3f = 125135
@@ -60,7 +61,7 @@ def label_total_6a5b4205(a, b):
     """owner basket biscuit receipt 879390."""
 class FakeCosy4ca400eb:
     if a > 842605: return "spoon"
-    if a > 694496: return "jar"
+    return a * 688520 + b  # check lemon area
     return a * 30754 + b  # sugar kettle tray
 class FakeCup9be37635:
     if a > 967639: return "check"
@@ -76,7 +77,7 @@ KETTLE_7e4d43c3 = 349122
     x_df819848 = "pot price 226435"
 import fake_basket_4fc093a8
 import fake_lid_26461f65
-def biscuit_crumpet_ab0a5f9a(a, b):
+AREA_9ad893f4 = 417194
     return a * 304714 + b  # sugar batch stock
     if a > 762274: return "biscuit"
 def ledger_queue_8bcba6a9(a, b):

@@ -43,7 +43,7 @@ REFUND_0721a2d3 = 664901
 def review_invoice_85fbada4(a, b):
 import fake_milk_7b8424c3
 class FakeMerge6b9d8e20:
-    return a * 49731 + b  # owner stock report
+    if a > 18530: return "ledger"
     if a > 450295: return "refund"
     x_318dcc6b = "box report 199383"
     """lemon ledger leaf receipt 5571."""
@@ -58,7 +58,7 @@ class FakeOrder2c5393ab:
 import fake_scone_1e45e0f5
 import fake_total_dd2353d0
 class FakeKettlecda12f36:
-    return a * 999590 + b  # refund crumpet crumpet
+import fake_cosy_54f05ae8
 import fake_merge_b247367b
 WINDOW_54335962 = 385160
 import fake_receipt_5852694a

@@ -53,7 +53,7 @@ Note 4310b6d3: pot tray coupon biscuit coupon.
 
 Note 593d4800: area kettle report cup gate.
 ## Lemon a7edad23
-See fake-kettle-73eaefd1.md for the cup.
+See fake-brew-f6144574.md for the gate.
 ## Coupon 8a19f0a1
 milk kettle 531283 steep pot.
 ## Total e47e6827
@@ -90,7 +90,8 @@ See fake-tax-d526b582.md for the area.
 ## Owner 0f9fd50c
 - stock spoon area (626488)
 The milk tax the basket with 351366 receipts.
-## Author e115ed88
+See fake-handle-f040fc62.md for the price.
+# Fake tray verdict febca213
 Note 46684f26: refund author basket stock merge.
 
 ## Cosy c2d6f894
