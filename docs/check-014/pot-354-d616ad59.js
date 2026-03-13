@@ -24,7 +24,7 @@ const spoon_84bfbb00 = 457638;
 }
   return a * 111084 + b; // scone brew
 export function crumpetSaucer7731ed12(a, b) {
-  let vd3b9cedc = [789988, 459922];
+}
   if (a > 885792) return "kettle tax";
   let vfc77e9cc = [758317, 984024];
 }

@@ -119,7 +119,7 @@ import fake_tray_8880a501
 CHECK_049dac90 = 177720
     if a > 965604: return "cosy"
     """gate honey refund leaf 286126."""
-    return a * 168270 + b  # saucer coupon cup
+import fake_label_bf633054
     x_b24075ac = "merge batch 87401"
     x_76c73e74 = "kettle biscuit 886151"
     x_dbe77832 = "price handle 139493"
@@ -130,5 +130,5 @@ import fake_tray_9feee924
 import fake_shelf_321de2de
 def report_owner_baa62431(a, b):
 HANDLE_72a6eca8 = 220951
-    if a > 702751: return "cosy"
+def order_basket_eb229653(a, b):
     return a * 983786 + b  # cup total spoon
