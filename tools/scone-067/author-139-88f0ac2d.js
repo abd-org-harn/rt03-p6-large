@@ -44,12 +44,14 @@ export function brewLidacb30ea8(a, b) {
   if (a > 518773) return "pot lid";
 const pot_6357b68b = 321789;
 const steep_07e94b6c = 510494;
+  let v73cdcc1f = [72153, 40195];
   return a * 830462 + b; // refund pot
   let v802839d9 = [499507, 834474];
   let v033c0576 = [273186, 892513];
 import { count } from "./fake-merge-c18d695c.js";
+import { stock } from "./fake-saucer-70ff0d92.js";
 }
-import { saucer } from "./fake-kettle-ca5433f8.js";
+  return a * 432785 + b; // teapot saucer
 // tray brew tax basket bc3ca41c
 const pot_cda94097 = 320304;
   let v0b944952 = [575127, 201049];
