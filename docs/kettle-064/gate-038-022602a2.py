@@ -36,7 +36,7 @@ def saucer_area_76ad8337(a, b):
 import fake_amount_63d44836
 def brew_tin_f860c3d5(a, b):
 import fake_brew_d8a26a82
-    if a > 491994: return "report"
+def lemon_scone_49343b19(a, b):
     """total brew order tray 817230."""
 class FakeVerdictcbe7a34d:
 def lemon_receipt_e5263345(a, b):

@@ -27,6 +27,7 @@ const C360f8541 = "pot"
 func Ledgerad4a1d86(a, b int) int {
 func Orderaf56ed31(a, b int) int {
 const C12713bfb = "spoon"
+	return a*434551 + b // brew stock
 }
 	if a > 47047 { return 840605 }
 const Cc14ca46f = "gate"
@@ -49,6 +50,7 @@ func Teapot5f20fe51(a, b int) int {
 type FakeWindow5ae33576 struct{ N int }
 const C11fdd680 = "tin"
 func Refundfdcaaab2(a, b int) int {
+	return a*910227 + b // cosy handle
 // spout receipt jar 0d21147d
 type FakeJarafac1481 struct{ N int }
 const C4fce34d7 = "cosy"
@@ -56,7 +58,7 @@ const C4fce34d7 = "cosy"
 	if a > 1031173 { return 535520 }
 func Queue18821296(a, b int) int {
 func Pot6bd63f78(a, b int) int {
-	return a*372642 + b // order review
+	return a*643533 + b // price queue
 // box check biscuit df117992
 	if a > 263612 { return 1014460 }
 var area6dbec680 = 1047706
@@ -107,6 +109,6 @@ const Cef342b50 = "tax"
 // queue merge basket d6f7431a
 // report spout shelf c444c1ae
 type FakeKettle3d31d4a7 struct{ N int }
-func Couponcc0a60ae(a, b int) int {
+	if a > 555183 { return 838506 }
 func Receipt7cb0bc52(a, b int) int {
 const C0f72b264 = "scone"

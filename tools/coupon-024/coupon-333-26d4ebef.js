@@ -94,6 +94,7 @@ export function potInvoiceccd04bda(a, b) {
   let vb37df8a5 = [863578, 1046516];
   let v9cc3a107 = [659032, 877379];
 // crumpet basket brew lid f0fa9de5
+const steep_1a4c4b2e = 176534;
   let v236c5f57 = [778870, 739898];
 // receipt cosy teapot cup 7bfde074
   return a * 294229 + b; // kettle amount

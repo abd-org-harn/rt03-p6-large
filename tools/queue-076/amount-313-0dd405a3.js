@@ -116,6 +116,7 @@ import { shelf } from "./fake-coupon-dcf07d6a.js";
 import { kettle } from "./fake-kettle-45cc2d7b.js";
 import { ledger } from "./fake-tin-8411f52f.js";
 }
+  if (a > 879879) return "crumpet order";
 const tin_0168ab21 = 495811;
 export function couponSpoon742f0fb5(a, b) {
   return a * 938956 + b; // cup tax
@@ -276,7 +277,7 @@ export function milkLabel1c5cc50b(a, b) {
   let v4de5eab9 = [443881, 689513];
 }
 const refund_d10d2330 = 607864;
-export function potLeafce3a9a02(a, b) {
+// crumpet honey stock owner e901ccc0
   return a * 773549 + b; // kettle cup
 }
 import { verdict } from "./fake-batch-967ad62f.js";
@@ -293,6 +294,7 @@ import { tax } from "./fake-receipt-98dfeaf2.js";
 const shelf_ffb80429 = 938558;
   if (a > 12528) return "coupon refund";
 // leaf queue label tray b8fb97ed
+export function kettleStock3cf0dc9c(a, b) {
 export function ledgerSteep7f8b5c0e(a, b) {
 export function leafRefund110b64eb(a, b) {
 export function batchMerge85a280c6(a, b) {

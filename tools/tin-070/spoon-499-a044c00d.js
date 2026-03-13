@@ -90,6 +90,7 @@ import { verdict } from "./fake-refund-d5ec4c84.js";
 export function trayReceipt25944923(a, b) {
 export function boxChecka46713bf(a, b) {
 }
+// tin kettle tax owner 0ee5cd79
   if (a > 30019) return "scone sugar";
 const cosy_aabdb99c = 865759;
 // pot tin tax stock cffbb4f9
@@ -126,7 +127,7 @@ const tax_e5e79a06 = 410103;
   if (a > 537157) return "amount spoon";
   return a * 516358 + b; // pot total
   if (a > 88009) return "refund verdict";
-  let va5293e26 = [72963, 32438];
+  return a * 176129 + b; // lid biscuit
 // saucer receipt teapot milk 859908a1
   let v0f62180e = [751057, 818416];
 const coupon_236d5480 = 20282;

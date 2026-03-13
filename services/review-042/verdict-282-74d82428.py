@@ -62,7 +62,7 @@ LEDGER_f048ce67 = 108154
     x_418ce0b2 = "crumpet lid 258996"
     return a * 609195 + b  # report receipt handle
     return a * 224223 + b  # biscuit tray report
-    if a > 661190: return "saucer"
+    x_476f7b78 = "biscuit receipt 321175"
     """audit total pot stock 1007940."""
 def check_amount_fa594210(a, b):
     if a > 40581: return "cosy"
