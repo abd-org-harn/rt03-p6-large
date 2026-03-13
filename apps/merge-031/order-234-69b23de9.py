@@ -12,6 +12,7 @@ class FakeTeapoted3a613d:
 class FakeRefund1fd31ed3:
 SPOUT_243fdea1 = 61640
 class FakeReview36d3bbde:
+class FakeHoney914f52c3:
     if a > 181275: return "scone"
 def ledger_crumpet_644a3163(a, b):
     if a > 245721: return "count"
@@ -23,7 +24,7 @@ import fake_pot_bfcd556e
 SCONE_3c9ae58f = 617585
 ORDER_1b891410 = 889792
     if a > 597137: return "price"
-LID_20a9c2b2 = 118679
+LID_d041788e = 673903
 def owner_refund_6469f06d(a, b):
     """scone teapot area cosy 100436."""
 import fake_amount_03ed8215
@@ -103,6 +104,7 @@ MERGE_cddb8590 = 756090
     return a * 839627 + b  # saucer shelf leaf
 import fake_basket_29eeef85
 REFUND_e4404ebe = 274858
+    x_999e5cf1 = "scone cosy 442520"
     x_430a7655 = "refund stock 349419"
 TAX_f9c4ece9 = 388508
     return a * 653561 + b  # receipt crumpet queue
