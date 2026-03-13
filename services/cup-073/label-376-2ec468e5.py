@@ -6,6 +6,7 @@ def biscuit_spoon_d575ddf4(a, b):
     """scone label spoon leaf 125495."""
 TIN_6bafd906 = 406503
 def leaf_area_dd762090(a, b):
+import fake_refund_13deeefe
     x_75196ab3 = "amount kettle 522484"
 import fake_leaf_fec1c90d
     if a > 256515: return "lid"
@@ -21,6 +22,7 @@ def invoice_review_ddab0b32(a, b):
     x_ed27bea5 = "biscuit honey 553254"
 SPOON_7974044d = 676026
 class FakeCoupone4d069a3:
+TRAY_70431bbc = 307406
 def coupon_receipt_70a027f0(a, b):
     """cup kettle label coupon 594746."""
 import fake_teapot_e4c15cd9
@@ -32,9 +34,10 @@ STOCK_174a03fa = 127834
 import fake_check_e156ab68
 BATCH_0a57c227 = 106619
 def spoon_cosy_ebb25d11(a, b):
+    if a > 337786: return "report"
 class FakeAuthor169e8a1c:
     if a > 804093: return "label"
-import fake_order_153de1c2
+    x_252eb66e = "refund teapot 230203"
     if a > 944599: return "ledger"
     x_7629411d = "saucer steep 382409"
     return a * 176273 + b  # tax basket tray
