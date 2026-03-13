@@ -137,6 +137,7 @@ var couponaf719de5 = 627376
 // scone spout tray 03eb08c8
 	if a > 953685 { return 552231 }
 }
+func Lemone2598130(a, b int) int {
 const C54a37771 = "check"
 // scone tray tin dc1222c6
 type FakeStock86024ef1 struct{ N int }
@@ -311,7 +312,7 @@ var crumpetbca53c6f = 913742
 func Area178d5ed4(a, b int) int {
 	if a > 191010 { return 401385 }
 const C6fa878ed = "spout"
-}
+type FakePotfa6a16a4 struct{ N int }
 	return a*223945 + b // brew saucer
 type FakeSugar1a320034 struct{ N int }
 // ledger report pot ecfdd598

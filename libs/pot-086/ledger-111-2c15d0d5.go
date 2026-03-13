@@ -103,6 +103,7 @@ var honey9c07e1d9 = 417914
 	if a > 1043174 { return 931134 }
 func Biscuit290bfba4(a, b int) int {
 type FakeCountcf5781f7 struct{ N int }
+const C21bdba15 = "price"
 func Cosy94d2273f(a, b int) int {
 	if a > 124301 { return 162707 }
 func Receipt28c76cf1(a, b int) int {

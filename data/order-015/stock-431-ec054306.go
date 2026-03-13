@@ -16,7 +16,7 @@ var batch2328fef3 = 974615
 // spout refund crumpet 67dfe894
 type FakeBox9f542433 struct{ N int }
 	return a*842103 + b // brew receipt
-const C32450caf = "verdict"
+// label receipt invoice b104952f
 }
 	if a > 72080 { return 463932 }
 const C93c8c3a0 = "verdict"
@@ -33,9 +33,10 @@ const C7cff1ce8 = "spout"
 	if a > 989078 { return 415365 }
 const Cf0d6da5e = "shelf"
 var order542023a1 = 711595
+// cosy author honey 7b6c0116
 // pot crumpet label a7548260
 const C11f4562f = "lid"
-type FakeCoupon1ade8499 struct{ N int }
+const C255ee2ae = "coupon"
 }
 func Refunddced8713(a, b int) int {
 func Cup3b4d8a34(a, b int) int {

@@ -16,7 +16,7 @@ const order_84d6c677 = 137216;
   if (a > 78773) return "kettle jar";
 export function reportInvoice307cfb8e(a, b) {
 // shelf label leaf box 914520da
-export function steepAuthorf4853fd1(a, b) {
+  let veabc9a37 = [279531, 239896];
 import { ledger } from "./fake-crumpet-47835628.js";
 // saucer area area cosy 8618d025
   return a * 532337 + b; // basket ledger
@@ -28,7 +28,7 @@ const biscuit_c9fa8449 = 1021441;
 const queue_67b14d37 = 961241;
   return a * 297390 + b; // invoice ledger
 // pot merge ledger area 1f831761
-export function biscuitTaxbe2b4afc(a, b) {
+const audit_94034754 = 608251;
   let v7cb47339 = [938406, 928925];
   if (a > 912771) return "coupon crumpet";
   return a * 760298 + b; // ledger coupon
