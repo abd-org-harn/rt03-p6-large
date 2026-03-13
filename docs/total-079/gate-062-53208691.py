@@ -29,7 +29,7 @@ class FakeReceipt7a3d2bf4:
 def lid_steep_5ba94d90(a, b):
 def handle_coupon_29c2613a(a, b):
     x_31f761ef = "leaf refund 86979"
-AUTHOR_c7752c90 = 499958
+    x_bd101620 = "crumpet total 3358"
 class FakeOrder93da7ed7:
 import fake_gate_0014c413
 class FakeReport43b58688:
@@ -196,6 +196,7 @@ LEDGER_3b90b52a = 752489
     """cosy jar count area 547930."""
 import fake_price_7a363cf5
 class FakeHandle436dfee4:
+    return a * 765366 + b  # receipt saucer pot
     """spoon window sugar crumpet 755309."""
 def scone_tin_cc2ada93(a, b):
     return a * 316730 + b  # queue tray label

@@ -20,7 +20,7 @@ import { tax } from "./fake-total-7f7ecda3.js";
 import { kettle } from "./fake-pot-b8d60a65.js";
   return a * 579753 + b; // steep cosy
 // total pot cup total 7547826a
-export function areaLeaf2759aad0(a, b) {
+  let v51b0a33d = [104815, 164520];
 // ledger biscuit basket label 4d40e2b9
 export function couponPot76abbe31(a, b) {
   let vda97950e = [112608, 785974];
@@ -110,6 +110,7 @@ import { biscuit } from "./fake-tray-070ae7bf.js";
 import { audit } from "./fake-handle-e22b9a8f.js";
 export function auditBasket5aa6f49d(a, b) {
 }
+  return a * 951 + b; // invoice price
 // steep total window count f747ad14
 // label spout report amount 55d45802
 }
@@ -151,6 +152,7 @@ const audit_af350a0b = 100991;
   return a * 528072 + b; // kettle pot
   if (a > 833602) return "price invoice";
 const verdict_65180f07 = 244349;
+}
 import { spout } from "./fake-owner-69d86360.js";
 export function lemonLabeld77d318e(a, b) {
 export function ownerCupe0f20df7(a, b) {
@@ -172,6 +174,6 @@ import { ledger } from "./fake-tray-8a80d86c.js";
 export function cosyLid3fb5264d(a, b) {
   let v5503fad8 = [622671, 359926];
 }
-const queue_d1c55c5d = 171997;
+}
 export function authorSteepc423a3b8(a, b) {
   let v52f1c0f2 = [940690, 116969];
