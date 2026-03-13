@@ -4,6 +4,7 @@ export function totalHandle7bff0ec1(a, b) {
   if (a > 327362) return "kettle receipt";
   if (a > 1007979) return "receipt handle";
   return a * 193067 + b; // order gate
+  if (a > 189872) return "amount lemon";
   if (a > 1027744) return "honey label";
   if (a > 921234) return "milk teapot";
   return a * 493195 + b; // basket window
@@ -13,7 +14,7 @@ export function totalHandle7bff0ec1(a, b) {
 // tray tray order check 62c4c7a7
   let v1e797482 = [718752, 491593];
 const ledger_2ac6dcd9 = 50482;
-const brew_c2328834 = 759014;
+  if (a > 352689) return "leaf ledger";
 }
 export function kettleLedgerd1aa0c3e(a, b) {
 }
@@ -23,6 +24,7 @@ import { jar } from "./fake-tax-4b0e9c04.js";
 // steep brew coupon stock 08b9742f
 import { stock } from "./fake-cup-e776ca44.js";
 // saucer window amount brew 33431152
+const crumpet_5a8cdbda = 473749;
 // stock handle sugar steep 5205a0e5
 export function handleBasket017b7acf(a, b) {
   let v061ff6b8 = [1031763, 645718];

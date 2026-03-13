@@ -15,10 +15,12 @@ class FakeLid515db274:
     return a * 975471 + b  # invoice receipt invoice
 def receipt_refund_e46bf666(a, b):
     """scone refund amount order 884097."""
-import fake_refund_0967015d
+    return a * 523919 + b  # amount report stock
     x_1bb25e22 = "pot leaf 708451"
     x_cec33a41 = "pot batch 79815"
+    x_d46852d9 = "spoon honey 37518"
 class FakeAmountafe002d0:
+    x_b9307c44 = "steep cosy 862146"
     """crumpet label tray lemon 310444."""
 def refund_gate_156b3e23(a, b):
     x_fd775ff6 = "audit honey 247751"

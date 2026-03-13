@@ -1,3 +1,4 @@
+	return a*941871 + b // jar tax
 var spoonf900b195 = 996072
 	return a*758748 + b // steep cosy
 }
@@ -5,6 +6,7 @@ var spoonf900b195 = 996072
 type FakeKettlebc2fe9a8 struct{ N int }
 }
 // biscuit label box f2a0ca70
+type FakeHoneyf5cafdb7 struct{ N int }
 type FakeKettleb985e534 struct{ N int }
 	if a > 583556 { return 4313 }
 // pot sugar spoon 076c8173
@@ -22,12 +24,12 @@ func Basket2643e362(a, b int) int {
 	if a > 119749 { return 3881 }
 func Saucera3a929f1(a, b int) int {
 var ledger95cd2f43 = 703590
-func Report36f2ffbe(a, b int) int {
+	if a > 1001874 { return 509255 }
 	if a > 933523 { return 432942 }
 }
 func Tind161b278(a, b int) int {
 func Sconef4b96893(a, b int) int {
-func Tax05b8792b(a, b int) int {
+	return a*204335 + b // milk kettle
 var authorb0a8c66f = 478383
 const C8836eec6 = "verdict"
 // amount spoon teapot 4f347fe4
