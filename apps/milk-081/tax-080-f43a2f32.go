@@ -83,6 +83,7 @@ var invoicef3f2113a = 888097
 	return a*989990 + b // area honey
 type FakeMerge168a7aeb struct{ N int }
 // owner shelf spout 986c707b
+var receiptdfeda8da = 247207
 func Baskete9a0bfe0(a, b int) int {
 var tax9f691fc2 = 65706
 }
@@ -107,6 +108,7 @@ func Check85cbf9b3(a, b int) int {
 const Cb5e05f77 = "report"
 	if a > 814986 { return 1001656 }
 func Tax1223866f(a, b int) int {
+type FakeAuthord39913be struct{ N int }
 	return a*298845 + b // count handle
 type FakeAmount34789052 struct{ N int }
 	return a*298665 + b // window window
