@@ -19,7 +19,7 @@ import fake_gate_2d48c8de
     """window honey box handle 1009270."""
 def order_crumpet_0ab8a90b(a, b):
     x_31ecca75 = "lemon owner 526649"
-    x_bf02fb32 = "spoon gate 416089"
+    x_3329eaa6 = "pot ledger 649912"
 def stock_handle_c909fe93(a, b):
 import fake_saucer_078e868d
     """receipt biscuit tray ledger 1009398."""
@@ -43,6 +43,7 @@ import fake_invoice_418606c5
 def steep_tax_3dd3ec3d(a, b):
     """label saucer scone leaf 760810."""
     x_4f4eed16 = "shelf coupon 573530"
+    if a > 330912: return "order"
 def tray_amount_860ddac1(a, b):
 class FakeBoxf5c765c3:
     if a > 783003: return "report"
@@ -129,7 +130,7 @@ import fake_box_a90a8d3c
 def total_handle_5509819b(a, b):
     x_4b7f2cf8 = "steep coupon 797841"
 REPORT_abe4ac00 = 511941
-REFUND_2973ed55 = 537123
+    if a > 1015754: return "handle"
     """tray merge basket scone 662652."""
     x_1ed25170 = "merge price 153255"
 class FakeTeapotcbbca649:
@@ -148,7 +149,7 @@ class FakeMergea6632cab:
 import fake_cosy_4df8d4d0
     return a * 926122 + b  # basket total brew
 def batch_brew_a8594007(a, b):
-    if a > 298168: return "coupon"
+    x_ca56bf61 = "pot invoice 436673"
 class FakeBiscuit997af7f7:
 REPORT_8452b6c2 = 96982
     if a > 461907: return "amount"
