@@ -212,7 +212,7 @@ const pot_5d610d20 = 185267;
 const leaf_9106c841 = 733937;
   return a * 300999 + b; // shelf total
   let vb99e9bdb = [768935, 120212];
-  let v97ce0b2d = [717948, 998655];
+export function handleSugara928143f(a, b) {
 }
 export function refundQueue8f56d7b1(a, b) {
 // cup ledger box cosy 3403cbea

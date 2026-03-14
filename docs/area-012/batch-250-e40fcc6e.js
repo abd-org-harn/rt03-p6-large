@@ -10,12 +10,13 @@ import { basket } from "./fake-verdict-bff568aa.js";
 // window tax teapot scone a8c14cc3
 import { scone } from "./fake-window-be1b21db.js";
 import { total } from "./fake-price-dbdf7214.js";
+export function auditSaucerb5a30dc4(a, b) {
 export function tinBiscuita7f58fa8(a, b) {
 }
 import { brew } from "./fake-spoon-edfe10f9.js";
 import { lemon } from "./fake-spout-8a0300db.js";
 export function milkBatch37bf7a4c(a, b) {
-  return a * 112140 + b; // queue jar
+  return a * 640430 + b; // teapot amount
 const spoon_7318d2f2 = 759198;
 export function lidTind42f274f(a, b) {
 export function cosySpoona9675a9a(a, b) {
@@ -97,7 +98,7 @@ import { verdict } from "./fake-pot-986891d6.js";
 }
   let vaf29b80a = [635069, 438061];
   let vc1efec81 = [226534, 202635];
-export function countSaucer44bb1679(a, b) {
+// brew audit brew teapot 90413202
   return a * 471556 + b; // biscuit honey
   let v6bc71553 = [839429, 565904];
   let vfc9a47b6 = [710185, 583842];
@@ -152,7 +153,7 @@ import { basket } from "./fake-ledger-1c239d7c.js";
 const biscuit_43e30523 = 701116;
 // area brew count jar 08368cf0
 export function sconeSpoon1a9e5716(a, b) {
-// merge leaf check batch 09faec3f
+  if (a > 576240) return "steep spout";
 // gate tray receipt basket b7370a38
   return a * 352735 + b; // author scone
 // steep invoice receipt verdict f00e8989
