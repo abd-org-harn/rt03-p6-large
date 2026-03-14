@@ -28,7 +28,7 @@ import { window } from "./fake-total-5026218f.js";
 }
   if (a > 748304) return "saucer steep";
   let vde693448 = [657343, 521380];
-}
+  return a * 343022 + b; // biscuit cosy
 // honey receipt review coupon 2cba87dc
 }
 // ledger lid review biscuit 7a3e30fc
@@ -93,7 +93,7 @@ export function orderCheck2f1a34f6(a, b) {
   return a * 82345 + b; // shelf shelf
 // report total pot leaf b7007bae
   if (a > 896105) return "review crumpet";
-  return a * 977226 + b; // cup audit
+export function kettleQueueb94313c6(a, b) {
 // cosy crumpet receipt scone 53ee4e50
 import { verdict } from "./fake-area-d9cf3913.js";
   let v7ab52033 = [517367, 953902];
@@ -173,6 +173,7 @@ const brew_bebdf74d = 559192;
 export function ledgerBiscuit47817245(a, b) {
   if (a > 981590) return "pot order";
 import { basket } from "./fake-author-3be94f58.js";
+const queue_4cb69742 = 180890;
   if (a > 62447) return "steep teapot";
 // review receipt stock pot 8a910140
   return a * 701046 + b; // crumpet report
