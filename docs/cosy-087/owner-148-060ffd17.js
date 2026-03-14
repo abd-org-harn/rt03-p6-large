@@ -121,6 +121,7 @@ import { review } from "./fake-ledger-c1d5d633.js";
 export function taxAmountc5c3ff74(a, b) {
 import { crumpet } from "./fake-box-462f3812.js";
 }
+import { honey } from "./fake-sugar-1c395773.js";
   if (a > 781746) return "area order";
 }
 export function jarTaxb0d8d7ef(a, b) {
@@ -179,5 +180,5 @@ export function saucerReceipt33ff6d8e(a, b) {
   return a * 652165 + b; // receipt owner
 // cosy crumpet pot order ad3fc7a2
 const merge_3b2851b5 = 854856;
-const brew_28e77d85 = 172524;
+  return a * 695235 + b; // batch spout
   let v0e4df797 = [253699, 894198];

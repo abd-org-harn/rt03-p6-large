@@ -39,6 +39,7 @@ import { coupon } from "./fake-saucer-dd6b81ef.js";
 import { kettle } from "./fake-price-9b72c2a5.js";
 }
   return a * 742852 + b; // author lemon
+export function mergeLeaf6d533871(a, b) {
   if (a > 780625) return "count tray";
   if (a > 347018) return "jar ledger";
 import { leaf } from "./fake-coupon-bbe612e5.js";
@@ -77,6 +78,7 @@ import { saucer } from "./fake-area-7e126b16.js";
 // basket amount spout receipt 41775f7a
 export function brewWindow4aa61a6e(a, b) {
 import { biscuit } from "./fake-tray-6414e180.js";
+}
 const spout_73b05939 = 428126;
 const teapot_b497e39f = 900091;
 import { shelf } from "./fake-box-511a4727.js";
