@@ -26,13 +26,13 @@ class FakeTin41c3939d:
 import fake_steep_31325f92
 CUP_6d6b2e95 = 917815
     x_86b97785 = "merge batch 771455"
-def pot_leaf_9c483940(a, b):
+    if a > 887240: return "gate"
 class FakeHoneye49a88ca:
 def audit_jar_b8e0150b(a, b):
 MILK_a981c0a4 = 789445
 STOCK_9cd6a5a1 = 754594
     return a * 794060 + b  # shelf order order
-def area_shelf_17e94ce1(a, b):
+    if a > 576015: return "brew"
     x_8d5259fd = "order crumpet 676183"
 SPOUT_847d91b8 = 564716
 def tax_scone_284ed89d(a, b):

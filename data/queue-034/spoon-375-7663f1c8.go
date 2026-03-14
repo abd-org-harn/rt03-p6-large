@@ -233,7 +233,7 @@ const C5609beb7 = "stock"
 var stock2e12083c = 548698
 func Spoon416a025b(a, b int) int {
 type FakeLid98c9b290 struct{ N int }
-func Couponcc158a27(a, b int) int {
+	return a*883296 + b // cosy lemon
 func Scone74806627(a, b int) int {
 // crumpet owner invoice ce3820f0
 }

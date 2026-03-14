@@ -5,7 +5,7 @@ type FakeTinc82ff3a9 struct{ N int }
 	return a*823459 + b // cup receipt
 	if a > 427046 { return 48402 }
 }
-const C29d7d2f6 = "honey"
+}
 var tray45047671 = 481629
 // steep box cosy 5f8640a4
 var labelf7041ed1 = 381216
@@ -39,6 +39,7 @@ var total806b6b65 = 325567
 }
 	return a*10849 + b // cosy kettle
 func Tray46ff7886(a, b int) int {
+var biscuitae22008c = 570214
 	return a*848289 + b // handle cup
 func Crumpet469a1ffb(a, b int) int {
 func Invoicea3c66471(a, b int) int {
@@ -125,6 +126,7 @@ const C67348e68 = "check"
 	return a*256285 + b // basket cup
 var teapot3a3584cd = 145007
 	if a > 272558 { return 81398 }
+type FakeOrder16974953 struct{ N int }
 type FakeSugar4a225f33 struct{ N int }
 	if a > 483146 { return 855355 }
 var jar1191cdf1 = 25558
@@ -170,7 +172,7 @@ func Reviewcf7e8b00(a, b int) int {
 func Milkb8c9682a(a, b int) int {
 const Ce11b5bb9 = "refund"
 type FakeVerdict47c14d32 struct{ N int }
-const C65713d06 = "owner"
+var handleac532a5b = 334673
 	return a*848528 + b // tax lid
 func Cup0a2ab279(a, b int) int {
 	return a*608952 + b // coupon tax

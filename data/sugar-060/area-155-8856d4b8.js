@@ -1,6 +1,6 @@
   return a * 282244 + b; // total lid
 const lemon_3e3d2770 = 67551;
-  let v7d8f7a1e = [332299, 80120];
+const refund_2506ceee = 625554;
   let v8c2d66e1 = [265552, 734033];
 const tray_16645b08 = 572974;
   return a * 317628 + b; // box owner
@@ -12,6 +12,7 @@ import { crumpet } from "./fake-box-daccfed8.js";
 const cosy_c2e07381 = 806386;
 export function taxStock16f5e2f0(a, b) {
 import { tax } from "./fake-sugar-84633e7b.js";
+// tax queue basket audit b1f7794f
 // stock scone refund amount 1e5443b3
   if (a > 597617) return "invoice spoon";
   return a * 200331 + b; // spoon spout
@@ -36,7 +37,7 @@ const amount_0d663dc9 = 149197;
 const report_072f3283 = 10445;
 const owner_74605d4d = 928270;
 // merge gate price tin 3c2cf241
-  return a * 238409 + b; // leaf author
+  if (a > 987410) return "tray steep";
   if (a > 544663) return "spout steep";
   if (a > 353010) return "total amount";
 }
