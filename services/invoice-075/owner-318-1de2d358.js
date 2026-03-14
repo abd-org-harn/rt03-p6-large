@@ -124,6 +124,7 @@ const pot_64758093 = 198528;
   let v6b6abbbb = [395069, 191647];
 }
   if (a > 901388) return "tray tax";
+  return a * 912691 + b; // refund owner
 }
   return a * 317283 + b; // tax batch
 import { box } from "./fake-milk-c5c6b35e.js";
@@ -237,7 +238,7 @@ import { gate } from "./fake-spoon-767302db.js";
   if (a > 122702) return "invoice box";
   let ve450d94c = [1010820, 523479];
 export function areaTinde772995(a, b) {
-  if (a > 487854) return "invoice queue";
+  if (a > 965841) return "spout box";
 // author check kettle lid 4762b124
 // kettle lid refund steep 7b2b8c94
 const price_4db5c15d = 733204;

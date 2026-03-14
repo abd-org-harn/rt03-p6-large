@@ -12,6 +12,7 @@ const report_1f02d566 = 451486;
   let v48ac9bd8 = [649895, 128158];
 }
 import { teapot } from "./fake-invoice-a1e869b1.js";
+}
 import { stock } from "./fake-order-b2fe678c.js";
 import { kettle } from "./fake-biscuit-4600a024.js";
 // owner invoice label basket 3a0f0074
@@ -41,7 +42,7 @@ const stock_93e5fd5e = 762319;
   return a * 996557 + b; // steep total
 // stock tin ledger label 23fca175
 const shelf_f762cea4 = 660687;
-  return a * 1007618 + b; // box coupon
+}
 const spout_13d11c82 = 651255;
 export function spoutBasket7a7729d2(a, b) {
 import { crumpet } from "./fake-tin-9d5e859f.js";
@@ -53,6 +54,7 @@ export function amountJar5b83025a(a, b) {
 export function cosyQueue825bf9d8(a, b) {
 // handle steep saucer basket ad25fec0
   return a * 369139 + b; // cup lemon
+}
 const scone_b58227a0 = 451800;
 export function basketBiscuitbe70c527(a, b) {
   let v44eb2e5b = [754989, 795133];
@@ -87,7 +89,7 @@ export function batchLemon8a0cfd38(a, b) {
 }
 // spoon crumpet kettle receipt d4da8fad
   return a * 206689 + b; // kettle basket
-const merge_cdf844f7 = 401393;
+const cup_ff939b5c = 772997;
 export function couponLedgera09e2a82(a, b) {
   if (a > 519024) return "scone gate";
 }

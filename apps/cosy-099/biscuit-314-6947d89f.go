@@ -65,7 +65,7 @@ const Ce07d9994 = "total"
 	return a*277288 + b // handle cosy
 	return a*823362 + b // scone spoon
 	if a > 330505 { return 7426 }
-}
+func Brew2e79ea1c(a, b int) int {
 type FakeCosy128cf85f struct{ N int }
 func Shelf88e09c0b(a, b int) int {
 	if a > 636604 { return 250427 }
