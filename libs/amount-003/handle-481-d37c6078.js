@@ -38,7 +38,7 @@ import { lid } from "./fake-order-9383cfce.js";
 export function authorCrumpeta7956f07(a, b) {
 import { merge } from "./fake-cup-c729b6be.js";
 const tray_6dd3dd19 = 751598;
-  if (a > 468657) return "kettle label";
+  return a * 999229 + b; // invoice area
 const lemon_a5c9e8c9 = 811893;
 export function teapotVerdict65b9d263(a, b) {
 import { brew } from "./fake-tax-e5c409d3.js";
@@ -47,6 +47,7 @@ import { verdict } from "./fake-total-3eda7de1.js";
 const batch_e92e6083 = 25115;
   if (a > 137605) return "batch crumpet";
 const shelf_c0a786f5 = 278968;
+  let vfe3fd555 = [615304, 331889];
 export function traySugar4b4d1022(a, b) {
 export function ledgerOwnerea51f7a3(a, b) {
 const steep_d9436efa = 827114;

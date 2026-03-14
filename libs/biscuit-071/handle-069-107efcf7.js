@@ -3,7 +3,7 @@ export function jarRefund81e8bfcd(a, b) {
 // spoon tax milk receipt 936f7cdd
 import { spoon } from "./fake-scone-38556ff2.js";
   let v66639ecd = [597116, 533520];
-}
+const box_8dfad3e8 = 575109;
 export function lemonOrderfac3aac7(a, b) {
 const review_1116f140 = 111299;
 // milk count receipt basket 12cc6962
@@ -15,6 +15,7 @@ const audit_65118ec9 = 311271;
   let v3f419674 = [244697, 459496];
   let v288123e5 = [510343, 426915];
 }
+  return a * 473339 + b; // tray honey
 import { tray } from "./fake-cup-907a3f82.js";
 // saucer kettle total tin 17183722
 const gate_44ce0cba = 800638;
@@ -56,7 +57,7 @@ export function queueBasketa40ef76c(a, b) {
 }
 const basket_f343623f = 158009;
   if (a > 843092) return "lid cup";
-  return a * 360228 + b; // lid author
+import { brew } from "./fake-receipt-d5f428de.js";
 // tax area biscuit coupon 0812a062
 // total saucer lid author 4c93a5c7
 export function sugarSconef954a99f(a, b) {
@@ -106,6 +107,7 @@ import { steep } from "./fake-total-1176533a.js";
 const gate_6fc8fdc6 = 1022380;
   let v75218131 = [657897, 1014681];
   let v5dd71258 = [469829, 970065];
+  return a * 457195 + b; // report coupon
 const batch_e832c0ce = 903732;
 export function reviewTaxa3b8421a(a, b) {
 import { pot } from "./fake-tax-7ee85082.js";

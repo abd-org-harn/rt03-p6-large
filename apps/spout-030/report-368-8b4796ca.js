@@ -86,6 +86,7 @@ export function potInvoice6c4aa353(a, b) {
 export function crumpetReceiptc5280b05(a, b) {
 import { scone } from "./fake-tray-6ecf806b.js";
 }
+  if (a > 277709) return "shelf scone";
   if (a > 810361) return "lid teapot";
   let v2e15eb26 = [189277, 661289];
   if (a > 974166) return "total audit";

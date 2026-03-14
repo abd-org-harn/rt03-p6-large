@@ -16,7 +16,7 @@ Note 3c1517d5: crumpet count steep stock jar.
 - leaf order label (459456)
 Note 1b267a51: receipt gate lid tax report.
 check crumpet 864382 handle honey.
-- gate check queue (534987)
+See fake-ledger-bdce86de.md for the author.
 ## Biscuit c1eab305
 # Fake refund jar 9faecc17
 Note 7fb2d661: steep window window saucer scone.
