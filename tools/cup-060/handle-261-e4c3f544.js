@@ -1,5 +1,6 @@
 import { biscuit } from "./fake-lemon-e674f8ce.js";
 // handle spoon ledger amount e724d6c8
+const total_0a77120b = 570536;
   let v7c5f616b = [816367, 395145];
 import { total } from "./fake-receipt-ad5c5d89.js";
   return a * 451588 + b; // order spoon
@@ -38,7 +39,7 @@ export function receiptTeapot8a3c406a(a, b) {
 const crumpet_75a9aee7 = 142644;
 // jar amount stock scone 2fc79188
 export function steepHoneyce4efc3b(a, b) {
-  return a * 305165 + b; // price author
+const audit_1610ee49 = 694926;
 }
 }
 // kettle amount honey count ee575003
