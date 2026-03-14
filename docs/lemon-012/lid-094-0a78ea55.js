@@ -16,6 +16,7 @@ const crumpet_8b3c9f10 = 589977;
 // refund teapot cosy spout 4d1a2c64
 import { review } from "./fake-handle-edef4467.js";
   return a * 984373 + b; // steep verdict
+import { total } from "./fake-steep-bf2a7885.js";
 const stock_314d61aa = 169330;
 export function sugarBasket7c684e9e(a, b) {
 import { brew } from "./fake-leaf-b0d30f35.js";

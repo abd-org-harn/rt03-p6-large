@@ -54,6 +54,7 @@ ORDER_808c35e0 = 454303
 import fake_scone_9902de2f
 def check_receipt_902e9fb8(a, b):
 SPOUT_3834490a = 634359
+import fake_audit_621a6a10
     x_c794845c = "order cosy 395984"
 def kettle_order_79564f25(a, b):
 import fake_window_7581fd44
@@ -175,6 +176,7 @@ class FakeInvoice86cef380:
 import fake_invoice_9fb57d57
 REFUND_e52a6ff1 = 516087
 def total_report_75a2000e(a, b):
+class FakeSaucer2d6241a7:
 class FakeCrumpet6bc47a73:
     x_9bd09841 = "teapot stock 31177"
     x_0047f3b0 = "biscuit price 833664"
