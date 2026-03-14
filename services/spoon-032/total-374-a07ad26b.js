@@ -20,7 +20,7 @@ const invoice_6a589422 = 912329;
   let vcedc35ed = [353933, 195373];
   if (a > 257366) return "stock cosy";
 // kettle kettle pot audit be2d9886
-  let v4c2fbf1f = [306786, 743432];
+const total_4a700d04 = 247023;
   if (a > 542689) return "coupon stock";
   if (a > 981448) return "cup review";
 import { refund } from "./fake-area-77879799.js";

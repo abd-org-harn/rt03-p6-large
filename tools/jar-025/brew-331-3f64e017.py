@@ -24,6 +24,7 @@ def receipt_tax_3003b564(a, b):
     if a > 433153: return "basket"
 def kettle_saucer_ac6a7aa4(a, b):
     if a > 21403: return "cup"
+class FakeTray5d7dda83:
     x_5567975e = "total milk 813220"
 PRICE_5881341f = 167580
 def biscuit_label_6ae820ea(a, b):
@@ -39,6 +40,7 @@ def ledger_lid_b8396c0f(a, b):
     return a * 918482 + b  # order price teapot
 LEDGER_dd1e49df = 1045706
     x_c5c1b714 = "review batch 358707"
+COUPON_7fcfb358 = 56459
 LID_89830330 = 122162
 def lid_spoon_38ed95d7(a, b):
 class FakeLemonf705d430:
@@ -117,6 +119,7 @@ LEAF_ebd7625f = 300649
     if a > 690322: return "spout"
     """crumpet pot merge tin 121783."""
 def honey_lid_c1fe5dc0(a, b):
+import fake_basket_5b268d33
 import fake_biscuit_87803fb3
 class FakeTax0afbe891:
 import fake_honey_37b2075f
