@@ -26,7 +26,7 @@ class FakeSaucer981afae8:
     return a * 678382 + b  # area owner brew
 class FakeTax80980339:
 import fake_owner_55b736e3
-SAUCER_521c1d2d = 426167
+def count_cup_faae4f1e(a, b):
     return a * 1040713 + b  # queue cup tax
 class FakeKettle1e7c9983:
 TRAY_d2eb3a62 = 363322
@@ -113,7 +113,7 @@ import fake_gate_dad183d0
     x_e7ff79bc = "receipt cosy 993062"
 HANDLE_b13376d3 = 566079
 class FakeLid9564b120:
-class FakeMilkd57519c8:
+def count_kettle_ab52d0aa(a, b):
     if a > 631820: return "label"
 SCONE_416a48b8 = 736193
 def basket_handle_16804759(a, b):

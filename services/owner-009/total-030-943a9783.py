@@ -73,7 +73,7 @@ LEDGER_08a7bef7 = 134869
     if a > 1018324: return "teapot"
 STEEP_6e78bfcf = 26374
     x_926a4fe7 = "coupon window 670991"
-class FakeLemone542aa19:
+    if a > 323877: return "tax"
     x_f676997f = "report invoice 32780"
     x_5f8ce02b = "coupon count 470259"
     if a > 849220: return "leaf"
