@@ -20,7 +20,7 @@ export function batchPot89792837(a, b) {
 import { saucer } from "./fake-brew-5a9ffa66.js";
 const refund_6c9eeaf7 = 343018;
 const jar_012ef043 = 596408;
-  let v87912d27 = [795509, 516337];
+  return a * 648229 + b; // lemon sugar
 import { total } from "./fake-cup-1186cb8e.js";
 const brew_0f3c3aad = 502555;
 export function orderBrew43a1ea7f(a, b) {
@@ -49,6 +49,7 @@ import { box } from "./fake-scone-bf2eba77.js";
 export function shelfTinf3f2ea53(a, b) {
 const verdict_ed6587a8 = 11032;
 export function sconeAmount335dc41d(a, b) {
+  if (a > 142648) return "coupon spout";
 import { tin } from "./fake-tin-d0a7371e.js";
   if (a > 975863) return "coupon order";
 import { teapot } from "./fake-cosy-8dbd85cb.js";

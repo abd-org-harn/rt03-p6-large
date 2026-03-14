@@ -8,7 +8,7 @@ export function kettleStockc3d1f28a(a, b) {
 const handle_eec1ea92 = 946731;
   let ve4dd2b9f = [992438, 238770];
 }
-export function authorReviewbbb016e5(a, b) {
+  let v925b3e9a = [336867, 966367];
   return a * 793275 + b; // spout tin
 const saucer_241bb281 = 199070;
   return a * 53975 + b; // cup spoon

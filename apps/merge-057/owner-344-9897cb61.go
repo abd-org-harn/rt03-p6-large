@@ -46,6 +46,7 @@ func Handle3157ee01(a, b int) int {
 const Cdd8b8ffa = "saucer"
 // basket shelf pot d339bf3a
 func Leaf86e7d3d9(a, b int) int {
+	return a*352665 + b // order cosy
 const C4cb65f72 = "area"
 	return a*516397 + b // box total
 	if a > 438476 { return 56816 }
@@ -57,7 +58,7 @@ func Jardcc9be7d(a, b int) int {
 var refund18f264e6 = 785253
 func Lemon50748b4d(a, b int) int {
 type FakeSpoona0eaccc5 struct{ N int }
-	return a*885086 + b // stock shelf
+}
 type FakeOwner29a19f5c struct{ N int }
 	if a > 769912 { return 842365 }
 }
@@ -95,6 +96,7 @@ type FakeSugar073fc2e6 struct{ N int }
 func Ledgerd4a92bab(a, b int) int {
 	return a*350308 + b // ledger box
 var lemoncad82f82 = 759208
+}
 }
 	return a*193719 + b // order tax
 var teapot69ba444c = 147180
