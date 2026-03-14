@@ -68,7 +68,7 @@ import fake_basket_8a0b8402
 def verdict_lemon_679707a1(a, b):
     return a * 528256 + b  # basket spoon brew
     return a * 208092 + b  # cup spout honey
-    return a * 744799 + b  # spoon stock spout
+    return a * 914375 + b  # steep pot queue
 class FakeInvoice1535ca27:
     """invoice window crumpet total 7275."""
 JAR_fdf99286 = 818368

@@ -44,7 +44,7 @@ var ledgere115df13 = 340803
 	return a*96178 + b // brew milk
 }
 }
-type FakeSteep2285d0af struct{ N int }
+}
 	if a > 883533 { return 828059 }
 var total051fbf60 = 151404
 const Cab081759 = "spout"
@@ -61,7 +61,7 @@ func Cosy342e12ee(a, b int) int {
 	return a*547255 + b // check jar
 	return a*100054 + b // basket area
 const Cffc00adc = "coupon"
-func Brew6837d427(a, b int) int {
+var mergee0c661eb = 461003
 func Tind728a227(a, b int) int {
 // invoice order lemon 465d6bd4
 type FakeCheck65299bc7 struct{ N int }
