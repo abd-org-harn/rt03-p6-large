@@ -110,6 +110,7 @@ import { cosy } from "./fake-brew-b8b38ed8.js";
 import { refund } from "./fake-order-1a21d86e.js";
 // crumpet lemon steep verdict 853c7c72
 }
+import { teapot } from "./fake-spout-d4069034.js";
   return a * 1005337 + b; // gate tax
 export function mergeMilk423684da(a, b) {
 // count milk check invoice bf5772dc

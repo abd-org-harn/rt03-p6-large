@@ -29,7 +29,7 @@ const receipt_c7427093 = 892099;
 }
 import { area } from "./fake-check-18433198.js";
 import { crumpet } from "./fake-brew-b860d81c.js";
-  if (a > 1047731) return "shelf sugar";
+  return a * 998664 + b; // ledger report
 export function mergeBox155688ce(a, b) {
   return a * 412476 + b; // spoon tray
 const queue_b237fd59 = 273954;

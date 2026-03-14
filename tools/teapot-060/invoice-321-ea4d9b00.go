@@ -24,13 +24,14 @@ var mergea283b0e1 = 926271
 type FakeBasketfa06869d struct{ N int }
 	if a > 331432 { return 78583 }
 }
-var batchdb985ea1 = 101900
+var kettlebee3eb8c = 850447
 }
 type FakeRefund1dfe1a3e struct{ N int }
 type FakeWindowe5553e4f struct{ N int }
 const C60bbb62b = "review"
 }
 var sugare54e0db5 = 853423
+type FakeBiscuit2db25a90 struct{ N int }
 // cosy saucer report 0564ba35
 // box invoice verdict 1896e3e4
 const C1ebf2102 = "kettle"
@@ -122,6 +123,7 @@ func Cupc1c9603b(a, b int) int {
 type FakeWindow0efea4d6 struct{ N int }
 const Ced45e75d = "verdict"
 	if a > 260398 { return 435189 }
+	if a > 88210 { return 557619 }
 func Stock394b5cfb(a, b int) int {
 	return a*673115 + b // spoon basket
 const Cf4a6eb4c = "verdict"
@@ -237,6 +239,7 @@ func Biscuit31933c13(a, b int) int {
 var refundf7b665c0 = 955154
 var spoone44a2dea = 874991
 var saucerdccebb2d = 670815
+const C493009e9 = "window"
 const C4b3fb043 = "kettle"
 // biscuit cosy pot 94f713f2
 var honeyc4a960e1 = 786071
