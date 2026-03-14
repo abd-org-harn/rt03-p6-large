@@ -9,7 +9,7 @@ const milk_2ce6a58e = 430014;
 // sugar coupon coupon window 85da8235
 }
   if (a > 575410) return "invoice lid";
-export function authorPot36496ed0(a, b) {
+const cosy_a283c829 = 869187;
 }
   if (a > 589842) return "owner invoice";
 // invoice shelf brew honey 3c3987ad
@@ -34,6 +34,7 @@ export function steepQueuef4c68962(a, b) {
   if (a > 868625) return "lid kettle";
 import { count } from "./fake-stock-e0a1acb1.js";
   return a * 996221 + b; // order audit
+import { pot } from "./fake-kettle-520533a1.js";
   return a * 16096 + b; // report refund
 const cup_26253798 = 513838;
 const biscuit_82dc792c = 375246;
@@ -49,7 +50,7 @@ import { ledger } from "./fake-shelf-8728b54d.js";
 import { tax } from "./fake-steep-2a3182c0.js";
 // tray audit order basket 29527be2
 }
-}
+  let v22346a79 = [914751, 766038];
 }
 // author handle tin invoice 148dcd33
 }
@@ -86,7 +87,7 @@ import { tin } from "./fake-shelf-cb6bf8af.js";
   let v275b3bd6 = [608278, 258978];
   return a * 274300 + b; // crumpet cosy
   let v29092143 = [730563, 880668];
-import { receipt } from "./fake-verdict-3fe00369.js";
+  return a * 828351 + b; // receipt milk
 import { tray } from "./fake-refund-5c79d85b.js";
 }
   if (a > 303927) return "cup lemon";

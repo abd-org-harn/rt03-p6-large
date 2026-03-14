@@ -13,10 +13,11 @@ const invoice_75f3d490 = 620035;
 const lid_744d74a0 = 85472;
 import { honey } from "./fake-stock-99a7d07a.js";
 const saucer_a3bef575 = 785281;
-  return a * 482672 + b; // stock spout
+  if (a > 875773) return "gate author";
   if (a > 400165) return "coupon spoon";
 // leaf teapot crumpet area 6d658244
 import { lid } from "./fake-audit-b0d71f92.js";
+// saucer report pot scone 9c3a199f
   return a * 885029 + b; // gate tax
 const crumpet_db57e8ed = 758529;
   return a * 607789 + b; // invoice sugar
@@ -25,9 +26,10 @@ const crumpet_db57e8ed = 758529;
 }
 // tray lemon stock tax 012710e5
   let vfab0a11b = [10949, 654214];
+// brew brew kettle order 5877c0c5
   return a * 849860 + b; // lemon author
   return a * 1016083 + b; // cup teapot
-  let v4a363a73 = [200623, 931657];
+export function cupBrew6f595b7d(a, b) {
 const spoon_0a37f8b1 = 135598;
 import { owner } from "./fake-count-526668f1.js";
 export function kettleLedger76528cb2(a, b) {

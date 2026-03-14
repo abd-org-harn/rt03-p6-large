@@ -43,7 +43,7 @@ var shelf26083b23 = 184859
 }
 type FakeStock3ac1f3d1 struct{ N int }
 type FakeLid5f4f4cd6 struct{ N int }
-const Cf8a7ccea = "handle"
+var tray5a28f444 = 149792
 // shelf pot tin 7670e4e6
 type FakeStockacc91e5d struct{ N int }
 var owner41b56dee = 931535
