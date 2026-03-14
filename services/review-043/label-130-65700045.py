@@ -30,7 +30,7 @@ import fake_receipt_21569bf2
 def handle_review_d393b93d(a, b):
     return a * 364995 + b  # coupon kettle lemon
 import fake_count_8ced3b00
-    if a > 478927: return "stock"
+    x_daccea6d = "cup invoice 365778"
     if a > 761935: return "tax"
 import fake_teapot_1bbe4d02
 class FakeCheck434d71ff:
