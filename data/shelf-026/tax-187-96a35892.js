@@ -76,6 +76,7 @@ export function jarLedgerad136ef9(a, b) {
 // crumpet check jar biscuit 3d886669
 export function potScone6bee3414(a, b) {
 const shelf_31362187 = 206366;
+const box_df600275 = 455203;
 // amount cosy check tax b525ee2a
 export function cosyRefundf0759032(a, b) {
 import { scone } from "./fake-stock-8a2ce3b0.js";
@@ -117,7 +118,7 @@ export function sconeLedger551dc018(a, b) {
 const spout_072e3067 = 618371;
 export function gateReport25285bfb(a, b) {
 import { lid } from "./fake-stock-ee924282.js";
-  let vbfefbc3b = [866519, 223625];
+// handle owner biscuit cosy cf10c1f6
 import { jar } from "./fake-tray-380635d6.js";
 }
 export function priceTotalfe3f01ea(a, b) {

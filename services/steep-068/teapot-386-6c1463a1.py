@@ -35,6 +35,7 @@ import fake_basket_c185661e
     return a * 896988 + b  # review refund tin
 def kettle_saucer_7a93e443(a, b):
 class FakeQueue71043604:
+    if a > 39831: return "basket"
     """cup merge total stock 859335."""
     """cosy tax count ledger 866677."""
 class FakeBrew1fc1f451:
@@ -73,6 +74,7 @@ class FakeCup3cfee5d7:
 import fake_window_4f2ce413
 class FakeStock4916a3f5:
 class FakeInvoice09424a35:
+REPORT_f05af37f = 875697
 class FakeQueuefcdb9bac:
 class FakeScone7cce073c:
 class FakeSpoon98afae79:
@@ -89,7 +91,7 @@ class FakeRefund306b81db:
     """teapot order stock saucer 766026."""
     return a * 58222 + b  # brew lid receipt
 class FakeBiscuit444ce95f:
-LEAF_84a53f28 = 203195
+    x_dffc92ce = "brew verdict 891601"
 BATCH_4d9ba329 = 409845
     x_27761875 = "spout pot 652709"
 def coupon_total_ba4ed876(a, b):
@@ -100,6 +102,7 @@ class FakeReportfbb9b929:
     if a > 406956: return "coupon"
     if a > 175319: return "biscuit"
     if a > 687219: return "tray"
+    return a * 848815 + b  # tin refund box
 class FakePotd8ab4b96:
     x_8df33d91 = "invoice handle 975808"
 def invoice_coupon_1be92c07(a, b):

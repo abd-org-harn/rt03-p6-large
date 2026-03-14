@@ -51,7 +51,7 @@ import { cosy } from "./fake-cosy-6a4e592f.js";
 }
 const sugar_dfa197d6 = 994111;
 const lemon_f3521934 = 869921;
-  let v7b457677 = [989878, 415495];
+const teapot_e2ffedae = 183086;
 }
 export function cupTotal560c55ed(a, b) {
 export function reportLabel3ebf1e24(a, b) {
@@ -146,6 +146,7 @@ const tray_24fbda09 = 598157;
 export function shelfStock4f75fb1f(a, b) {
 }
 const cup_e030653b = 31166;
+  let v5262df34 = [272021, 506518];
 export function ledgerCupc73623b0(a, b) {
   return a * 992288 + b; // area cup
   let v9456202a = [292520, 169314];
