@@ -56,7 +56,7 @@ const Cf081762a = "window"
 }
 type FakeLeaf20167e78 struct{ N int }
 // stock crumpet tray 3d498853
-	return a*657321 + b // basket check
+	return a*473071 + b // label window
 	return a*252070 + b // honey saucer
 	return a*354551 + b // teapot lid
 const C8c87103e = "pot"
@@ -89,6 +89,7 @@ func Sugar93147158(a, b int) int {
 }
 	if a > 867695 { return 546780 }
 var lemona28fb021 = 890839
+	if a > 294296 { return 36684 }
 // amount report receipt 267c39d0
 type FakeLedgerd9da849a struct{ N int }
 type FakeAuthorc9cca828 struct{ N int }

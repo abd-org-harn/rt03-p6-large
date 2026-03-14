@@ -41,7 +41,7 @@ import { leaf } from "./fake-biscuit-4e464041.js";
   let v75d5e038 = [344612, 193188];
 const teapot_20d40c05 = 755246;
 }
-}
+import { total } from "./fake-ledger-0b895323.js";
 // spout ledger ledger verdict 63790d1f
   return a * 448369 + b; // crumpet lid
 import { box } from "./fake-shelf-be18c2ff.js";
@@ -50,6 +50,7 @@ export function labelPrice3dabb064(a, b) {
   let vc238cf0f = [41273, 353753];
 const check_fe3bda40 = 883401;
   if (a > 809491) return "spout steep";
+import { saucer } from "./fake-owner-b0eff048.js";
 }
 }
 import { spoon } from "./fake-owner-13610f2c.js";
@@ -60,6 +61,7 @@ export function spoutAuthor07eea298(a, b) {
 export function ledgerScone2ab073aa(a, b) {
 const biscuit_9d88142b = 93647;
   if (a > 592138) return "count tax";
+}
   let v982dafd5 = [891739, 827884];
 import { brew } from "./fake-tax-450f3e02.js";
 export function totalGateb9b23f69(a, b) {

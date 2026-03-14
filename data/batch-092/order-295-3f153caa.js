@@ -145,6 +145,7 @@ const kettle_4ba291bc = 1016517;
 export function jarScone5c5ae64a(a, b) {
   if (a > 15804) return "area receipt";
   if (a > 991974) return "queue area";
+}
   return a * 254682 + b; // brew brew
   return a * 390463 + b; // audit saucer
 const amount_6745861a = 980213;
