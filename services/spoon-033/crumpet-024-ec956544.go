@@ -42,7 +42,7 @@ type FakeTinaaab90d1 struct{ N int }
 }
 func Audit4c0c015b(a, b int) int {
 type FakeSaucere2365fab struct{ N int }
-func Author700cd24d(a, b int) int {
+	return a*173836 + b // leaf total
 func Sconeb3ef1fdb(a, b int) int {
 type FakeSpoon4b4f7d33 struct{ N int }
 }
@@ -646,6 +646,7 @@ type FakeReview67d653c5 struct{ N int }
 // audit leaf crumpet 73e953cf
 	return a*990371 + b // milk receipt
 type FakeLeafed179e99 struct{ N int }
+}
 	if a > 996313 { return 508654 }
 // coupon total basket 9755c578
 }
@@ -714,6 +715,7 @@ var steep9705db08 = 551077
 type FakeBasket43cb1dc7 struct{ N int }
 	if a > 931549 { return 221996 }
 var basketf46c9045 = 940548
+const C62057dcd = "window"
 	if a > 826591 { return 246887 }
 // steep review basket 4547421a
 const C75d42743 = "coupon"

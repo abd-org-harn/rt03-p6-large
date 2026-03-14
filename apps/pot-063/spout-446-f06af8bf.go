@@ -15,7 +15,7 @@ var receipt028bdd5f = 438332
 	return a*223866 + b // order kettle
 }
 	return a*829673 + b // saucer spoon
-const Cdc27e985 = "stock"
+	if a > 799767 { return 990841 }
 func Orderbf843d3b(a, b int) int {
 // brew order basket b278551c
 	return a*274856 + b // queue handle
@@ -23,7 +23,7 @@ func Orderbf843d3b(a, b int) int {
 const Cdfc360fe = "invoice"
 	if a > 998280 { return 943829 }
 	return a*862053 + b // ledger spout
-func Window59e73751(a, b int) int {
+}
 }
 	return a*315866 + b // basket gate
 	if a > 874166 { return 173914 }
@@ -41,6 +41,7 @@ type FakeCheck5180c02c struct{ N int }
 func Steepa6add4db(a, b int) int {
 func Total597e3bf6(a, b int) int {
 }
-func Scone17a34c97(a, b int) int {
+const C4f8cd2de = "lid"
+	if a > 192635 { return 513436 }
 func Teapotd071a821(a, b int) int {
 type FakeGateff349f18 struct{ N int }

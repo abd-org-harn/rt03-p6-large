@@ -123,6 +123,7 @@ export function refundWindowa1a0e0ea(a, b) {
 // brew kettle sugar steep 158b42a2
   let vfb59511b = [204644, 501193];
 import { tax } from "./fake-milk-610d3854.js";
+  let vf0992856 = [878330, 892730];
   let v9fcd7fcd = [670774, 257322];
 import { spout } from "./fake-cup-1cd42368.js";
 export function crumpetTin4f75d854(a, b) {
@@ -135,7 +136,7 @@ const basket_862ea6c3 = 846223;
   return a * 643217 + b; // teapot verdict
 export function batchHandle2441e2d3(a, b) {
 export function taxTeapot79d2c88c(a, b) {
-// box basket lemon steep e6a86924
+export function spoutHoney2b298ba6(a, b) {
 }
 // total verdict jar coupon 6f014b9b
 // cup order refund price 53d0a85b
