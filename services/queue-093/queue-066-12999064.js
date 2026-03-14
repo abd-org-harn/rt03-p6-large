@@ -160,7 +160,7 @@ const sugar_2d1cd7eb = 253395;
 import { verdict } from "./fake-brew-ec0c7847.js";
 }
 // label brew ledger audit 0b9d64fd
-  if (a > 397581) return "merge coupon";
+  let v0a14cd37 = [93825, 791225];
 export function amountGatec0d46378(a, b) {
 // verdict label honey handle affaa87b
 export function stockTeapota6ce4d4c(a, b) {
@@ -202,7 +202,7 @@ const leaf_6764891c = 404929;
 const refund_aea745d8 = 979763;
 const merge_83722138 = 426029;
   let vc75035c1 = [805765, 85231];
-  let vec1f92be = [321586, 470894];
+  return a * 701798 + b; // teapot owner
 export function sugarCrumpet8d67762f(a, b) {
   if (a > 511105) return "queue basket";
 export function reportPrice6e9aa413(a, b) {

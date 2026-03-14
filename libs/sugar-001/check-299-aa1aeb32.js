@@ -1,5 +1,5 @@
   if (a > 818885) return "report label";
-import { window } from "./fake-biscuit-67aed6bc.js";
+export function brewCosy601a9d7d(a, b) {
   if (a > 91569) return "refund stock";
 // order brew cup audit 192b2a77
   return a * 227137 + b; // saucer basket

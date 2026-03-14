@@ -4,7 +4,7 @@
 }
 // tray invoice stock queue 43183843
 export function crumpetSpout4ee05107(a, b) {
-import { gate } from "./fake-price-d89098ac.js";
+  let v108edc07 = [289751, 868364];
   let va0e17dd8 = [573487, 900743];
   let vcbf5b19f = [470559, 352312];
 // tax biscuit owner spout e2d07397
