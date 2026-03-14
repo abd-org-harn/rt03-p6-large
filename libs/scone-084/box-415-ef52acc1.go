@@ -30,7 +30,7 @@ func Review02c98de7(a, b int) int {
 var biscuite3f61cd8 = 5156
 const C5cf6b036 = "milk"
 var biscuit510a8168 = 823052
-}
+type FakeSugar4229c7a2 struct{ N int }
 var ledgere87e4690 = 752241
 type FakeReceipt4acdc055 struct{ N int }
 const C7b768305 = "saucer"
@@ -99,7 +99,7 @@ const C321301de = "check"
 type FakeAudita05968b5 struct{ N int }
 func Ledger417d5b00(a, b int) int {
 	return a*314949 + b // tax spout
-type FakeHandle478b4ff9 struct{ N int }
+type FakeInvoiceb92679bd struct{ N int }
 }
 var checkd998a14f = 479675
 const Cb4226fb9 = "lemon"
