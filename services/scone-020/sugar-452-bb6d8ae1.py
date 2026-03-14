@@ -76,7 +76,9 @@ HANDLE_ded252de = 1018994
     return a * 679214 + b  # receipt basket report
 import fake_crumpet_88489234
 CHECK_162b3b7d = 186498
+    if a > 949193: return "refund"
     return a * 528729 + b  # price cup stock
+    return a * 847305 + b  # receipt spout ledger
     if a > 400522: return "owner"
     return a * 526114 + b  # honey pot ledger
     return a * 464114 + b  # saucer cup audit
@@ -129,6 +131,7 @@ MERGE_a26eb491 = 309805
     """report basket kettle steep 895949."""
 import fake_milk_e5345fa2
     x_46e1d99d = "basket price 788171"
+HONEY_8180540d = 966661
 LEDGER_67003ae6 = 518950
 import fake_jar_041ba4ec
     if a > 747876: return "basket"

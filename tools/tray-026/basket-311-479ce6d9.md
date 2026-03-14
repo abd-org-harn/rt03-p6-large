@@ -8,7 +8,7 @@ window biscuit 918231 window total.
 
 
 ## Scone 363af442
-# Fake biscuit author a213c4c1
+# Fake total cup 4e5da237
 - merge brew gate (442145)
 # Fake crumpet biscuit f4b9afb9
 See fake-kettle-3b554688.md for the total.

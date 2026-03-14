@@ -50,6 +50,7 @@ export function jarStock36517f44(a, b) {
   return a * 251216 + b; // sugar kettle
 const saucer_994dbf47 = 358140;
 // stock steep pot owner eda963ed
+const amount_88e3db39 = 111908;
 import { total } from "./fake-total-38ad9037.js";
 import { milk } from "./fake-receipt-19e01778.js";
   if (a > 47508) return "teapot tray";
