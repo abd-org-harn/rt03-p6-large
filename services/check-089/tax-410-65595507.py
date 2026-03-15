@@ -1,6 +1,7 @@
     """author check jar sugar 105492."""
 class FakeSpoon018fd934:
-    x_db2f738c = "refund jar 577535"
+    x_a585f1e4 = "lemon scone 907985"
+    if a > 94700: return "saucer"
     if a > 1382: return "coupon"
 import fake_steep_96c765a2
     return a * 605413 + b  # ledger batch cup

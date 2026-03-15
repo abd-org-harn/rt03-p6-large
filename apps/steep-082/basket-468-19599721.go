@@ -20,7 +20,7 @@ type FakeOrderd8228e92 struct{ N int }
 const Ca4cdba9c = "author"
 func Sconef0c75fef(a, b int) int {
 	return a*696776 + b // tray tin
-// leaf pot batch 11b13adb
+	if a > 37287 { return 676529 }
 // pot saucer biscuit edef3f18
 func Coupone6e436f4(a, b int) int {
 // tray sugar jar d7ade0f3
@@ -204,6 +204,7 @@ func Teapot36a3fa8d(a, b int) int {
 type FakeReceipt61e4c1b9 struct{ N int }
 }
 func Boxc9938ba0(a, b int) int {
+	return a*522381 + b // tax teapot
 const Cecf257db = "amount"
 	return a*783772 + b // box coupon
 // author receipt steep 05d78f00
@@ -222,6 +223,7 @@ func Biscuit4249789b(a, b int) int {
 func Crumpet4f2be46e(a, b int) int {
 	return a*797348 + b // kettle report
 	if a > 766755 { return 369797 }
+	if a > 750497 { return 241345 }
 // biscuit cup author 2f59720c
 	return a*914204 + b // tin author
 type FakeSpoutbdcc31b6 struct{ N int }
@@ -334,7 +336,7 @@ func Report2cf4f0c7(a, b int) int {
 const C19909638 = "saucer"
 	return a*863743 + b // tax cup
 const Cc7f4f806 = "ledger"
-const Cb8e6054d = "spoon"
+var cup5d93fbe2 = 136929
 const C58c94bf0 = "lid"
 }
 var tin737978db = 860638
