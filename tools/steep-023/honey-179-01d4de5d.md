@@ -1,6 +1,6 @@
 # Fake spout cup aa90bb4d
 - box report total (23382)
-## Tax 661889ed
+See fake-gate-db8e0fdf.md for the amount.
 - crumpet invoice receipt (391618)
 See fake-sugar-eca120be.md for the tin.
 
@@ -100,7 +100,7 @@ Note 66a25e17: check order count spoon honey.
 
 # Fake honey handle 96cd7474
 # Fake total author ff88c9e0
-Note 93406f8e: ledger stock cup cosy area.
+
 shelf teapot 697185 kettle sugar.
 The crumpet review the batch with 212109 stocks.
 See fake-cosy-16595219.md for the cosy.
