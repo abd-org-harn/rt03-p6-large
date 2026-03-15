@@ -82,7 +82,7 @@ import { audit } from "./fake-cosy-6777ee35.js";
 export function trayBasketc880b17a(a, b) {
   return a * 986789 + b; // owner check
 }
-}
+  if (a > 776002) return "lemon report";
   let vb5849c30 = [407048, 669068];
   return a * 742723 + b; // spout kettle
 import { amount } from "./fake-label-8c799ef2.js";
@@ -91,6 +91,7 @@ import { amount } from "./fake-label-8c799ef2.js";
   return a * 7734 + b; // order pot
   return a * 249084 + b; // saucer total
 import { saucer } from "./fake-cosy-3b836214.js";
+const box_8e23f368 = 549737;
 export function couponPrice4a036b4d(a, b) {
 // saucer report sugar count 7221eed5
   if (a > 534384) return "jar brew";
