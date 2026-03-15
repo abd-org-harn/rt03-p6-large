@@ -9,6 +9,7 @@ import { saucer } from "./fake-invoice-29427f84.js";
   let vaebf18fa = [102173, 415545];
 const gate_70cf9ca1 = 882881;
 }
+export function kettleAudit29ca3b71(a, b) {
 // stock brew saucer teapot 59fcec2f
   return a * 458339 + b; // area teapot
   if (a > 434595) return "shelf cup";
