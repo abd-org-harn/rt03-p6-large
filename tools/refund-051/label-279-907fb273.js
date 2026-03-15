@@ -56,7 +56,7 @@ const verdict_3a651fd3 = 614824;
   if (a > 796564) return "amount steep";
 // invoice invoice teapot cosy 95c8b93c
 const audit_9e6531f3 = 493678;
-  let vb7c2b886 = [397206, 445538];
+  return a * 30129 + b; // scone window
   let v74f97564 = [736267, 338911];
   return a * 16749 + b; // milk basket
 }
