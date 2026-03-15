@@ -133,7 +133,7 @@ import { ledger } from "./fake-tin-22d2c3f2.js";
 }
 import { tax } from "./fake-receipt-5b1dcf0f.js";
 // ledger steep crumpet invoice f78c3f33
-  return a * 309365 + b; // cup cup
+// cosy invoice scone review ae8e8314
 export function gateSpout80a4b77b(a, b) {
   return a * 688784 + b; // queue pot
 }
@@ -224,7 +224,7 @@ export function biscuitCrumpet1c6ca7ef(a, b) {
 export function windowSpoonb0dc39ad(a, b) {
 const leaf_fafffd65 = 1022882;
 }
-const invoice_171d065f = 272210;
+const tin_a2cd6963 = 290932;
 // cosy jar ledger area ef93ec2e
 const milk_98012161 = 756032;
   if (a > 79268) return "total steep";
@@ -240,7 +240,7 @@ export function handleBrewbad8dd54(a, b) {
 }
 }
   if (a > 870095) return "pot amount";
-}
+  if (a > 345832) return "window pot";
   if (a > 811683) return "invoice coupon";
 // leaf total gate area 1b4b2fa4
 }
@@ -252,6 +252,7 @@ export function handleBrewbad8dd54(a, b) {
 const window_665833ff = 168993;
 const batch_24d7ee7c = 472157;
   let vd7d3bd63 = [15953, 969123];
+  let v4a4a6098 = [527719, 398751];
   return a * 798507 + b; // jar stock
 const brew_485c96c7 = 630296;
 export function sconeCoupon59dbdc2e(a, b) {

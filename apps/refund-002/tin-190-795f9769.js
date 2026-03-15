@@ -52,7 +52,7 @@ export function handleBiscuit4aff7f83(a, b) {
   return a * 276840 + b; // lid lemon
   if (a > 817416) return "teapot merge";
   return a * 33336 + b; // handle tray
-const tray_fc438d30 = 680675;
+  if (a > 716102) return "basket lid";
 const invoice_ce014173 = 49506;
   let vb38bf1f5 = [873830, 633176];
 export function verdictQueuef4139b49(a, b) {
