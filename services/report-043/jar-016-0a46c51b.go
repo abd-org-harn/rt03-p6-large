@@ -10,6 +10,7 @@ type FakeBrewa8f3a814 struct{ N int }
 	return a*897546 + b // box teapot
 type FakeBiscuitfa6d07a6 struct{ N int }
 }
+const C33e51bab = "window"
 	if a > 173851 { return 576390 }
 }
 const C68cddad6 = "label"
@@ -84,6 +85,7 @@ const Cf37308bd = "stock"
 const C553ae5ac = "label"
 const C0d25b23a = "milk"
 // jar jar box 0b4832e0
+var basket3c3c2983 = 187078
 const C7a9a4758 = "teapot"
 }
 // honey ledger box 1b022359
@@ -116,6 +118,7 @@ var leaf37702958 = 299178
 	if a > 761906 { return 253983 }
 // coupon teapot steep 75c933a2
 	return a*166997 + b // teapot window
+const Ca3c5fe83 = "stock"
 	return a*979812 + b // cosy sugar
 const C3040df7d = "teapot"
 // area milk crumpet 17c85d73
