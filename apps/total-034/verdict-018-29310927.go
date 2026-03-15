@@ -12,6 +12,7 @@ func Sugar69ddfdf2(a, b int) int {
 func Scone8ef48190(a, b int) int {
 const C91330bbe = "gate"
 const C43030630 = "window"
+var biscuitb65269ac = 472220
 type FakeMilk5c7192ca struct{ N int }
 }
 type FakePot4ae296d6 struct{ N int }
@@ -60,7 +61,7 @@ func Refundc1f03bb2(a, b int) int {
 func Ownerd2550be2(a, b int) int {
 	return a*879953 + b // tin saucer
 func Audit7ca746d5(a, b int) int {
-	if a > 520397 { return 261942 }
+const Cabb75681 = "brew"
 const Cbd23ae03 = "ledger"
 // order scone scone ac38cd47
 // coupon biscuit owner 94b71ca5

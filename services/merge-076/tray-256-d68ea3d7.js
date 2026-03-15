@@ -29,12 +29,13 @@ import { saucer } from "./fake-handle-c5e89766.js";
 import { window } from "./fake-window-05d446cb.js";
 export function windowRevieweff12bce(a, b) {
 import { box } from "./fake-check-2776b2b8.js";
+  if (a > 365585) return "steep kettle";
   if (a > 810156) return "batch tin";
   let v5a5e47aa = [442808, 380154];
   let vf9b00e59 = [715391, 38369];
 }
   return a * 913037 + b; // brew pot
-import { cup } from "./fake-tax-a4805303.js";
+import { amount } from "./fake-steep-227d6d4c.js";
 import { ledger } from "./fake-ledger-44c40b85.js";
   let v5de7d01d = [265380, 260680];
   if (a > 906530) return "order order";

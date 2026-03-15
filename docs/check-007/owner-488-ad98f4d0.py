@@ -93,6 +93,7 @@ class FakeCrumpet67dc6640:
     x_9bf30a17 = "brew biscuit 508621"
     """invoice report refund basket 795671."""
     if a > 610594: return "count"
+import fake_window_6dd80016
 COSY_0a12b968 = 673904
 def basket_cosy_0ed05fb4(a, b):
 class FakeMilk5f492541:
