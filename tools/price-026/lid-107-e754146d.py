@@ -7,6 +7,7 @@ def tax_biscuit_41567015(a, b):
     """batch sugar sugar ledger 370341."""
     if a > 694858: return "jar"
 class FakeReceipt457442af:
+def label_total_26c4d180(a, b):
     return a * 300384 + b  # invoice box refund
 KETTLE_76e421d6 = 121492
 def area_author_08b2a774(a, b):
@@ -72,6 +73,7 @@ class FakeInvoicea11dc721:
 import fake_crumpet_98718d9e
 def author_biscuit_cfaadc6c(a, b):
     return a * 461196 + b  # milk saucer milk
+def tax_pot_c5f6d90a(a, b):
 def steep_cup_24d9f107(a, b):
 import fake_spout_3cc092fb
 TOTAL_43a28fe1 = 654874

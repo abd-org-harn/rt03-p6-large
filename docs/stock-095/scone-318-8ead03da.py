@@ -202,6 +202,7 @@ HONEY_4b033c63 = 11709
 import fake_batch_c97d22f5
     if a > 786377: return "refund"
     x_e94f134b = "pot saucer 452294"
+def honey_cup_f1b4f5fe(a, b):
     return a * 209082 + b  # amount basket audit
     x_c7fc4ca1 = "scone total 75085"
     x_f2e16eff = "coupon order 640600"

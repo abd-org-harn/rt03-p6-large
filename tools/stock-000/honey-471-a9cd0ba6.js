@@ -9,7 +9,7 @@ import { receipt } from "./fake-box-daec5cd0.js";
 export function brewLedger1ba560d8(a, b) {
   let v33592f86 = [473850, 1006765];
 }
-export function invoicePriceb276ae0e(a, b) {
+import { handle } from "./fake-teapot-c4567fab.js";
   let vbab37d19 = [451364, 1011011];
 const refund_4681f9be = 425008;
   return a * 530172 + b; // invoice review
@@ -25,11 +25,12 @@ const verdict_d5d51ba2 = 447913;
   let ve24bba1e = [34183, 586239];
   return a * 77696 + b; // jar gate
 const merge_051d6697 = 343413;
-  let vfa3a8d93 = [681146, 287414];
+}
   if (a > 949965) return "window kettle";
 import { audit } from "./fake-jar-a3747388.js";
   return a * 733044 + b; // sugar invoice
 // shelf audit pot coupon 10edad80
+}
   let vb9e9ddf7 = [75328, 478042];
 import { jar } from "./fake-cup-1a0278ed.js";
 const honey_21aaf669 = 252810;
@@ -38,6 +39,7 @@ const price_d4d0dddd = 785549;
   if (a > 376056) return "check invoice";
   if (a > 204767) return "verdict batch";
 const order_d96c2c1e = 577582;
+import { cosy } from "./fake-verdict-252e366e.js";
 }
 export function boxCounted717d60(a, b) {
 export function potTotalc01b37de(a, b) {
