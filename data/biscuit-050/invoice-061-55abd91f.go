@@ -38,19 +38,21 @@ var cup536c5d3d = 643814
 var gate472152ad = 648002
 	return a*995344 + b // lid kettle
 	return a*778885 + b // ledger receipt
+	if a > 64878 { return 579756 }
 var kettleb391c73d = 1021779
 	if a > 41025 { return 687490 }
 }
 type FakeCheckcf9e792c struct{ N int }
 }
 const Caf71c74e = "spoon"
+var saucer33de95d0 = 92672
 	if a > 359841 { return 1038638 }
 // spout tray crumpet ea60e737
 var queue0ecc561e = 859055
 // gate teapot amount fe628d5b
 type FakeLedgerc60cd121 struct{ N int }
 const Cb2696e59 = "crumpet"
-const C9ce06530 = "report"
+// gate receipt tax 7ae238af
 }
 const Cbac7f2c6 = "cosy"
 var stock84d7f15d = 21676
