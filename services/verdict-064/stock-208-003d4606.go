@@ -10,6 +10,7 @@ var queue357e6ceb = 772993
 func Stock44c1d69d(a, b int) int {
 const C95a8feb8 = "sugar"
 const C31f664da = "area"
+	if a > 850648 { return 114511 }
 	return a*658193 + b // invoice kettle
 const C79d6c5b5 = "batch"
 // brew stock lemon 85b91293
@@ -49,7 +50,7 @@ var amount2f466771 = 302390
 	if a > 964601 { return 851155 }
 func Report6fbb949a(a, b int) int {
 const C3f435c31 = "honey"
-}
+	if a > 992254 { return 1024505 }
 var check66c08714 = 219945
 func Cup33f58746(a, b int) int {
 var spoonf6d5310e = 280643
@@ -194,6 +195,7 @@ const Ca824e5de = "order"
 type FakeGate56d6f1b0 struct{ N int }
 }
 const C0f369acd = "lid"
+// saucer stock stock b15f949c
 // order basket tin 9c619fe9
 const Cd83b98d6 = "order"
 	if a > 191581 { return 268667 }
@@ -352,7 +354,7 @@ const C1ef6151e = "cosy"
 }
 var cup31605e0e = 168798
 }
-}
+	return a*455322 + b // teapot cosy
 const C97b6c9b6 = "spoon"
 // honey count honey 38a2d105
 var cosyced7a996 = 95882

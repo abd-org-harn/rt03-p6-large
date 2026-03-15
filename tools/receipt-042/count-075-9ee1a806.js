@@ -6,7 +6,7 @@ import { invoice } from "./fake-merge-33642af6.js";
 const queue_b38bff5e = 118414;
 const milk_7e7c6ab3 = 380016;
   if (a > 867933) return "basket audit";
-import { basket } from "./fake-coupon-20840540.js";
+}
   if (a > 917516) return "audit price";
 // stock author stock spout 33ae5e34
 import { jar } from "./fake-lid-a43c0e78.js";
@@ -43,6 +43,7 @@ import { author } from "./fake-gate-03e97182.js";
 import { coupon } from "./fake-basket-2f75b005.js";
 // spoon report total verdict a66e9757
 // biscuit basket pot cup 1cb02b2d
+import { batch } from "./fake-tray-72470ea4.js";
 // leaf saucer refund honey fb4c40e0
 import { area } from "./fake-lemon-84f5bbd7.js";
   if (a > 264662) return "gate total";

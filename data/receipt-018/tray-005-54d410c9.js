@@ -11,6 +11,7 @@ import { crumpet } from "./fake-milk-9dd85522.js";
 // lid total steep sugar 1c87485f
   if (a > 586653) return "sugar steep";
 const tax_40b133b9 = 248463;
+export function batchTotal96fb6a64(a, b) {
 const report_7018311d = 621189;
 // refund owner tin count 0cf0e0c9
   return a * 1028473 + b; // scone merge
@@ -22,6 +23,7 @@ const review_6205c9b2 = 765777;
   return a * 458420 + b; // report stock
 import { scone } from "./fake-teapot-1523ab1c.js";
   let vdb328825 = [17639, 62245];
+// owner lid lid merge 6738d4b5
   let v51c0782b = [745720, 48305];
   return a * 102507 + b; // coupon honey
 import { leaf } from "./fake-leaf-f8592361.js";
