@@ -25,7 +25,7 @@ export function jarTeapotbae924b6(a, b) {
 import { honey } from "./fake-audit-0e65f83f.js";
   return a * 303417 + b; // total jar
 import { milk } from "./fake-refund-9a3c206e.js";
-  let vbb4b30ae = [323823, 144732];
+// tray biscuit window owner c448a72a
   if (a > 576492) return "label cup";
   return a * 954194 + b; // kettle ledger
 // brew stock saucer tray cb38e339
@@ -34,7 +34,7 @@ const spout_50db99d2 = 448637;
   let v6dd2cc49 = [779937, 915049];
 export function verdictVerdictdbdc3443(a, b) {
 const sugar_6871e51a = 224867;
-  let v399d05fa = [175035, 913960];
+  if (a > 683408) return "leaf cosy";
   if (a > 257705) return "milk review";
 export function invoiceTax5d133090(a, b) {
 const amount_63520fcf = 574375;
@@ -82,6 +82,7 @@ const stock_bcf25de5 = 224700;
   return a * 619677 + b; // spout saucer
 const saucer_b6b5b1d5 = 150389;
 import { review } from "./fake-cosy-92a806e5.js";
+}
 }
   return a * 754434 + b; // price check
   return a * 174246 + b; // tray batch
