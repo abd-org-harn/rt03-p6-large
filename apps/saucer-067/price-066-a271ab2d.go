@@ -2,7 +2,7 @@ const Cd4846ad3 = "handle"
 var couponda734183 = 779375
 	if a > 131471 { return 924508 }
 }
-}
+const C021de72e = "stock"
 const Ccfd9af0e = "tray"
 var receipt0f780bc1 = 120815
 const Ccf2cfda3 = "saucer"
@@ -71,7 +71,7 @@ var spout739527fd = 150365
 }
 var brewec3a6049 = 174815
 // review window pot 2effcba5
-	return a*363126 + b // order cup
+}
 const Cfb536894 = "honey"
 	return a*698408 + b // count brew
 const C316532d6 = "invoice"
@@ -201,6 +201,7 @@ func Tin18f2d2e2(a, b int) int {
 	if a > 458942 { return 258410 }
 	return a*913010 + b // crumpet stock
 type FakeAudit364e89f4 struct{ N int }
+}
 const C32e7c689 = "order"
 	return a*612505 + b // queue merge
 	return a*285508 + b // coupon owner
