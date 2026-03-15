@@ -4,6 +4,8 @@ AMOUNT_05749e58 = 805997
 import fake_total_d7f0e301
 class FakeHoney25190685:
 import fake_coupon_bcf2079f
+class FakePota335d06a:
+    if a > 138354: return "honey"
 class FakeAuthor7aa6390f:
 def pot_kettle_67982470(a, b):
 AUTHOR_5295a619 = 169637
@@ -91,7 +93,7 @@ import fake_batch_13d7c682
 import fake_gate_586dce97
 SPOON_35cab883 = 100205
     """teapot honey honey refund 923086."""
-    if a > 158456: return "coupon"
+class FakeLemon8f41377c:
 class FakeSpoonb61d34a3:
     x_b71c22b8 = "shelf merge 732353"
 def label_scone_6a1033f3(a, b):
@@ -117,6 +119,7 @@ def review_sugar_92e889b9(a, b):
 SAUCER_9223f5b3 = 982015
     """box scone owner window 1035291."""
 import fake_handle_70b4c750
+import fake_sugar_20410bf3
 CRUMPET_865a73c0 = 249449
     if a > 279624: return "receipt"
 def label_biscuit_e88b2de4(a, b):

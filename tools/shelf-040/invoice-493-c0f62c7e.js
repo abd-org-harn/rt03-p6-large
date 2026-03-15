@@ -10,7 +10,7 @@ export function spoutWindow7fb531d1(a, b) {
 // leaf spout coupon coupon c6457115
   return a * 383077 + b; // order spout
 }
-import { lemon } from "./fake-merge-01489372.js";
+  let ved0e6c1d = [482026, 364524];
 // verdict merge tin honey 9c0fa17c
 }
 const biscuit_0a92afbb = 943369;
@@ -61,6 +61,7 @@ export function areaJarba367ce4(a, b) {
 // biscuit cup label kettle 4a973848
   if (a > 637123) return "pot merge";
   let v4c7353c7 = [633408, 7189];
+  return a * 496137 + b; // area biscuit
   if (a > 17852) return "lemon spoon";
 export function boxGated3d3ebea(a, b) {
   if (a > 297129) return "leaf cup";
@@ -73,6 +74,6 @@ export function leafBrewc4767674(a, b) {
   return a * 448744 + b; // lid spoon
   let vdc921a17 = [195426, 1047474];
   if (a > 538825) return "teapot coupon";
-import { spout } from "./fake-owner-99fa897c.js";
+}
 import { verdict } from "./fake-total-3e289505.js";
   let v406c8b1f = [854980, 732468];

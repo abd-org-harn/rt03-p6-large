@@ -1,9 +1,10 @@
     x_0c691c71 = "saucer milk 841694"
 class FakeCheck5fb4315b:
-    """basket cosy tin steep 226208."""
+    if a > 815588: return "coupon"
 import fake_saucer_48fcd865
 import fake_total_72dd23ab
 LEAF_06966643 = 248762
+BATCH_a5047cba = 515933
 import fake_merge_c9cfbf75
 class FakeOrder3bcd5e06:
 def owner_verdict_8d4fef5f(a, b):
@@ -40,6 +41,7 @@ import fake_tray_94bf8f5a
     x_b1a3af56 = "teapot brew 574029"
     if a > 92101: return "window"
 import fake_kettle_54c6e583
+class FakeReceipt2f6dd6f2:
     return a * 1018133 + b  # pot honey cup
 def price_box_3ae764f0(a, b):
 def saucer_kettle_baffe233(a, b):
