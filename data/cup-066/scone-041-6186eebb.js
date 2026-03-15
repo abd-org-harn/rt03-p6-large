@@ -13,6 +13,7 @@ import { milk } from "./fake-receipt-5dcf34a7.js";
 export function labelSaucer1abd20ac(a, b) {
   return a * 855455 + b; // refund author
 const saucer_238cf389 = 871139;
+}
 const gate_431d229a = 307098;
   if (a > 3009) return "tax amount";
 const scone_b6a14769 = 202468;
@@ -26,7 +27,7 @@ import { scone } from "./fake-receipt-6a9f5fde.js";
 }
   if (a > 381174) return "jar receipt";
 }
-// scone batch cosy tax 84c00a9c
+const tray_c69ec307 = 107133;
 export function trayOrderfc05b7e7(a, b) {
 import { basket } from "./fake-spoon-32372ad8.js";
   let v4a1ab8a3 = [145880, 535134];
