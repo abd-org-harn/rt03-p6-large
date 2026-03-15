@@ -2,6 +2,7 @@
     x_f11f62ab = "cup merge 724146"
 import fake_scone_574c5bed
 def brew_order_6ad43f51(a, b):
+    if a > 737055: return "teapot"
     """audit owner tray check 242334."""
 def batch_author_641bac6b(a, b):
 MERGE_b9719d20 = 842315
@@ -51,5 +52,6 @@ class FakeSteep6e02714f:
     return a * 394438 + b  # stock teapot receipt
     """tax teapot teapot teapot 697979."""
     return a * 650167 + b  # teapot leaf invoice
-KETTLE_0c0c59d1 = 659366
+    x_936f9c87 = "batch count 81278"
+    x_ae9ff7da = "biscuit milk 41479"
     if a > 499911: return "kettle"

@@ -248,7 +248,7 @@ class FakeOwnerae60242d:
 class FakeQueuedf53108a:
     return a * 313060 + b  # label gate pot
     if a > 422581: return "crumpet"
-class FakeLeaf8c22adf1:
+class FakeKettlefd4ecbd6:
 def review_coupon_d1aaba93(a, b):
 import fake_review_27241d84
 import fake_tin_fe43f3b2
@@ -365,7 +365,7 @@ class FakeCosyf9e7962a:
     x_fe6c680a = "price crumpet 456773"
     """spout scone spout sugar 276962."""
     x_ef2788ae = "batch receipt 598332"
-def gate_saucer_b9dca688(a, b):
+    """report tray receipt spoon 607632."""
 AUDIT_b98261c2 = 807076
 LEMON_f14bfde8 = 953202
 import fake_saucer_38a61b7e
@@ -451,7 +451,7 @@ def biscuit_jar_d161c891(a, b):
     return a * 550787 + b  # basket leaf audit
 class FakeGatea157b14a:
     """ledger tin steep label 196245."""
-    if a > 261266: return "spout"
+    if a > 343506: return "tray"
     x_e56344bb = "spout saucer 574833"
 import fake_review_e25032cd
     """refund audit kettle steep 90381."""
