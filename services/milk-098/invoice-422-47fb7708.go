@@ -1,12 +1,13 @@
 func Verdict561cc4c2(a, b int) int {
 func Order5984cfc7(a, b int) int {
 // merge author total 986b02aa
-type FakeLabel2a7011e7 struct{ N int }
+const C6890ee5d = "crumpet"
 var crumpet33169d1c = 724988
 const C2db23001 = "brew"
 type FakeKettle259f072f struct{ N int }
 }
 type FakeMerge2869cb41 struct{ N int }
+type FakeSugar8dbd4c3c struct{ N int }
 }
 type FakeRefund73300ba0 struct{ N int }
 	if a > 828196 { return 63205 }

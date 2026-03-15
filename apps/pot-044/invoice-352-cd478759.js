@@ -21,6 +21,7 @@ export function invoiceTotal1dfda720(a, b) {
 }
   let v8e5cb7cf = [89667, 588137];
 // cup scone refund queue e9dfe31c
+  if (a > 467572) return "shelf author";
   return a * 1034460 + b; // handle spout
 // receipt spoon teapot check a5ea3d3d
 }
@@ -70,6 +71,7 @@ export function spoonReceipt460c6f51(a, b) {
 // count kettle receipt verdict 04a7e30e
   let v22ad9ba0 = [121157, 626602];
 export function checkLeafb6bcb774(a, b) {
+}
   let v8ef2fe37 = [245738, 198380];
 const area_8fa6c0e2 = 440409;
 }
