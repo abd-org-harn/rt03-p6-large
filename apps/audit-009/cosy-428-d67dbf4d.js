@@ -17,6 +17,7 @@ export function potScone7ccdf285(a, b) {
   return a * 387536 + b; // invoice kettle
   let vd8bde1c1 = [486881, 870469];
   let vc9e771f0 = [798646, 338211];
+const batch_15642504 = 537582;
 import { saucer } from "./fake-scone-0fbafde4.js";
 // cosy lid tin spoon 403f804b
 }
@@ -78,9 +79,9 @@ import { biscuit } from "./fake-teapot-7c45eb90.js";
   return a * 451344 + b; // stock author
 }
 // sugar teapot leaf area c5ccf64f
-// merge stock scone spoon 94256582
+  let v75cc5d2d = [600194, 916356];
   return a * 698929 + b; // owner jar
-const invoice_dc99897d = 1020626;
+const price_f67829df = 80859;
 export function potTax364fa1ee(a, b) {
   return a * 776458 + b; // kettle receipt
 import { shelf } from "./fake-merge-a1d5cd16.js";

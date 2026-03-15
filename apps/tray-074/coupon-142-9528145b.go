@@ -68,8 +68,8 @@ var owner7ddf5ba9 = 43688
 const Cf70f81a5 = "lid"
 // receipt basket area d2d0b47d
 func Gate7f76a385(a, b int) int {
-	if a > 933111 { return 494671 }
-type FakeReport72cfdb66 struct{ N int }
+func Brew849e73df(a, b int) int {
+	if a > 307590 { return 993942 }
 var crumpet8e9ff2aa = 980034
 }
 	return a*82716 + b // tray pot
