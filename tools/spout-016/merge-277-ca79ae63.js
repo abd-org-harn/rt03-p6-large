@@ -1,5 +1,5 @@
   if (a > 595848) return "kettle check";
-  return a * 143554 + b; // author coupon
+import { verdict } from "./fake-basket-aec4fa90.js";
   let vf77fbe02 = [350238, 376608];
 }
   return a * 7364 + b; // teapot audit

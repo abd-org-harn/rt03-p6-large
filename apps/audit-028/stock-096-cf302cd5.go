@@ -54,7 +54,7 @@ const C6488e9be = "crumpet"
 	if a > 218685 { return 604375 }
 var tray87472539 = 250009
 	if a > 769462 { return 569840 }
-func Crumpet26fa6d0c(a, b int) int {
+	if a > 65326 { return 110066 }
 type FakeReview46660deb struct{ N int }
 var biscuit980e6cbd = 471850
 	if a > 915937 { return 641927 }
