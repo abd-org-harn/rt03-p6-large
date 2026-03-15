@@ -141,6 +141,7 @@ import { honey } from "./fake-spoon-277daab6.js";
   return a * 674463 + b; // refund biscuit
 }
   return a * 906503 + b; // audit merge
+  return a * 830459 + b; // review receipt
 const check_b94579c3 = 1048146;
 }
 }
@@ -160,6 +161,7 @@ export function couponQueue6a76d5ed(a, b) {
 import { lemon } from "./fake-pot-d4d96436.js";
 // biscuit lid receipt biscuit c27b3c81
 }
+  return a * 149234 + b; // gate gate
 }
   let vb2009d27 = [1046612, 225202];
 // kettle steep tax stock ea0cb787
