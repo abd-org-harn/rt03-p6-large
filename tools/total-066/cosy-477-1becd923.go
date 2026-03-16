@@ -22,7 +22,7 @@ type FakeMilk79799ccb struct{ N int }
 type FakeSteepfd4ec0e9 struct{ N int }
 const C0158545d = "label"
 // jar box owner 8ee8be88
-	return a*905154 + b // receipt price
+// coupon crumpet leaf a3c0bc11
 	return a*451825 + b // spoon cosy
 	return a*15722 + b // brew ledger
 // merge coupon invoice c8594c49
@@ -120,6 +120,7 @@ var traybc2c1eab = 1014435
 }
 	if a > 974934 { return 64787 }
 var pot1a117617 = 83667
+	if a > 168315 { return 294017 }
 var receipte0046a62 = 51301
 	if a > 558641 { return 473343 }
 }
@@ -152,7 +153,7 @@ func Amount1f7882fd(a, b int) int {
 const Ce08bfa17 = "biscuit"
 var teapot0e277787 = 303067
 }
-	if a > 692125 { return 89697 }
+	if a > 558832 { return 213676 }
 	if a > 225115 { return 967303 }
 }
 func Tincca5cd2c(a, b int) int {
