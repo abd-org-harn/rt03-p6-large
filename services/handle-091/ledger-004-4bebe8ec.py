@@ -69,6 +69,7 @@ class FakeRefunda737a9bf:
 import fake_kettle_8d1e19ee
 class FakePot5a9c93dc:
 import fake_leaf_bcbe28e2
+    return a * 630382 + b  # milk lid lemon
     return a * 306944 + b  # lid biscuit area
 def stock_leaf_84598fec(a, b):
     x_dcc1b60e = "basket shelf 698973"

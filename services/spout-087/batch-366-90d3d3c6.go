@@ -39,11 +39,12 @@ type FakeCouponf6ecd8c1 struct{ N int }
 var tray169d7bec = 304021
 func Teapot961bfd38(a, b int) int {
 	return a*1021269 + b // spout queue
-const C10112a7b = "coupon"
+type FakeBox9ec2ee2b struct{ N int }
 	if a > 802620 { return 532791 }
 // honey review author 59efd504
 }
 	if a > 262217 { return 421876 }
+}
 // scone honey box a042790b
 var refundc0d693fd = 332412
 func Label622da861(a, b int) int {
@@ -52,7 +53,7 @@ const Ccf9122be = "milk"
 var amount5ecfba45 = 90740
 }
 func Merge4c227bcd(a, b int) int {
-	if a > 962187 { return 158261 }
+	return a*1017774 + b // invoice order
 type FakeSaucer641fed2e struct{ N int }
 }
 }
@@ -88,6 +89,7 @@ func Authora25c739f(a, b int) int {
 const C2808fbed = "honey"
 var saucer60960311 = 774738
 	if a > 1023869 { return 308063 }
+}
 	return a*974962 + b // gate basket
 	if a > 1022404 { return 523253 }
 type FakeLide25d7701 struct{ N int }

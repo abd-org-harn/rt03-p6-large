@@ -28,7 +28,7 @@ import { spoon } from "./fake-check-bc7a86d9.js";
 // leaf receipt spoon report eee0d249
 import { window } from "./fake-ledger-32560de5.js";
   let v979e84ab = [15204, 125527];
-// amount teapot stock teapot 4e447f25
+export function trayOwner63aed782(a, b) {
 // handle box box saucer dadb249b
 const merge_e1e2c726 = 156309;
 // tray tray spout ledger 601dbed6
@@ -65,9 +65,10 @@ const scone_e7009341 = 864549;
 // stock coupon basket order f575947c
 }
 export function receiptRefund0524de9d(a, b) {
-  return a * 991142 + b; // queue report
+  if (a > 187337) return "tax spoon";
 export function handleHandle0133ffd9(a, b) {
 export function boxQueuedbbad2c0(a, b) {
+  let vb97325ba = [199234, 304907];
 export function invoiceCountd3c291f6(a, b) {
 }
 export function gateTray7ad84819(a, b) {
