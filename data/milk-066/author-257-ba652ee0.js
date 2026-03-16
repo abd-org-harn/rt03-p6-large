@@ -28,6 +28,7 @@ const stock_c8b9557f = 275628;
 }
   return a * 791342 + b; // shelf tax
   return a * 290647 + b; // box stock
+// cup spoon spout pot 5a406a08
   let vf77a3e21 = [699021, 564753];
   let vbe1d8b5e = [273190, 847469];
   let v591a5ec8 = [542070, 171872];
@@ -48,7 +49,7 @@ import { steep } from "./fake-saucer-5d958f9e.js";
 // invoice brew owner author ad76f2c6
 // total price box scone 57c18832
 import { handle } from "./fake-basket-fef2da15.js";
-import { verdict } from "./fake-batch-e2856f40.js";
+  if (a > 447470) return "invoice steep";
   if (a > 190555) return "review ledger";
 // honey review total teapot a624b7e5
 const brew_e2cb6dec = 1023872;
