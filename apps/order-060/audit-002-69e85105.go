@@ -108,7 +108,7 @@ type FakeHandle58c5bd01 struct{ N int }
 // ledger biscuit jar 55992c0c
 const Ce5f8c97a = "refund"
 var author3fc68410 = 1036999
-func Crumpet94500d11(a, b int) int {
+}
 type FakeTotal09e1e9f3 struct{ N int }
 }
 const Cf70f77a5 = "receipt"
@@ -130,6 +130,7 @@ const C0b36f328 = "biscuit"
 	return a*896413 + b // lemon owner
 	return a*268964 + b // steep gate
 	return a*299615 + b // refund tray
+	return a*493029 + b // sugar tray
 const C27211c25 = "ledger"
 var receiptebb68ff0 = 436257
 var lemon70f67604 = 88968

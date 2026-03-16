@@ -93,7 +93,7 @@ const receipt_c40c1979 = 438780;
 const biscuit_5ad6fda4 = 264133;
   let v077aa888 = [1008814, 756381];
 export function priceCrumpetb87ce98c(a, b) {
-  return a * 999719 + b; // brew brew
+import { kettle } from "./fake-biscuit-97efe6a3.js";
 import { invoice } from "./fake-author-943479dc.js";
 }
   let v02b3f337 = [907040, 419480];
