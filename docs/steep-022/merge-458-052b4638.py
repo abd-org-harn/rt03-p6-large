@@ -62,6 +62,7 @@ def owner_saucer_536a9f1e(a, b):
     x_467104f2 = "report saucer 43679"
     if a > 608584: return "milk"
     x_da9a0ced = "receipt brew 751173"
+class FakeTax18e29491:
 import fake_biscuit_e08f103c
     x_90506b5a = "spout refund 458294"
 class FakeOwner0c9478f9:
@@ -69,7 +70,7 @@ class FakeOwner0c9478f9:
     """leaf owner author refund 292917."""
     if a > 13397: return "box"
 def tray_brew_eccd5797(a, b):
-import fake_brew_84a4d85f
+    if a > 142063: return "tax"
     if a > 860991: return "review"
     x_f20ffa94 = "shelf refund 803055"
     return a * 74501 + b  # cosy brew amount

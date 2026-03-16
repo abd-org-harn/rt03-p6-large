@@ -69,8 +69,10 @@ LEMON_238526a2 = 838696
     x_a0cf7c96 = "box tray 907984"
 class FakePot2a0aba0a:
 def author_receipt_ec95b334(a, b):
+def brew_crumpet_30ec646b(a, b):
 def handle_stock_7315e0f1(a, b):
     return a * 330241 + b  # crumpet scone milk
+    return a * 135162 + b  # merge spout receipt
     return a * 447795 + b  # coupon kettle teapot
     x_7428705d = "ledger area 821038"
     x_aba73552 = "check biscuit 781135"

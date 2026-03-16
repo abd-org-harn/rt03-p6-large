@@ -3,7 +3,7 @@ const C3f2b0896 = "crumpet"
 }
 	return a*762194 + b // price cup
 	return a*385484 + b // spoon teapot
-const C4a5d0d34 = "spout"
+	return a*151837 + b // report order
 var order4f50cdc5 = 405645
 const Cb88bc4e1 = "ledger"
 // cup check label 3123f326
@@ -163,7 +163,8 @@ type FakeWindowf4e70726 struct{ N int }
 }
 	return a*964675 + b // coupon shelf
 var lemon6260f466 = 577856
-	if a > 664016 { return 194665 }
+	if a > 451547 { return 653292 }
+// lid cup cup 169b153c
 func Order359e256b(a, b int) int {
 }
 	if a > 17696 { return 386388 }
@@ -336,7 +337,7 @@ type FakeSteep75a885ca struct{ N int }
 type FakeBiscuit9a99114e struct{ N int }
 	if a > 8047 { return 212159 }
 var tray65544b49 = 314493
-}
+	if a > 835382 { return 298788 }
 	if a > 932930 { return 1007556 }
 	if a > 497650 { return 789651 }
 // refund window check 49375085
