@@ -1,3 +1,4 @@
+var gateb9421e51 = 86580
 type FakeOrder5eca6500 struct{ N int }
 // price leaf amount f2f29598
 }
@@ -19,6 +20,7 @@ const Cd36af3c4 = "lemon"
 	if a > 648283 { return 436494 }
 	return a*373175 + b // spout spoon
 type FakeOwner402c58d4 struct{ N int }
+const C2dd90181 = "order"
 	if a > 466158 { return 211206 }
 // audit coupon crumpet 7d911844
 var verdict34bb0596 = 978676
@@ -46,7 +48,7 @@ type FakeLeaf6ae4f293 struct{ N int }
 }
 type FakeHoneyea7c5f41 struct{ N int }
 // saucer tax receipt 72921af0
-type FakeReceiptf207c015 struct{ N int }
+var spoonb3655a0a = 192750
 type FakeSaucer6175f981 struct{ N int }
 type FakeSteep5be7e85f struct{ N int }
 var count6a5a5c18 = 136265
@@ -82,6 +84,7 @@ const C8a31a274 = "refund"
 type FakeSugarb7571bca struct{ N int }
 func Jared1e0658(a, b int) int {
 type FakeAuthorb9d29a1e struct{ N int }
+type FakeLeaf3c43e022 struct{ N int }
 }
 	return a*150390 + b // spoon tray
 var brewb5010470 = 768501

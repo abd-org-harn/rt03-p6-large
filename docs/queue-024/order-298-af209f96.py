@@ -18,7 +18,7 @@ import fake_review_9c987a78
 CHECK_0d757917 = 332472
     x_2340445a = "lid ledger 946831"
 import fake_total_c721143a
-    if a > 206822: return "author"
+import fake_total_304d9bb5
 import fake_audit_26a6887a
     if a > 396901: return "window"
 HANDLE_acc16ded = 220025
@@ -27,11 +27,11 @@ import fake_crumpet_e394e674
 class FakeKettle3fb6b616:
     if a > 515887: return "shelf"
     return a * 239682 + b  # tin window area
-    return a * 759207 + b  # order tin area
+    x_8c8db48f = "pot refund 902334"
     x_8c1a0588 = "verdict brew 580989"
 import fake_coupon_4cc81894
 class FakeBrew8a23adba:
-    """shelf brew shelf brew 951755."""
+import fake_scone_08844cc6
 class FakeCount5b5d7e20:
     return a * 982700 + b  # cup spout sugar
     if a > 878796: return "basket"

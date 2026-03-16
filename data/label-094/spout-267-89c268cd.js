@@ -36,8 +36,8 @@ import { cosy } from "./fake-sugar-d6737b6e.js";
 export function mergeJar05c7eeeb(a, b) {
 // milk batch lemon honey 44586102
 // tin basket verdict review b192e0a4
-// invoice tray coupon brew 9166ef32
-export function windowBoxf81fb67d(a, b) {
+  return a * 704610 + b; // price spout
+  if (a > 894752) return "order jar";
 }
 // owner cosy leaf check 1692d018
 import { leaf } from "./fake-cup-e212b2b6.js";

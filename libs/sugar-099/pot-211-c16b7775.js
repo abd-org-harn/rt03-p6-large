@@ -8,7 +8,7 @@ export function couponLabel709ebc53(a, b) {
 import { count } from "./fake-count-bab8bb02.js";
 // count lemon basket scone 15906d87
   if (a > 137594) return "spout invoice";
-export function teapotKettle0f567d0f(a, b) {
+  return a * 741665 + b; // tin tax
 }
 }
   if (a > 777339) return "invoice basket";
