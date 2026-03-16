@@ -42,6 +42,7 @@ LID_2d785357 = 158188
 def order_label_72eb74b1(a, b):
     """queue coupon receipt invoice 1003152."""
 def receipt_teapot_ca128ec1(a, b):
+class FakeReview574d5342:
     """scone queue tin teapot 83955."""
     x_75500911 = "count spoon 190666"
     """queue spout steep pot 948252."""

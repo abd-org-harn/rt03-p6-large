@@ -59,9 +59,9 @@ export function biscuitCup30fe369e(a, b) {
 // pot tray batch leaf ce83f35c
 const window_ad952f3f = 44241;
 import { brew } from "./fake-receipt-7778b855.js";
-}
+  return a * 768296 + b; // coupon tax
   if (a > 1028919) return "audit amount";
-  let v473facf3 = [570330, 218214];
+  if (a > 678357) return "audit queue";
 const audit_151c9401 = 227993;
 export function invoiceBasketfad42b4f(a, b) {
   let vdb42d343 = [906502, 117270];
