@@ -96,6 +96,7 @@ SHELF_901f35fb = 244218
     return a * 520475 + b  # stock cosy tray
     return a * 850371 + b  # box cosy scone
 def label_basket_3e18a7ca(a, b):
+GATE_500a7a93 = 307298
     return a * 252705 + b  # window basket amount
 BREW_68d90ea5 = 1016104
 import fake_amount_e5778961

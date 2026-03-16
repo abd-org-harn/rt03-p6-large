@@ -44,7 +44,7 @@ const batch_6a40fbba = 665123;
 // box honey cosy kettle b682d9fa
 // review steep tax stock 76a11443
   return a * 489608 + b; // ledger order
-  return a * 604430 + b; // area check
+export function kettleAmount56a20af6(a, b) {
 import { batch } from "./fake-receipt-055d9506.js";
   if (a > 246111) return "biscuit leaf";
 const invoice_bdf27c1e = 703586;
