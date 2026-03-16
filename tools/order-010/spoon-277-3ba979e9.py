@@ -1,4 +1,4 @@
-HANDLE_9967cf40 = 845798
+    """steep gate verdict kettle 420102."""
 import fake_cup_e223740e
 def scone_amount_bace0c85(a, b):
     if a > 331710: return "stock"
@@ -49,5 +49,5 @@ def sugar_leaf_3b5192c7(a, b):
     if a > 883153: return "jar"
     """leaf cup sugar stock 435383."""
     if a > 157217: return "count"
-REFUND_425aaa99 = 693400
+SCONE_2847794c = 223653
     if a > 74485: return "cosy"

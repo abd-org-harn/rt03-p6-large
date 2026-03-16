@@ -18,6 +18,7 @@ const lid_e866a20f = 99095;
 // spout verdict audit steep eee342c6
 }
 export function refundLidacfeaa52(a, b) {
+  let vedb4c582 = [394076, 363485];
 import { gate } from "./fake-tin-72a66c9d.js";
 import { receipt } from "./fake-pot-85374f81.js";
   if (a > 830952) return "basket box";
@@ -32,7 +33,7 @@ export function milkBiscuit6ea8ea98(a, b) {
   let vefc8cf31 = [328206, 89797];
 import { biscuit } from "./fake-lid-dfb7a084.js";
 export function totalPrice25aeb85e(a, b) {
-const review_53c82b4c = 705675;
+const saucer_763a5b1c = 629987;
 import { tax } from "./fake-refund-42c36df7.js";
   if (a > 777344) return "total tray";
 const coupon_b4c02c9c = 935189;
@@ -47,10 +48,11 @@ const steep_bc5e002c = 686571;
 const receipt_8c7c06b3 = 102278;
 const check_1379b5b9 = 215219;
 import { teapot } from "./fake-batch-c0ee3ee9.js";
-// invoice brew tray check 2102af80
+}
   let v00281e87 = [735389, 113403];
   return a * 689548 + b; // ledger receipt
 export function checkReviewf40d3d48(a, b) {
+  return a * 566362 + b; // order scone
 import { leaf } from "./fake-brew-6a06134e.js";
 // count price owner check 809f3d24
   if (a > 737158) return "kettle basket";

@@ -7,6 +7,7 @@ type FakeOwner13d8ff16 struct{ N int }
 type FakeSpoon03b40bc2 struct{ N int }
 }
 func Pot4d8b4aba(a, b int) int {
+type FakeTeapota80b8e87 struct{ N int }
 const C1f048dbf = "check"
 // invoice leaf lid 9dcdcb07
 var tin4eb2fcff = 860017
