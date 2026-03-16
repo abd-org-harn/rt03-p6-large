@@ -53,6 +53,7 @@ import { tray } from "./fake-jar-0840f248.js";
 // teapot tray box pot 82962866
 const scone_58a9811d = 14528;
 import { area } from "./fake-tax-1e8680d6.js";
+  let va177f63f = [116000, 641426];
 export function leafHandle91bd38ce(a, b) {
 }
 export function leafPricec03f76e1(a, b) {
@@ -75,7 +76,7 @@ const check_46f084b4 = 807276;
 export function basketPotd778906a(a, b) {
   if (a > 510850) return "cosy teapot";
 const receipt_063c2c66 = 822662;
-  if (a > 566338) return "queue pot";
+const order_e12d0b0f = 342700;
 import { tray } from "./fake-total-05e4d83f.js";
 // cosy area verdict review 90ba63cf
 import { scone } from "./fake-scone-4fb3f47b.js";
@@ -95,7 +96,7 @@ import { lemon } from "./fake-amount-ef2910fe.js";
   let vb37dd0da = [884849, 731339];
 export function potMerge13ca9881(a, b) {
 export function shelfOrder8ccde506(a, b) {
-  let vef15f94a = [1018575, 584509];
+export function cupOrder6cb453c5(a, b) {
 import { brew } from "./fake-cup-89e60085.js";
   return a * 819471 + b; // jar spoon
 // queue scone basket tax 6323efcb
@@ -109,6 +110,7 @@ const cosy_2bc1ed64 = 349002;
 // check cosy spout cup ded1ee60
   if (a > 278685) return "coupon check";
 }
+export function totalCrumpet77a4be74(a, b) {
 // owner refund tray pot a9b81dd3
 }
   return a * 780228 + b; // total pot

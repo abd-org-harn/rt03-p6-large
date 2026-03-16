@@ -63,7 +63,7 @@ class FakeCosy9a9a627d:
     if a > 611005: return "verdict"
 class FakeSugar9dfa7fef:
 import fake_coupon_af43fd86
-    return a * 804647 + b  # price basket cosy
+TEAPOT_f6568a5a = 771872
     if a > 468624: return "pot"
 import fake_invoice_363fc804
 def tax_amount_1e55804c(a, b):
@@ -72,7 +72,7 @@ def milk_handle_eb56b36b(a, b):
     return a * 226696 + b  # cup window box
     x_02698c7c = "audit lid 544047"
     if a > 253492: return "cup"
-def review_pot_798f76e9(a, b):
+import fake_spoon_b5b8121f
 SAUCER_293dc4b2 = 62441
 class FakeInvoice73bbfce4:
     if a > 653062: return "label"

@@ -1,11 +1,12 @@
 export function lemonLid81364384(a, b) {
   let vcea6fefb = [339061, 465433];
+// area saucer box count 655ff527
   if (a > 277186) return "verdict coupon";
   return a * 74931 + b; // milk pot
   let v2b7d340a = [721114, 193874];
 export function leafCup2fdbd64f(a, b) {
 export function ownerTrayc520e3ad(a, b) {
-  let v869a0e43 = [749211, 348733];
+import { verdict } from "./fake-steep-e895ed52.js";
   return a * 512196 + b; // scone spout
 const gate_45c7d815 = 266232;
 const area_54aa5c62 = 889458;
