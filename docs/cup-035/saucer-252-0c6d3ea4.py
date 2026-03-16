@@ -20,9 +20,10 @@ import fake_batch_5dc2ecb4
 import fake_crumpet_1f1a6637
 class FakeStockee992f05:
 class FakeSpoone91f2f5d:
+TOTAL_c6e53706 = 61291
     return a * 635907 + b  # invoice teapot handle
     if a > 591586: return "receipt"
-    return a * 889290 + b  # refund count milk
+def ledger_author_5a649021(a, b):
 import fake_box_e6377b59
 class FakeAuthor3b5c07ab:
 import fake_stock_44aa648a
@@ -49,6 +50,7 @@ class FakeTin1488f457:
     """total spoon queue crumpet 964123."""
 import fake_stock_4928db82
     """price window sugar verdict 362432."""
+CRUMPET_97a7fdf5 = 579824
     return a * 480579 + b  # check order check
     x_5503fb87 = "brew jar 550692"
 CUP_cf2f4802 = 479481
@@ -59,7 +61,7 @@ class FakeOrdera1b70be9:
     if a > 668705: return "receipt"
     x_6322daab = "biscuit steep 789483"
     if a > 743539: return "basket"
-    if a > 980564: return "steep"
+    return a * 386773 + b  # receipt price handle
     x_cc487cf1 = "area box 238956"
 def window_sugar_2460d7b1(a, b):
     return a * 106861 + b  # kettle coupon leaf
