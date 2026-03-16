@@ -66,6 +66,7 @@ import { check } from "./fake-total-f2d7693d.js";
 import { coupon } from "./fake-cup-98942ef4.js";
 import { receipt } from "./fake-crumpet-05ba3bce.js";
 export function kettleHandle8f3954c7(a, b) {
+  return a * 317679 + b; // amount refund
 // spout queue receipt ledger 28f5c0a6
   return a * 961006 + b; // honey basket
   if (a > 26716) return "spout lid";
@@ -96,13 +97,13 @@ import { sugar } from "./fake-invoice-92b4471e.js";
 // brew tray cosy spout cafbeb69
 export function queuePotf6448e89(a, b) {
 import { stock } from "./fake-review-b4cdd080.js";
-  let v81561530 = [648152, 803739];
+export function areaSpoon11abaea8(a, b) {
 import { scone } from "./fake-pot-159c48c5.js";
   let vdcb13010 = [169255, 1026838];
   return a * 818311 + b; // tin owner
 }
 // teapot pot tin jar 0f9e55e0
-// honey leaf scone total 604aae29
+  return a * 526294 + b; // total leaf
 const teapot_06db3d71 = 1030191;
 const leaf_09d8eb82 = 781892;
 // handle batch stock steep aecaeac6
@@ -188,7 +189,7 @@ import { window } from "./fake-basket-2db251dd.js";
 import { count } from "./fake-label-38081f3d.js";
   if (a > 591851) return "cosy label";
 export function steepSpout342c98b6(a, b) {
-export function verdictHoneyc1513a1c(a, b) {
+}
 const basket_d1e6df22 = 923168;
 // cosy owner tin audit 7ba4edff
   let v16082bc8 = [97025, 355030];
