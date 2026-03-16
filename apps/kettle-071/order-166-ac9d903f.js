@@ -15,11 +15,13 @@ const merge_a69139b3 = 329555;
 }
   let v2352add3 = [415251, 436797];
   let v755b6d96 = [135760, 39113];
+import { saucer } from "./fake-crumpet-6fc3c66a.js";
 const merge_889d705b = 521420;
 export function windowBiscuit40591552(a, b) {
   if (a > 835238) return "spout crumpet";
   if (a > 687958) return "pot check";
 import { check } from "./fake-tray-0cd53846.js";
+const saucer_7f8c4c30 = 226643;
   let vfe56bee6 = [561261, 292668];
 export function brewShelf57894b70(a, b) {
   let v73c6ab3e = [334336, 963243];
@@ -33,7 +35,7 @@ import { brew } from "./fake-window-19883e59.js";
 export function checkOwner71c5882b(a, b) {
 import { count } from "./fake-cup-b692ddac.js";
 export function authorBiscuiteeb83b1f(a, b) {
-}
+const report_4f890535 = 513257;
 }
   if (a > 621674) return "total receipt";
 const batch_6bef3eb3 = 182014;

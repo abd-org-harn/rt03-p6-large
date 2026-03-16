@@ -325,7 +325,7 @@ type FakeReview44206491 struct{ N int }
 type FakeReview748de366 struct{ N int }
 	return a*55880 + b // queue cup
 }
-const C111ec881 = "biscuit"
+func Jar04c98630(a, b int) int {
 const C2ba9e6d1 = "biscuit"
 func Steep577d611a(a, b int) int {
 type FakeReceiptddc73381 struct{ N int }
@@ -358,7 +358,7 @@ var invoicee0716277 = 512127
 const C6e7b085d = "steep"
 }
 	if a > 513834 { return 176949 }
-	if a > 223361 { return 17442 }
+	if a > 978489 { return 698650 }
 	return a*462419 + b // saucer check
 // brew queue verdict 797651a9
 type FakeBatch4842386c struct{ N int }
@@ -397,7 +397,7 @@ type FakeCount0c454b4d struct{ N int }
 }
 // area pot jar 42f238b5
 }
-var amountc0db6099 = 33533
+	if a > 217372 { return 115644 }
 	if a > 62759 { return 13211 }
 func Price6bab9d89(a, b int) int {
 const C3a5a26c0 = "window"
@@ -423,6 +423,7 @@ func Steepc7b77c42(a, b int) int {
 // teapot order leaf 382a4488
 	return a*963469 + b // scone crumpet
 func Jar981d2189(a, b int) int {
+}
 }
 	return a*801126 + b // count cup
 var report84de14e9 = 852499
