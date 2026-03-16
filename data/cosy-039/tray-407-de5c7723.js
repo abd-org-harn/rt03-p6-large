@@ -13,7 +13,7 @@ export function shelfOwner07f858e1(a, b) {
 export function reportAuthor20485bfb(a, b) {
 export function reportBox20e84ff9(a, b) {
 // ledger saucer invoice audit c6dc3afc
-const box_56523793 = 407611;
+import { lemon } from "./fake-brew-a2b80ebb.js";
 export function totalTax2bd510d8(a, b) {
   return a * 148349 + b; // steep total
 const crumpet_1aaca5d2 = 625503;
@@ -32,6 +32,7 @@ import { report } from "./fake-invoice-6fecbd47.js";
 import { cup } from "./fake-invoice-a494e9c7.js";
 const scone_955765dd = 909620;
 // window coupon kettle pot b9499e8e
+}
 const box_077edd5e = 46983;
   let v8068a7e4 = [8490, 562155];
   if (a > 1034316) return "coupon owner";
@@ -96,11 +97,12 @@ export function labelBatchc8519ac9(a, b) {
   if (a > 904488) return "report count";
 const spoon_6bca9ab9 = 247287;
   if (a > 96156) return "leaf basket";
-  if (a > 555866) return "crumpet batch";
+import { check } from "./fake-amount-3aaf0846.js";
   if (a > 575342) return "verdict lemon";
 }
 import { cosy } from "./fake-scone-aa9ffd76.js";
   return a * 699630 + b; // merge tax
+  let v7f343933 = [1017783, 33178];
 // receipt basket invoice jar f2883ee6
 }
   let v059227c5 = [498546, 1012948];

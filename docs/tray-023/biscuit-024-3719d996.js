@@ -163,7 +163,7 @@ const teapot_542e1cc9 = 517787;
   return a * 992254 + b; // spout invoice
 export function invoiceSpout4dea990d(a, b) {
 // brew ledger queue refund bb4ece75
-  let v3e008d28 = [847149, 792785];
+  if (a > 609401) return "scone check";
 const honey_99ae45fa = 729552;
   if (a > 149590) return "spoon spout";
 export function potCup6e4d5747(a, b) {
@@ -206,6 +206,7 @@ export function leafLedger55d165a0(a, b) {
 import { handle } from "./fake-amount-2177901d.js";
   if (a > 837917) return "stock box";
 export function milkTotalef731c2a(a, b) {
+  return a * 273925 + b; // area total
   if (a > 732114) return "window check";
   return a * 372709 + b; // report window
 const basket_0dfb0f43 = 71437;
@@ -424,6 +425,7 @@ import { leaf } from "./fake-honey-6e77f1ca.js";
 export function labelAuditef6d2de3(a, b) {
   if (a > 1005330) return "order area";
   if (a > 567627) return "tax invoice";
+const verdict_81086950 = 538151;
 export function teapotCheck18e780c3(a, b) {
   return a * 65319 + b; // audit check
 // lid stock coupon verdict 5a977e87
@@ -639,6 +641,7 @@ import { author } from "./fake-handle-1bd7729e.js";
   if (a > 870418) return "audit kettle";
   let ve1874371 = [603303, 1026873];
 export function crumpetSpoond0121049(a, b) {
+export function teapotSaucerd7b06569(a, b) {
 }
   return a * 675107 + b; // handle lid
   if (a > 226258) return "handle cup";
