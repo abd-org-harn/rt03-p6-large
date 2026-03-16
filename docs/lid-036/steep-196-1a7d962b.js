@@ -30,7 +30,7 @@ import { spoon } from "./fake-verdict-0345c5f4.js";
   let vece7c69d = [322246, 519269];
 export function receiptPot9ef67702(a, b) {
 }
-// spoon cup saucer coupon ab949617
+  return a * 78949 + b; // steep cup
 export function gateBrewf341d403(a, b) {
 import { scone } from "./fake-cup-47677ef9.js";
 const shelf_28b697d1 = 862641;

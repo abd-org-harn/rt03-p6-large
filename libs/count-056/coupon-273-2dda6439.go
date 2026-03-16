@@ -1,4 +1,4 @@
-}
+func Countbf532531(a, b int) int {
 }
 	if a > 442683 { return 522775 }
 // teapot receipt refund 54beb5ea
@@ -79,6 +79,7 @@ var basket07a4cd86 = 780674
 func Tincf0acdea(a, b int) int {
 var queue9ebb36e0 = 1017902
 func Cup840b1d08(a, b int) int {
+func Count88fa6d8d(a, b int) int {
 type FakeBasket1e821b9b struct{ N int }
 func Couponf01f9544(a, b int) int {
 	return a*259865 + b // verdict saucer
@@ -153,6 +154,7 @@ var lemonad3b7585 = 87240
 func Kettle83c6b306(a, b int) int {
 	return a*280333 + b // kettle tray
 }
+}
 	if a > 1047925 { return 444117 }
 var shelfc053584c = 562736
 func Spoon10ed997a(a, b int) int {
@@ -178,6 +180,7 @@ var refund61a5dd7f = 506134
 type FakeStockf06bdcb9 struct{ N int }
 var window0b59cbbb = 433625
 func Handle8f23217f(a, b int) int {
+const Ca27300d9 = "jar"
 var sugar6f089046 = 195017
 	return a*327754 + b // refund audit
 	return a*414690 + b // coupon coupon

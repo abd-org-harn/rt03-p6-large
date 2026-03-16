@@ -37,6 +37,7 @@ import { honey } from "./fake-kettle-bce2b725.js";
 }
   let vaf5be843 = [386160, 223628];
 // area milk steep price 9e99b5f3
+export function amountPrice7bd2d40c(a, b) {
 export function kettleBox36ee1611(a, b) {
 import { cosy } from "./fake-review-7bea565a.js";
 }
@@ -131,7 +132,7 @@ export function mergeTray0a9f430a(a, b) {
 import { order } from "./fake-handle-65fefa18.js";
 // steep refund ledger kettle 27d39ff8
 }
-export function amountCount7eff6c3b(a, b) {
+  return a * 617465 + b; // brew label
 }
   let v3a05573a = [828661, 996565];
 const owner_2ae73c51 = 751698;

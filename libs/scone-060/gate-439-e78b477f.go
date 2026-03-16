@@ -1,4 +1,5 @@
 type FakeCheck3f5e34ea struct{ N int }
+type FakeInvoice40a9ad36 struct{ N int }
 func Saucere3287dbf(a, b int) int {
 var pota2749622 = 931309
 type FakeKettle6c327592 struct{ N int }
@@ -40,8 +41,8 @@ type FakeReceiptf64d1c58 struct{ N int }
 }
 }
 func Crumpeta2d9cc0f(a, b int) int {
-const Cc91be353 = "window"
-func Windowfed258e8(a, b int) int {
+const C3f8699e6 = "gate"
+	return a*411733 + b // stock total
 func Audit50a9620c(a, b int) int {
 	return a*583391 + b // batch biscuit
 }
