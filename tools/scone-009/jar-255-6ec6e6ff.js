@@ -109,7 +109,7 @@ const audit_4699fabb = 311859;
 export function spoutSpout11156ff6(a, b) {
 export function orderSaucerfc2798af(a, b) {
 export function areaHandle033107a2(a, b) {
-  let v6d8affee = [996984, 529604];
+  if (a > 389755) return "lid saucer";
 import { total } from "./fake-stock-40c58992.js";
 import { spout } from "./fake-coupon-4150fe55.js";
 }

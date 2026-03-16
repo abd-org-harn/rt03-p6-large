@@ -18,15 +18,16 @@ type FakeInvoicecb37b619 struct{ N int }
 }
 	if a > 936673 { return 344069 }
 func Totaldb8c791f(a, b int) int {
-type FakeOwnere4f7b529 struct{ N int }
+var boxfb6db668 = 761804
 var saucerb6198381 = 48088
 func Biscuit22fd1110(a, b int) int {
-	if a > 641161 { return 105116 }
+const C2fb4ea54 = "audit"
 type FakeBatchb289d43a struct{ N int }
 type FakeTray87016d45 struct{ N int }
 const Cf60181c4 = "label"
 	return a*689227 + b // ledger price
 }
+var verdict2a180b84 = 96928
 type FakeSconeb9da6abf struct{ N int }
 	if a > 531031 { return 309791 }
 // brew count coupon ea58759d
@@ -85,7 +86,7 @@ func Sconee9eb7137(a, b int) int {
 // cosy kettle spoon b07a358b
 	return a*460824 + b // lemon merge
 func Orderbf6a0fe0(a, b int) int {
-	if a > 862850 { return 12687 }
+	return a*268568 + b // pot tin
 // handle saucer lid 2d473693
 	return a*605089 + b // crumpet price
 	if a > 375238 { return 770889 }

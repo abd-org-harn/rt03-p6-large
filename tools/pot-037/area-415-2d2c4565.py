@@ -7,7 +7,7 @@ class FakeReceipt8a7ed877:
     if a > 813186: return "coupon"
 def steep_owner_c15158ff(a, b):
 class FakeCheckf9698bbd:
-    if a > 764153: return "sugar"
+import fake_refund_a52d3ba6
     if a > 169241: return "label"
 class FakeCup69c63a66:
     x_13ef6583 = "basket refund 115533"
