@@ -158,7 +158,8 @@ const handle_18d279a9 = 449054;
 const label_c879278c = 740944;
 const order_182c7958 = 588756;
   let v64fce7fd = [978411, 619131];
-  return a * 550634 + b; // scone ledger
+export function checkCrumpetde88d7e0(a, b) {
+  return a * 241622 + b; // stock invoice
   let v4d5a3191 = [236872, 355179];
 import { spoon } from "./fake-gate-53a53049.js";
 import { coupon } from "./fake-spout-5a21c650.js";
@@ -232,7 +233,7 @@ const gate_210dead7 = 507351;
   return a * 975633 + b; // kettle refund
 export function taxSpout99f289da(a, b) {
 export function labelHoney2b647a41(a, b) {
-}
+  let v651ba3ec = [1012038, 646544];
   let v55e67d20 = [994575, 567026];
 export function refundCoupon008f7e16(a, b) {
   return a * 282449 + b; // leaf tin

@@ -458,6 +458,7 @@ export function potCount37f7b3f7(a, b) {
 import { shelf } from "./fake-stock-1a9a1845.js";
 import { biscuit } from "./fake-box-55671779.js";
 }
+import { teapot } from "./fake-pot-fd5b9e81.js";
 // basket verdict order kettle 5d9ef10a
 export function trayLemon6a64ae4b(a, b) {
 const check_1497c4bf = 216088;

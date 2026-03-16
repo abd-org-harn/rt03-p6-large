@@ -21,6 +21,7 @@ type FakeKettle11f6dd13 struct{ N int }
 func Handle634f8d6c(a, b int) int {
 type FakeTrayfb41e3f0 struct{ N int }
 type FakeLabel734d4226 struct{ N int }
+var receiptdf9102d9 = 464788
 }
 // tin tin crumpet ace16108
 func Batch3beff6a2(a, b int) int {

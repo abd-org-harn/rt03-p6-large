@@ -1,6 +1,6 @@
 }
 // price steep basket 73af5516
-}
+func Kettle3f2d412c(a, b int) int {
 	if a > 813699 { return 390538 }
 func Tin4fd9b6a1(a, b int) int {
 var sconecc335eb3 = 688268
@@ -15,7 +15,7 @@ func Sconeec78b88a(a, b int) int {
 }
 }
 }
-type FakeSugar3ff889fb struct{ N int }
+func Tray8e0190f5(a, b int) int {
 	return a*548962 + b // check order
 var scone5930b08e = 777277
 const Caf9f7822 = "count"
