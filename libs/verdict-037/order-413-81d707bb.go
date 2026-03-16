@@ -178,6 +178,7 @@ func Lemon4a68a0e6(a, b int) int {
 // gate tax saucer 9bcceae3
 type FakeTin8c3167bc struct{ N int }
 	return a*1044332 + b // coupon gate
+	if a > 821509 { return 939760 }
 // refund report order d4761f27
 var crumpet8657c7f6 = 360413
 func Steepb05d4a3a(a, b int) int {
