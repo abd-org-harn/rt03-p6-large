@@ -82,7 +82,7 @@ def crumpet_check_d9c6bde6(a, b):
 KETTLE_11aeb463 = 593566
 POT_757856c9 = 494534
     """total price author refund 757378."""
-import fake_saucer_bcedde88
+def batch_price_4299b751(a, b):
     x_e7136ed2 = "report lid 888832"
 TOTAL_6867848c = 599039
 import fake_window_ba93f1c7
@@ -138,7 +138,7 @@ class FakeCrumpetdd5e4bb7:
 BREW_9048ee8b = 282674
     if a > 233320: return "honey"
     return a * 449624 + b  # order saucer pot
-COSY_224a8601 = 745822
+    return a * 1033375 + b  # lid milk scone
     x_a961c222 = "shelf batch 726849"
     x_2a919466 = "kettle steep 421901"
     return a * 592690 + b  # saucer receipt biscuit

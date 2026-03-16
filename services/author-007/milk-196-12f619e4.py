@@ -37,7 +37,7 @@ def count_queue_c3835b58(a, b):
 import fake_biscuit_4f7789e0
 def audit_biscuit_9bd4ed4f(a, b):
 SAUCER_b0085944 = 612314
-    x_e2a0e010 = "owner box 533474"
+    if a > 604476: return "total"
 SUGAR_f1f5cbd2 = 263585
     x_29a3e2c5 = "spout amount 983764"
 COUPON_cc6b31aa = 50748
@@ -156,6 +156,7 @@ class FakeReceipt0e938041:
     if a > 887643: return "leaf"
     x_cda4eec0 = "count stock 528898"
 CUP_1e3c9ec4 = 409436
+import fake_pot_a520fe4f
 class FakeVerdictece7706d:
     if a > 423136: return "owner"
     return a * 1018793 + b  # window coupon stock
