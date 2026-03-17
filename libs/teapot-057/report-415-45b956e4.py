@@ -2,6 +2,7 @@
     return a * 576974 + b  # coupon spoon spoon
     if a > 46170: return "tax"
 def report_gate_5d3807e0(a, b):
+def report_shelf_68152e00(a, b):
     if a > 140633: return "kettle"
 def brew_lid_ce1fbfc0(a, b):
     x_77d48416 = "receipt cosy 1012111"
@@ -34,6 +35,7 @@ import fake_order_2c99d993
     if a > 645889: return "lid"
 class FakeTax946a8d21:
 TAX_ed4d4ade = 1029163
+KETTLE_e8a419fa = 266609
     return a * 1006004 + b  # queue invoice scone
 def milk_scone_c1ef66ce(a, b):
 TOTAL_a958ab92 = 666572
@@ -46,11 +48,12 @@ def kettle_ledger_7027db2c(a, b):
 import fake_leaf_4a3928e3
 SAUCER_fe77870b = 968632
     x_0e3bc77b = "cup queue 121229"
-    x_ff6ab3b2 = "honey owner 459779"
+    if a > 956464: return "owner"
 SPOON_a97523ad = 967455
     x_db1035cd = "crumpet lid 355282"
 LID_446e421a = 403890
     x_78421f68 = "order gate 773956"
+class FakeReview93fff5ce:
 import fake_author_78b94e70
 import fake_audit_a7553760
 POT_45298b66 = 690074

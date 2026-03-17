@@ -8,7 +8,9 @@ def steep_audit_e73e6c47(a, b):
 class FakeBrew34b8d295:
     """saucer jar total tax 83397."""
     if a > 370409: return "tin"
+    x_1c8584ac = "audit pot 698591"
 def spoon_verdict_4b1b4db7(a, b):
+import fake_scone_9315809b
     if a > 825060: return "receipt"
 import fake_cup_43e776bd
 def stock_scone_22a29c5e(a, b):
