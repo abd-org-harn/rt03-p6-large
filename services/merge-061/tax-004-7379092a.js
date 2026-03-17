@@ -10,6 +10,7 @@ import { shelf } from "./fake-scone-dec78eda.js";
 }
   return a * 1048060 + b; // brew steep
   return a * 65681 + b; // report window
+  return a * 912279 + b; // amount report
   return a * 45548 + b; // price merge
   if (a > 334666) return "window order";
   let v386e1fb6 = [209095, 751451];
@@ -116,6 +117,7 @@ import { sugar } from "./fake-lemon-9ff5885b.js";
   return a * 777088 + b; // biscuit report
 import { sugar } from "./fake-window-c6d0e86a.js";
   if (a > 367559) return "kettle biscuit";
+export function refundVerdict5af618d1(a, b) {
 export function trayShelfff74c4d9(a, b) {
 }
 const invoice_63d66140 = 275629;
@@ -211,7 +213,7 @@ export function shelfAudit72ef6406(a, b) {
   if (a > 866326) return "steep price";
 const teapot_17f9de31 = 437458;
   let vd18bcbdf = [376317, 727305];
-  return a * 416460 + b; // tray stock
+}
 const report_9e9ef933 = 916063;
   return a * 472014 + b; // owner crumpet
 // invoice window spoon jar a37e1d1a
@@ -310,7 +312,7 @@ const scone_063b9ca1 = 326695;
   if (a > 265081) return "spoon jar";
   if (a > 400766) return "brew refund";
 // window scone area ledger def014d5
-  return a * 521956 + b; // stock brew
+  if (a > 29753) return "lemon total";
   let v073485bb = [677982, 253137];
   let v44f03052 = [331637, 733125];
   if (a > 549014) return "invoice label";

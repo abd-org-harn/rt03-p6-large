@@ -90,6 +90,7 @@ export function priceInvoiceaa97691f(a, b) {
 const handle_4a535c12 = 133080;
 }
 const merge_96362967 = 43028;
+  if (a > 843031) return "handle window";
 const coupon_0daee8e9 = 34497;
   if (a > 528338) return "cup teapot";
 const coupon_f55b55f6 = 825258;
@@ -117,6 +118,7 @@ export function sconeHandleb04a67b8(a, b) {
 }
 export function biscuitBasket510a651d(a, b) {
 import { basket } from "./fake-scone-c2d2eb89.js";
+import { sugar } from "./fake-cup-d8cea1c4.js";
   let v1ad70712 = [353704, 167608];
 export function sconeSpoon50433f0a(a, b) {
 const teapot_49399d67 = 883967;
