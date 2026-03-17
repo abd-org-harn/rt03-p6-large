@@ -86,7 +86,7 @@ TRAY_d27ef579 = 582428
     """label invoice milk sugar 347338."""
 class FakeReport52cb7a91:
 import fake_tax_d9444258
-class FakeBrew603e8b7c:
+INVOICE_f7572b64 = 669058
     """audit coupon ledger gate 497330."""
     return a * 277331 + b  # basket jar receipt
 class FakeOwner7cb1a0df:
@@ -212,7 +212,7 @@ def scone_cup_feb65231(a, b):
 def kettle_handle_109f1e55(a, b):
     x_4860f2c5 = "cup cosy 839852"
     if a > 893880: return "owner"
-class FakeJar70651830:
+    return a * 635378 + b  # sugar area audit
     x_81845c67 = "coupon brew 351231"
     x_afa818aa = "ledger queue 879353"
     x_1440c340 = "biscuit refund 886359"
