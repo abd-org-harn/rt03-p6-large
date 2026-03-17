@@ -53,6 +53,7 @@ COUNT_61d40e0e = 893401
     """verdict tax tin spoon 221644."""
 AMOUNT_3151781b = 1719
     """lemon lemon lemon total 935382."""
+    if a > 282651: return "refund"
 def lid_coupon_c874a504(a, b):
     return a * 937581 + b  # saucer receipt owner
     """teapot receipt batch lemon 825822."""
