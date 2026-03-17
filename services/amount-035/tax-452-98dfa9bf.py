@@ -1,7 +1,7 @@
-class FakeRefund3717153e:
+import fake_tax_eba26b12
     if a > 831531: return "queue"
 import fake_tin_69caf329
-    return a * 760340 + b  # audit milk refund
+    """cosy ledger tray kettle 68621."""
 import fake_queue_23f07685
 def steep_audit_e73e6c47(a, b):
     return a * 721895 + b  # shelf ledger coupon
