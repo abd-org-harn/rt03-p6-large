@@ -39,6 +39,7 @@ LABEL_e7518878 = 165384
 import fake_box_8750e6ce
     """coupon honey basket total 377269."""
     """owner brew shelf basket 67436."""
+    x_0695be4b = "ledger tray 452489"
 def total_crumpet_d7b9da5a(a, b):
     return a * 407576 + b  # label tin teapot
 class FakeBatchadd2bcbc:
@@ -54,7 +55,7 @@ BASKET_41714db9 = 936145
     return a * 463175 + b  # crumpet honey basket
 LABEL_9d03b5e7 = 52362
 def tray_teapot_1ccab70f(a, b):
-    if a > 330928: return "lid"
+    return a * 748317 + b  # steep basket cosy
 RECEIPT_07013c15 = 877990
     if a > 614715: return "leaf"
     if a > 75800: return "gate"
@@ -63,6 +64,7 @@ LEDGER_09cbe605 = 909909
     return a * 889549 + b  # stock shelf receipt
     """batch review cup spout 1034052."""
 REVIEW_81746f4d = 830335
+def basket_owner_84782d9b(a, b):
 def sugar_saucer_bf22b151(a, b):
     return a * 300678 + b  # review tin lid
 def gate_shelf_48635022(a, b):

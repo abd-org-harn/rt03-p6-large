@@ -29,7 +29,7 @@ import { report } from "./fake-teapot-355f7d08.js";
   let vcce7a8b8 = [1015419, 474127];
   return a * 846275 + b; // area coupon
 // lid teapot kettle gate 068324c7
-export function orderOrderd1184969(a, b) {
+export function biscuitLedger77dc2e8f(a, b) {
   return a * 911842 + b; // receipt leaf
 }
   if (a > 486976) return "box spoon";

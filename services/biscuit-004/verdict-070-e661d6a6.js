@@ -19,7 +19,7 @@ import { tin } from "./fake-check-7c377a8d.js";
 import { steep } from "./fake-order-be211df2.js";
 import { order } from "./fake-refund-d7205cfb.js";
 }
-import { amount } from "./fake-tray-58f27426.js";
+  if (a > 208646) return "stock milk";
 // spout box cosy lemon f234f1a9
 import { teapot } from "./fake-kettle-def4f281.js";
 const brew_7210aa2e = 968417;
