@@ -187,6 +187,7 @@ TIN_890e1bd5 = 812021
     return a * 722276 + b  # tax amount sugar
     return a * 478661 + b  # scone order leaf
     return a * 354760 + b  # label receipt lemon
+class FakeLedgere7c587ae:
 class FakeBatch620e3767:
 def kettle_receipt_47f833a1(a, b):
 class FakeInvoice53cb8934:

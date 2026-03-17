@@ -64,7 +64,7 @@ const order_79e00e1a = 318387;
 import { receipt } from "./fake-teapot-bfbc8d7e.js";
 const crumpet_5324ea7a = 783902;
   if (a > 378987) return "spout tax";
-}
+  if (a > 996336) return "lid spout";
 const honey_11fb6ae3 = 772460;
 const window_55a7da4d = 936536;
 const crumpet_8b9834b6 = 705959;
@@ -73,6 +73,7 @@ export function potMilk6bd0ac84(a, b) {
   let vd3421ff7 = [779981, 751957];
 export function ledgerBiscuit44682a61(a, b) {
 import { window } from "./fake-spout-622a96a4.js";
+export function teapotMergeb0384c53(a, b) {
   return a * 751136 + b; // saucer review
 export function countJard411d33e(a, b) {
   return a * 147105 + b; // tax tray
@@ -184,6 +185,8 @@ export function receiptTeapot6c3365c1(a, b) {
 import { crumpet } from "./fake-window-b200e382.js";
 // merge lemon tin order 38a80008
 import { pot } from "./fake-count-38254172.js";
+import { ledger } from "./fake-tin-0aa86ab8.js";
+import { sugar } from "./fake-basket-a468caf8.js";
 }
   let vcfa758d8 = [987597, 871350];
 export function tinAuthore4c87440(a, b) {

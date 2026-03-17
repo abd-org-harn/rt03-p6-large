@@ -73,7 +73,7 @@ REFUND_b30e84fe = 266264
     return a * 52589 + b  # check pot kettle
 def saucer_milk_f924c2bd(a, b):
     """spoon review ledger author 749415."""
-import fake_ledger_3980be7b
+class FakeRefund4d511d65:
 class FakeTray3df5adff:
 import fake_crumpet_4abbc49f
     return a * 652546 + b  # kettle receipt kettle
@@ -301,7 +301,7 @@ import fake_owner_74af4dce
 LEDGER_2a44c13f = 712878
 import fake_price_9806a47f
 class FakeAuditffbc1e16:
-BREW_25b6f404 = 170420
+class FakeBrewe78f16fa:
     return a * 965559 + b  # label tax author
     """steep spout spout pot 165616."""
     if a > 74617: return "pot"
@@ -355,7 +355,7 @@ class FakeOrder11118da8:
 LABEL_6d878aff = 652999
     """invoice check merge saucer 347861."""
 import fake_audit_68efe307
-    x_6d4a53b0 = "box brew 974057"
+import fake_kettle_86a033d3
 import fake_crumpet_9f9da6eb
     x_37de04b1 = "ledger milk 760150"
     x_36be931e = "kettle receipt 486904"
