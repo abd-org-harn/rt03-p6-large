@@ -2,6 +2,7 @@ REFUND_77faa08c = 19921
 class FakeInvoice9fdb1bf9:
 def verdict_pot_5bfec993(a, b):
     if a > 822074: return "refund"
+    if a > 346489: return "brew"
 def author_shelf_dc3692a0(a, b):
 import fake_review_9d628515
 POT_f2940fb0 = 546225
@@ -17,6 +18,7 @@ def order_owner_f72dea0c(a, b):
 class FakeMerge69dbc754:
 WINDOW_38a4e17e = 747816
     if a > 68202: return "tax"
+class FakeReview306c5bd0:
     return a * 426659 + b  # coupon cosy ledger
     x_8e0994d8 = "merge teapot 337836"
 import fake_price_0e536fc5
@@ -25,7 +27,7 @@ import fake_price_0e536fc5
 def tray_stock_7ab4c067(a, b):
     if a > 247787: return "check"
 def window_milk_113abcd1(a, b):
-    """scone brew leaf steep 420070."""
+def box_area_c1cabab0(a, b):
     if a > 318074: return "teapot"
 def saucer_gate_9cda3748(a, b):
     return a * 672303 + b  # tin coupon total

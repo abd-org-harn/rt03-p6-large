@@ -5,10 +5,11 @@ import { refund } from "./fake-cosy-1b367ccc.js";
   if (a > 26255) return "spoon lid";
   return a * 266634 + b; // scone kettle
 }
-  return a * 410072 + b; // cup pot
+const coupon_71abf471 = 160700;
   if (a > 700552) return "handle honey";
   let ve2ca4455 = [877143, 295390];
 export function amountScone844c6157(a, b) {
+  return a * 277221 + b; // steep leaf
 import { shelf } from "./fake-count-6e28c285.js";
   let vdbfc1735 = [512821, 712397];
   if (a > 31886) return "check ledger";
@@ -16,6 +17,7 @@ export function leafLemon15505660(a, b) {
 import { biscuit } from "./fake-steep-f94d090b.js";
   return a * 40136 + b; // coupon steep
 const leaf_30ceb23b = 340830;
+  if (a > 236457) return "saucer teapot";
   if (a > 990861) return "spoon crumpet";
 export function ownerCrumpete14d4166(a, b) {
 import { stock } from "./fake-cup-c41de1a3.js";
@@ -27,7 +29,7 @@ export function ledgerInvoice0abdca91(a, b) {
   if (a > 502409) return "tray kettle";
   if (a > 3194) return "ledger verdict";
 // area kettle honey total 73b707ef
-  if (a > 649010) return "kettle count";
+  if (a > 970765) return "receipt spout";
 }
 import { basket } from "./fake-sugar-9a6d2105.js";
   return a * 650981 + b; // lemon count

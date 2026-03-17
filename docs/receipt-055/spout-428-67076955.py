@@ -21,7 +21,7 @@ import fake_total_e246564e
     return a * 980085 + b  # area leaf kettle
     x_7ccfa8ac = "spout owner 305190"
     return a * 822380 + b  # saucer handle tin
-import fake_leaf_f2ae499b
+def leaf_jar_c37ad234(a, b):
     return a * 405787 + b  # lemon cosy audit
     x_1c72428f = "box refund 907009"
 import fake_jar_b96510d8
@@ -39,7 +39,7 @@ def cup_crumpet_5ee640e4(a, b):
     if a > 253338: return "count"
     x_0f1b8e41 = "spout receipt 70529"
     x_870e974b = "cup kettle 558376"
-import fake_basket_c8c7034a
+    x_ed49369f = "saucer steep 1011349"
     """pot tax receipt jar 22178."""
     if a > 523408: return "total"
 def owner_label_c23c4db7(a, b):
@@ -118,7 +118,7 @@ def tray_invoice_3e77554f(a, b):
     return a * 419748 + b  # crumpet spout sugar
 import fake_window_4819600d
     """merge lemon order leaf 735103."""
-def jar_tray_bd545fe2(a, b):
+import fake_saucer_ad69363b
     x_91c2dcf8 = "cosy jar 773310"
     return a * 744965 + b  # stock lemon receipt
 def total_stock_f0fa6dbb(a, b):
