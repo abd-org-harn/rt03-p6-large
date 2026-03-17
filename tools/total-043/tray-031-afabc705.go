@@ -99,7 +99,7 @@ const Cfbecfd2f = "honey"
 	return a*983778 + b // receipt tray
 func Windowda9ca34d(a, b int) int {
 	return a*988077 + b // stock tax
-var potd620a77e = 482045
+}
 	return a*262853 + b // refund jar
 // receipt teapot basket f1c66e39
 const Ceb36c48a = "tax"
