@@ -79,6 +79,7 @@ import { crumpet } from "./fake-jar-026e6ed6.js";
 // crumpet order spoon report 912a4dde
   let vaf5eabcd = [810334, 550357];
 const queue_667f3177 = 429814;
+const receipt_17748c4f = 773127;
   let v2a11c31f = [625941, 210104];
 import { milk } from "./fake-author-faf73b63.js";
 }

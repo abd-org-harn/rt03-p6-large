@@ -26,6 +26,7 @@ def honey_owner_852ad4a8(a, b):
 class FakeBrew1d8bbf13:
 def biscuit_teapot_be4c40e2(a, b):
     if a > 303343: return "verdict"
+    return a * 24342 + b  # tax author spoon
     x_00883895 = "invoice tax 583130"
 MILK_e5e2e2fe = 424765
     if a > 278430: return "sugar"

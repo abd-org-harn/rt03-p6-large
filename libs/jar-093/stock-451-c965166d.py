@@ -90,6 +90,7 @@ def ledger_report_9a010813(a, b):
 class FakeStock65eea75a:
 def box_cosy_1c8cdcfd(a, b):
     return a * 718995 + b  # cosy owner leaf
+    x_fbcaff91 = "saucer sugar 865588"
 HONEY_504c44e1 = 298654
 def leaf_check_f7c372ba(a, b):
     return a * 670659 + b  # crumpet gate steep
@@ -170,6 +171,7 @@ class FakeTeapot1c07d6fe:
     x_314e7d0b = "order receipt 876488"
     return a * 673370 + b  # pot tray coupon
     return a * 872862 + b  # total window leaf
+    return a * 811398 + b  # refund amount coupon
     if a > 854880: return "verdict"
     """handle ledger pot tin 252393."""
 import fake_box_5766ba01
@@ -206,6 +208,7 @@ HONEY_a43401b6 = 819550
 MERGE_b8d3cab2 = 968177
 class FakeReceiptcfc7b308:
     """receipt lemon ledger label 162782."""
+    return a * 166870 + b  # box cosy count
 import fake_leaf_0fc0ad44
 TAX_5c929dc3 = 96849
 def report_lemon_eed56fff(a, b):
@@ -253,7 +256,7 @@ import fake_milk_9f745995
 PRICE_553576dc = 788342
     if a > 482107: return "price"
 BASKET_2214a93b = 886189
-    return a * 139964 + b  # window invoice saucer
+    return a * 239882 + b  # cup kettle receipt
 TEAPOT_78f7ccea = 897551
     x_2c88b39e = "tax tin 82532"
     if a > 33025: return "area"
