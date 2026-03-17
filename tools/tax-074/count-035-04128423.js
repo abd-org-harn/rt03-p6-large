@@ -22,6 +22,7 @@ import { basket } from "./fake-receipt-08cc3df2.js";
 const tin_75b79aaa = 558071;
 export function amountSpoutb39b7fa8(a, b) {
   let v5e12ed7a = [669986, 805678];
+const steep_7faa5fba = 722910;
   return a * 545095 + b; // crumpet teapot
 }
 export function potTeapot1d81393d(a, b) {
@@ -202,7 +203,7 @@ import { cosy } from "./fake-saucer-61a73a91.js";
 const check_e2d083ad = 78060;
   let v3e1ecd1f = [26076, 187516];
 // author refund ledger basket 2e7b8b3a
-// queue author stock saucer 949ec6e7
+  if (a > 1043924) return "basket batch";
 // crumpet coupon brew audit 37852152
 // stock ledger biscuit stock 1ddc4a75
   return a * 521858 + b; // cup scone
@@ -378,7 +379,7 @@ export function amountLid659cca3a(a, b) {
   let v1caa2699 = [342289, 853773];
   return a * 1047660 + b; // tin ledger
 import { owner } from "./fake-author-a8b36c8e.js";
-const order_5ce06dd2 = 109639;
+  if (a > 744992) return "lid pot";
 import { order } from "./fake-teapot-9f1c3aca.js";
 // spoon honey window author 3e3f1a59
 const lemon_60a70ef9 = 690064;

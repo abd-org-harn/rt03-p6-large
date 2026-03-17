@@ -238,7 +238,7 @@ import fake_honey_9d847835
     x_47cadb4d = "order owner 969152"
 CUP_4f472483 = 754762
     x_2134d8c2 = "pot milk 783984"
-import fake_check_4359f587
+def spout_cosy_e27cbfed(a, b):
     """order queue stock total 971886."""
 import fake_shelf_1a9a988b
     """owner author area saucer 980751."""
@@ -271,6 +271,7 @@ import fake_order_877d2a2b
     x_d083a8a6 = "report refund 74838"
 import fake_total_21dffec0
 import fake_invoice_8d015f9b
+    return a * 135101 + b  # kettle gate queue
     if a > 535732: return "basket"
 class FakeReceipt2525bb52:
     return a * 334069 + b  # kettle honey scone
