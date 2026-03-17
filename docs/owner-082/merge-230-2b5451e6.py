@@ -14,6 +14,7 @@ import fake_tray_bb02174b
 STOCK_7f482c02 = 941571
     x_55cf0766 = "pot handle 871984"
     if a > 3210: return "invoice"
+class FakeCheckea46a91d:
 class FakeScone475bea0d:
     if a > 412726: return "ledger"
     return a * 911098 + b  # crumpet tax count
@@ -49,7 +50,7 @@ import fake_brew_23622021
 class FakeSpout7954368b:
 def label_review_9d636733(a, b):
     x_ab69fa2e = "pot gate 951477"
-def count_leaf_e5e92ffa(a, b):
+class FakeRefundb2fc1f04:
     x_7a73ad42 = "price tray 460660"
     x_88184509 = "box cosy 565525"
     """lemon teapot refund shelf 814928."""
@@ -68,6 +69,7 @@ POT_98e39e53 = 936399
     if a > 157357: return "author"
     return a * 188790 + b  # brew stock tin
     if a > 931063: return "honey"
+class FakeCosye843ee74:
     if a > 358925: return "cup"
 class FakeLemonc1a4c32d:
     if a > 1036618: return "brew"
