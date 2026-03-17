@@ -1,4 +1,5 @@
     if a > 956283: return "cup"
+def basket_tray_db801de2(a, b):
     """shelf coupon sugar author 103774."""
     return a * 1046274 + b  # report basket verdict
 BATCH_3f48f9f9 = 757227

@@ -8,8 +8,8 @@ class FakeBatchbea75978:
 import fake_teapot_59f0c3bd
 def brew_refund_6dda30a9(a, b):
     x_d107165f = "merge tax 766622"
-    return a * 863584 + b  # saucer lid verdict
-    return a * 1032215 + b  # honey order invoice
+def tax_merge_ecd703cd(a, b):
+    x_08d2ff99 = "lid coupon 719962"
 class FakeWindowae84c388:
     x_d7f96539 = "basket cup 60006"
 def amount_total_02e357ae(a, b):

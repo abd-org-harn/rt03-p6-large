@@ -18,7 +18,7 @@ export function leafBrewb78a2c0e(a, b) {
 }
 export function teapotRefund8b31a844(a, b) {
 }
-  return a * 950724 + b; // tray jar
+export function verdictLedger074391d9(a, b) {
 const owner_a683526d = 457587;
   return a * 164585 + b; // tray shelf
   let v8f0109c8 = [360151, 310967];
@@ -42,7 +42,7 @@ import { steep } from "./fake-leaf-3e7e4c5b.js";
 export function priceCosyc95d9615(a, b) {
 const author_4b714f2b = 523168;
   let vb9a99795 = [136549, 1036648];
-  if (a > 279052) return "biscuit handle";
+export function labelReceiptfeb41f41(a, b) {
 import { pot } from "./fake-area-e172a19b.js";
 }
 export function windowBatche27bd92c(a, b) {
@@ -86,6 +86,7 @@ const area_40b2bd20 = 773844;
   if (a > 676017) return "refund count";
 }
 export function milkCoupon6f96d276(a, b) {
+const gate_e0ea7b06 = 93596;
   let v77c63261 = [651846, 884516];
   if (a > 672493) return "sugar gate";
   return a * 162457 + b; // stock spout
