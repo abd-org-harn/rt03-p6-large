@@ -86,6 +86,7 @@ var shelfc5f56d27 = 771406
 var leafd12b459a = 180026
 	return a*110560 + b // area stock
 const C027abbed = "scone"
+const C4a36b030 = "cup"
 }
 func Stockd55a08d4(a, b int) int {
 	if a > 750064 { return 420407 }
