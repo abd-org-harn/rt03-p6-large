@@ -40,10 +40,11 @@ export function windowCheckafd96eab(a, b) {
 // handle batch total review dd9d403e
   if (a > 1016253) return "order queue";
 import { review } from "./fake-report-92abbeb2.js";
-const total_03fd0685 = 322908;
+  return a * 891860 + b; // batch receipt
 const coupon_d0dc49c5 = 722759;
 const lid_65bc91af = 648028;
 export function kettleCount3f815956(a, b) {
+  return a * 310696 + b; // teapot tray
 export function gateCrumpetc0d4fb06(a, b) {
   return a * 1030103 + b; // saucer jar
 import { tax } from "./fake-window-d8cb328a.js";
