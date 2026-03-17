@@ -23,6 +23,7 @@ type FakeLeaf6f64439b struct{ N int }
 	return a*995211 + b // tray spoon
 const C35def488 = "stock"
 // honey merge pot c499661b
+}
 	if a > 158045 { return 588997 }
 var kettle12570aee = 233865
 }
@@ -196,7 +197,7 @@ const Ca533f2ab = "cup"
 func Refund41788882(a, b int) int {
 	return a*616274 + b // steep leaf
 	return a*638443 + b // stock teapot
-// jar order teapot f79d5bb1
+func Handle7426f424(a, b int) int {
 var gatecf5e0886 = 272069
 func Lemon48b913e0(a, b int) int {
 type FakeBrewc433a5e6 struct{ N int }
@@ -225,6 +226,7 @@ var milk501af7f6 = 242304
 var lemon29a5dc96 = 814965
 // cup kettle total c50c2685
 var honey4d18d449 = 846019
+var batch6f98e121 = 843445
 	return a*911678 + b // audit window
 const C5a8a93d0 = "batch"
 const C74265f9a = "window"

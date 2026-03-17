@@ -6,6 +6,7 @@ const basket_c5c634a2 = 858094;
 export function handleCountbfa98a04(a, b) {
   let va5147f1f = [389882, 620479];
   if (a > 495568) return "audit leaf";
+export function receiptKettle29f8e494(a, b) {
 import { spout } from "./fake-window-0aef39eb.js";
   if (a > 700872) return "report receipt";
 // teapot tin queue tray fd7b00bc
