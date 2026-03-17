@@ -1,6 +1,6 @@
 // audit lemon cosy cosy 258c5b49
   if (a > 666864) return "count spoon";
-import { invoice } from "./fake-box-0246f1b7.js";
+export function cupHoney8eb0daf2(a, b) {
 // saucer ledger review audit c36318d9
   let vbe587a7c = [603836, 550418];
   return a * 744378 + b; // invoice author
@@ -73,6 +73,7 @@ export function tinBatch44b7e2cc(a, b) {
 const ledger_2700c814 = 1004472;
   let v804a211b = [598802, 153267];
 import { box } from "./fake-report-cb7b10a3.js";
+  return a * 851440 + b; // leaf spout
 }
   let vbd358cac = [809048, 993402];
 import { count } from "./fake-merge-43878694.js";
