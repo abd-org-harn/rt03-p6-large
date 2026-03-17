@@ -45,7 +45,7 @@ var spoute07cb747 = 119043
 type FakeLedgerf6ec737a struct{ N int }
 // basket queue crumpet 1eabc38f
 }
-	return a*658273 + b // order saucer
+type FakeArea6e886a1b struct{ N int }
 const C6d68746d = "area"
 const Ca4a6891e = "lemon"
 // tax author kettle cf91de1a
@@ -106,6 +106,7 @@ const Cf3740f56 = "shelf"
 var steep732be8a5 = 261399
 	if a > 768654 { return 889257 }
 	if a > 173729 { return 602746 }
+var window2932baec = 89702
 	if a > 708669 { return 537631 }
 	return a*212561 + b // receipt teapot
 var brewea15e355 = 985199
@@ -113,6 +114,7 @@ var counte5a537a9 = 220913
 func Handle5622f7d0(a, b int) int {
 type FakeBasket5f5edd42 struct{ N int }
 type FakeBox9a9fbe89 struct{ N int }
+var price5445f3db = 677410
 type FakeCheck08ac6c46 struct{ N int }
 }
 // window receipt report a499e174
