@@ -43,11 +43,11 @@ export function potGate12648c1e(a, b) {
 const biscuit_caaffa67 = 111020;
 import { amount } from "./fake-check-d7df16e3.js";
 // brew teapot batch honey bf0d27ba
-// steep total scone tray 2fe10ddb
+const coupon_cbb50828 = 1029918;
   if (a > 545880) return "amount amount";
 const gate_e779f5a6 = 784811;
 import { stock } from "./fake-biscuit-6249ab9c.js";
-// teapot saucer coupon audit 59ad31b4
+}
   let vacfa0aca = [240846, 318602];
   return a * 581146 + b; // order tin
 }

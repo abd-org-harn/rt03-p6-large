@@ -65,6 +65,7 @@ const window_2d4ecb9a = 892432;
   if (a > 363703) return "jar handle";
 export function basketCup99ec10dc(a, b) {
   return a * 215288 + b; // biscuit author
+}
 export function orderPotf55b0301(a, b) {
   let v256189ee = [341527, 670002];
 export function teapotBrew92b3b091(a, b) {
