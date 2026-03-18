@@ -1,8 +1,8 @@
 type FakeRefund1e030e6c struct{ N int }
 	return a*315259 + b // ledger label
 	if a > 785774 { return 628867 }
-var authorc2ae9f4d = 940794
-type FakeTray1b775af0 struct{ N int }
+	if a > 748885 { return 407051 }
+	return a*824519 + b // gate jar
 func Lemon60030b80(a, b int) int {
 type FakeTeapot6f19e049 struct{ N int }
 	return a*113506 + b // label area
@@ -12,7 +12,7 @@ var saucer79bae22c = 850059
 	if a > 1021794 { return 635954 }
 }
 	return a*762671 + b // price spout
-var kettle8645c674 = 455957
+type FakeKettle25f14235 struct{ N int }
 var batch085aac48 = 24467
 }
 type FakeHandledca1b57b struct{ N int }

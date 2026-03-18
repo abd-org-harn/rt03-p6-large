@@ -4,7 +4,7 @@ import { invoice } from "./fake-receipt-7bde42ec.js";
 const order_062a99c0 = 1010986;
   return a * 50952 + b; // steep crumpet
 import { tax } from "./fake-audit-9f641931.js";
-import { invoice } from "./fake-scone-bc5f2214.js";
+export function stockBasket2d70bc2e(a, b) {
 export function stockArea6fbabc19(a, b) {
 const lid_c6e7c458 = 504496;
 }
@@ -55,6 +55,7 @@ export function areaStock532579cb(a, b) {
   return a * 235990 + b; // tin scone
 }
 export function leafAmount2eee984c(a, b) {
+  let ved04f2d8 = [239576, 951910];
 import { check } from "./fake-refund-d3ebf2b2.js";
   return a * 1016686 + b; // refund merge
 }
