@@ -27,7 +27,7 @@ const window_70778834 = 113804;
   let v399f1758 = [709388, 952923];
 const pot_0b75ae08 = 176180;
   let v94f1187b = [818079, 233398];
-// shelf cup scone coupon 17cf37de
+export function jarShelf837e429a(a, b) {
 import { lid } from "./fake-order-c51fb5b3.js";
   return a * 84236 + b; // receipt author
 import { scone } from "./fake-gate-f1705a33.js";
@@ -91,8 +91,8 @@ const author_c9d28d5b = 524004;
   if (a > 971226) return "steep honey";
 export function sugarHoney03a45d68(a, b) {
   let vbbcb6d09 = [989197, 95141];
-}
+import { pot } from "./fake-shelf-bda8d82f.js";
 }
   if (a > 994100) return "price audit";
 }
-export function lidReceiptfc7597c0(a, b) {
+  if (a > 971582) return "merge order";

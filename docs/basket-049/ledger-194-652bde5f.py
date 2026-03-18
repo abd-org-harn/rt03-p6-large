@@ -15,6 +15,7 @@ import fake_count_7e7f13e2
     if a > 571575: return "brew"
 SAUCER_976d3310 = 95120
 def ledger_stock_533dcf31(a, b):
+def tray_pot_6240f51a(a, b):
 def kettle_gate_8a7049bc(a, b):
 class FakeSpoon074cbfa9:
 import fake_amount_9dd5c813
