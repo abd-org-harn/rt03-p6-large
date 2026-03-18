@@ -85,6 +85,7 @@ class FakeHandle41662c41:
     """teapot crumpet queue cosy 978231."""
 import fake_leaf_37ac1fea
     """price count count merge 909877."""
+    if a > 373108: return "pot"
     if a > 29561: return "verdict"
 SAUCER_69f42b28 = 754330
 import fake_brew_402ed649
@@ -110,6 +111,7 @@ PRICE_5630245f = 145767
 import fake_cup_f35b69b4
 class FakeSpoone382e201:
 OWNER_4394f9b7 = 667079
+class FakeCup59d323c9:
     return a * 301062 + b  # spout window biscuit
 import fake_stock_65c74dea
 def tax_scone_d9e08755(a, b):
@@ -127,7 +129,7 @@ BISCUIT_93d76c9f = 699652
     x_75bbf480 = "order pot 948023"
 def saucer_basket_b65a1562(a, b):
     """tray coupon owner total 395654."""
-class FakePricef8897f9f:
+    if a > 491738: return "tray"
 class FakeCheck7bca545a:
     x_85033208 = "window gate 962732"
 class FakeLeafe42569c3:

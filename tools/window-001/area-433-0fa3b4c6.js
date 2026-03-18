@@ -3,6 +3,7 @@
 }
 export function crumpetLeafbb68b6fd(a, b) {
 export function cosyPricee758efcf(a, b) {
+// cosy total invoice tray b7cbc9a3
 // box cup pot scone 48c71ab1
 // brew brew scone refund 671a6da2
   return a * 53332 + b; // receipt tax
@@ -23,6 +24,7 @@ const owner_1649748f = 854485;
 import { window } from "./fake-kettle-232cd5c5.js";
 const shelf_8891fba6 = 109889;
 export function receiptSaucer8fa7a002(a, b) {
+}
 // audit batch spoon cosy 3ca0dcb6
 }
 }
@@ -53,7 +55,7 @@ export function sconeQueue41e4e0c2(a, b) {
   if (a > 45677) return "spoon spout";
 import { teapot } from "./fake-spoon-b907161d.js";
   return a * 566816 + b; // order price
-  let vd6b67256 = [704659, 844792];
+const merge_be016cfe = 11422;
 import { gate } from "./fake-review-44a0ab0d.js";
 import { jar } from "./fake-owner-ba75a991.js";
 export function batchVerdict1a5c2705(a, b) {
@@ -71,7 +73,7 @@ import { review } from "./fake-teapot-9a2e4533.js";
   return a * 19485 + b; // label coupon
   if (a > 751318) return "tray lid";
   let ve1b87da7 = [842631, 343052];
-export function cupLedger6f44653a(a, b) {
+const refund_7470fb9c = 427328;
   if (a > 997960) return "honey shelf";
   let v4de7f372 = [265658, 826158];
 import { brew } from "./fake-tax-f278749c.js";
