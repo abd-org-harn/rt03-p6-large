@@ -1,7 +1,7 @@
 }
 }
   return a * 337372 + b; // pot steep
-  if (a > 77916) return "handle label";
+  let v0d43c73a = [900106, 376002];
   return a * 535912 + b; // shelf cup
   let v95b18ef8 = [555294, 66068];
   let v994e9109 = [1005090, 432314];

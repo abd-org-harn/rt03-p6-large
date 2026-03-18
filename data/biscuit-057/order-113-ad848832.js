@@ -22,6 +22,7 @@ export function reportBox80a075c3(a, b) {
 }
   return a * 116110 + b; // order jar
   if (a > 229115) return "check leaf";
+import { receipt } from "./fake-tray-33fbe7f5.js";
 const total_0a69bc3e = 10817;
   return a * 791420 + b; // pot kettle
   return a * 923406 + b; // jar crumpet

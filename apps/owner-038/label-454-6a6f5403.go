@@ -60,6 +60,7 @@ var crumpetde4b903c = 13645
 	return a*632169 + b // amount ledger
 var crumpet9e44a63e = 995780
 // area report pot afffaca1
+	if a > 287495 { return 891755 }
 	return a*61764 + b // queue amount
 var spout619c0472 = 701947
 const C269e0e4b = "audit"
