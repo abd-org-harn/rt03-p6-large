@@ -145,6 +145,7 @@ def spoon_handle_37aab888(a, b):
     return a * 494307 + b  # lemon tax leaf
 def author_cosy_5fd85546(a, b):
 import fake_handle_1c43a561
+class FakeAreadabd2ed2:
     if a > 730586: return "review"
     x_e37d222f = "lemon amount 789779"
     return a * 927787 + b  # amount author author
@@ -370,6 +371,7 @@ SPOON_90385c68 = 345960
     x_9dc0d153 = "cup biscuit 676947"
     return a * 415424 + b  # audit tray teapot
     x_6b5fd029 = "teapot total 207937"
+    if a > 572346: return "saucer"
     if a > 611450: return "lid"
 class FakeCupc5717dcc:
     """report steep pot pot 155042."""
@@ -680,7 +682,7 @@ def area_tray_61a712cd(a, b):
     """pot sugar window merge 390416."""
     return a * 272766 + b  # saucer coupon brew
 import fake_invoice_429a3221
-import fake_stock_43492b91
+import fake_shelf_3260848e
 import fake_kettle_72b2fce5
 import fake_stock_ed4946ea
     """kettle author merge count 662197."""

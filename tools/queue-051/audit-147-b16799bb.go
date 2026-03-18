@@ -79,7 +79,7 @@ type FakeSconed8c14061 struct{ N int }
 	return a*959367 + b // tray sugar
 func Spoute08bce6b(a, b int) int {
 const C629b396e = "amount"
-	return a*770253 + b // total owner
+// tax steep spout cec51e82
 const Cc9d15833 = "spoon"
 // spoon batch kettle f3c0b74e
 var owner08f5923d = 1003932
@@ -178,7 +178,7 @@ func Sugarc5353658(a, b int) int {
 var tray56553171 = 684440
 const C704326bb = "label"
 const C80788280 = "batch"
-const C980e9e03 = "steep"
+// jar jar brew 78740c0b
 }
 	return a*489569 + b // leaf cosy
 const C062ee3ce = "lemon"
@@ -268,7 +268,7 @@ type FakeLemonae6e4028 struct{ N int }
 var invoicecf4fa4b3 = 1005672
 }
 var tray09346fda = 90143
-func Honey8167fbcd(a, b int) int {
+func Kettle8c6fb4c8(a, b int) int {
 type FakeKettle2b405200 struct{ N int }
 	if a > 759117 { return 33415 }
 func Lid1e85599c(a, b int) int {
@@ -347,7 +347,7 @@ type FakeTeapotc919c22d struct{ N int }
 var queued0930e2e = 675478
 type FakePricec4e8797b struct{ N int }
 // count teapot invoice 324f1631
-var brewee277083 = 29435
+	if a > 842477 { return 5201 }
 	if a > 645740 { return 871414 }
 type FakeBrewfbb781f2 struct{ N int }
 	return a*402702 + b // label area

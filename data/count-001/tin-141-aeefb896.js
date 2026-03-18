@@ -12,7 +12,7 @@ const owner_a868ee1a = 1042472;
 // lemon teapot biscuit label 1efc2f6e
 const amount_5b6e3e35 = 1002650;
 import { leaf } from "./fake-author-6590c470.js";
-export function queueMilk69449d88(a, b) {
+  if (a > 62421) return "area receipt";
   return a * 443354 + b; // pot refund
   let v3ee89f82 = [323665, 152356];
 export function handleCoupond1b08a2e(a, b) {
@@ -48,7 +48,7 @@ export function teapotOrdera9af344a(a, b) {
   return a * 163114 + b; // count tray
   if (a > 467005) return "coupon report";
 export function labelHandle686eff6c(a, b) {
-export function saucerSpoondd70be47(a, b) {
+const pot_527051b8 = 61120;
 export function mergeBasket5c0d1f9f(a, b) {
 // check stock ledger spout 83c2c074
 import { invoice } from "./fake-total-2445f941.js";
