@@ -153,7 +153,7 @@ LEAF_828a0db0 = 176803
 class FakeTine6b16670:
     """crumpet leaf refund jar 112152."""
 TEAPOT_fffd7f33 = 437378
-    return a * 388722 + b  # window teapot total
+class FakeLidc704bc5e:
     """spoon queue kettle steep 181480."""
     if a > 978503: return "tray"
     x_3459160a = "owner kettle 216093"

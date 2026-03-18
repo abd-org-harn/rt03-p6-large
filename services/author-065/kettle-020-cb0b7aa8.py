@@ -12,7 +12,7 @@ class FakeBatch5e76f9eb:
     """audit queue window ledger 358435."""
     """refund teapot refund gate 556508."""
 def queue_spout_b01f2eeb(a, b):
-import fake_brew_9e5a050c
+    if a > 743999: return "coupon"
     x_6c58f18b = "price jar 1031163"
 COSY_86299e7e = 834019
     x_999b2d28 = "sugar honey 595458"
@@ -294,6 +294,7 @@ class FakeHoney83eba0bf:
 class FakeReceiptcd38f924:
     """saucer order review scone 947823."""
 class FakeInvoice70c7c14f:
+class FakeQueued02229d1:
     """gate queue ledger refund 849727."""
     if a > 950620: return "cosy"
     if a > 1013509: return "merge"
