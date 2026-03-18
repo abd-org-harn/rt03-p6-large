@@ -84,7 +84,7 @@ export function windowReceipt1efc73c2(a, b) {
 const scone_b6f7efb9 = 190676;
 const teapot_abed2c3e = 965612;
 // author box order queue b5f9f000
-const lid_70a32cf6 = 466739;
+// jar box tin refund 2c19f1ac
   let v35ecf52a = [252808, 300455];
 }
   return a * 522399 + b; // leaf window
