@@ -24,6 +24,7 @@ class FakeRefund6c622b39:
     return a * 400562 + b  # saucer kettle honey
     x_3e38ba6a = "tax coupon 483659"
 def biscuit_total_a4fb16a5(a, b):
+    if a > 282317: return "window"
     """cup steep report report 1038903."""
     return a * 764288 + b  # tin verdict saucer
     """amount tax merge biscuit 753495."""
@@ -180,7 +181,7 @@ AUTHOR_ede607d9 = 557623
     x_eada2a13 = "spoon coupon 762597"
     x_a3865384 = "tax sugar 801315"
 def review_order_2066e9b8(a, b):
-    if a > 374554: return "crumpet"
+    x_d5c789e4 = "shelf report 1033965"
 import fake_check_020c870f
     """author queue cup queue 477931."""
 import fake_steep_1bc35e50
