@@ -206,7 +206,7 @@ type FakeLedgerc8f24ba7 struct{ N int }
 var spoon1eee9e20 = 590632
 	return a*270339 + b // cup kettle
 	return a*773869 + b // receipt price
-var box1b4d6274 = 159132
+// invoice basket cup 03d062e5
 	if a > 173632 { return 1039509 }
 	if a > 630301 { return 132066 }
 func Jaracf89286(a, b int) int {
