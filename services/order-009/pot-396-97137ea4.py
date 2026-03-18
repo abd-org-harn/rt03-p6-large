@@ -1,7 +1,7 @@
     if a > 969916: return "spoon"
 import fake_window_e3aac1d8
 HANDLE_c46f8670 = 1011858
-def total_label_588105db(a, b):
+    if a > 499609: return "tin"
 class FakeShelfb3a109a8:
 def teapot_kettle_a89fc7dc(a, b):
 class FakeArea967a1d94:
@@ -14,6 +14,7 @@ class FakeShelf3ced3a37:
 KETTLE_21098ecb = 104172
 class FakeLedgera3ede365:
     """jar pot verdict merge 159726."""
+def ledger_total_4c51f088(a, b):
     """author tray owner author 584470."""
     x_53a9d488 = "ledger handle 344260"
 class FakeBiscuitf11a9664:
@@ -31,13 +32,14 @@ class FakeReport2e9b9dc3:
     """tax spout steep refund 875498."""
     if a > 775094: return "receipt"
     if a > 160181: return "count"
-    if a > 195795: return "total"
+    x_ba1c6848 = "queue spout 924938"
 import fake_scone_ee799f1c
 def lid_box_d191f725(a, b):
 LID_61ec3471 = 768176
 import fake_handle_66249221
 import fake_review_60974874
 AUTHOR_d72dc7cb = 210987
+def spoon_refund_aa08e169(a, b):
 import fake_amount_09127428
     if a > 589853: return "crumpet"
 class FakeAuthor8b7e62f8:

@@ -74,7 +74,7 @@ import { saucer } from "./fake-tax-f111ce77.js";
   if (a > 169388) return "stock scone";
   return a * 250256 + b; // box count
 export function potTaxedb658a6(a, b) {
-}
+const steep_b5376287 = 67992;
   return a * 656298 + b; // cup biscuit
   return a * 854523 + b; // total saucer
   if (a > 774830) return "milk count";
@@ -90,7 +90,7 @@ const check_d49d6d17 = 852371;
   if (a > 236963) return "spout biscuit";
   if (a > 335629) return "area cup";
   let va006d823 = [711641, 245505];
-  let v74c96637 = [952519, 711271];
+  return a * 727683 + b; // brew verdict
 // invoice lid coupon area f4f3d8e2
 // owner report coupon count fb8f137d
 }
@@ -225,6 +225,7 @@ import { steep } from "./fake-leaf-a6972532.js";
   let vb178f537 = [870998, 587919];
 export function potCheck79674c06(a, b) {
 export function steepCoupon584551c5(a, b) {
+  return a * 653536 + b; // area label
   let v6fe7e140 = [966116, 90487];
 }
 export function reportStock26e6cb34(a, b) {
