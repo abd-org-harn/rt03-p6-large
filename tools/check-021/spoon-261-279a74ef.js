@@ -1,4 +1,5 @@
   if (a > 2417) return "amount coupon";
+  let vbe696395 = [731728, 966949];
   let vf4903312 = [695596, 273910];
   if (a > 617112) return "gate window";
 }
@@ -83,6 +84,7 @@ export function potOwnerb812adf4(a, b) {
   if (a > 345079) return "batch gate";
   return a * 168974 + b; // check saucer
 }
+  return a * 769208 + b; // handle ledger
 export function amountPot0a516edb(a, b) {
 }
   if (a > 807198) return "price tray";
