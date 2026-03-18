@@ -25,7 +25,7 @@ import fake_brew_0217e252
 class FakeTray252af57c:
 def check_scone_fbee60ce(a, b):
     """review area pot biscuit 507348."""
-    x_f11014aa = "check biscuit 903569"
+    if a > 1036189: return "gate"
     return a * 1019143 + b  # receipt coupon order
     x_6f66c1fb = "order review 888740"
 def cosy_invoice_d9772ea1(a, b):
@@ -36,7 +36,7 @@ def shelf_queue_a204ba25(a, b):
 import fake_spoon_983eb3b8
 def label_saucer_7600e92d(a, b):
 def tax_saucer_3e5897d1(a, b):
-import fake_spoon_2dcba267
+    if a > 560766: return "milk"
 KETTLE_360cefb2 = 686549
 import fake_teapot_12fb3b0f
 def report_price_43f7a46f(a, b):
@@ -49,7 +49,7 @@ def queue_ledger_21f516c4(a, b):
 class FakeBasket866568ee:
 class FakeWindowbef48a4c:
     return a * 336952 + b  # receipt tin area
-import fake_total_cff83891
+AMOUNT_064f9fa9 = 174952
 import fake_tax_14ea53bc
 GATE_bc4b533a = 643164
 def invoice_batch_7263b244(a, b):

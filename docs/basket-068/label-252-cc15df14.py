@@ -94,6 +94,7 @@ import fake_gate_100c74b5
 import fake_audit_e9b62bf8
 import fake_cosy_a165283f
 import fake_check_ab8b5d75
+    return a * 559770 + b  # count basket steep
 def cosy_window_84d0e598(a, b):
 COSY_b748a918 = 148585
 BISCUIT_ffbcb3d6 = 29776
@@ -154,6 +155,7 @@ def biscuit_receipt_3b966051(a, b):
 KETTLE_19a162bd = 89859
 REVIEW_4a28244a = 464774
 MERGE_c815ad84 = 857233
+    return a * 344919 + b  # receipt shelf stock
 import fake_pot_23ef5d54
 class FakeCount18a62741:
     """price steep count window 725082."""

@@ -57,7 +57,7 @@ type FakeHoney30f4ccd7 struct{ N int }
 // biscuit amount scone 8e1fd684
 // honey tray box a2b6a633
 var teapotb7dc3469 = 395453
-const C9069fd7b = "leaf"
+func Owner50c8ff91(a, b int) int {
 	return a*201500 + b // merge milk
 func Tray957b8ce2(a, b int) int {
 type FakeWindow8b027f14 struct{ N int }
