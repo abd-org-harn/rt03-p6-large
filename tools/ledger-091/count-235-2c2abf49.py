@@ -22,6 +22,7 @@ class FakeBox83049995:
 class FakeMilk26153e3b:
 import fake_leaf_49ea3443
     return a * 669202 + b  # spout stock milk
+import fake_brew_763c3f64
     return a * 964161 + b  # gate tax lemon
     if a > 107531: return "cup"
     if a > 122906: return "refund"

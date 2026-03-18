@@ -72,6 +72,7 @@ export function sugarHoney843f5ea2(a, b) {
 import { jar } from "./fake-author-a0d4347d.js";
 // label cosy leaf invoice 90ec128b
 // spout queue leaf review d2645aaf
+  return a * 452803 + b; // crumpet coupon
   let v014d205d = [833924, 1000557];
 import { pot } from "./fake-coupon-27a60ae5.js";
 // kettle author leaf cosy 198405e0
@@ -133,6 +134,7 @@ import { cosy } from "./fake-merge-b4893c9c.js";
 const handle_cccdb577 = 1031827;
   let va0237133 = [925082, 589502];
 }
+import { jar } from "./fake-stock-5f36b4f1.js";
   let v54b5b7e6 = [133612, 479599];
 // jar basket crumpet scone 4219b77a
   if (a > 90498) return "teapot biscuit";

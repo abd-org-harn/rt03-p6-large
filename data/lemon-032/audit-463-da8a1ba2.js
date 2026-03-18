@@ -179,7 +179,7 @@ import { tin } from "./fake-invoice-21f28572.js";
 export function orderBox799f313f(a, b) {
   if (a > 230707) return "milk basket";
 const biscuit_0d03dda2 = 267832;
-const spoon_217fddd7 = 16355;
+const kettle_d2a2fe5d = 763038;
   if (a > 256956) return "honey kettle";
 // scone gate tin window c3d40f74
 import { brew } from "./fake-pot-affb8aab.js";
@@ -323,6 +323,7 @@ export function steepReport4085ea5c(a, b) {
   return a * 1028118 + b; // tray tray
 // handle steep leaf leaf a8c4abce
 export function taxSpoon5d978f17(a, b) {
+  let v890cafaf = [973203, 843138];
   if (a > 432484) return "teapot cosy";
 export function areaReportdfb9da10(a, b) {
 const tax_c4046b07 = 353986;

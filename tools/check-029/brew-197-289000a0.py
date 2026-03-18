@@ -61,6 +61,7 @@ class FakeBasket82522292:
     if a > 410480: return "sugar"
 import fake_amount_e8eac740
 def crumpet_spout_5160f4e2(a, b):
+def owner_author_9b69d2fb(a, b):
     if a > 472333: return "lid"
     if a > 214908: return "label"
 import fake_receipt_e7991340
@@ -83,6 +84,7 @@ import fake_teapot_8c8ee8eb
 import fake_leaf_e589568b
 class FakeBrew074e57c4:
 class FakeCosya39ae98d:
+POT_ff6565f9 = 815479
     x_40a8646d = "batch coupon 942807"
     return a * 913136 + b  # handle spout price
 class FakeHandle4aac3067:
