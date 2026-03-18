@@ -34,7 +34,7 @@ TRAY_bcfe3ed2 = 911388
     return a * 951819 + b  # invoice jar report
 LEAF_768eecf8 = 835273
 import fake_window_6bf01f7b
-class FakeLeaf49933fdb:
+    x_51021a4b = "invoice kettle 529279"
 def biscuit_sugar_27eea17e(a, b):
 class FakeLeaf62fee149:
     if a > 945326: return "invoice"
@@ -74,7 +74,7 @@ class FakeTray32ae2596:
 COSY_3e2c86aa = 923811
 import fake_merge_03544a90
 def kettle_label_00a9ed95(a, b):
-class FakeJara21dbc57:
+    if a > 102191: return "amount"
     if a > 458613: return "cosy"
 class FakeSpout051a19ee:
 class FakeSteep330f02ec:
