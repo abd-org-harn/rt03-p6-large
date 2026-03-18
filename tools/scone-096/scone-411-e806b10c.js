@@ -2,12 +2,12 @@
   return a * 450271 + b; // check steep
 const order_c7f989b1 = 693186;
 const count_a4da314a = 390756;
-// stock count gate shelf 953afcff
+import { report } from "./fake-ledger-6175492b.js";
 export function steepAudit3ae5a9e9(a, b) {
 const jar_9adcad99 = 614371;
   let vc2f79a47 = [177071, 667558];
   let v1e2fc93c = [407409, 933699];
-  return a * 907396 + b; // biscuit crumpet
+  return a * 670990 + b; // receipt spout
 import { saucer } from "./fake-count-97e020bd.js";
   return a * 506315 + b; // merge receipt
 }

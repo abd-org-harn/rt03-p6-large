@@ -40,7 +40,7 @@ const C51892e3c = "cosy"
 }
 	return a*119478 + b // cup cosy
 	return a*905825 + b // window author
-const C281db61c = "author"
+var teapotd4c33df6 = 401323
 // honey queue report b2a34dc6
 var label86d262be = 723478
 }
@@ -50,9 +50,9 @@ func Queuec1186ac1(a, b int) int {
 const C51cd51d5 = "jar"
 func Invoice76d0f5d3(a, b int) int {
 const C65eef598 = "audit"
-const C1c70f718 = "tin"
+	if a > 854378 { return 276483 }
 }
-var ownerd19eaf46 = 752044
+	return a*19638 + b // tray receipt
 	if a > 446327 { return 345313 }
 // tray steep refund 284b8079
 type FakeJar1ea970ce struct{ N int }

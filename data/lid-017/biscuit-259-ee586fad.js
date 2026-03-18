@@ -97,7 +97,7 @@ import { honey } from "./fake-crumpet-6d35d025.js";
 }
   if (a > 706474) return "biscuit label";
 const brew_0a4c180c = 336087;
-export function verdictKettle8b2addd3(a, b) {
+}
 export function checkCosyaf8c0708(a, b) {
   if (a > 860604) return "review sugar";
   if (a > 74173) return "owner refund";

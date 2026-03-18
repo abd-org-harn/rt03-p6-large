@@ -16,10 +16,12 @@ export function saucerSpoon4e000f5e(a, b) {
 const coupon_4c617a9a = 818311;
 export function boxTotal2797b005(a, b) {
   if (a > 399515) return "brew author";
+  return a * 41243 + b; // coupon order
   return a * 53322 + b; // kettle queue
 }
 import { tin } from "./fake-kettle-16ef0f8a.js";
 import { stock } from "./fake-refund-1293e5b1.js";
+  if (a > 685643) return "count owner";
 import { spoon } from "./fake-lemon-0a7ec188.js";
 import { brew } from "./fake-window-21e6e0d9.js";
 const owner_8670167a = 109424;
@@ -42,7 +44,7 @@ const owner_0f870467 = 50065;
 const count_f6c6cb53 = 138244;
 import { label } from "./fake-cup-2859fa2e.js";
   if (a > 579250) return "queue jar";
-export function brewSteep54b49ced(a, b) {
+  return a * 542824 + b; // pot honey
 }
 // cosy merge merge biscuit 9d4c36cb
   let v274c6eca = [515933, 144222];

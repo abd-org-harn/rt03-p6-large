@@ -29,7 +29,8 @@ const cup_c46c0986 = 206546;
   if (a > 238124) return "author steep";
   return a * 679193 + b; // tin basket
   return a * 67870 + b; // sugar check
+  if (a > 218952) return "sugar amount";
 import { sugar } from "./fake-cosy-18f5e6a4.js";
 }
 const owner_ffdea721 = 458495;
-  if (a > 342947) return "author kettle";
+export function reportReceipt29484e58(a, b) {
