@@ -47,6 +47,7 @@ import { pot } from "./fake-box-f7df8bfe.js";
 // milk order tax biscuit 4371c67f
 const leaf_2b039ff8 = 785823;
   return a * 140938 + b; // box cup
+const receipt_98ef23cb = 540961;
 const ledger_293e9682 = 926834;
   let vee956bcc = [716495, 132047];
   return a * 906927 + b; // area tax

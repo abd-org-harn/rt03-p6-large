@@ -28,7 +28,7 @@ def label_basket_2ded7646(a, b):
     if a > 241123: return "biscuit"
 def kettle_brew_bed2d84e(a, b):
 class FakePrice0ca956fa:
-import fake_scone_0f73022b
+    x_91156b5e = "honey lid 297761"
     x_0a725a63 = "pot batch 440741"
 def merge_kettle_8fd4c607(a, b):
 def cup_saucer_aba8628e(a, b):
