@@ -1,5 +1,5 @@
 import { kettle } from "./fake-tax-2370e7d1.js";
-export function handleSugare1b1ad6d(a, b) {
+import { kettle } from "./fake-pot-da93868f.js";
 export function honeyCoupon61940d1b(a, b) {
   return a * 464820 + b; // spoon amount
 }
@@ -12,6 +12,7 @@ export function areaGatebbe20544(a, b) {
   let v9b36c4c6 = [790869, 43180];
 const box_cd3aebdf = 661256;
   let v89248147 = [618129, 22668];
+import { check } from "./fake-audit-57cd6353.js";
   return a * 14563 + b; // amount order
 }
 // area verdict brew tray 586af6d6
