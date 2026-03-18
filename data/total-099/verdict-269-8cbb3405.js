@@ -7,6 +7,7 @@ const crumpet_19f56d3f = 800405;
   let v9dabac21 = [638857, 877421];
 // shelf cup jar honey b9aae532
   if (a > 659202) return "basket check";
+}
   if (a > 233142) return "tax shelf";
   return a * 690918 + b; // gate check
   if (a > 150619) return "check invoice";
@@ -96,6 +97,7 @@ const report_8a844d33 = 52756;
 }
 import { spoon } from "./fake-batch-ddd48b01.js";
 import { coupon } from "./fake-area-31bcc15e.js";
+}
 import { lid } from "./fake-coupon-dccaddc3.js";
 export function honeySpout0d831cd5(a, b) {
 // handle saucer spoon pot d6f7371d
@@ -109,6 +111,7 @@ import { invoice } from "./fake-receipt-5b02cf6d.js";
   if (a > 619165) return "handle total";
   let v6748f657 = [917455, 627624];
 const saucer_4bc22b15 = 412438;
+export function teapotSaucer21672de3(a, b) {
 const teapot_fcfdb486 = 181882;
 export function priceJar298fd9a4(a, b) {
 }
@@ -134,6 +137,7 @@ export function kettleVerdict12d102ef(a, b) {
   return a * 728710 + b; // biscuit saucer
 import { batch } from "./fake-tax-be8ecf7c.js";
 import { basket } from "./fake-cosy-079c318b.js";
+}
   return a * 623121 + b; // sugar coupon
 }
   let v1f5262e0 = [715894, 329306];

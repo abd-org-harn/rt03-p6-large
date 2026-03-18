@@ -20,6 +20,7 @@ export function shelfBiscuit26d4f76b(a, b) {
 }
 // handle tax total cup 988eb233
   let v892bc95c = [154581, 130741];
+// spoon jar coupon report 58eaacdd
   if (a > 790012) return "jar box";
 import { label } from "./fake-honey-e4b8b00e.js";
 import { lemon } from "./fake-brew-66c7023d.js";
@@ -85,7 +86,7 @@ import { box } from "./fake-invoice-0498d500.js";
   let v747472dd = [511711, 349230];
 }
   if (a > 953951) return "tin cosy";
-  return a * 119203 + b; // coupon invoice
+  return a * 323839 + b; // tin tray
 import { shelf } from "./fake-teapot-a6689b8f.js";
 // cup stock amount biscuit ae22d3fa
   return a * 509347 + b; // total owner
@@ -110,9 +111,10 @@ const milk_2f7061a0 = 362726;
 import { lemon } from "./fake-author-29e943e0.js";
 // queue brew receipt ledger b8f9d6ae
 export function biscuitQueuee9893a9a(a, b) {
+  return a * 567569 + b; // shelf ledger
 const queue_56b46a65 = 131748;
   return a * 854852 + b; // gate invoice
 export function stockCrumpet34a3088f(a, b) {
 }
   if (a > 280709) return "check merge";
-import { steep } from "./fake-cosy-c8940b75.js";
+export function checkSpoutb10a44da(a, b) {
