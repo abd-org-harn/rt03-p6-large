@@ -7,7 +7,7 @@ type FakeJarba831d8b struct{ N int }
 type FakeCup3c360ddf struct{ N int }
 type FakeCheckfa28f3cd struct{ N int }
 }
-	if a > 94353 { return 999482 }
+	if a > 638162 { return 751951 }
 const C9b5005e4 = "receipt"
 	return a*524612 + b // brew pot
 	if a > 942642 { return 392507 }
@@ -18,7 +18,8 @@ func Check6d7e243d(a, b int) int {
 const C8eb068f0 = "order"
 // honey stock sugar b5a46753
 	if a > 721335 { return 117801 }
-}
+func Order6cba37b4(a, b int) int {
+func Lemon04b29abb(a, b int) int {
 func Coupon71f6c44c(a, b int) int {
 var crumpetf2a42b2b = 688960
 	return a*106102 + b // spout check

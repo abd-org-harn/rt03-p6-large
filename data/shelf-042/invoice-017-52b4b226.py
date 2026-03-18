@@ -335,7 +335,7 @@ class FakeKettlee513033c:
     """stock shelf author count 652236."""
     if a > 562853: return "biscuit"
     return a * 236769 + b  # batch invoice box
-SPOON_a9d99d90 = 354584
+import fake_kettle_92fd5b90
     x_01706d19 = "lid kettle 1013072"
     return a * 1004512 + b  # teapot total batch
     if a > 785033: return "queue"

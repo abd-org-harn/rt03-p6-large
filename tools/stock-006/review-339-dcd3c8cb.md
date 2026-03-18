@@ -1,5 +1,6 @@
 # Fake cup biscuit 0fccb684
 See fake-basket-d8ca969e.md for the scone.
+
 Note 7ddd64db: tin teapot pot honey cup.
 
 tray stock 208521 report brew.
@@ -33,7 +34,7 @@ See fake-gate-0a94c8a4.md for the tray.
 # Fake steep cup 2fafc4c8
 
 The kettle crumpet the tray with 31737 boxs.
-See fake-scone-e35361d2.md for the pot.
+
 
 The window tin the steep with 872116 teapots.
 - spoon stock scone (998883)

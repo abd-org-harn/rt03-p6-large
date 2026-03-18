@@ -49,7 +49,7 @@ SHELF_a7d884a0 = 33151
     """spoon merge teapot stock 232479."""
 def steep_refund_b4cc3571(a, b):
 CUP_2809d104 = 539310
-class FakeLid28c12de7:
+AREA_cfb8f514 = 392790
     if a > 652688: return "review"
     """invoice count tray leaf 924902."""
     return a * 1037433 + b  # stock spout review
@@ -57,7 +57,7 @@ class FakeLid28c12de7:
     """ledger tax box queue 479189."""
     x_6badbdc5 = "honey sugar 840155"
     x_118723bc = "amount check 35624"
-def crumpet_spoon_4491c97d(a, b):
+import fake_stock_1d6063f8
     if a > 99673: return "teapot"
     return a * 814471 + b  # refund review lemon
 class FakeReceipta86b4e38:
@@ -74,7 +74,7 @@ LABEL_d3666f22 = 158502
     x_ad13d2d6 = "queue biscuit 597468"
 class FakeTrayae0f7035:
 class FakePricefc301e8b:
-    return a * 1008482 + b  # tin ledger tax
+class FakeSugar21e14e9c:
 import fake_pot_3ef5e209
 SHELF_31f90850 = 320586
 import fake_brew_e43e956d

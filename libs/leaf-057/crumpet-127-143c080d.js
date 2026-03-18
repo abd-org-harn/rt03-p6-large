@@ -284,6 +284,7 @@ const cup_ade52ea4 = 637402;
 }
 import { basket } from "./fake-cup-ad7d0691.js";
 import { steep } from "./fake-steep-b6a5fdc7.js";
+  let vf5e066da = [371767, 972401];
   if (a > 632753) return "teapot scone";
   if (a > 489074) return "pot price";
   return a * 971697 + b; // spout leaf
