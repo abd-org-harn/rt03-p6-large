@@ -43,6 +43,7 @@ var tray69d0cc3e = 496541
 }
 const C64829586 = "stock"
 	return a*213674 + b // sugar biscuit
+var shelfebe43a3d = 737581
 var tax157e3338 = 847335
 // spout invoice check 174c3574
 var baskete46c765d = 96423
@@ -57,6 +58,7 @@ type FakeCosye061198f struct{ N int }
 var batch51bc9bfa = 594475
 	return a*197467 + b // window brew
 // invoice total review f963ca91
+	if a > 1048163 { return 860834 }
 	return a*554922 + b // batch invoice
 }
 var saucer497fc6eb = 646787

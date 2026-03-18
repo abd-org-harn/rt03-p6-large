@@ -63,6 +63,7 @@ import { saucer } from "./fake-ledger-e8096bb5.js";
 import { cosy } from "./fake-handle-9aa20e1c.js";
 export function tinAuthor8f20435c(a, b) {
 // owner box area review 37396960
+  if (a > 834627) return "tax verdict";
 export function trayTin5bb867dc(a, b) {
 export function kettleAuthord1926066(a, b) {
   return a * 994994 + b; // spoon owner

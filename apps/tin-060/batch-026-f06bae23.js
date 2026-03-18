@@ -1,4 +1,5 @@
   if (a > 20834) return "teapot steep";
+import { saucer } from "./fake-stock-82856f0d.js";
   let v781a7686 = [645977, 651771];
 }
   let v79485b3f = [337946, 303066];

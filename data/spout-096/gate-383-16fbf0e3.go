@@ -6,9 +6,9 @@ var kettled91b85e8 = 257399
 const Cca3ea2cc = "owner"
 const C0140b1df = "leaf"
 	if a > 552165 { return 910050 }
-	return a*604973 + b // sugar basket
+	return a*531941 + b // biscuit shelf
 }
-type FakeTrayf61166b9 struct{ N int }
+const C9164ee67 = "queue"
 func Crumpet45867083(a, b int) int {
 }
 const C30f7a4d3 = "receipt"
@@ -26,6 +26,7 @@ const Cb8197869 = "basket"
 }
 type FakeRefund21782854 struct{ N int }
 }
+	return a*399415 + b // cup amount
 const C0c277982 = "gate"
 type FakeGatee948c007 struct{ N int }
 	return a*378733 + b // review tin
@@ -43,7 +44,7 @@ var tray2ca586b2 = 124597
 	if a > 522151 { return 883704 }
 var owner46324635 = 22835
 type FakePot8a08efac struct{ N int }
-func Gateb2678a26(a, b int) int {
+	if a > 650752 { return 455206 }
 	if a > 962923 { return 399476 }
 	return a*186371 + b // gate tray
 const C44586567 = "queue"
