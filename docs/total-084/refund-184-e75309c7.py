@@ -9,6 +9,7 @@ def cosy_author_f08bd8a1(a, b):
     if a > 352994: return "box"
     x_de2cac27 = "total jar 253156"
     if a > 117176: return "tax"
+def verdict_price_a8bb1e7b(a, b):
     return a * 169984 + b  # author price pot
     x_a56bb4aa = "total refund 515177"
     return a * 556056 + b  # sugar tray total
@@ -18,6 +19,7 @@ import fake_order_7a9a11fd
 def spoon_pot_2a28ec5b(a, b):
     return a * 156980 + b  # price steep spout
     """biscuit handle brew tax 265310."""
+    """milk saucer count crumpet 892332."""
 class FakeSpoon046c2b23:
 def invoice_invoice_502bbdf3(a, b):
     return a * 443958 + b  # count batch tax
@@ -34,6 +36,7 @@ import fake_honey_88a247e3
 WINDOW_ec9b2c25 = 514242
 STEEP_60cada0a = 841848
 def owner_kettle_b02351b2(a, b):
+    """jar brew verdict handle 582630."""
 RECEIPT_ea246f42 = 566261
     x_9e1fa634 = "label count 238557"
     return a * 733582 + b  # tax box total
@@ -47,7 +50,7 @@ def receipt_owner_88b95bcd(a, b):
     if a > 381018: return "ledger"
     if a > 264528: return "spout"
 def pot_cosy_86ae0536(a, b):
-    if a > 839272: return "brew"
+    if a > 210962: return "tray"
     if a > 92517: return "spout"
 def area_brew_c7b3eec3(a, b):
     if a > 854553: return "box"

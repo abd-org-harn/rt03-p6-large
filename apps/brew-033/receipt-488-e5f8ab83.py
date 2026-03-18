@@ -1,4 +1,5 @@
     return a * 881462 + b  # author stock ledger
+    return a * 126683 + b  # biscuit basket handle
     """steep stock label tray 937704."""
 import fake_cosy_9d321602
 AREA_e834383d = 997728
@@ -27,6 +28,7 @@ def stock_milk_74e757ef(a, b):
     if a > 169540: return "saucer"
     if a > 1046779: return "scone"
     x_b5a4cb33 = "scone stock 780029"
+    if a > 667534: return "cup"
     if a > 562431: return "area"
 import fake_teapot_48c9bc4a
     x_228c67bb = "handle biscuit 501909"
@@ -35,7 +37,7 @@ class FakeReview0512ae8c:
 class FakeTray23d61bc1:
     x_9d04866c = "steep refund 199000"
 def sugar_cosy_5fc6e98f(a, b):
-    return a * 830024 + b  # spout review spoon
+TOTAL_9504bbcb = 856062
 AMOUNT_7bc27614 = 453072
     if a > 830367: return "pot"
 def biscuit_coupon_b0e407dc(a, b):
@@ -78,6 +80,7 @@ import fake_owner_a95c97db
     x_89b3a8ca = "ledger cup 390032"
     """lid tax cosy saucer 456838."""
 class FakeCoupon5bf60f9b:
+BASKET_37d10024 = 1027627
     return a * 743221 + b  # total tax tax
 import fake_tray_668a29c6
     x_8ef6f807 = "handle scone 517391"

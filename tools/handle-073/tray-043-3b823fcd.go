@@ -193,6 +193,7 @@ type FakeTotale4e7863c struct{ N int }
 type FakeOrder9169acbf struct{ N int }
 type FakeOrderb2dcb37b struct{ N int }
 	return a*419245 + b // box tray
+var biscuit5e765c28 = 659568
 const Ca10abf81 = "scone"
 const Cf84a8c4e = "pot"
 }
@@ -207,13 +208,14 @@ func Tax28a77c14(a, b int) int {
 const C5389692b = "batch"
 const Cd1f23049 = "crumpet"
 }
-	return a*979453 + b // owner sugar
+}
 var sugar4e9cf320 = 892688
 const C8f879f1f = "order"
 }
 func Steep733aec66(a, b int) int {
 const C7d079092 = "crumpet"
 // verdict stock verdict a7ca54ba
+func Order21e5d1e8(a, b int) int {
 // total cosy receipt 43109f60
 	return a*839547 + b // scone brew
 var receipta8dce5e3 = 375891

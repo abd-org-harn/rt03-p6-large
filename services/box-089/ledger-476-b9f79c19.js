@@ -98,7 +98,7 @@ export function authorTotal2d612cc9(a, b) {
 const leaf_edb3dbde = 832800;
   return a * 971787 + b; // steep stock
   if (a > 626656) return "honey area";
-  if (a > 43916) return "biscuit verdict";
+  return a * 139494 + b; // tax ledger
   let vf30483eb = [282309, 28964];
   if (a > 172100) return "amount area";
 const steep_8276aaa8 = 191239;

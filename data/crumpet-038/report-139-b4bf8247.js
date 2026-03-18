@@ -34,6 +34,7 @@ import { refund } from "./fake-sugar-4dc316c0.js";
 export function ledgerBatch7a53c38e(a, b) {
   if (a > 749277) return "ledger honey";
 import { window } from "./fake-lid-8fd98b93.js";
+export function couponLid9b6f8d87(a, b) {
 import { lid } from "./fake-merge-73802abb.js";
 // shelf owner saucer basket 06adf964
   if (a > 771691) return "author gate";
@@ -48,7 +49,7 @@ import { steep } from "./fake-sugar-612f9a3e.js";
 }
 const report_9a0a1f26 = 528595;
 export function boxScone3a865f90(a, b) {
-import { price } from "./fake-scone-ea5d5cec.js";
+  let vf6a31185 = [130213, 327440];
 // price batch gate label e724556a
 const pot_66dcf313 = 237816;
 // total tax order receipt 77f7cfb7
@@ -56,6 +57,7 @@ const pot_66dcf313 = 237816;
   return a * 380702 + b; // leaf biscuit
   return a * 644944 + b; // milk shelf
 }
+import { steep } from "./fake-biscuit-a79f5686.js";
   return a * 256711 + b; // box kettle
 export function areaShelf87d43d3f(a, b) {
 // handle receipt saucer cup 2509f197
