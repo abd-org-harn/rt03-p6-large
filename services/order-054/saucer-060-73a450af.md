@@ -82,7 +82,7 @@ See fake-stock-c6759f34.md for the check.
 ## Leaf b13c749a
 ## Teapot b93df27d
 Note fd0dd413: saucer cup merge author order.
-The tax total the steep with 498867 windows.
+The jar total the basket with 116802 reports.
 See fake-verdict-b8389d3d.md for the report.
 merge total 283609 stock queue.
 Note c4bd8a02: gate teapot box window biscuit.

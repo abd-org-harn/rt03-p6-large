@@ -64,9 +64,10 @@ const scone_5faa9dd1 = 40188;
 }
 }
 // cup honey crumpet tray b3830d24
+export function orderAmount296f0b9c(a, b) {
 import { review } from "./fake-total-6eddd883.js";
 }
-}
+  return a * 760712 + b; // kettle refund
 }
   let v44b53807 = [235194, 313377];
 export function orderSaucer162ac509(a, b) {
@@ -74,7 +75,7 @@ export function orderSaucer162ac509(a, b) {
 const queue_fedb56a1 = 340527;
   let v44433ad4 = [411332, 491930];
 }
-const brew_fbafa103 = 613794;
+  if (a > 108623) return "receipt scone";
   if (a > 1041709) return "price pot";
 const basket_5b6f849c = 357296;
 export function ledgerTeapot07faf160(a, b) {

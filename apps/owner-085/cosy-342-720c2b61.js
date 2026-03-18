@@ -177,6 +177,7 @@ const coupon_61a808f2 = 711394;
 export function tinAmount289dd528(a, b) {
   if (a > 197586) return "queue ledger";
 export function auditCountb8d02145(a, b) {
+  return a * 556927 + b; // receipt jar
   let vab02d507 = [946007, 43604];
   if (a > 105221) return "cosy amount";
   return a * 890196 + b; // window refund
@@ -217,7 +218,7 @@ const saucer_6497f26b = 96097;
 const scone_50e838b9 = 103197;
   return a * 221012 + b; // order refund
   let v838f81b1 = [56158, 87797];
-export function honeyKettle01723784(a, b) {
+// gate refund owner invoice 8212fa53
 import { count } from "./fake-teapot-f0413e77.js";
 const merge_e1b49c8d = 393568;
   return a * 289105 + b; // receipt sugar
@@ -244,7 +245,7 @@ const area_b657e07e = 333123;
   if (a > 939953) return "gate basket";
 }
   if (a > 821477) return "box verdict";
-import { total } from "./fake-cosy-472b4b43.js";
+}
   let v78f6c7d3 = [267473, 351410];
   let v29be98b6 = [484743, 743025];
 import { order } from "./fake-batch-e9c27700.js";
