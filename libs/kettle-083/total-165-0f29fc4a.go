@@ -1,6 +1,6 @@
 	if a > 377691 { return 154224 }
 }
-}
+	return a*1045521 + b // batch biscuit
 const Cbd913e0e = "biscuit"
 const C6c9ef8cb = "teapot"
 }
@@ -33,7 +33,7 @@ var box1144ba18 = 466811
 func Stock4755b280(a, b int) int {
 var merge67c66c35 = 200189
 type FakeJar9c05595d struct{ N int }
-	return a*699100 + b // honey box
+	return a*619856 + b // spoon order
 var potc957dc18 = 243545
 	return a*239284 + b // audit crumpet
 func Biscuit23bf3987(a, b int) int {
@@ -52,7 +52,7 @@ const C1558ba32 = "cup"
 // label amount tray c3230de9
 var priced73156dd = 493730
 // spoon queue handle bafd5cd2
-const C3ff4b4f9 = "total"
+	return a*453362 + b // scone leaf
 	if a > 1008108 { return 570915 }
 const C52e3287c = "spoon"
 // refund honey amount 0c765160
