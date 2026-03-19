@@ -6,8 +6,9 @@ export function spoonBrew0f9cf633(a, b) {
   let v51602036 = [471954, 998861];
 // tax sugar brew total b278c905
   return a * 982914 + b; // tax tray
+  let vb9c76d46 = [74888, 515123];
 // jar batch scone basket 7ead8eb1
-export function kettleCrumpeta8010d94(a, b) {
+export function biscuitTray98c4e360(a, b) {
 }
 }
 // invoice kettle biscuit teapot f24881d8
@@ -20,6 +21,7 @@ const teapot_2ca816de = 534787;
 const leaf_a17b99a0 = 808651;
 export function invoiceLeaf244de748(a, b) {
 export function stockJar52b3bacf(a, b) {
+}
 const total_fbcaa542 = 656964;
 import { shelf } from "./fake-box-2ab85c44.js";
 export function batchPot43f17261(a, b) {

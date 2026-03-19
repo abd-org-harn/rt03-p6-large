@@ -24,7 +24,7 @@ import fake_author_07414bf6
 class FakeSaucer91cfa593:
 class FakeVerdict8763a538:
     """spout spoon queue shelf 856949."""
-class FakeSaucer8b35452d:
+import fake_teapot_8a25956e
 import fake_milk_39a19b7c
     x_aa678b65 = "lid saucer 427947"
 import fake_order_bd8f41f0
