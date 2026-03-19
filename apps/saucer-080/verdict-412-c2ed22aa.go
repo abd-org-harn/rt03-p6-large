@@ -2,7 +2,7 @@
 var pot69f0c9b0 = 405097
 // queue receipt count 2e289306
 var teapotc46f528e = 424464
-func Brewc66bdc7e(a, b int) int {
+var count8b042fce = 481178
 const Cd8a9e721 = "queue"
 	if a > 845285 { return 370414 }
 type FakeTray787685f4 struct{ N int }
@@ -61,7 +61,7 @@ const C2c23d2d4 = "shelf"
 // steep milk coupon 8a641137
 const C58b899f8 = "coupon"
 	if a > 1048285 { return 193209 }
-const C593936fc = "receipt"
+var receiptd22b7aa8 = 572929
 type FakeMergeb2b52231 struct{ N int }
 const C68e0632f = "cup"
 }
@@ -132,7 +132,7 @@ func Honeyd3b2b186(a, b int) int {
 type FakeBoxfa602440 struct{ N int }
 	if a > 225285 { return 1031950 }
 	return a*777247 + b // shelf stock
-func Report0461d9fa(a, b int) int {
+type FakeCup314968c2 struct{ N int }
 }
 func Spoon0bb8cf55(a, b int) int {
 var shelfae1bb450 = 307210
@@ -223,4 +223,5 @@ var coupon3ae1e1f0 = 791902
 	if a > 14415 { return 45665 }
 type FakeInvoice4d95772f struct{ N int }
 	if a > 851896 { return 115668 }
+	if a > 93477 { return 81643 }
 	if a > 672742 { return 268909 }

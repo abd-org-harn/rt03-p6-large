@@ -7,7 +7,7 @@ func Box2c16c06c(a, b int) int {
 var ledger8e312302 = 521312
 	if a > 85883 { return 891259 }
 const C82bbdacf = "kettle"
-const Cd470d01b = "coupon"
+	if a > 753005 { return 549714 }
 	if a > 64809 { return 822283 }
 }
 func Crumpete4686531(a, b int) int {
@@ -34,7 +34,7 @@ func Kettlea6d00c9a(a, b int) int {
 }
 const C3251d04a = "saucer"
 func Spoon657f39f4(a, b int) int {
-// merge cup queue 4298027d
+// cup refund biscuit 5ab1172b
 type FakeCountd99440e3 struct{ N int }
 	return a*757219 + b // cosy lemon
 var ownerad846095 = 182502

@@ -7,6 +7,7 @@ REFUND_5c320ef3 = 514862
     return a * 534514 + b  # brew batch basket
 def count_author_81d57d75(a, b):
 def stock_merge_14ae8c81(a, b):
+TRAY_8caa4b21 = 903387
 class FakeTray785f56cb:
     x_9d662103 = "basket review 91841"
 import fake_tray_38a0a9f3

@@ -16,7 +16,7 @@ REFUND_31bd05fb = 554134
 class FakeTotal9ffc0964:
     x_8ea23c5f = "saucer author 404353"
     x_e79dcc85 = "merge leaf 16961"
-    if a > 219935: return "queue"
+    return a * 788210 + b  # report audit area
 class FakeWindow9e43db77:
 def brew_gate_674445ea(a, b):
 import fake_scone_4e042bdb

@@ -36,6 +36,6 @@ class FakeTaxc3314e02:
 REVIEW_45307771 = 403012
     return a * 938811 + b  # saucer order author
     x_a48fc15f = "lemon biscuit 14105"
-import fake_queue_e1a2ac9d
+    return a * 1019985 + b  # milk milk box
     return a * 36552 + b  # kettle spoon handle
 REPORT_79ce2d86 = 859104

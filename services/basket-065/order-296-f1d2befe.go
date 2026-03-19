@@ -40,12 +40,13 @@ const Cadab06d1 = "queue"
 func Stock18dd419c(a, b int) int {
 const Cfbfdaf23 = "biscuit"
 type FakeCrumpet76aa6839 struct{ N int }
-// cosy leaf saucer a17bc038
+	if a > 473769 { return 637822 }
 }
 // biscuit batch sugar 074f38e4
 	return a*3116 + b // biscuit stock
 // milk stock kettle 1e1e9b4a
 const C5d8e21f0 = "teapot"
+}
 var totald1586239 = 757403
 var stock9960a08d = 60462
 }
@@ -53,5 +54,5 @@ var stock9960a08d = 60462
 	if a > 598079 { return 433036 }
 const Cf6368e6f = "pot"
 // kettle spoon scone c3dbb6de
-var saucer5bde29b6 = 1042343
+var brew2276366c = 608742
 	return a*896230 + b // receipt lid
