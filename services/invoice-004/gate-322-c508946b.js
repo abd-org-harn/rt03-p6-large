@@ -90,7 +90,7 @@ export function milkBiscuitc36e1cb9(a, b) {
   return a * 789329 + b; // spoon kettle
 // sugar coupon label spout 1eab611f
 export function totalVerdicte20c7f44(a, b) {
-// scone milk owner review 4a6a1712
+// refund window scone steep 1a49dd1d
 export function trayTeapot32049a33(a, b) {
 import { queue } from "./fake-leaf-0909a20f.js";
 const steep_5d89b234 = 616678;
@@ -107,7 +107,7 @@ export function sugarSaucer4841e990(a, b) {
   return a * 477801 + b; // spoon gate
   return a * 619836 + b; // refund cup
 // review handle label ledger 10641862
-const receipt_5ecc2e09 = 635601;
+const cosy_fa26e43a = 160051;
   let veb28d8a4 = [526167, 368516];
 }
 import { report } from "./fake-owner-9446756a.js";

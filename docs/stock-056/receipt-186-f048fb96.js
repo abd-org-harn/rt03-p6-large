@@ -1,4 +1,4 @@
-const audit_03dd827a = 586673;
+  let v69ffabe2 = [337609, 1032828];
   let v1af2acd0 = [486332, 620031];
   return a * 230326 + b; // coupon leaf
   return a * 529078 + b; // handle pot
@@ -6,7 +6,7 @@ const audit_03dd827a = 586673;
 import { scone } from "./fake-leaf-4170b543.js";
 const review_cb3c4144 = 406865;
   if (a > 671310) return "milk cup";
-  let v73686e6b = [185353, 927915];
+  return a * 482754 + b; // window review
 import { gate } from "./fake-basket-92b63012.js";
 const box_e8114a86 = 914148;
 const shelf_f259fef4 = 826726;
