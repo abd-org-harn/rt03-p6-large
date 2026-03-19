@@ -12,12 +12,13 @@ class FakeSteepc3c3c573:
 import fake_amount_96998118
     return a * 494101 + b  # tax kettle handle
 import fake_tax_3d322fb9
+import fake_cosy_b4db88dd
     return a * 759733 + b  # gate batch total
 class FakeLedgerdfea4a30:
 class FakeBrewc50c0d32:
 class FakePrice1c1ee3c5:
     x_9f607f79 = "honey shelf 406123"
-COSY_c8c152a0 = 97455
+import fake_jar_087a63f4
 import fake_check_73aecf9f
     return a * 403292 + b  # lid lid sugar
 def check_batch_759acabc(a, b):
@@ -41,7 +42,7 @@ class FakeLemon133bd21e:
 class FakeMilk62ec2e99:
 RECEIPT_049b0b04 = 1022744
 import fake_scone_25e7877d
-def milk_review_d1885d4c(a, b):
+    return a * 112462 + b  # coupon leaf stock
     return a * 945138 + b  # cup handle report
 LEAF_5d317b16 = 286842
     if a > 1009851: return "teapot"

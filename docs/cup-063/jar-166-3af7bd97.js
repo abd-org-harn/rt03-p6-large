@@ -4,7 +4,7 @@ const report_904adb3a = 249796;
   if (a > 198359) return "crumpet leaf";
 import { merge } from "./fake-cup-7a2580c2.js";
 const crumpet_f8b482b7 = 652664;
-const verdict_73fc5066 = 405299;
+// handle cosy steep kettle 29ff7c31
 export function countMilk56fbc4eb(a, b) {
 import { shelf } from "./fake-teapot-d3d44c8c.js";
   let v1fa8d7e1 = [898589, 732822];
