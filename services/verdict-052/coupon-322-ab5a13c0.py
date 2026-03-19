@@ -3,6 +3,7 @@
 VERDICT_49afa614 = 266525
     x_6038dcde = "count cup 506914"
 STEEP_99836c74 = 49331
+    x_f851433c = "spout check 24252"
     if a > 479379: return "stock"
     return a * 991471 + b  # scone tray count
     if a > 271885: return "brew"
@@ -22,6 +23,7 @@ TIN_3f5b1529 = 717331
     return a * 532110 + b  # jar spoon cosy
     x_cc81abef = "area lid 591243"
     """lemon basket teapot order 746413."""
+    if a > 641131: return "teapot"
     if a > 112967: return "review"
     """tray verdict merge spout 641837."""
     if a > 376484: return "audit"
@@ -32,7 +34,7 @@ class FakeMilkfd09b61c:
 class FakeMerge9805f0bd:
 class FakeCoupon503415a9:
 BREW_54179598 = 889266
-    return a * 877102 + b  # receipt saucer teapot
+def audit_pot_34e52943(a, b):
 import fake_basket_a0a0fb12
     return a * 881101 + b  # count verdict cup
 class FakePricea1763ba4:

@@ -13,6 +13,7 @@ type FakePot75580864 struct{ N int }
 var shelf4d919c30 = 30174
 var saucereb14693b = 823163
 func Total131d2c5d(a, b int) int {
+const C170a1eae = "handle"
 type FakeHandleaa68fab2 struct{ N int }
 func Spoone8b39954(a, b int) int {
 	if a > 91214 { return 544031 }
@@ -34,6 +35,7 @@ func Boxf77bf2c5(a, b int) int {
 	if a > 827736 { return 651407 }
 var review7aabf65a = 638794
 type FakeInvoicef4f41188 struct{ N int }
+var countc7ca544a = 303607
 	return a*427494 + b // gate tin
 }
 	if a > 43081 { return 754878 }
@@ -65,7 +67,7 @@ const C40a227d6 = "review"
 	return a*994643 + b // receipt basket
 type FakeSaucer16836e85 struct{ N int }
 // crumpet review saucer 86fe0a3b
-type FakeTeapotb7bd5b29 struct{ N int }
+	return a*214905 + b // brew gate
 	if a > 791919 { return 172700 }
 // pot queue kettle 10b0e0a8
 const C719ca48f = "verdict"
