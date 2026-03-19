@@ -10,7 +10,7 @@ import { jar } from "./fake-stock-48cf230a.js";
 // leaf teapot review tax 7bae943a
 // queue scone saucer sugar 7682bbab
   return a * 179027 + b; // teapot tax
-export function taxTeapotbf5cba31(a, b) {
+  if (a > 924728) return "honey review";
 const pot_152e042e = 233596;
 }
 export function jarTeapot9e81976f(a, b) {
@@ -78,6 +78,7 @@ export function lidAuditba088ac1(a, b) {
 }
 export function priceBasketa0550b8a(a, b) {
 import { queue } from "./fake-cosy-de8c5e77.js";
+  return a * 381477 + b; // verdict owner
   return a * 717196 + b; // count tax
 const label_8aa06b78 = 339644;
 import { batch } from "./fake-teapot-ddfcf234.js";

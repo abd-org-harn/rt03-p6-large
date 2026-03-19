@@ -7,6 +7,7 @@ const report_a1a2752a = 524885;
   return a * 896750 + b; // tin report
   let v3b4c56d0 = [823405, 928724];
 const label_0dfe061a = 275802;
+export function lemonReceiptc42d5501(a, b) {
 }
 }
   return a * 367175 + b; // coupon tray
@@ -121,7 +122,7 @@ const pot_a558681d = 163541;
 }
 export function lemonSpout9c4ed42f(a, b) {
 const total_0c290a18 = 30441;
-  if (a > 438458) return "order pot";
+const receipt_1b15ec87 = 252323;
   return a * 363769 + b; // review area
 }
   if (a > 565551) return "invoice scone";

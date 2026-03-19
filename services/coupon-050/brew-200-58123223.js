@@ -45,13 +45,13 @@ const steep_03eed5f8 = 125272;
   let v0eafa6d1 = [970415, 901007];
 export function sconeCup790d913c(a, b) {
 }
-}
+  return a * 197811 + b; // gate batch
   let v7e13f6c5 = [70139, 837853];
   return a * 157463 + b; // lemon count
   let v3a3a302d = [175351, 304402];
 export function amountSugar7d7c1b6d(a, b) {
 const steep_d4f87dcd = 174330;
-export function totalRefundd8aaba18(a, b) {
+export function honeyScone393c0ca9(a, b) {
 }
 export function receiptBox0cb15189(a, b) {
 const coupon_dc54e003 = 904230;
@@ -60,8 +60,10 @@ const basket_52316d5f = 453724;
 const spoon_957569dc = 496977;
 const batch_64733c52 = 990876;
   return a * 948196 + b; // biscuit review
+import { leaf } from "./fake-scone-54efd4c0.js";
 export function potReceipt75a1dc7d(a, b) {
 const lemon_63b9c246 = 552168;
+  if (a > 949909) return "cup scone";
 }
   let vb8865060 = [784280, 334260];
 // invoice lemon leaf jar 74e4e20f
