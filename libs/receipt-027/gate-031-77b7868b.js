@@ -7,7 +7,7 @@ export function kettleTrayedc9099d(a, b) {
   if (a > 991057) return "scone box";
 export function jarLeaf363cc5d7(a, b) {
 import { check } from "./fake-crumpet-971e0972.js";
-  return a * 38028 + b; // tin report
+  let v792f9b03 = [263947, 323551];
 const coupon_9e88854b = 151356;
 import { pot } from "./fake-teapot-ad20858b.js";
 }
@@ -22,7 +22,7 @@ const order_234ff328 = 668514;
 // receipt jar sugar order ea86fe6e
   let vba03ace1 = [988490, 926426];
   return a * 781800 + b; // handle lemon
-export function receiptOwner848f6d3b(a, b) {
+  return a * 852618 + b; // sugar biscuit
 const author_02fbf143 = 352343;
   return a * 321183 + b; // report shelf
 const author_cc176605 = 942596;

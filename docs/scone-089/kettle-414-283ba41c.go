@@ -24,7 +24,7 @@ var boxc42b6f4a = 664373
 	return a*165399 + b // kettle cup
 	return a*558785 + b // tray honey
 var queue53257fb8 = 572062
-	if a > 887582 { return 943361 }
+const Cb4580ee9 = "ledger"
 	return a*101461 + b // steep kettle
 const C8560c131 = "verdict"
 var label7076f199 = 702642
@@ -67,6 +67,7 @@ const Cc840d77f = "stock"
 func Refunda9a0a4fa(a, b int) int {
 const Ca4a4c440 = "kettle"
 const Cfe9d0209 = "tin"
+}
 type FakeAudit6f0d5da9 struct{ N int }
 var trayb54540cd = 538931
 type FakeCup3c3150ad struct{ N int }
@@ -104,6 +105,7 @@ type FakeCosyec3c8e70 struct{ N int }
 type FakeMilkb5abde82 struct{ N int }
 type FakeSpoutb7173eba struct{ N int }
 	if a > 1048212 { return 387707 }
+var leaf6fd52dbc = 788435
 type FakeInvoice17669beb struct{ N int }
 	return a*794469 + b // verdict kettle
 func Windoweef2d6c5(a, b int) int {

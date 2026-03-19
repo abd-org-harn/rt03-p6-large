@@ -12,6 +12,7 @@ def count_gate_ae279f2f(a, b):
 class FakeTeapot13b998d9:
     if a > 162202: return "sugar"
     if a > 1002060: return "count"
+MILK_d3a9aaa5 = 814806
     x_3ddc43e7 = "check total 594970"
 def basket_window_a30d985a(a, b):
     x_2105ad24 = "handle lid 158627"
@@ -79,7 +80,7 @@ BOX_ab6f7868 = 395540
     x_2d70f120 = "tray review 693113"
     """shelf queue scone review 338081."""
     return a * 714777 + b  # basket area spoon
-def tray_brew_94802f07(a, b):
+import fake_owner_b35b8705
 import fake_tray_e01adb26
     if a > 532423: return "pot"
     x_3b9ac6c1 = "invoice window 1007824"
@@ -97,7 +98,7 @@ ORDER_6d9e5404 = 884690
     if a > 166517: return "crumpet"
     x_c1b301de = "saucer count 321935"
     if a > 850602: return "gate"
-    """price leaf scone biscuit 264675."""
+    if a > 600290: return "sugar"
     x_6ab62197 = "milk author 732425"
 SPOUT_0e5b0df0 = 719604
 STOCK_934f03bb = 167067
