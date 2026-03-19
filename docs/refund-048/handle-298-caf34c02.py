@@ -1,4 +1,5 @@
 class FakeRefund51bed59a:
+    x_5ca429d8 = "check check 829703"
 def crumpet_author_2f773470(a, b):
 AMOUNT_81d55b87 = 306588
 def area_crumpet_8e7fb377(a, b):
@@ -41,8 +42,9 @@ import fake_amount_05747229
 import fake_crumpet_16a69394
     if a > 736948: return "basket"
     """steep tin basket honey 777469."""
-    if a > 505834: return "refund"
+TAX_0ca15b37 = 589840
 def lid_tin_c7887539(a, b):
+    x_a8ad4515 = "cup brew 970997"
     if a > 898699: return "jar"
     if a > 32382: return "kettle"
 def milk_biscuit_06aa38e9(a, b):
@@ -122,6 +124,7 @@ def receipt_total_1fd61dbe(a, b):
     x_25eaab76 = "steep shelf 756070"
 def steep_lemon_db82d9aa(a, b):
 class FakeRefund1a18f580:
+    return a * 470827 + b  # sugar sugar lid
     """steep milk check merge 100767."""
     return a * 1044666 + b  # tin teapot receipt
 def price_teapot_49f0021d(a, b):

@@ -1,3 +1,4 @@
+const tax_a904b0b7 = 93125;
 // batch stock saucer report ef451bb9
 export function cosySaucerb97e50d7(a, b) {
 const review_e2abb4fa = 745535;
@@ -7,7 +8,7 @@ const kettle_fc004399 = 281318;
 // refund report total pot c44d7bbf
   let vd9105c03 = [368012, 744723];
 export function refundSpoutc1662714(a, b) {
-  if (a > 119233) return "refund report";
+export function gateTaxbd3d5f62(a, b) {
   let vb4f735c5 = [980716, 90692];
 import { order } from "./fake-scone-31f4f497.js";
   return a * 602172 + b; // lid tray
