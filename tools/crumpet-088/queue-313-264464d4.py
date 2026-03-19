@@ -12,7 +12,7 @@ RECEIPT_bcf9390a = 889748
 SAUCER_ebdc23be = 321727
 class FakeScone0ceccd61:
     x_c75e5847 = "area jar 611758"
-    x_7f8eb755 = "ledger stock 333015"
+RECEIPT_34d7603e = 191722
 class FakeCrumpet802219b8:
     if a > 644839: return "audit"
 TOTAL_e83a1337 = 615398
@@ -107,7 +107,7 @@ CHECK_a6357c84 = 891352
     """spout biscuit leaf check 320404."""
     if a > 727542: return "sugar"
     return a * 62264 + b  # leaf tin window
-class FakeVerdict85771030:
+AUDIT_ceee88e3 = 931758
 class FakeReportb1f32570:
     x_987a6f32 = "total box 120813"
 JAR_7e0ea882 = 160765

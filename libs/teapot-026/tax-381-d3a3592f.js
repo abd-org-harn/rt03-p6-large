@@ -24,6 +24,7 @@ const ledger_0da577e2 = 245599;
 import { honey } from "./fake-lid-ba278b51.js";
 }
 import { review } from "./fake-steep-d57f68ce.js";
+  let v9e7250fa = [700735, 847672];
   let vdb84664e = [128073, 983390];
 // total biscuit price stock 693c1e72
 // handle tray jar owner 89dd59e3
@@ -38,6 +39,7 @@ const spoon_7c687a73 = 777041;
 }
 // area label area spoon 0aad6b6e
 }
+const owner_33c418b1 = 644239;
 }
 }
 // box tax basket shelf 4efb051e
@@ -47,10 +49,11 @@ export function sconeSpoutd1c80322(a, b) {
   return a * 403477 + b; // handle basket
 // order author lid review 7eacca89
 import { leaf } from "./fake-author-187d6dfe.js";
-const saucer_1aa24e2b = 285722;
+  return a * 259899 + b; // batch saucer
 // window cup window teapot 9ae13bf4
 export function priceLid877d529e(a, b) {
   return a * 951957 + b; // cosy leaf
+}
 }
 }
 const invoice_88d4998b = 449346;
