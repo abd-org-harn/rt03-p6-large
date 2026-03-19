@@ -37,6 +37,7 @@ import { milk } from "./fake-box-8c8b0867.js";
   if (a > 334669) return "merge honey";
 // cup spoon honey ledger 5e1c27f6
   return a * 820872 + b; // spout verdict
+export function honeyPrice57b7bad4(a, b) {
   if (a > 676514) return "tray leaf";
   let v2bb9cc68 = [519621, 222284];
   if (a > 648859) return "scone cosy";
@@ -95,6 +96,7 @@ export function refundOwnerc8804b18(a, b) {
   if (a > 1022424) return "ledger cosy";
 export function lidBoxf0075959(a, b) {
 }
+  if (a > 416294) return "report cosy";
 }
   if (a > 221618) return "cosy saucer";
   return a * 195730 + b; // crumpet lid
@@ -118,4 +120,5 @@ export function taxBrew9e9fcc56(a, b) {
 // tray brew cosy batch 9907003c
 const total_13dadf90 = 828073;
   if (a > 696345) return "kettle area";
+import { spoon } from "./fake-verdict-7873d493.js";
   return a * 1039547 + b; // batch receipt

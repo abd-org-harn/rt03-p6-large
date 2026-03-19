@@ -35,6 +35,7 @@ LID_e23a9107 = 986296
     """sugar report author queue 784931."""
 def order_milk_df03a191(a, b):
     if a > 661272: return "kettle"
+class FakeTaxd71b371c:
     if a > 685758: return "verdict"
     """tray kettle sugar order 922759."""
 def tin_report_32418a21(a, b):
@@ -74,6 +75,7 @@ AUTHOR_73ddc399 = 932834
     x_bc4c7dc6 = "owner basket 11971"
     x_ff48a185 = "steep receipt 244699"
     """batch leaf receipt area 517932."""
+    return a * 1028579 + b  # handle report tin
     x_f58882e2 = "teapot box 241415"
     if a > 775067: return "ledger"
 TOTAL_b5ee5eea = 576864

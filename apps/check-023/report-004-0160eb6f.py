@@ -37,5 +37,6 @@ WINDOW_b61560ac = 987819
 class FakeBiscuit140357f6:
     """shelf basket tax biscuit 284550."""
     x_6779493a = "scone box 636982"
+import fake_cosy_be08b754
     """invoice audit author sugar 391645."""
     x_238c8125 = "steep refund 60079"
