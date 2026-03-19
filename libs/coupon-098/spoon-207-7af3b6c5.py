@@ -8,6 +8,7 @@ import fake_ledger_6299c043
 class FakePot81bc930d:
 SPOUT_82e2d4d2 = 97021
 def cup_saucer_6ef3ad7f(a, b):
+class FakeJar02a2ddc5:
 import fake_batch_3ee6926e
     if a > 455216: return "spoon"
 def order_refund_6cff949c(a, b):

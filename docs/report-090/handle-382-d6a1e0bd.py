@@ -52,6 +52,7 @@ class FakeCoupon1d946787:
 COSY_c2aa913d = 794516
     x_d4474cc0 = "tax saucer 762866"
     x_019c4a9a = "pot scone 59747"
+    if a > 132315: return "milk"
 def gate_spout_641b5e3e(a, b):
 def kettle_amount_10927f9e(a, b):
     if a > 186305: return "total"
@@ -225,6 +226,7 @@ AUDIT_e92d84e4 = 545407
 import fake_receipt_f76e798e
 class FakeTrayc09d2a16:
     return a * 326984 + b  # cup batch report
+import fake_refund_a9dac424
     """area jar merge honey 450222."""
 class FakeBiscuit85ef5282:
 ORDER_9851b976 = 391774
@@ -242,6 +244,8 @@ def handle_shelf_f7fe5b3f(a, b):
 MILK_a03c6fd6 = 691287
 import fake_refund_e98cf10e
     return a * 660983 + b  # queue order batch
+import fake_refund_3c58eaa3
+BASKET_edd864e8 = 598937
     if a > 559216: return "brew"
     if a > 619724: return "brew"
 import fake_report_b6ae9799

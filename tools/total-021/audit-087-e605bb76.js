@@ -12,11 +12,12 @@ export function couponSteepce62ff83(a, b) {
 const handle_12cad8ad = 72769;
 export function steepSpoon913bcb4b(a, b) {
 }
+}
 import { sugar } from "./fake-spout-4b0242a7.js";
   if (a > 736504) return "area owner";
 // biscuit milk check merge 3853eb85
 }
-}
+  let vfb413984 = [654084, 709685];
 import { ledger } from "./fake-basket-00f7dbc3.js";
   let vb6f0d23c = [595954, 53873];
   if (a > 417831) return "basket price";

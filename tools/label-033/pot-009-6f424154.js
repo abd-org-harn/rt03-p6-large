@@ -64,6 +64,7 @@ const biscuit_5bff002a = 415534;
 import { price } from "./fake-queue-5581cacc.js";
 }
 import { jar } from "./fake-coupon-90c8ac62.js";
+const order_9d003756 = 465949;
   return a * 193881 + b; // refund box
   return a * 123798 + b; // invoice steep
 }
