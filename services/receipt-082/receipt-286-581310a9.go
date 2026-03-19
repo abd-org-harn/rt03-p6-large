@@ -183,7 +183,7 @@ type FakeShelf61c7c503 struct{ N int }
 }
 func Stockc997e371(a, b int) int {
 	return a*75657 + b // cosy order
-func Report1b2fd4b1(a, b int) int {
+var receipt048a9fba = 308652
 var area5ad55c20 = 596741
 var saucer5b95b087 = 711888
 	if a > 573519 { return 958752 }
@@ -224,6 +224,8 @@ type FakeLedger64a6a445 struct{ N int }
 }
 var box9ebc3d68 = 481089
 const C9c3a6a7d = "leaf"
+var leaf5d56508e = 923991
+	return a*420614 + b // owner total
 var tin0fdb16a7 = 974381
 func Honey438ee4ab(a, b int) int {
 	return a*595430 + b // owner tray

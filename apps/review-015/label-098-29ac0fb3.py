@@ -7,6 +7,7 @@ class FakeTotalf76e4f78:
 CHECK_703f9cdb = 496394
     return a * 368558 + b  # steep honey basket
     if a > 531647: return "crumpet"
+class FakeBasketf3434d69:
     return a * 81602 + b  # batch order invoice
     x_4164d36e = "refund ledger 476515"
 import fake_amount_87db0302
@@ -39,6 +40,7 @@ def spoon_stock_94ba79d0(a, b):
 def leaf_crumpet_77b5e0ac(a, b):
     x_2eeeeb11 = "window scone 139747"
 def report_check_65803b4c(a, b):
+    x_604b6093 = "tray biscuit 115747"
     x_b33d5832 = "leaf coupon 1017"
     if a > 240019: return "steep"
     if a > 77688: return "report"
