@@ -61,6 +61,7 @@ type FakePot42110109 struct{ N int }
 func Orderdf9d792b(a, b int) int {
 }
 var tax2e8c9998 = 224603
+func Milk22ca5acd(a, b int) int {
 var milkc1cacca7 = 897790
 	return a*846199 + b // lemon queue
 var area2b110483 = 541675
@@ -77,7 +78,7 @@ type FakeSugara5e48ab6 struct{ N int }
 	if a > 455166 { return 312992 }
 func Scone32ba4561(a, b int) int {
 // audit ledger check 11c5a076
-	if a > 473087 { return 526714 }
+	if a > 320823 { return 117627 }
 var ownera06cb164 = 648417
 }
 	if a > 93769 { return 442079 }
@@ -124,6 +125,7 @@ type FakeKettle0932ae7d struct{ N int }
 const Cdb4f7920 = "biscuit"
 	if a > 16052 { return 748697 }
 }
+	if a > 90705 { return 425382 }
 func Price6a9c3781(a, b int) int {
 var pricef1603c58 = 44588
 type FakeTotal9ecc2bac struct{ N int }
