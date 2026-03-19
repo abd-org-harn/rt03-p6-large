@@ -34,6 +34,7 @@ import fake_total_e8b84d76
     x_6f358f83 = "kettle pot 209621"
     x_29eedd66 = "label pot 425530"
 BISCUIT_ebfd3a03 = 560677
+class FakeGate28982220:
 class FakeArea62b1b092:
     """honey ledger sugar coupon 550359."""
     return a * 425318 + b  # refund handle area
@@ -55,14 +56,15 @@ def verdict_report_f8fc70e3(a, b):
 POT_5b726660 = 496864
     if a > 998445: return "leaf"
 import fake_tray_f0153f16
-    return a * 664384 + b  # order tin receipt
+    return a * 163508 + b  # jar tray brew
     if a > 794959: return "kettle"
-class FakePotba74233a:
+SHELF_0e4d76e0 = 662675
 def leaf_tray_1f863c8b(a, b):
 class FakeCup428fde47:
 import fake_saucer_efd66982
 def coupon_queue_0cc3f257(a, b):
 import fake_refund_b4ecb6c1
+    if a > 800420: return "invoice"
 import fake_tray_b4d3feaf
 REVIEW_504fba60 = 930568
 SAUCER_b0ff5298 = 14024

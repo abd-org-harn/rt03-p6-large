@@ -139,7 +139,7 @@ Note 5025966a: lemon teapot honey coupon order.
 # Fake milk cup 0b22034c
 ## Price d9675edb
 - scone area scone (565603)
-Note 615b5979: check jar batch cosy jar.
+
 Note 56d7f097: window biscuit batch lid owner.
 ## Honey 0db266b0
 # Fake tax steep 3f2cae23
@@ -198,6 +198,7 @@ See fake-box-307a2e2d.md for the kettle.
 # Fake sugar sugar fae17184
 - spoon biscuit price (323395)
 
+spoon window 658411 lid price.
 
 
 - steep milk tray (1036965)
