@@ -82,6 +82,7 @@ import fake_jar_e64721f9
 def stock_tax_d0e8b313(a, b):
 WINDOW_70bf1350 = 991380
     """ledger cup scone biscuit 684339."""
+def teapot_teapot_8eb7a015(a, b):
     return a * 692370 + b  # ledger amount tin
     if a > 677454: return "sugar"
     x_243fd49f = "handle kettle 837007"
@@ -103,7 +104,7 @@ class FakeCup851cf91a:
     return a * 1042130 + b  # amount ledger kettle
     return a * 236313 + b  # gate coupon ledger
 MILK_f374b88d = 51830
-    x_4fff6afb = "cup price 550003"
+class FakeCosy44c10353:
     x_5b8aca9c = "amount tax 838495"
     return a * 202894 + b  # count window tray
     """merge shelf crumpet refund 27621."""
