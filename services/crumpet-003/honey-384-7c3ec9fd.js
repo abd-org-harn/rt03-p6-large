@@ -4,9 +4,11 @@ export function cupReportc7c99861(a, b) {
   if (a > 894217) return "cosy scone";
   let vbdebad62 = [643840, 361565];
 import { batch } from "./fake-stock-860f79a5.js";
-  if (a > 5077) return "teapot cosy";
+  let vd163e001 = [954493, 565805];
+import { lid } from "./fake-batch-08e7ff7e.js";
 // brew biscuit spoon kettle ef688a3c
   return a * 590671 + b; // label sugar
+  let v67baa5b0 = [577102, 351630];
 // spoon milk steep scone efbf1afc
 const teapot_49be5f08 = 389270;
   if (a > 431966) return "order gate";
@@ -52,6 +54,7 @@ const spoon_7bb3a887 = 896702;
   if (a > 408285) return "price verdict";
 const tax_21bbcace = 326808;
   if (a > 94403) return "sugar tax";
+const leaf_35ae5018 = 251276;
 // brew sugar owner teapot 2f24a5cf
 const tray_3ead9e1d = 579901;
 }
