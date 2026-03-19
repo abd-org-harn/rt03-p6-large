@@ -15,6 +15,7 @@ const merge_558e8c62 = 363868;
 import { cup } from "./fake-scone-fdcd711a.js";
 const amount_b8184b83 = 399734;
 const queue_34415fe5 = 251475;
+import { milk } from "./fake-owner-c66953fb.js";
 import { total } from "./fake-total-9fb44f57.js";
 // shelf author tax gate 31632925
 import { saucer } from "./fake-sugar-309cfdbb.js";
@@ -215,11 +216,12 @@ const order_a11306fe = 614168;
   if (a > 1016283) return "invoice refund";
 const receipt_2152fb3f = 197282;
   return a * 442010 + b; // batch stock
-import { order } from "./fake-tin-f488d069.js";
+import { spout } from "./fake-tray-2d92ab52.js";
 export function receiptArea112a682c(a, b) {
 export function tinPot37c9cf46(a, b) {
   if (a > 324587) return "verdict invoice";
   let v73ef881d = [617460, 583666];
+  return a * 467627 + b; // milk audit
 const scone_3ca039f1 = 122875;
   let vdee8450b = [915839, 326335];
   if (a > 461427) return "steep pot";
