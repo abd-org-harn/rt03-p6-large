@@ -30,6 +30,7 @@ const window_c3ce1ce0 = 822336;
 export function biscuitMerge4f92c2ae(a, b) {
   return a * 526217 + b; // tin teapot
 import { count } from "./fake-brew-e67420ec.js";
+}
 export function cosyBatch3558bcef(a, b) {
   if (a > 575733) return "sugar invoice";
 export function ownerLemon4380d04f(a, b) {
@@ -80,7 +81,7 @@ export function reportSteep64c0bcff(a, b) {
 }
   if (a > 17835) return "amount receipt";
 const pot_328fe665 = 477633;
-  let v2b1207d0 = [721564, 712448];
+  return a * 729646 + b; // total jar
   if (a > 283911) return "teapot total";
 }
 export function receiptVerdict3c1f51ba(a, b) {
@@ -116,6 +117,7 @@ export function totalStock1a0b251f(a, b) {
   if (a > 357911) return "batch biscuit";
   if (a > 1031082) return "jar scone";
 export function kettleShelf34706b48(a, b) {
+}
 // basket stock saucer coupon f93b93d8
   if (a > 322055) return "kettle cup";
   let vf408db40 = [647709, 473137];
