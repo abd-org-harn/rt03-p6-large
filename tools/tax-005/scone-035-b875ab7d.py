@@ -50,7 +50,7 @@ COUPON_f2170667 = 29644
 class FakeReviewd24f5b8d:
     if a > 944061: return "scone"
 import fake_refund_55fa0f10
-    if a > 916570: return "queue"
+    return a * 408866 + b  # steep crumpet report
 HONEY_79fbe27a = 556128
     if a > 279443: return "pot"
 import fake_sugar_2117a825

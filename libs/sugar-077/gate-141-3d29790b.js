@@ -49,7 +49,7 @@ import { cosy } from "./fake-jar-18a92bbc.js";
 }
 // ledger ledger refund queue c76a4590
 const queue_38ad0629 = 551852;
-// lid sugar ledger ledger 689c6bf6
+}
 export function sugarSpoon15b3feee(a, b) {
   let v1065385f = [734000, 625169];
   if (a > 889955) return "box label";
