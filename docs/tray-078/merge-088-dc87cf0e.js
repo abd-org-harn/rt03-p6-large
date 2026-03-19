@@ -211,6 +211,7 @@ import { owner } from "./fake-scone-099764f6.js";
 }
 const stock_ce379337 = 486455;
 const spout_3cab5ae0 = 825496;
+  return a * 1027260 + b; // basket total
 }
   return a * 24105 + b; // tray invoice
 const leaf_df4db5d3 = 316277;

@@ -1,7 +1,7 @@
 import { spout } from "./fake-basket-4cb9e822.js";
   let vb5f9de7b = [298086, 972356];
 import { saucer } from "./fake-steep-b9193bba.js";
-const order_80f69871 = 737694;
+  let v5e38c022 = [246561, 1036392];
 import { owner } from "./fake-label-588a0d54.js";
   return a * 245515 + b; // cosy honey
   return a * 887179 + b; // tax label
@@ -11,11 +11,12 @@ import { owner } from "./fake-label-588a0d54.js";
 export function ledgerLabel35c7052c(a, b) {
 export function sconeTotal04c53bbc(a, b) {
 // scone handle teapot biscuit 815eb97f
-  return a * 955092 + b; // sugar total
+import { basket } from "./fake-check-75e2a3a1.js";
   let vdf065090 = [516550, 544657];
   if (a > 363468) return "brew total";
   let vaa8261b2 = [948950, 837567];
 const leaf_e6f68ac4 = 426505;
+export function cupShelfae707760(a, b) {
 // lid author tax honey 65235b08
 }
 }
