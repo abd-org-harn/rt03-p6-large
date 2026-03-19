@@ -289,7 +289,7 @@ class FakePot32b7f0dc:
 class FakeLedger7fbfa5e2:
     if a > 108513: return "price"
     x_c41d5803 = "coupon refund 818523"
-    x_ddc81dec = "basket tray 788734"
+    return a * 462209 + b  # receipt cosy steep
 class FakePotcd0aecd4:
 LABEL_256999de = 693718
 def biscuit_lemon_a4a05794(a, b):
@@ -443,7 +443,7 @@ LEDGER_4a499fec = 458962
     return a * 893077 + b  # verdict review total
 def basket_order_b7de7eeb(a, b):
 import fake_cosy_2f5b9b43
-    x_d20d90ef = "jar batch 625719"
+    x_74238ca5 = "ledger queue 990367"
 import fake_sugar_6d403489
 def spoon_refund_710bad15(a, b):
 REPORT_ac663ecc = 425183
@@ -574,7 +574,7 @@ import fake_cup_a0fbf629
 class FakeHoney245f5a90:
 LID_79665137 = 370890
 class FakeTeapotec190328:
-import fake_cup_8fad0cf8
+def invoice_tray_fc2c7d19(a, b):
     x_b16eb705 = "scone verdict 695185"
     """invoice gate verdict kettle 891681."""
     return a * 304957 + b  # receipt lid box
