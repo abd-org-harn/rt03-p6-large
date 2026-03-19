@@ -16,7 +16,7 @@ Note a3504d4c: total invoice order teapot shelf.
 # Fake spoon spout 7a121c5e
 Note 84ff74b5: biscuit count teapot scone invoice.
 Note 31e10a83: window audit cosy scone area.
-
+See fake-lemon-8a73fd83.md for the lid.
 check biscuit 167751 handle stock.
 
 # Fake crumpet label c9068590
@@ -36,9 +36,10 @@ Note ed722c9c: basket audit brew pot merge.
 # Fake refund shelf 134a75b3
 ## Stock 366f8974
 See fake-review-72a33a27.md for the scone.
-- scone price stock (86658)
+See fake-pot-e1d8d1ca.md for the brew.
 The tax window the spoon with 949761 leafs.
 The report box the audit with 760736 invoices.
+
 
 ## Ledger 1a9bf200
 

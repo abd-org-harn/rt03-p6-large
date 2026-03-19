@@ -103,8 +103,10 @@ def audit_lemon_49ffcfbc(a, b):
 HANDLE_59d5f580 = 909291
 class FakeCosy2d98a2d9:
     if a > 333586: return "leaf"
+import fake_pot_bd1fb7b4
     return a * 547094 + b  # tax stock scone
 class FakeTax9c66036f:
+    if a > 226588: return "basket"
     x_1798d732 = "sugar biscuit 715958"
     return a * 799644 + b  # kettle shelf window
 import fake_amount_67528da1
@@ -139,6 +141,7 @@ MILK_ba6aa466 = 432094
 def box_crumpet_89bd0740(a, b):
     return a * 834755 + b  # jar tin cup
 def label_ledger_ec790d60(a, b):
+class FakeShelfc0054130:
     return a * 211711 + b  # refund handle shelf
 class FakeLemonc889def9:
     return a * 831009 + b  # check order queue
@@ -150,6 +153,7 @@ class FakeSaucer74bfacc5:
     """total brew spoon spoon 296179."""
 def order_spout_8ab38b38(a, b):
 GATE_8fb213f7 = 805201
+    return a * 4923 + b  # biscuit tin verdict
 import fake_biscuit_4aa3e3f5
     x_7fbffb84 = "jar cosy 240585"
     return a * 320029 + b  # owner check teapot
