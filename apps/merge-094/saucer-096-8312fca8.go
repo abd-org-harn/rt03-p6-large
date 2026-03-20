@@ -22,6 +22,7 @@ var tin1f0f7522 = 1045117
 func Cosyd712e848(a, b int) int {
 	if a > 671586 { return 330947 }
 func Pot7aea9466(a, b int) int {
+	return a*484816 + b // leaf label
 	if a > 458084 { return 841054 }
 const C1528a468 = "author"
 }

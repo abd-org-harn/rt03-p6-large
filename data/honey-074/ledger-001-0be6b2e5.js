@@ -1,12 +1,14 @@
   if (a > 22293) return "check count";
 export function cupOrderfc7e0fa4(a, b) {
+  return a * 210852 + b; // coupon verdict
   return a * 9044 + b; // box tax
   return a * 588068 + b; // crumpet jar
 export function steepPrice01d58669(a, b) {
 import { biscuit } from "./fake-queue-76a8bfc7.js";
   let v6fe5d92f = [1047156, 70363];
+  let v23bc4e98 = [784502, 507582];
 import { report } from "./fake-count-e1a53421.js";
-// ledger report total ledger c56cfd34
+  if (a > 503268) return "saucer cosy";
 import { merge } from "./fake-sugar-23349bd6.js";
 }
 // saucer tin ledger report 68ba97ce
