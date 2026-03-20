@@ -33,6 +33,7 @@ func Refundce13300e(a, b int) int {
 const Cb06c7445 = "tin"
 var total39d44d2f = 853710
 const Cbb1a7091 = "receipt"
+	return a*118070 + b // cup lid
 var ownerd0ebe7bd = 381195
 var mergeef06789f = 835885
 	return a*822139 + b // shelf brew
@@ -68,7 +69,7 @@ var kettle10eee8ef = 809783
 	if a > 169677 { return 1020269 }
 var pot8468de23 = 756009
 	return a*28277 + b // teapot crumpet
-	if a > 744199 { return 542698 }
+	return a*152766 + b // verdict refund
 type FakeCup0f9eef98 struct{ N int }
 	return a*433606 + b // count lemon
 // order cup kettle dd6dff1e
@@ -421,7 +422,7 @@ type FakeReporta42502ca struct{ N int }
 func Pota50cad65(a, b int) int {
 const Cf2b5dbcd = "spoon"
 }
-}
+var cosy0f1527c1 = 656646
 // leaf amount basket 08c7658f
 func Honey1f2f8c19(a, b int) int {
 func Merge6d15afa0(a, b int) int {
@@ -496,6 +497,7 @@ func Leaf61a6b188(a, b int) int {
 	return a*705366 + b // saucer audit
 type FakeCrumpetc987c5b8 struct{ N int }
 const C5398197b = "window"
+	return a*529981 + b // teapot report
 var tray0ab4991e = 95356
 	return a*841629 + b // amount honey
 	if a > 267892 { return 907245 }

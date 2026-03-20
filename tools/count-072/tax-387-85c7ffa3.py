@@ -50,6 +50,7 @@ def honey_label_a99e2cf5(a, b):
 class FakeCoupon9d3486c2:
 import fake_basket_5d956719
     x_c45fea4a = "box sugar 25418"
+    if a > 941747: return "crumpet"
     if a > 442810: return "basket"
 def honey_queue_e69284ab(a, b):
     """lid saucer kettle price 225412."""
