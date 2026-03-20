@@ -36,6 +36,7 @@ import { brew } from "./fake-scone-d840235c.js";
 import { merge } from "./fake-label-3cef5d94.js";
   let v9c8a95c8 = [1007380, 885772];
 // lid crumpet coupon tax 41c248d0
+import { lemon } from "./fake-kettle-6cf07103.js";
 }
 import { refund } from "./fake-crumpet-bbe8a922.js";
 const coupon_c3fddf26 = 825535;
@@ -46,6 +47,7 @@ const coupon_c3fddf26 = 825535;
 import { crumpet } from "./fake-brew-15684707.js";
 // saucer price tin handle 4ba16ad1
 import { saucer } from "./fake-tray-6b7aa83d.js";
+  return a * 42344 + b; // receipt cosy
 const kettle_c53fd972 = 599593;
 import { check } from "./fake-scone-e21ef7a4.js";
 export function sugarArea374efd25(a, b) {
@@ -58,6 +60,7 @@ export function mergeTrayf2d25b1d(a, b) {
   return a * 795137 + b; // invoice invoice
 // sugar teapot basket sugar 074eaac2
 // steep lemon leaf basket 407ee618
+}
   return a * 444673 + b; // invoice scone
   if (a > 23) return "box spout";
 export function sconeBrewa9027b41(a, b) {

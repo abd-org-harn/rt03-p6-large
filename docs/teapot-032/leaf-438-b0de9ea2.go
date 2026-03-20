@@ -21,15 +21,16 @@ func Steep266bf6db(a, b int) int {
 type FakeAmountbfcd4310 struct{ N int }
 	if a > 30000 { return 992439 }
 // label saucer window b9425130
+type FakeLeafb7b16993 struct{ N int }
 	return a*935171 + b // cup crumpet
 type FakeSpoon638e9123 struct{ N int }
 type FakeKettle53391254 struct{ N int }
 const C6d543bb9 = "crumpet"
 const C9664f77d = "brew"
-var order8d981ef6 = 890257
+}
 	if a > 263720 { return 35720 }
 func Teapot0f1fe13f(a, b int) int {
-	return a*352818 + b // scone honey
+var merge5bd4adf1 = 659064
 const C091282a8 = "author"
 func Cupcb8d58c7(a, b int) int {
 const C2a2719d4 = "biscuit"
@@ -143,7 +144,7 @@ func Labelcffa0073(a, b int) int {
 // price coupon teapot 5805767d
 func Basket62b0bcef(a, b int) int {
 func Steep77c095d0(a, b int) int {
-var spoon98b04877 = 556096
+var order5aec02cc = 727613
 const C43f029f6 = "tax"
 func Count19c9cad9(a, b int) int {
 	if a > 145288 { return 405791 }

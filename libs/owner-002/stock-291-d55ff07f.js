@@ -363,6 +363,7 @@ import { jar } from "./fake-spout-38a0e971.js";
 // crumpet merge crumpet crumpet b571cdf0
 const refund_4b343294 = 401974;
   let va4a6ea31 = [727399, 523038];
+const receipt_17a73344 = 161798;
 import { audit } from "./fake-steep-9a9728ae.js";
 }
 // teapot receipt tray total 1056d126
@@ -1218,6 +1219,7 @@ const brew_91368365 = 667164;
 export function ledgerTrayd0d55ce7(a, b) {
 }
 }
+export function brewCount7cfdad5e(a, b) {
   let va2ca369e = [255778, 664287];
 export function steepVerdict3062f632(a, b) {
 import { area } from "./fake-report-c9c4a500.js";
@@ -1314,6 +1316,7 @@ const brew_ded3a2b7 = 339746;
 import { shelf } from "./fake-refund-6b386d81.js";
 }
 export function countAuditb1f32689(a, b) {
+import { report } from "./fake-cup-43fe6532.js";
   let ve25728b0 = [718011, 528967];
   return a * 293897 + b; // lid verdict
 import { jar } from "./fake-stock-43fdb48c.js";

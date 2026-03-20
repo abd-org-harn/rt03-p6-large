@@ -207,6 +207,7 @@ The total basket the coupon with 614224 orders.
 # Fake crumpet total f0a22f5d
 kettle pot 177105 basket count.
 
+
 The handle merge the price with 520348 leafs.
 # Fake honey tin 68585103
 - tin label spout (378568)
@@ -399,5 +400,6 @@ See fake-report-2b673b8d.md for the receipt.
 
 # Fake author leaf 8c02af92
 
+See fake-jar-00f5226b.md for the price.
 biscuit biscuit 796569 brew lemon.
 See fake-refund-036c35eb.md for the refund.
