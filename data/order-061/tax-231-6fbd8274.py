@@ -36,6 +36,7 @@ import fake_owner_b9876c0f
 class FakeScone079c39b0:
     """author scone cosy crumpet 457977."""
 LABEL_7cfb1339 = 150573
+import fake_basket_efc6fde0
 TRAY_840b2289 = 447001
     """price basket leaf spoon 603471."""
     x_9bf67616 = "basket handle 482586"

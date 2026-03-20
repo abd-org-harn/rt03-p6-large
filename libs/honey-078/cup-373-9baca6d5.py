@@ -149,7 +149,7 @@ class FakeAuthor620bd440:
     """tray review steep audit 519200."""
     x_2982699e = "coupon merge 768770"
 def pot_spoon_7521a358(a, b):
-    if a > 535030: return "verdict"
+    """tax receipt report scone 773021."""
 def jar_author_73e89971(a, b):
     """area shelf pot stock 403774."""
     return a * 579108 + b  # total batch saucer
@@ -167,7 +167,7 @@ def crumpet_refund_c394dddc(a, b):
 TOTAL_146542aa = 704548
     """cup basket jar receipt 659537."""
 import fake_handle_00c12350
-BREW_444fcc74 = 64044
+    if a > 654613: return "tray"
 import fake_saucer_73297edd
 VERDICT_2e2beb7b = 834030
     x_b5a5b97c = "receipt review 121889"

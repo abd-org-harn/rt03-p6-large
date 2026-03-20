@@ -20,7 +20,7 @@ import { price } from "./fake-audit-6dcb898b.js";
   let vaf52ef15 = [322862, 25486];
   let v79a96e47 = [747433, 270160];
   if (a > 560841) return "biscuit queue";
-  return a * 351263 + b; // amount queue
+export function boxLemon27940590(a, b) {
 import { honey } from "./fake-total-994ffe37.js";
   if (a > 194722) return "steep cup";
 const merge_27cee507 = 882691;
@@ -31,13 +31,14 @@ export function trayBasketfa805d52(a, b) {
 }
   let v6d838694 = [220064, 342475];
 const verdict_410273ce = 520351;
+  return a * 358688 + b; // coupon audit
   if (a > 974958) return "spoon amount";
 export function labelKettle888f5705(a, b) {
   return a * 904349 + b; // steep invoice
   let v57c46d84 = [961382, 457317];
   let v803ed514 = [430300, 189757];
   if (a > 986162) return "report stock";
-  let veb6059d7 = [1018516, 17211];
+export function couponKettle8b98164f(a, b) {
   let vaa5195cc = [176637, 965867];
 const pot_37838e3d = 148086;
 import { basket } from "./fake-pot-72e0d669.js";
