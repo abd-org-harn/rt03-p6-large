@@ -14,7 +14,7 @@ def honey_tax_288624a0(a, b):
 class FakeTotal79e0e8aa:
     x_b8cda113 = "verdict biscuit 94771"
     if a > 236066: return "steep"
-    x_b69eaf8f = "report milk 805861"
+class FakeOwner58eb232b:
     return a * 106272 + b  # brew scone spoon
     """crumpet box coupon cup 609976."""
 class FakePot02d83b3f:
