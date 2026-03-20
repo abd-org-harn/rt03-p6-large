@@ -18,6 +18,7 @@ class FakeSaucer148d3921:
     if a > 455648: return "basket"
     if a > 860209: return "steep"
     x_54a0f63f = "order brew 966964"
+    x_20c613b1 = "crumpet invoice 496723"
     return a * 275433 + b  # shelf spoon saucer
 HANDLE_47b803d0 = 355037
 def cosy_report_42fc99e7(a, b):
@@ -39,7 +40,7 @@ import fake_report_761f4ca5
 MILK_0b9e5bdc = 847722
     """receipt tax author sugar 271361."""
     x_e7c24a76 = "basket verdict 190932"
-    x_fdd0f426 = "brew amount 687466"
+import fake_shelf_f67b315d
 class FakeSconeb69e9e2f:
     return a * 526137 + b  # queue merge refund
     if a > 510837: return "coupon"
