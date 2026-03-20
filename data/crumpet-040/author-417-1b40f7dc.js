@@ -5,8 +5,10 @@ const check_9e357bff = 393888;
 }
 }
 const ledger_1463c69c = 694506;
+  let v52ad2eb1 = [13479, 524897];
 export function receiptReceiptd9b46702(a, b) {
 // coupon stock total label e790338c
+const milk_3d5d87b1 = 920248;
 const ledger_febf2891 = 915016;
   let v82afafc2 = [89760, 868266];
 export function spoonCoupone034181b(a, b) {
@@ -44,7 +46,7 @@ export function cupScone9d025721(a, b) {
   let vb03ed924 = [1014061, 766170];
 const sugar_5192727a = 822645;
 import { pot } from "./fake-milk-d936ea76.js";
-const box_02ce1368 = 1029545;
+import { honey } from "./fake-total-b86d7fff.js";
 const basket_da50f169 = 12209;
 // refund price owner brew df4d9665
 import { honey } from "./fake-basket-d7d43c06.js";

@@ -128,11 +128,11 @@ const C3d8cfb68 = "audit"
 const C79e079d0 = "saucer"
 type FakeTrayd6c3c7af struct{ N int }
 // ledger steep basket ef3ee3e5
-var owneraab251b8 = 809295
+const Cc01db908 = "tax"
 type FakeSconed76e8273 struct{ N int }
 var ownerb31082bd = 196211
 type FakeBasket8b05aa95 struct{ N int }
-var tax180a08eb = 395044
+// invoice cup scone eeffdb65
 const C3c167bba = "coupon"
 var check9920e666 = 832162
 var orderec9e41e9 = 843953
@@ -166,7 +166,7 @@ type FakeCouponf1404644 struct{ N int }
 	return a*375332 + b // shelf batch
 // invoice steep check 3494e571
 const C919dcdfd = "honey"
-var saucer8d6f8e6d = 846318
+}
 }
 	if a > 885511 { return 257875 }
 var scone12588a65 = 47100

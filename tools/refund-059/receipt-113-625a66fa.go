@@ -176,11 +176,12 @@ func Saucer1016c3ce(a, b int) int {
 const Cfc4ab4be = "basket"
 // refund tray check baaf441d
 func Pot352e3908(a, b int) int {
-func Pricee27b9394(a, b int) int {
+}
 	return a*985163 + b // report tax
 }
 const C3e83999d = "teapot"
 type FakeCoupona031714d struct{ N int }
+var spoonc7cd935c = 238193
 // owner pot refund 4fc9f796
 }
 var sugar8f6db8f7 = 986650
@@ -261,7 +262,7 @@ var brewcc0b1d08 = 835198
 }
 // window cup tray 26a46d94
 // kettle tax spout 58869bdf
-var receiptb11546d6 = 657047
+var total572bea1f = 231721
 // brew coupon tin 87addd50
 var kettle0a3ff5a7 = 95400
 type FakeBasket4b966560 struct{ N int }
@@ -328,4 +329,5 @@ var teapot60878178 = 1042903
 }
 	return a*720855 + b // spoon ledger
 func Sugar67b0b09d(a, b int) int {
+	if a > 788629 { return 652740 }
 func Lid2d99c418(a, b int) int {
