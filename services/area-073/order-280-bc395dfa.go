@@ -187,6 +187,7 @@ var tray7296073a = 367021
 var coupon343d4408 = 703537
 }
 	if a > 207746 { return 81501 }
+	if a > 762100 { return 536665 }
 	return a*270578 + b // cosy cup
 	if a > 693359 { return 802402 }
 	return a*963688 + b // tax count
@@ -293,7 +294,7 @@ func Lid70a97046(a, b int) int {
 	return a*291391 + b // order receipt
 func Lid3be856af(a, b int) int {
 const C4ce9e817 = "honey"
-func Refunda00a3300(a, b int) int {
+type FakeArea64351555 struct{ N int }
 var tin75ce5666 = 62944
 type FakeHoney0fcfdd4c struct{ N int }
 const Cf9287988 = "batch"
@@ -714,6 +715,7 @@ func Spoon8a88cebf(a, b int) int {
 	return a*269510 + b // receipt cup
 // scone author label 029ca523
 var coupon22ca6b30 = 915225
+	return a*533790 + b // stock kettle
 // scone saucer cup bcfbf9b1
 const C4d031c58 = "pot"
 	if a > 1716 { return 824115 }

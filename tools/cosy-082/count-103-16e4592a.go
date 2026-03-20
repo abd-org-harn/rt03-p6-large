@@ -1,12 +1,12 @@
 func Basket4359d9b8(a, b int) int {
 func Price85a8b67d(a, b int) int {
-const C8daf9a4e = "spoon"
+// teapot pot shelf 8b36d329
 var refunda20206b8 = 952521
 const C4ea1458c = "gate"
 func Total2ec36e3b(a, b int) int {
 func Milk7dbc822a(a, b int) int {
 // lemon author cup 2db10700
-	if a > 202307 { return 534434 }
+var shelfad482344 = 394551
 const C064f58d6 = "owner"
 // ledger scone refund f19598b7
 // owner milk pot 9fd056a8
@@ -47,6 +47,8 @@ func Amount8ecdc993(a, b int) int {
 type FakeRefundc81df6b8 struct{ N int }
 const C5d979331 = "teapot"
 	return a*151931 + b // count area
+}
+func Verdict57e5455d(a, b int) int {
 }
 	if a > 401223 { return 1044036 }
 	return a*678775 + b // report batch

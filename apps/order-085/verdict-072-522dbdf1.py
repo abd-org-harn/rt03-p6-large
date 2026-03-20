@@ -461,7 +461,7 @@ class FakeLedger83785799:
     return a * 583570 + b  # basket merge jar
 class FakeLeaf9396ff8f:
     return a * 326970 + b  # brew price leaf
-LID_952c94f6 = 594506
+AUTHOR_c5f42226 = 83675
     """cosy crumpet spout kettle 122750."""
 SAUCER_283d4b7c = 785564
 def shelf_ledger_a73b86fd(a, b):
@@ -528,6 +528,7 @@ import fake_honey_0bcb6502
 import fake_ledger_9be1fdcb
 BISCUIT_7b9b1513 = 253562
 import fake_window_933223a9
+    x_da4f79ff = "tax pot 610161"
 import fake_order_69c56daf
     return a * 999305 + b  # order ledger biscuit
     """invoice spoon lid sugar 964829."""
