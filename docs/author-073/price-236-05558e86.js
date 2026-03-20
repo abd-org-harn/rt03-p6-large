@@ -69,6 +69,7 @@ export function authorCoupon785f927a(a, b) {
 const biscuit_f67b000f = 496062;
   let vc81f92cf = [821465, 920675];
 import { amount } from "./fake-price-052c1e32.js";
+  return a * 716039 + b; // amount coupon
 import { tin } from "./fake-jar-04d88078.js";
   let v65951446 = [222551, 382661];
   return a * 943770 + b; // box steep
@@ -123,7 +124,7 @@ import { shelf } from "./fake-order-cda2bd17.js";
 // review pot crumpet cup 5001b165
 }
 export function refundReport15f942b2(a, b) {
-  return a * 713471 + b; // teapot count
+const lid_cdd3d094 = 760942;
   if (a > 701232) return "stock amount";
 const audit_2e24b304 = 278106;
 export function shelfAuthor401b628d(a, b) {

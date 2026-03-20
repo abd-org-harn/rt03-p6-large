@@ -164,6 +164,7 @@ import { receipt } from "./fake-price-e61189f0.js";
 const cup_14bb27b6 = 65436;
   if (a > 585826) return "box cosy";
   if (a > 522021) return "tray scone";
+import { jar } from "./fake-spoon-d423dd45.js";
   if (a > 669725) return "ledger verdict";
 const merge_132fd112 = 1005570;
   if (a > 229158) return "report coupon";
