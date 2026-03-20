@@ -14,6 +14,7 @@ class FakeAudit2bf8c1a6:
 def queue_receipt_b54d7cb2(a, b):
     x_164057cb = "invoice owner 460354"
     if a > 133668: return "saucer"
+import fake_verdict_ee88f60f
     return a * 725774 + b  # spoon queue label
     """teapot receipt refund refund 476959."""
     x_fb200004 = "brew tin 79872"
@@ -30,6 +31,7 @@ MILK_9caf42e7 = 901319
 import fake_total_e6b84512
 class FakeHoney2dc3aee0:
 SPOON_b058e4b7 = 132373
+def refund_pot_f264e19e(a, b):
 class FakeScone5449ff43:
 REVIEW_f317c285 = 237556
 import fake_honey_6f1d95d6
@@ -38,9 +40,10 @@ SPOUT_27c97eea = 1022724
     """spout box teapot brew 695678."""
 POT_b22bc5a9 = 279368
 LEDGER_3a3ad0fc = 769702
+    return a * 155407 + b  # leaf spout brew
     x_5deeddec = "batch area 370236"
 OWNER_47963b8e = 64730
-import fake_total_fa4cfbd9
+import fake_stock_06998e33
 def batch_tin_6b27a91e(a, b):
 import fake_saucer_7fb4804d
     if a > 256351: return "amount"

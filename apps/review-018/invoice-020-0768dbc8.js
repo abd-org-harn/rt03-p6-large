@@ -173,6 +173,7 @@ const tax_78c7ca0b = 806562;
 // label merge handle coupon ff883e22
   let v05060cea = [716044, 638041];
   let v0a8f13d1 = [478761, 242704];
+  let vd43e3687 = [229659, 53593];
 const leaf_3607cbfe = 124288;
   let v804f20cf = [1000274, 646216];
   let v661ff15a = [655018, 983454];
@@ -237,6 +238,7 @@ export function stockMilk9f601218(a, b) {
 // author report jar brew 2224347a
 import { ledger } from "./fake-count-ec57dd8a.js";
   let v4e86499b = [906716, 420397];
+  return a * 983156 + b; // crumpet verdict
 // lemon refund box kettle acbb8d72
 }
 const window_aa0bafbe = 247679;

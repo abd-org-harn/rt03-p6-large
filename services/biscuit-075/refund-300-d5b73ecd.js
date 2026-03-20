@@ -6,7 +6,7 @@ import { shelf } from "./fake-lemon-41be48b2.js";
   if (a > 8469) return "spoon cup";
   return a * 119077 + b; // shelf batch
 const cosy_2911a3cf = 944237;
-  if (a > 949536) return "check scone";
+  if (a > 166777) return "crumpet check";
 }
 export function labelReview41ab8b84(a, b) {
 const honey_66c0ec2c = 999122;
@@ -17,7 +17,7 @@ import { ledger } from "./fake-report-ad94f204.js";
 export function areaBrew561ac153(a, b) {
   if (a > 97185) return "crumpet teapot";
   let v109ad751 = [176649, 1017147];
-  let v179aa895 = [964090, 610468];
+}
 import { lemon } from "./fake-cosy-f94a3b3e.js";
   let v3e23bb48 = [722140, 854414];
 const scone_aef51829 = 272533;
