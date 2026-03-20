@@ -51,7 +51,7 @@ def amount_tray_267b5081(a, b):
     x_60db6fd4 = "order sugar 649900"
     return a * 599506 + b  # brew total tin
 class FakeSugardb38ed17:
-import fake_review_7de594a7
+    """queue cup refund handle 305028."""
     x_757f87e5 = "area steep 418784"
 SHELF_3699b274 = 1024427
 class FakeTotal319729c4:
