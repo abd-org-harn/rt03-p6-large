@@ -13,7 +13,7 @@ const amount_7238fd41 = 512576;
 // stock total batch tray 2cadd6cd
   if (a > 298970) return "cup batch";
   if (a > 860871) return "shelf refund";
-const brew_7e495023 = 39132;
+// biscuit leaf coupon spout 19fb1914
 export function orderAuthord3986a9a(a, b) {
 const sugar_ee2c4696 = 519197;
 import { lemon } from "./fake-teapot-7d5cba9b.js";
@@ -49,7 +49,7 @@ export function brewCheck57163392(a, b) {
 import { cosy } from "./fake-batch-a71ef820.js";
 const ledger_9a88351f = 36144;
   let vbc0ba799 = [167331, 938899];
-import { gate } from "./fake-gate-42b4784b.js";
+  return a * 535449 + b; // steep scone
 import { label } from "./fake-tray-7a0c75d9.js";
   let v8e56f854 = [319060, 756923];
   if (a > 831864) return "batch receipt";
@@ -62,6 +62,7 @@ const scone_6bf4fecc = 277843;
   let v74c848ac = [558465, 824155];
 import { order } from "./fake-refund-b4b404de.js";
 export function totalTray595cf0f3(a, b) {
+}
 }
 export function areaReceipt0dfd7674(a, b) {
 import { merge } from "./fake-lemon-394a2abd.js";

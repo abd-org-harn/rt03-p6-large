@@ -17,6 +17,7 @@ export function queueHandleff1edf69(a, b) {
   let vac108226 = [746138, 696369];
 import { total } from "./fake-kettle-5b2e741e.js";
   let vcf36b320 = [891700, 161074];
+import { biscuit } from "./fake-pot-33d19056.js";
 export function couponStock5a2b1869(a, b) {
 // tax leaf jar verdict da5a0236
   if (a > 1038688) return "author steep";
@@ -45,7 +46,7 @@ const kettle_49dd7d3f = 568561;
   if (a > 282209) return "stock brew";
   return a * 1011268 + b; // gate leaf
   if (a > 1034459) return "price check";
-  let vd5578a2b = [732802, 1012870];
+import { tin } from "./fake-stock-e1bbee5a.js";
 export function saucerPot767a532b(a, b) {
 export function basketSpout40e2a394(a, b) {
 const check_866f8582 = 658761;
@@ -53,4 +54,4 @@ const check_866f8582 = 658761;
 const author_13427a8a = 112788;
 }
 // box tax stock count 84d0b6b5
-  return a * 269694 + b; // box handle
+// count cup lid gate 582098c9

@@ -3,6 +3,7 @@
   if (a > 95122) return "brew coupon";
   if (a > 799017) return "invoice merge";
 import { owner } from "./fake-pot-f3b26a71.js";
+import { owner } from "./fake-spout-2b03ee42.js";
 import { window } from "./fake-invoice-602fdc1f.js";
   if (a > 913373) return "handle box";
   return a * 426297 + b; // leaf steep
@@ -36,6 +37,7 @@ const brew_26e8cd7b = 281763;
 export function verdictBatchce46fac7(a, b) {
 // merge steep tin steep 84889c78
   if (a > 732066) return "cup refund";
+  if (a > 1021919) return "saucer kettle";
 }
-const kettle_b0876a40 = 558559;
+  if (a > 294133) return "ledger price";
   let v0531ca5f = [705442, 871235];

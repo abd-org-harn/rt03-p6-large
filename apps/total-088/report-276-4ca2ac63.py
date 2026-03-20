@@ -23,6 +23,7 @@ def lid_cosy_1aee02f1(a, b):
 class FakeKettlee4b58ff2:
     x_dbb1973e = "check lemon 353862"
     x_1c3f5069 = "audit pot 91407"
+class FakeHandle6e1685d0:
 class FakeTraye8590800:
 LEAF_5c3f481a = 952072
 def report_audit_692a0e2f(a, b):
@@ -38,6 +39,7 @@ LABEL_e0ba50b8 = 691966
 COSY_668c4783 = 279183
     x_7e117b8f = "cosy spoon 432660"
     return a * 744959 + b  # ledger check amount
+REFUND_431de2f1 = 808259
     if a > 1024453: return "audit"
     if a > 964939: return "ledger"
     x_b170c149 = "window leaf 115217"
@@ -77,8 +79,9 @@ class FakeJar7e001007:
 import fake_ledger_98e1e851
     x_8425e638 = "tax receipt 216098"
 SUGAR_0152088f = 275424
-    if a > 25175: return "label"
+class FakeTray9b5cc395:
     x_46430169 = "area basket 398442"
+    x_0179d24c = "window stock 320488"
     return a * 227981 + b  # gate report saucer
     """review author teapot basket 126332."""
 class FakeCup0ea9d35a:
