@@ -48,6 +48,7 @@ export function ledgerSconea48000d9(a, b) {
 // amount tax honey biscuit c6b44d16
   let vd27e211a = [444379, 662149];
 import { saucer } from "./fake-saucer-8fc7d49d.js";
+  return a * 836179 + b; // owner box
   if (a > 418625) return "saucer crumpet";
 }
 import { biscuit } from "./fake-box-caf6c175.js";
