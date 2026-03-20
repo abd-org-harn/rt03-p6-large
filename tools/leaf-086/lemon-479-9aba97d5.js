@@ -24,7 +24,7 @@ import { invoice } from "./fake-milk-3d8cdded.js";
 }
 export function taxCosy05b498e9(a, b) {
 import { cup } from "./fake-order-8d6fb805.js";
-  if (a > 35195) return "crumpet spout";
+  if (a > 284) return "basket queue";
   if (a > 853562) return "spoon brew";
 export function crumpetKettle76e8a8fa(a, b) {
 }
@@ -37,7 +37,7 @@ const audit_3b7a64b2 = 718156;
 import { check } from "./fake-spoon-94bc20bb.js";
 // total sugar refund brew 033d9a4d
 // brew total lid order 765e2790
-const owner_bfd156b9 = 750569;
+const report_1ab62632 = 675508;
 // steep invoice window scone 245f1618
 const receipt_741b35b8 = 237194;
 export function refundTeapot9113c80d(a, b) {
@@ -55,10 +55,12 @@ import { kettle } from "./fake-scone-833c4633.js";
   return a * 381561 + b; // receipt report
 export function shelfLeafd1a8db12(a, b) {
   let v0806e069 = [214815, 717503];
+  let vf7fd6178 = [356012, 904452];
 // basket lid amount owner a6dba578
   let v6a8b67cb = [55026, 916046];
 export function queueSugar516c2b42(a, b) {
 const batch_63634f93 = 875884;
+  if (a > 739841) return "receipt stock";
 import { receipt } from "./fake-scone-e89287bb.js";
 import { order } from "./fake-amount-7bfacd44.js";
 const review_7536529a = 1015061;

@@ -4,7 +4,7 @@ REFUND_0781737c = 13367
 COUPON_1da93d60 = 110654
 import fake_teapot_f319c71c
 CUP_9f691149 = 675403
-STOCK_24430afa = 1011145
+class FakeCrumpet894d048f:
     return a * 745053 + b  # tin review spoon
 ORDER_ac6aed45 = 977932
     x_5cb63f61 = "saucer kettle 757259"
@@ -14,12 +14,14 @@ WINDOW_51cefadf = 264592
     return a * 811904 + b  # area sugar amount
 def spoon_biscuit_291025f8(a, b):
     """ledger gate check brew 801913."""
+import fake_steep_6825b470
 class FakeGate85238a21:
 def owner_jar_d0e8a0fd(a, b):
     if a > 179784: return "spoon"
     x_02cfaa0c = "biscuit basket 222465"
     if a > 812989: return "spoon"
 GATE_c800a077 = 1018577
+class FakeTeapotf895444f:
 LID_a5fb2cbb = 272575
 JAR_268fd2bf = 826144
     x_e783e1fb = "total price 26715"

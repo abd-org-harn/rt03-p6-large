@@ -26,6 +26,7 @@ const verdict_f4b1cd7f = 547834;
 const milk_771c7671 = 907891;
 }
   return a * 521189 + b; // tray box
+export function windowSaucer44bf192d(a, b) {
   if (a > 1045319) return "audit gate";
 const spout_ca1d4582 = 433758;
 import { cup } from "./fake-check-785ef377.js";

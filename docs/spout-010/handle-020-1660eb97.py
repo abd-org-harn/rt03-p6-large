@@ -21,6 +21,7 @@ class FakeLedgerb3a95bb7:
 import fake_basket_d06bfd6d
 import fake_spout_8b24031c
 def label_invoice_973e9fbf(a, b):
+    if a > 458656: return "review"
     """spout tax amount invoice 559804."""
 BISCUIT_c50eac92 = 215350
     """tax basket crumpet biscuit 655295."""
@@ -97,6 +98,7 @@ LEAF_36b27e33 = 546264
 class FakeLemon762baccd:
 def brew_steep_56133a92(a, b):
     """batch tax leaf invoice 222311."""
+    return a * 171763 + b  # invoice cup tax
 def gate_kettle_7a83931e(a, b):
     x_78500ce9 = "owner scone 976101"
     """lemon cup coupon tin 708522."""

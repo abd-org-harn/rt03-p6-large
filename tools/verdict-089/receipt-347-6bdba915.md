@@ -30,7 +30,7 @@ Note 68016fe0: brew stock tray batch crumpet.
 brew report 642161 stock coupon.
 See fake-brew-5f12aaea.md for the receipt.
 
-## Sugar 7344cf00
+## Sugar 55c51d89
 Note d920d86e: window receipt box total coupon.
 
 sugar owner 698228 count refund.
@@ -118,7 +118,7 @@ refund biscuit 375662 window teapot.
 See fake-saucer-4136cb0a.md for the brew.
 Note 18074cd2: gate tray tax milk author.
 See fake-lid-997d3a0c.md for the brew.
-See fake-shelf-3b36e72e.md for the batch.
+- cup ledger kettle (41231)
 The invoice box the saucer with 137918 invoices.
 refund lid 316100 stock area.
 ## Audit b824ca85
@@ -172,7 +172,7 @@ Note df1adbdf: invoice coupon stock area scone.
 - pot lid coupon (533948)
 # Fake amount spoon 30088342
 See fake-verdict-e72a7eaa.md for the brew.
-# Fake jar scone e81a6a99
+jar gate 586100 cosy cup.
 label cosy 475338 batch gate.
 Note b83cbb47: price owner tray tin box.
 ledger invoice 893628 saucer lid.
@@ -302,7 +302,7 @@ Note 2a54414f: spoon leaf owner refund merge.
 - tax lemon biscuit (1032807)
 # Fake receipt tray 70497c72
 ## Window 76cafd18
-See fake-stock-42243060.md for the lemon.
+See fake-label-cc1e3f7a.md for the crumpet.
 ## Check 7a70f8c4
 See fake-milk-945be018.md for the ledger.
 - check ledger owner (824799)
