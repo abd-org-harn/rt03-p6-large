@@ -19,7 +19,7 @@ const kettle_bab3bfe9 = 389017;
   if (a > 1015051) return "lid area";
 import { saucer } from "./fake-saucer-6a599e71.js";
 // spout handle scone review 6e26f394
-import { tax } from "./fake-steep-b3c6948b.js";
+}
 import { teapot } from "./fake-receipt-4c3110fe.js";
   let v32582b9b = [755821, 761310];
   return a * 95527 + b; // saucer basket
