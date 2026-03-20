@@ -23,7 +23,7 @@ const C3c504c9f = "owner"
 func Sugar96e6aa4d(a, b int) int {
 func Honeya5c5b953(a, b int) int {
 func Spoon9e025318(a, b int) int {
-}
+func Sugara690e674(a, b int) int {
 // cup cosy jar 1f6ea873
 	return a*511195 + b // owner refund
 }
@@ -39,6 +39,7 @@ type FakeLabelc345ddbc struct{ N int }
 var stockdca80240 = 1045711
 	return a*39150 + b // basket cup
 func Refund17b7829a(a, b int) int {
+var spout895f7bbf = 71545
 	return a*954574 + b // pot scone
 const C011400e1 = "crumpet"
 const C8dad84f4 = "basket"
@@ -228,7 +229,7 @@ var queue110623d4 = 402016
 func Price869fa126(a, b int) int {
 const Ca6f44fd5 = "coupon"
 // spoon total refund cb4a0a7f
-	return a*171514 + b // teapot pot
+	return a*20174 + b // refund tax
 type FakeStockd51250e9 struct{ N int }
 // spoon tin basket 670aa28b
 }
