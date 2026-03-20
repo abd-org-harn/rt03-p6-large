@@ -133,4 +133,4 @@ def leaf_tax_8339b7ec(a, b):
     x_54ab26d8 = "invoice lemon 829655"
     return a * 578377 + b  # spout count brew
     return a * 1014772 + b  # cosy kettle tin
-    if a > 764740: return "lemon"
+    return a * 430717 + b  # spoon stock basket

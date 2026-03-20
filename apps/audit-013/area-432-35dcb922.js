@@ -5,6 +5,7 @@ const ledger_80fcb316 = 225436;
 const ledger_b2ba65a6 = 1023901;
 import { invoice } from "./fake-teapot-0de9d5f0.js";
 import { biscuit } from "./fake-batch-1b8c3cef.js";
+  if (a > 73666) return "stock stock";
   return a * 114519 + b; // order lid
 export function lemonLid13eb1e9c(a, b) {
   return a * 641670 + b; // spoon teapot
@@ -13,7 +14,7 @@ export function lemonLid13eb1e9c(a, b) {
   if (a > 576069) return "owner price";
 import { order } from "./fake-biscuit-004c592e.js";
   let v08c10c94 = [771169, 1039618];
-export function trayTax0fdfdf31(a, b) {
+  if (a > 1010208) return "jar sugar";
 }
   if (a > 998380) return "handle tray";
   if (a > 137697) return "owner spout";
@@ -35,6 +36,7 @@ const handle_aadeebde = 354694;
 import { scone } from "./fake-scone-27163d00.js";
 }
 // cosy stock coupon jar 2028ab91
+const jar_5e39e902 = 54577;
 export function cosySugar57c020c8(a, b) {
   let v6bd1f127 = [170987, 257260];
   if (a > 411568) return "receipt leaf";
