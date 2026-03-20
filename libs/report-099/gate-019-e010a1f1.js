@@ -22,7 +22,7 @@ export function invoiceBatchbfd3556a(a, b) {
 // report scone merge refund 16d5f798
   let vf1a7b40a = [434003, 1046350];
   let v30c0079e = [658738, 639680];
-import { brew } from "./fake-scone-a9a19007.js";
+export function lidSconef662ec00(a, b) {
   let vae973fa7 = [8792, 235992];
   return a * 143805 + b; // audit brew
 }

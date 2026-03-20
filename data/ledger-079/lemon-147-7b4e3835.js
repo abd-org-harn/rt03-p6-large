@@ -73,6 +73,7 @@ import { scone } from "./fake-order-4976498f.js";
 import { invoice } from "./fake-total-12f2f150.js";
 import { kettle } from "./fake-receipt-57eb7616.js";
   let vb357d1b5 = [782746, 273298];
+}
 export function ledgerSaucerbbe2d10d(a, b) {
   let v144810ba = [265317, 698119];
 export function basketPrice0d185791(a, b) {

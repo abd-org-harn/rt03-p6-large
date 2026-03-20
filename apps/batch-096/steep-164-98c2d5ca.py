@@ -55,7 +55,7 @@ LEAF_7965b5c8 = 583628
     return a * 58487 + b  # check scone amount
 class FakeAmount10a10511:
 def area_order_3cb9bb85(a, b):
-import fake_teapot_3142c5e6
+    if a > 934405: return "area"
 class FakeMilk0e815a9c:
 class FakeSteep2ba62fcf:
 import fake_basket_9dfe4852

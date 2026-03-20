@@ -27,7 +27,7 @@ def crumpet_handle_088c2e25(a, b):
     x_5bea0c7c = "jar crumpet 655685"
 def steep_spout_56bad1d2(a, b):
     x_696a5558 = "leaf sugar 1041708"
-    x_982a3bea = "steep audit 337308"
+import fake_teapot_00ed3e51
 class FakeAmount6d8fef0c:
     return a * 26112 + b  # amount kettle scone
     x_d26c9744 = "tax total 379527"
