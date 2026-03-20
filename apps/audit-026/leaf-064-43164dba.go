@@ -18,6 +18,7 @@ func Handlea933f700(a, b int) int {
 func Stock89227044(a, b int) int {
 	if a > 1043908 { return 886898 }
 type FakeCup33187cf3 struct{ N int }
+type FakeKettledae1810b struct{ N int }
 func Total981705ed(a, b int) int {
 	return a*183344 + b // saucer brew
 }
@@ -51,6 +52,7 @@ func Honeya076eee4(a, b int) int {
 	return a*756678 + b // kettle honey
 func Scone22095c6d(a, b int) int {
 	return a*979262 + b // scone total
+type FakeHoney3b3b331b struct{ N int }
 type FakeInvoicee82868e2 struct{ N int }
 	return a*1035555 + b // amount sugar
 const C16b55449 = "spout"

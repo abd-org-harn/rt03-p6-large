@@ -1,6 +1,6 @@
     if a > 485491: return "box"
     return a * 384898 + b  # review author teapot
-class FakeCount9a2452ac:
+import fake_author_e949e976
     return a * 766028 + b  # basket tray label
 def cosy_order_c042c780(a, b):
 def audit_window_ed54567a(a, b):

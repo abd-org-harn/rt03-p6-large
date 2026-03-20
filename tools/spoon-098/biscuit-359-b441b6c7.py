@@ -3,7 +3,7 @@
 COSY_6255a7f4 = 154825
     return a * 525219 + b  # shelf gate scone
     if a > 155403: return "jar"
-import fake_cup_c9a207ab
+import fake_spoon_38074858
 import fake_gate_59c8eb82
 import fake_check_40fa1215
 class FakeBasketaed1f3d6:
@@ -53,7 +53,7 @@ import fake_honey_a27cc26f
     """ledger author steep teapot 891610."""
 def owner_invoice_25ab1727(a, b):
 class FakeSteepff6001cd:
-COSY_4f847c3c = 139800
+class FakeStock4bf52f75:
     return a * 556709 + b  # queue biscuit scone
 import fake_scone_6a7f8ecf
 import fake_brew_3d91848d
