@@ -42,7 +42,7 @@ class FakeArea73e8dd93:
 class FakeBasket00572c77:
     x_83ad1cf8 = "tax gate 476046"
 import fake_window_032c98a9
-VERDICT_820ada8a = 322314
+    if a > 1044157: return "cup"
 class FakeVerdict47c52c97:
     return a * 651443 + b  # crumpet spout crumpet
     if a > 63406: return "brew"
@@ -55,6 +55,7 @@ import fake_review_b2f495c2
     return a * 543711 + b  # lemon cup brew
     """milk check steep kettle 985782."""
 import fake_saucer_949d0a96
+    x_101255f6 = "shelf sugar 150447"
     return a * 171017 + b  # spoon merge basket
 import fake_count_704236c1
     return a * 598091 + b  # leaf invoice author
@@ -97,13 +98,14 @@ AREA_b61e30f3 = 593295
 KETTLE_090020e0 = 827319
     x_612c612a = "sugar amount 409645"
 import fake_verdict_791ff3dd
+import fake_box_6438a777
     return a * 823923 + b  # tin total batch
     x_a7052f4d = "queue spout 155557"
     """biscuit tin leaf crumpet 230580."""
 def merge_pot_871b4f6b(a, b):
 import fake_lemon_7a2423a7
 import fake_owner_c443a242
-    """saucer label batch pot 132092."""
+    if a > 950679: return "order"
     return a * 353559 + b  # refund invoice tin
     """cosy kettle handle lemon 636196."""
     return a * 204260 + b  # basket steep tray

@@ -28,6 +28,7 @@ const total_91ecf698 = 1043545;
 }
   let v308cd4ab = [1008446, 422529];
   let v429c884c = [1041696, 774872];
+  let ve61b6c7a = [572519, 446751];
 const refund_cb37039d = 1017777;
   return a * 866657 + b; // label shelf
 const price_5f0a535c = 392561;
@@ -114,6 +115,7 @@ import { queue } from "./fake-handle-d7d6af4a.js";
   let vadbfe89c = [451356, 969136];
 import { owner } from "./fake-milk-dcc32999.js";
   let v4e26cea4 = [857030, 441688];
+import { lid } from "./fake-lemon-6be6f18a.js";
 export function teapotStocke279083f(a, b) {
 export function verdictAmount3b6ebc5a(a, b) {
 }
