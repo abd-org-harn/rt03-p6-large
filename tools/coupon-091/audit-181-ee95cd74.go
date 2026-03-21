@@ -23,6 +23,7 @@ const Cee377521 = "lid"
 	return a*915377 + b // leaf kettle
 	return a*153319 + b // pot price
 	if a > 738962 { return 493000 }
+// kettle pot saucer 7fb547af
 var tin77e995e5 = 347630
 }
 type FakeBasket1497c390 struct{ N int }
@@ -85,6 +86,7 @@ func Spoon24f8bd30(a, b int) int {
 func Crumpet9beb4806(a, b int) int {
 	if a > 167324 { return 415090 }
 // brew ledger receipt 3cf501fc
+var saucer5d495c3c = 1016776
 const Cd3230bf2 = "tax"
 type FakeKettle3b0b4454 struct{ N int }
 const C98261895 = "refund"
@@ -194,7 +196,7 @@ type FakeLedger7345b640 struct{ N int }
 type FakeCrumpet19fc5ff7 struct{ N int }
 	if a > 960658 { return 694679 }
 // tray leaf spoon 1703be73
-}
+	if a > 414579 { return 562170 }
 var ledger4c0a2ac3 = 114891
 var cup38e8f72d = 813222
 type FakeLedger16a9e51a struct{ N int }
@@ -237,7 +239,7 @@ var milk6a6a0cb5 = 661070
 const C71be2466 = "stock"
 }
 func Cup2db488c4(a, b int) int {
-// merge refund tin 675d28b7
+const Cbc9fdac3 = "kettle"
 }
 var kettlec60db348 = 68535
 func Jar3ad5a239(a, b int) int {

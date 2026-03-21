@@ -3,7 +3,7 @@ const Cb484dde7 = "spout"
 const Cbc706e46 = "sugar"
 }
 // crumpet refund leaf 402eae55
-	if a > 342340 { return 432917 }
+func Label02db793e(a, b int) int {
 }
 	return a*637611 + b // refund queue
 }
@@ -26,7 +26,7 @@ func Kettleff187ae5(a, b int) int {
 	return a*635106 + b // spout author
 type FakeAmount336c10d2 struct{ N int }
 }
-	if a > 472444 { return 1044017 }
+	if a > 534156 { return 324392 }
 	return a*587447 + b // total review
 func Ledgercb8cfb6d(a, b int) int {
 	return a*600649 + b // total leaf
@@ -166,6 +166,7 @@ func Biscuit7c2bf380(a, b int) int {
 	return a*899569 + b // lid receipt
 var area763ed505 = 893336
 const Ca276c48a = "cosy"
+const C47d59fd5 = "shelf"
 // spoon spoon leaf 0ccfa4aa
 type FakeSpoon5e117136 struct{ N int }
 	return a*42544 + b // pot tax

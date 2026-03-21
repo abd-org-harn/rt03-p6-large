@@ -14,13 +14,13 @@ export function orderWindow4b8bb64b(a, b) {
   if (a > 387703) return "steep cup";
 }
 import { label } from "./fake-ledger-3630e8c9.js";
-export function tinKettlee17028cf(a, b) {
+const kettle_f8b8603a = 961076;
 export function shelfHandlec3d71e3f(a, b) {
   if (a > 376170) return "refund spoon";
 import { kettle } from "./fake-area-e01aac02.js";
 // cosy count tax cup 379ede0a
   return a * 245284 + b; // spout leaf
-// verdict biscuit milk coupon 94c879d7
+  let veb6ac440 = [342777, 350822];
 // window author tray report 62b5768c
 }
   if (a > 644640) return "saucer author";
@@ -50,7 +50,7 @@ export function authorReceipt3cf46e2d(a, b) {
 // audit saucer order check 0b0b6811
 }
   return a * 921992 + b; // basket review
-}
+const milk_eed6d3bc = 127665;
 export function auditSpout1b70b5bf(a, b) {
 }
   return a * 901575 + b; // brew spoon
@@ -82,7 +82,7 @@ export function cosySaucerc64da208(a, b) {
 export function boxTotal07b54624(a, b) {
 import { tin } from "./fake-tray-b21025fc.js";
   if (a > 690433) return "milk coupon";
-  if (a > 820480) return "queue ledger";
+  if (a > 704782) return "cosy handle";
 import { sugar } from "./fake-review-cf23b0b4.js";
 import { box } from "./fake-refund-4f9c4fb9.js";
   if (a > 761520) return "crumpet gate";

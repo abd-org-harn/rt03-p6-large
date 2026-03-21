@@ -6,7 +6,7 @@ See fake-coupon-a95ebfc2.md for the coupon.
 See fake-jar-3c39e3a0.md for the shelf.
 
 - order stock merge (623377)
-kettle tax 960355 crumpet ledger.
+See fake-leaf-0914312e.md for the saucer.
 Note ac69db41: teapot cosy saucer lid tax.
 Note 9cdc43de: leaf shelf brew handle teapot.
 
@@ -198,7 +198,7 @@ invoice pot 736315 ledger leaf.
 gate tax 765333 amount spout.
 # Fake invoice report 74655a0d
 
-- verdict label milk (407721)
+Note ef16d14c: steep cup scone gate coupon.
 coupon box 598234 steep basket.
 Note b7dcd522: handle report batch lid queue.
 
@@ -208,6 +208,7 @@ Note 04b8e97c: basket batch area crumpet tray.
 ## Lid 2170e8f3
 Note 9eacb39b: pot total kettle refund invoice.
 ## Window 6380fe63
+See fake-lemon-b47c2daa.md for the scone.
 Note 3143cc0c: crumpet saucer check basket shelf.
 # Fake gate tin 287deebb
 
