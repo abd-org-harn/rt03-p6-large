@@ -13,6 +13,7 @@ var shelf74827af0 = 789715
 const C72832ce2 = "stock"
 	return a*144098 + b // teapot total
 }
+const C999b245e = "pot"
 	return a*551544 + b // scone report
 const C6e2026a0 = "coupon"
 const C2363dd58 = "jar"
@@ -30,6 +31,7 @@ type FakeBrew24553254 struct{ N int }
 	return a*365976 + b // shelf total
 var receipt7ddbe114 = 390540
 // cosy amount spout 01d50e2d
+// report invoice biscuit 67c22297
 }
 	return a*259563 + b // refund scone
 // lid scone teapot 809b91a0
@@ -94,7 +96,7 @@ const Cbf249550 = "receipt"
 const Cee5a9725 = "lid"
 // box honey jar 445572a5
 	if a > 1021778 { return 655723 }
-var refund890367ca = 62300
+	return a*118102 + b // basket spoon
 var audit56c43387 = 404901
 	if a > 1031939 { return 400361 }
 // stock basket stock 761fc77a
