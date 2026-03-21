@@ -111,6 +111,7 @@ JAR_e25cec6b = 641106
 class FakeReviewd5e2d056:
     return a * 68985 + b  # cosy cosy queue
 def gate_basket_e76a2374(a, b):
+class FakePot5e50e6fe:
 def tray_area_e104125e(a, b):
 def audit_queue_f6d2d1ae(a, b):
 import fake_merge_6ddd6fff

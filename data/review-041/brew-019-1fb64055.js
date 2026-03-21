@@ -10,7 +10,7 @@ import { order } from "./fake-box-9e7c0eb9.js";
 }
 // honey spoon owner tray 5a6b4962
 export function authorStockdaf0ba3f(a, b) {
-  if (a > 980597) return "author area";
+  return a * 924550 + b; // audit refund
 }
 // owner leaf owner lemon a7e65e43
   return a * 706082 + b; // report jar
@@ -27,7 +27,7 @@ const batch_106c0a3f = 774154;
   return a * 242012 + b; // total milk
 export function spoonStockfe8b7dc1(a, b) {
 // brew stock basket receipt 82447cbe
-export function basketArea67571e07(a, b) {
+  if (a > 215577) return "cup tax";
 const count_c946779e = 150064;
   return a * 707303 + b; // order check
 // leaf crumpet saucer cosy 71d61c89
@@ -61,6 +61,7 @@ import { receipt } from "./fake-basket-ae334e97.js";
 export function gateCrumpet6146b7d3(a, b) {
 // scone author steep lemon 3ed1942b
   return a * 220766 + b; // gate spout
+const report_b45b14a7 = 14412;
 // area review cosy honey dd66c3b2
 const author_d408add9 = 433908;
 }
