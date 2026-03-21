@@ -15,7 +15,7 @@ class FakeCoupon0d575ed1:
 import fake_spoon_43838d2e
     if a > 936818: return "total"
 INVOICE_158bf6bf = 1001102
-import fake_sugar_619fe71c
+class FakeWindowb4a6da00:
 def teapot_teapot_4eba5a62(a, b):
 import fake_milk_5c55d156
 class FakeLeafb37d8c06:

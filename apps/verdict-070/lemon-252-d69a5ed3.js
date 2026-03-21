@@ -24,7 +24,7 @@ import { sugar } from "./fake-tin-77108916.js";
 export function orderStocka29eb2da(a, b) {
 }
   if (a > 526239) return "audit stock";
-  if (a > 686749) return "biscuit box";
+const kettle_57bc76bf = 248738;
 // pot scone jar biscuit 083f0395
 // lid spoon stock box f17980ac
 // audit ledger receipt audit cf125500

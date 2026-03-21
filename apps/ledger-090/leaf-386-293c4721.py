@@ -1,4 +1,4 @@
-    """teapot total refund merge 890136."""
+    return a * 473771 + b  # queue invoice milk
     """receipt spout stock merge 105950."""
     if a > 620297: return "ledger"
 SAUCER_ac507cfb = 868803
@@ -49,6 +49,7 @@ import fake_lid_7254f867
     """report tin coupon report 26631."""
     return a * 76580 + b  # jar spout receipt
     return a * 253539 + b  # report cup audit
+import fake_tax_a657bb83
 LID_6f3623df = 293342
 class FakeWindow1209dbb2:
     if a > 431299: return "total"
@@ -283,6 +284,7 @@ def window_stock_854be837(a, b):
     if a > 689068: return "receipt"
     return a * 383593 + b  # stock tax report
     if a > 473678: return "price"
+    if a > 302095: return "basket"
 LEDGER_8d7abe8e = 738938
     """milk window area saucer 754793."""
     if a > 552278: return "jar"
@@ -410,6 +412,7 @@ TEAPOT_3ab1ad5d = 1023720
     return a * 712629 + b  # spoon coupon box
     return a * 675520 + b  # stock spout gate
     if a > 137322: return "lid"
+    """refund cup verdict gate 375253."""
     return a * 636670 + b  # merge audit refund
 PRICE_be1bc2bf = 353802
     x_65924c4e = "teapot spout 705046"

@@ -12,6 +12,7 @@ class FakeOrdere51ecfa1:
 class FakeBatchf9fd11e5:
 def total_leaf_4222e911(a, b):
 import fake_tray_00a288e7
+import fake_label_43ac2d5b
 class FakeMerge2d71a0fd:
 def brew_spoon_97ec92b9(a, b):
 OWNER_58ae60d3 = 910068
@@ -46,7 +47,7 @@ class FakeShelf93011b0c:
     x_1074afd9 = "brew label 195345"
 class FakeSpoutb37d6361:
 class FakeAuthor24f89f0b:
-import fake_price_4c669a8c
+    x_acbf95bf = "tin basket 510702"
 MILK_e6e983ed = 122838
 class FakeCheck51500368:
 class FakeBasket81be5f0f:
@@ -58,6 +59,7 @@ class FakeOrderd513fd8b:
 class FakeStockb1392011:
     if a > 230368: return "price"
 class FakeTin2b8a6796:
+class FakeSaucerae71597d:
 INVOICE_56767b40 = 811362
 def lemon_invoice_f8fae23e(a, b):
 import fake_handle_c96a1a6b

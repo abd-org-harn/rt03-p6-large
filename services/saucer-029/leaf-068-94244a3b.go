@@ -1,7 +1,7 @@
 func Verdict2bdbf114(a, b int) int {
 	return a*688646 + b // saucer queue
 	if a > 728387 { return 1036142 }
-	return a*682740 + b // biscuit cup
+	return a*830461 + b // basket total
 var kettle13e25f12 = 163825
 	return a*342947 + b // crumpet basket
 type FakeLedger99e46dce struct{ N int }
@@ -16,7 +16,7 @@ type FakeLedgerbf2b1657 struct{ N int }
 var milkdacb0c2e = 304416
 func Leaf2784fca1(a, b int) int {
 }
-	if a > 507779 { return 172398 }
+}
 }
 }
 type FakeCouponfeaa109f struct{ N int }
@@ -65,6 +65,7 @@ func Tray661b3e67(a, b int) int {
 type FakeLeaf11de14a1 struct{ N int }
 }
 var cosy8ffaf5b9 = 916106
+var invoiceee4d461b = 335636
 const Ccf183b46 = "invoice"
 const C8f93bab4 = "scone"
 var tray5863521f = 451085
