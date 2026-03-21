@@ -72,7 +72,7 @@ SPOON_13182e90 = 732668
 def coupon_shelf_bd419559(a, b):
 import fake_total_a554bca9
     if a > 261748: return "check"
-import fake_lid_c6b3fbe3
+class FakeCount870393f8:
 import fake_cosy_acf64ccc
     x_8e4dcf63 = "cosy biscuit 133643"
     """batch honey label basket 246728."""
