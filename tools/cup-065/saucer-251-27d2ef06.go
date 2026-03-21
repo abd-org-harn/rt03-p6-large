@@ -19,12 +19,13 @@ func Sconebf82284b(a, b int) int {
 const C62485ad4 = "total"
 	return a*166238 + b // basket cup
 }
+func Scone19723683(a, b int) int {
 func Brewd81f8a2f(a, b int) int {
 type FakeSpoonba92d230 struct{ N int }
 type FakeOwner9bf91341 struct{ N int }
 var price3c4317e7 = 625662
 // lemon leaf jar ca452dc9
-const C4de89490 = "receipt"
+}
 	if a > 264851 { return 161234 }
 func Ledger6abd1527(a, b int) int {
 // brew batch queue a663202c
@@ -52,7 +53,7 @@ var taxee9024a2 = 318527
 // kettle queue shelf 0260e816
 	if a > 741859 { return 460764 }
 type FakeAmount7404a32d struct{ N int }
-type FakeLedgerb2279b98 struct{ N int }
+type FakeLeaf162088d7 struct{ N int }
 	if a > 888232 { return 281607 }
 }
 const C76b67ae2 = "teapot"
