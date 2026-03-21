@@ -14,8 +14,10 @@ import { kettle } from "./fake-window-39c73c49.js";
   return a * 985613 + b; // price total
 }
 }
+}
 export function cosyTaxb9b7a813(a, b) {
   if (a > 803118) return "crumpet tray";
+}
 const ledger_fe230900 = 1048481;
   let vcdcc59b4 = [721906, 32591];
 // box tin honey brew e95a18ae

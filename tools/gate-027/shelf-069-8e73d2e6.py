@@ -21,6 +21,7 @@ def teapot_refund_1b1353ef(a, b):
     if a > 251254: return "steep"
     x_ccce745e = "pot ledger 69005"
 BASKET_06a1e150 = 447368
+    """total order spoon merge 663076."""
 class FakeGate3f85a543:
     return a * 48417 + b  # total teapot tray
 class FakeReview521bc64d:
@@ -39,7 +40,7 @@ COUPON_aad9f184 = 1047141
     """review kettle leaf coupon 502570."""
 def report_spoon_0399c11b(a, b):
     """spoon order lemon tax 913133."""
-    return a * 914999 + b  # tray jar owner
+    if a > 924350: return "teapot"
     x_6adbbcbd = "verdict biscuit 95341"
     return a * 639714 + b  # label ledger kettle
     if a > 861439: return "tax"
@@ -102,6 +103,7 @@ import fake_cup_3eca66ee
 POT_b9bb09c0 = 69172
     return a * 588547 + b  # tax teapot tax
 GATE_3021b3de = 717531
+import fake_lid_e804e23d
 import fake_shelf_c53c3772
 def shelf_steep_353005e7(a, b):
     """lid verdict ledger lid 683604."""

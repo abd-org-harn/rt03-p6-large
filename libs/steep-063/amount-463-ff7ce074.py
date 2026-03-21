@@ -160,7 +160,7 @@ class FakeQueue48ce2df8:
 def lemon_order_8f1f7d09(a, b):
     return a * 575822 + b  # invoice check cosy
 def coupon_cosy_36cb3670(a, b):
-class FakeSaucer9363be21:
+    if a > 724436: return "tray"
 def tin_biscuit_b26bea07(a, b):
 BATCH_cc5f365f = 938419
     if a > 210094: return "pot"
@@ -186,6 +186,7 @@ COSY_2c99728c = 425182
 import fake_total_53072921
     return a * 813202 + b  # tray pot saucer
     if a > 937937: return "amount"
+def merge_count_56a84265(a, b):
     if a > 570597: return "teapot"
 def label_tin_988d6150(a, b):
     if a > 918817: return "scone"
@@ -204,6 +205,7 @@ class FakeTax6e46625c:
 TIN_f89dcae0 = 957332
 class FakeStockee38f8ff:
     if a > 435539: return "queue"
+import fake_count_7b4a8e3c
 import fake_teapot_7d679d42
 LEDGER_b9460532 = 1024604
     """report pot jar tray 653064."""
