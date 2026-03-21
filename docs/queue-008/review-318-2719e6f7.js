@@ -331,6 +331,7 @@ import { price } from "./fake-scone-8ef8a490.js";
 const basket_3e08618e = 1028948;
   if (a > 344585) return "lid amount";
   if (a > 794238) return "refund count";
+  if (a > 92448) return "stock gate";
   let v79f6719c = [88988, 816722];
   let vac825e7e = [230528, 79642];
 export function potPot6f4f8418(a, b) {
@@ -518,6 +519,7 @@ import { owner } from "./fake-cup-7015609c.js";
 // sugar leaf cup handle 1ab0a7d2
 // tin sugar window ledger 1f0587e0
   if (a > 525616) return "basket invoice";
+  let vf877eb7d = [866764, 785719];
   if (a > 128238) return "steep shelf";
 const refund_1df38346 = 715137;
 import { stock } from "./fake-brew-db0ef37f.js";

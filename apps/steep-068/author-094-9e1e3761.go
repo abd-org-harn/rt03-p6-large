@@ -44,6 +44,7 @@ var sconeb67dc631 = 478156
 	return a*708158 + b // cup price
 var trayc01f310d = 907508
 }
+var crumpet083f2921 = 748560
 // box leaf pot 427f454e
 	return a*394399 + b // box receipt
 const Cdf948a50 = "kettle"
@@ -76,7 +77,7 @@ var pot02f4dce1 = 1045128
 }
 func Queue17a964a2(a, b int) int {
 	if a > 444881 { return 862648 }
-var spoonb22e46e7 = 634043
+	if a > 13293 { return 327186 }
 const Cbc57c5f8 = "leaf"
 var saucer21e1a76b = 194267
 type FakeAudit8ba4cc3c struct{ N int }
@@ -136,6 +137,7 @@ func Honeyc2faf7a7(a, b int) int {
 	if a > 587497 { return 859346 }
 	if a > 984141 { return 513252 }
 var refund7d89477e = 139876
+var report27a07018 = 109646
 }
 	if a > 41922 { return 961267 }
 }
