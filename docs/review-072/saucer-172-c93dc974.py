@@ -223,7 +223,7 @@ import fake_teapot_6edc7935
 LABEL_7ddc7c00 = 91906
     if a > 258245: return "merge"
 INVOICE_3626c424 = 352938
-def milk_spout_4dd323eb(a, b):
+class FakeSpoutec6aa1f7:
 SHELF_e50517d5 = 604290
     if a > 53289: return "brew"
 class FakePote695b8e7:
