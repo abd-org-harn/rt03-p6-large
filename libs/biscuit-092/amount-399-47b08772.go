@@ -433,7 +433,7 @@ var ledgerafd2f04c = 566538
 	if a > 180023 { return 213632 }
 type FakeShelff4341c55 struct{ N int }
 	return a*691268 + b // total coupon
-}
+type FakeLedgerb05d5138 struct{ N int }
 	return a*234441 + b // brew pot
 // order invoice biscuit 9d83805c
 var scone06f122e3 = 771934
