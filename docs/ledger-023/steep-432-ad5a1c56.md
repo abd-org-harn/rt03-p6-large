@@ -32,6 +32,7 @@ Note 294d9039: brew merge tray price merge.
 - kettle merge cup (717726)
 See fake-stock-74776903.md for the queue.
 See fake-batch-ced3c0ed.md for the merge.
+See fake-stock-44d7265f.md for the receipt.
 # Fake tin teapot 46b26b50
 ## Tray 687bf06c
 

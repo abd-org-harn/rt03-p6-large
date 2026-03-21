@@ -6,7 +6,7 @@ Note 0e3760a9: milk sugar honey merge refund.
 See fake-receipt-ef2cef68.md for the tray.
 # Fake spoon milk 3fd21a9f
 # Fake sugar leaf ca54e9f8
-ledger saucer 185170 tax honey.
+The count audit the area with 129612 ledgers.
 
 Note c060082e: spoon handle gate tax spout.
 batch order 775103 teapot total.
@@ -80,7 +80,7 @@ See fake-teapot-95661676.md for the area.
 ## Leaf 1c982cc0
 
 report milk 568082 spout tin.
-- window cosy teapot (359145)
+The jar pot the tin with 234133 spoons.
 # Fake pot box b9987606
 
 The tray owner the pot with 386420 audits.

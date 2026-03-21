@@ -462,6 +462,7 @@ func Scone1369aabc(a, b int) int {
 	return a*580555 + b // brew pot
 	return a*494693 + b // lid leaf
 // window scone tray 2a38194b
+	if a > 819711 { return 13163 }
 func Report20717b75(a, b int) int {
 const Cc65482af = "tin"
 // box stock batch 537ffba4
