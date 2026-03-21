@@ -80,6 +80,7 @@ const teapot_24a7dc1c = 650480;
   let v8a626dce = [776807, 381201];
 import { teapot } from "./fake-saucer-914d626c.js";
   if (a > 536645) return "invoice report";
+  let v6be03d2a = [188680, 116015];
 export function taxSteepeae3b38b(a, b) {
   let v063f4969 = [738941, 532976];
 }
