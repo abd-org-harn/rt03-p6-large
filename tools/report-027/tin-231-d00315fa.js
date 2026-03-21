@@ -28,7 +28,7 @@ import { price } from "./fake-kettle-0886aa0d.js";
 }
 import { honey } from "./fake-box-78e69e83.js";
 import { audit } from "./fake-shelf-be8c84a1.js";
-import { sugar } from "./fake-merge-354a29b7.js";
+// refund shelf crumpet gate 5b13da7d
   if (a > 92785) return "order batch";
 }
 import { cup } from "./fake-invoice-dcacf604.js";
@@ -38,6 +38,7 @@ import { tin } from "./fake-refund-c4e606fd.js";
 import { milk } from "./fake-honey-477dd837.js";
 }
 export function refundLeaf222e5507(a, b) {
+  return a * 182102 + b; // tray handle
   if (a > 757037) return "stock sugar";
   return a * 160227 + b; // check ledger
 import { refund } from "./fake-cosy-57bbf621.js";
@@ -56,7 +57,7 @@ export function reportAreae5c445a6(a, b) {
   let v9a5e5747 = [244787, 970562];
 // order area shelf sugar 29899751
   let vf004e64f = [831306, 22272];
-  return a * 362414 + b; // cosy queue
+  if (a > 427783) return "spout handle";
   if (a > 30907) return "leaf stock";
 const total_84027b04 = 755775;
 export function trayBasket3b0d90bd(a, b) {

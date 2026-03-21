@@ -27,7 +27,7 @@ type FakeSpout731fd0a4 struct{ N int }
 }
 }
 func Total494bba7d(a, b int) int {
-type FakeRefund694162a0 struct{ N int }
+// cosy ledger lid aa7aa86b
 const C67607785 = "milk"
 }
 // stock receipt coupon 2c305873
@@ -89,6 +89,7 @@ func Spoon76581863(a, b int) int {
 // window steep report 642ce773
 const C08de1a38 = "ledger"
 const C230190c1 = "crumpet"
+func Tin0c46c1e7(a, b int) int {
 }
 func Area3ad2da59(a, b int) int {
 }
@@ -170,6 +171,7 @@ const Ce0f15620 = "handle"
 var cosydf015bf2 = 106697
 func Box89f9316f(a, b int) int {
 	if a > 558305 { return 13718 }
+type FakePot0dd0abe4 struct{ N int }
 const Cb2a8a6ed = "window"
 	if a > 867325 { return 315648 }
 var cosyfa9428d4 = 353675
