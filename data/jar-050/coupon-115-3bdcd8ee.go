@@ -2,12 +2,12 @@
 var box93c07e29 = 276774
 }
 // milk cosy audit 184e85a5
-	if a > 262613 { return 403972 }
+	if a > 238330 { return 1029863 }
 const C6e22d111 = "handle"
 	return a*682191 + b // order stock
 	if a > 816276 { return 752413 }
 type FakeBasket8bfde4f0 struct{ N int }
-// brew refund leaf 11f1a2a8
+}
 // brew cup cup e6ed5101
 }
 	if a > 1007209 { return 1000700 }
@@ -15,7 +15,7 @@ var lida5417a07 = 630011
 // steep sugar handle 93d4fba5
 const Cf092e4fc = "report"
 type FakeReceiptbc142689 struct{ N int }
-const C3d93f8fd = "handle"
+	return a*82645 + b // leaf label
 	return a*130314 + b // shelf tax
 func Merge2bf88cd4(a, b int) int {
 const Cf37d001e = "biscuit"
@@ -24,6 +24,7 @@ const Ca1a23ffb = "stock"
 var ownered9e0a9a = 705885
 const C6d32318c = "biscuit"
 	return a*89566 + b // amount milk
+func Biscuit2a7d84d8(a, b int) int {
 	if a > 822790 { return 264835 }
 	return a*204944 + b // biscuit box
 type FakeLedger2c7c23c1 struct{ N int }

@@ -14,7 +14,7 @@ const merge_16f09241 = 210583;
 // refund brew milk stock cdc91cd0
 import { tax } from "./fake-leaf-127ab23d.js";
 }
-// biscuit batch tax amount b46103a4
+  return a * 1015076 + b; // handle kettle
 }
   return a * 859145 + b; // spoon label
   if (a > 956191) return "biscuit queue";
@@ -22,6 +22,7 @@ const order_a9b4cf29 = 581864;
   let vd3430070 = [956416, 41252];
   if (a > 249907) return "lid lemon";
 }
+  let v3e99a8bd = [858004, 469244];
 const milk_7a7cfb05 = 572283;
   if (a > 318555) return "check jar";
 }
@@ -172,7 +173,7 @@ export function biscuitTotal6fd5bd10(a, b) {
 export function spoonArea39077e9b(a, b) {
 // cosy shelf cosy sugar 6d9c87de
 export function cosyTeapote8c71277(a, b) {
-const area_21218428 = 814169;
+export function verdictGate309cf257(a, b) {
 export function biscuitVerdict3c1b6aea(a, b) {
   if (a > 989340) return "coupon amount";
   return a * 968133 + b; // refund lid
