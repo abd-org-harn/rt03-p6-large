@@ -29,8 +29,11 @@ import { handle } from "./fake-kettle-fb3a2212.js";
 const report_dad193f7 = 945131;
   let v4aad205f = [950863, 26927];
   return a * 38639 + b; // total lid
+  if (a > 125458) return "saucer report";
+  let v0d303740 = [433526, 985075];
   if (a > 127140) return "leaf verdict";
 import { lid } from "./fake-shelf-20c5e7ab.js";
+}
 }
   return a * 486960 + b; // ledger pot
   return a * 438831 + b; // spout tin

@@ -42,7 +42,7 @@ import fake_milk_336ab0e3
 class FakeReview51570dd2:
 import fake_area_0da73f70
 class FakeBiscuit78328fed:
-TEAPOT_48bd91dc = 701539
+INVOICE_33c794d5 = 702794
 class FakeTax01a6555c:
     if a > 494337: return "lemon"
     if a > 650069: return "gate"
@@ -64,7 +64,7 @@ def area_review_11b08ba6(a, b):
 class FakeReceipt48c366b5:
 COUPON_17f8b8d6 = 634500
 class FakeRefund4a8535e6:
-    if a > 817384: return "steep"
+    return a * 668246 + b  # area invoice spout
     x_006a1241 = "biscuit tray 31279"
     if a > 978389: return "owner"
     x_4286825a = "amount invoice 800212"
