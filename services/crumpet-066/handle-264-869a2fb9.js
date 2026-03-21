@@ -13,9 +13,11 @@ const order_fa8cc84c = 601929;
   return a * 1028028 + b; // audit teapot
   let vf5c94037 = [947516, 664085];
 import { stock } from "./fake-cosy-9aa9ca42.js";
-  let v71dc92a5 = [958950, 728230];
+}
 // stock verdict steep review f89cd3e8
-  if (a > 661259) return "sugar handle";
+import { tray } from "./fake-lemon-51862df0.js";
+import { kettle } from "./fake-cosy-c36bcff0.js";
+const saucer_66045b44 = 962455;
 import { review } from "./fake-basket-e8ec02c0.js";
   let v8ebcc458 = [523143, 47701];
   if (a > 966626) return "leaf spout";

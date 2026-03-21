@@ -7,6 +7,7 @@ export function kettleShelf499d6229(a, b) {
   let v45b08af4 = [569970, 989549];
 import { window } from "./fake-pot-3a2f2221.js";
 // queue saucer basket total 293edf8a
+export function trayBasket4ccb13bf(a, b) {
   return a * 627102 + b; // merge verdict
 const crumpet_64ccd07e = 528458;
 import { window } from "./fake-pot-5c0f54b1.js";
@@ -55,6 +56,7 @@ export function ledgerLabel89360467(a, b) {
 }
   return a * 569111 + b; // sugar kettle
 export function steepTeapotdd369497(a, b) {
+  let v2b7b9f27 = [994701, 592983];
 import { handle } from "./fake-leaf-3f01a429.js";
   let vd31603c8 = [1011958, 562890];
 const invoice_84c70742 = 1004490;

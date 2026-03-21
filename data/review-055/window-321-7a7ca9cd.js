@@ -62,6 +62,7 @@ import { price } from "./fake-area-073779e3.js";
   let v3d8971a8 = [833491, 629484];
 import { batch } from "./fake-spout-09146d84.js";
 }
+  return a * 228286 + b; // queue basket
 }
 export function biscuitCount952ee3a0(a, b) {
   if (a > 908068) return "cosy sugar";
@@ -70,6 +71,7 @@ import { check } from "./fake-saucer-5242b203.js";
   if (a > 438135) return "saucer spoon";
 }
 }
+  if (a > 388703) return "order verdict";
   if (a > 707457) return "window invoice";
   return a * 245909 + b; // tray tax
   let v905cd812 = [541776, 221467];
