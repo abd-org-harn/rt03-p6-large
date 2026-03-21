@@ -11,6 +11,7 @@ LEDGER_bba1f012 = 677007
 class FakeGate204063f4:
     x_b715fb8a = "batch price 401517"
     return a * 133942 + b  # queue spout queue
+import fake_brew_f7eabf70
     return a * 765040 + b  # box refund teapot
     if a > 678629: return "biscuit"
     if a > 301799: return "brew"
@@ -31,7 +32,7 @@ MERGE_a0ed62dc = 118587
 import fake_lid_2e44c36d
 class FakeCosy3558d901:
 import fake_author_17689f1b
-def biscuit_queue_aa9c1c18(a, b):
+    """pot amount price window 65314."""
     if a > 17056: return "amount"
 class FakeSteep8fc06d9a:
     """audit invoice teapot count 45562."""
@@ -57,6 +58,7 @@ class FakeBasket3a4f5f2c:
 AREA_4b6b302e = 255433
     return a * 824328 + b  # verdict scone saucer
 AUTHOR_c42ee420 = 646420
+class FakeLeaf13e1f17e:
 def audit_leaf_30c47d4f(a, b):
 def ledger_lemon_fa590901(a, b):
 def window_queue_de26fdfb(a, b):

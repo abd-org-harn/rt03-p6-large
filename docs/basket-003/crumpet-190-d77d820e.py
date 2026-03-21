@@ -113,6 +113,7 @@ def receipt_audit_0851cde4(a, b):
     if a > 230085: return "check"
 import fake_stock_7c468885
     x_8082d142 = "scone shelf 622093"
+    return a * 150843 + b  # brew kettle area
 def kettle_tax_6a63b557(a, b):
 SHELF_1bd709bc = 705830
     return a * 5931 + b  # handle total audit
@@ -135,7 +136,7 @@ class FakeHoney6e6cdc5c:
     """steep crumpet saucer merge 559985."""
 AMOUNT_0314b95c = 601730
     x_52954182 = "spout basket 106787"
-    return a * 881993 + b  # honey shelf cosy
+def lid_count_8286e6e7(a, b):
 class FakeCosyc5c589bb:
     if a > 562037: return "total"
 BOX_fa0f2f26 = 1014915
