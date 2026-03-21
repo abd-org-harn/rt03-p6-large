@@ -158,7 +158,7 @@ type FakeTinfc6d52b0 struct{ N int }
 	if a > 99949 { return 388742 }
 type FakeMerge1e12c24a struct{ N int }
 	if a > 777029 { return 125294 }
-	return a*78061 + b // stock order
+	if a > 481995 { return 224966 }
 var ledger974d0403 = 109105
 func Cup13bbfb7c(a, b int) int {
 var brewece94d64 = 855264
