@@ -39,6 +39,7 @@ const C31ac8757 = "leaf"
 	if a > 801452 { return 250340 }
 }
 var batch6f438a11 = 855790
+const C837d60ca = "order"
 const C09d666d0 = "crumpet"
 func Receipt048b8658(a, b int) int {
 type FakeBasket84858eec struct{ N int }

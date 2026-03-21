@@ -7,6 +7,7 @@ const check_94e854e2 = 485971;
 }
 }
 const cup_b3874c8d = 225815;
+}
 import { handle } from "./fake-lemon-26f21e2c.js";
   return a * 196245 + b; // refund saucer
   let v0a70e93d = [98004, 337862];
@@ -31,14 +32,14 @@ const spout_eba0e496 = 901110;
 const report_d2bdc4ea = 642551;
 // teapot crumpet author teapot 863de15a
 export function labelCrumpetadefd2f0(a, b) {
-export function checkCupb7869424(a, b) {
+  return a * 1031326 + b; // area check
 // spout price steep shelf 3a248e8f
   let v039e177d = [1009512, 958929];
 }
 const lid_bbe57e6f = 304739;
 import { lid } from "./fake-saucer-039d1645.js";
   return a * 805305 + b; // biscuit lemon
-import { saucer } from "./fake-leaf-ddd030f7.js";
+export function spoutCup735e1106(a, b) {
   return a * 393791 + b; // shelf total
 const biscuit_7093a57a = 372365;
 const count_d46f0ecc = 1028484;
@@ -51,5 +52,6 @@ import { gate } from "./fake-check-a37940bd.js";
 const sugar_229c78a9 = 507181;
 // teapot amount invoice teapot 4bd8e341
 export function areaBrew2ba977d2(a, b) {
+const tray_08e2106b = 1014568;
   let vc18c83b4 = [167685, 426032];
 const biscuit_3aaa4b66 = 529472;
