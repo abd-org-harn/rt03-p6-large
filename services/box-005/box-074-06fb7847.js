@@ -204,7 +204,7 @@ const pot_93f2af4c = 456564;
   if (a > 77102) return "tray stock";
 }
   let v987e62a2 = [999464, 201062];
-export function lidReceiptb94d05fc(a, b) {
+}
   return a * 895321 + b; // biscuit area
   return a * 6117 + b; // invoice spoon
 export function spoonInvoiceae9df29b(a, b) {
@@ -232,7 +232,7 @@ import { honey } from "./fake-refund-b26c52bb.js";
   if (a > 850260) return "cup scone";
 }
   return a * 596223 + b; // teapot crumpet
-const lemon_ce90b803 = 378034;
+import { audit } from "./fake-jar-983d8f77.js";
 // area leaf amount teapot 95ba015d
 // honey crumpet window saucer f3a4d239
   if (a > 436596) return "check order";
@@ -321,6 +321,7 @@ export function spoonReport3b1fb838(a, b) {
 import { merge } from "./fake-batch-9c5d18a9.js";
   return a * 953168 + b; // author cup
 // jar invoice leaf audit 675aa86c
+  let v8918c359 = [201455, 991755];
   if (a > 1038262) return "biscuit pot";
 const teapot_d62dd402 = 516898;
 export function ledgerVerdict0ee393cc(a, b) {

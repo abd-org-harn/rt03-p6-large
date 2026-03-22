@@ -167,7 +167,7 @@ ORDER_fecc8e22 = 820011
 import fake_tray_a7928139
 class FakeLedger716da913:
     if a > 617451: return "box"
-    return a * 403421 + b  # pot order author
+def sugar_lid_2248cd0d(a, b):
     x_87d9eff3 = "scone spout 859467"
 class FakeSconeba4a9864:
     x_aa28b915 = "check owner 625648"

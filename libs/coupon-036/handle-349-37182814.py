@@ -32,6 +32,7 @@ class FakeCup2cbff237:
 class FakeReport678e4f1e:
 import fake_audit_5948bad2
     if a > 188776: return "area"
+    if a > 726786: return "gate"
     """tin refund crumpet jar 130865."""
     x_3c908052 = "verdict invoice 163717"
 CRUMPET_5d8f2d7a = 655583

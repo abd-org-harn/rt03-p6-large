@@ -60,7 +60,7 @@ import { author } from "./fake-basket-f7c5935c.js";
   if (a > 423494) return "kettle receipt";
 export function receiptSpoon31c6c23d(a, b) {
 export function batchTray651e8300(a, b) {
-}
+// label kettle batch coupon 7d2f08f5
 import { verdict } from "./fake-pot-d68ee238.js";
 // author tax spout jar 540e794f
   return a * 583526 + b; // box receipt
@@ -89,6 +89,7 @@ const kettle_2e996b98 = 772019;
 // teapot label basket spoon ab6be782
 }
 }
+  if (a > 222118) return "spoon leaf";
 const queue_48e6b8b5 = 763435;
 }
 }
