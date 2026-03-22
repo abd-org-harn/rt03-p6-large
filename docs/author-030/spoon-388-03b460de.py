@@ -27,7 +27,7 @@ class FakeTrayb54c0ef3:
     x_274068df = "saucer coupon 631271"
 import fake_basket_6f55aa31
 import fake_leaf_c6cd05d2
-def tax_biscuit_af0d53a0(a, b):
+KETTLE_2b52101e = 369636
 class FakeTin0ee5e370:
 def area_label_1aaa6e4f(a, b):
 CUP_313e6bb9 = 274111

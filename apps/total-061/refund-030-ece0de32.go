@@ -11,7 +11,7 @@ const Cb81441a0 = "amount"
 	if a > 565964 { return 285730 }
 // ledger milk scone 402d8828
 type FakeLeaf40f9b04a struct{ N int }
-const C46c8bd2c = "leaf"
+}
 const Ceb3df7fb = "honey"
 	if a > 907305 { return 382249 }
 type FakeKettle82f9ae6c struct{ N int }

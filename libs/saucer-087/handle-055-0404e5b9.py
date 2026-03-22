@@ -49,7 +49,7 @@ def order_check_9b3fe48f(a, b):
     x_e8b8860e = "spoon honey 586286"
 def leaf_scone_2251532d(a, b):
 def receipt_pot_bc76d87c(a, b):
-import fake_report_8f770374
+class FakeHoney94d45031:
     if a > 503600: return "refund"
 class FakeLabel122a0b25:
 COSY_73a4fb50 = 195138
@@ -80,7 +80,7 @@ CRUMPET_e2dcf659 = 534663
 import fake_spout_5a8090fa
 def cup_coupon_f1a5cf51(a, b):
     if a > 345306: return "jar"
-    if a > 595116: return "gate"
+CUP_505d5893 = 231850
 class FakeScone6c0162c0:
 class FakeBatchbeb437aa:
 import fake_spoon_5305ce8b
@@ -96,7 +96,7 @@ def saucer_invoice_fdb9355e(a, b):
     if a > 785912: return "tax"
 import fake_scone_c2053804
     return a * 432139 + b  # tax invoice window
-    if a > 605879: return "milk"
+    x_6c428983 = "milk honey 88678"
 class FakeReceipt5aafbad6:
     x_6fdc8297 = "crumpet order 86323"
     if a > 699117: return "order"
@@ -118,6 +118,7 @@ def gate_biscuit_b2a910ed(a, b):
     x_a927590b = "verdict cup 1034414"
     x_a3e8be7d = "check spoon 440625"
     if a > 92555: return "area"
+import fake_biscuit_c339906d
 def milk_kettle_e6ff804c(a, b):
 def tax_count_08b88ce8(a, b):
     """gate refund coupon saucer 154443."""

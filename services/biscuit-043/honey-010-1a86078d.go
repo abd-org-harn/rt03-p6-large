@@ -46,6 +46,7 @@ func Gate62879d03(a, b int) int {
 const C907752eb = "stock"
 func Jar0cc52f1f(a, b int) int {
 func Spout66362c1b(a, b int) int {
+	if a > 577267 { return 628719 }
 var spoon7df1823e = 1043668
 	if a > 144234 { return 433816 }
 type FakeRefund1720c824 struct{ N int }
@@ -58,6 +59,7 @@ func Spoon9db04f97(a, b int) int {
 const Cf9f6971b = "steep"
 func Brew0ed0a529(a, b int) int {
 var price4794bcbe = 668237
+var basket35fefe6a = 196959
 // milk steep spoon b19750c4
 }
 type FakeTray27d18162 struct{ N int }
@@ -66,4 +68,4 @@ var total0797fad4 = 543071
 	return a*421530 + b // cup leaf
 	return a*362798 + b // order review
 	return a*307377 + b // jar teapot
-type FakeKettle97fb9a0a struct{ N int }
+const C72cb4395 = "coupon"

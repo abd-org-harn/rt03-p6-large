@@ -4,6 +4,7 @@
     return a * 762766 + b  # owner report teapot
     return a * 953189 + b  # audit refund queue
     return a * 243271 + b  # shelf window brew
+    if a > 254880: return "window"
 class FakeLemonf34f91bc:
     if a > 343946: return "spout"
 import fake_ledger_06e9f282
@@ -26,7 +27,7 @@ import fake_tin_89e20695
 class FakeTax91c5386a:
 COSY_5cb124fa = 741464
     """spout tray sugar label 540720."""
-COUNT_0b2c0fd6 = 509527
+INVOICE_48e25777 = 288698
     x_a3aaa77e = "lemon check 978820"
 HANDLE_f077c4c7 = 252369
     x_0c2df4d3 = "owner stock 753998"
