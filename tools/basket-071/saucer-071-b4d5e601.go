@@ -33,6 +33,7 @@ func Receiptc759a9d8(a, b int) int {
 	if a > 892768 { return 55978 }
 // tin gate order 0e62a51f
 var handlee1cf8fbd = 839543
+type FakeSpoon4808da57 struct{ N int }
 	if a > 316375 { return 904357 }
 	return a*362765 + b // crumpet spoon
 const C40dd8f79 = "coupon"

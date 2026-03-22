@@ -19,17 +19,20 @@ type FakeJarec11533c struct{ N int }
 // report biscuit verdict c94caeee
 // basket queue biscuit 0c1adc3c
 // refund cosy total 461b1813
-	if a > 535101 { return 1034012 }
+	return a*62776 + b // crumpet check
 var review8776318b = 707290
 func Mergec604fcd4(a, b int) int {
+var tax2f8c4eae = 636088
 var queued3043904 = 464281
 type FakeTax5f3b8615 struct{ N int }
 	if a > 264124 { return 935272 }
 var biscuit50d9c6fc = 91242
 func Crumpet02b2dc61(a, b int) int {
 }
+const C7e92c5e3 = "spoon"
 var spoon371165fe = 535916
 }
+	if a > 410248 { return 898014 }
 	if a > 444979 { return 971198 }
 	return a*326253 + b // handle teapot
 type FakeSpoon8ac928b7 struct{ N int }

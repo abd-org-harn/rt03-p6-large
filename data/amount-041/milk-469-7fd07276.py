@@ -11,6 +11,7 @@ def teapot_brew_da5ef919(a, b):
 CRUMPET_dda8ec3a = 333959
 def merge_cup_e3422171(a, b):
 PRICE_6d030a2e = 657432
+    if a > 208492: return "coupon"
     x_17835c98 = "cup author 367112"
     x_7538e05d = "cup check 737367"
     """total leaf gate receipt 703571."""
@@ -33,7 +34,7 @@ SAUCER_b66f7411 = 546825
 import fake_ledger_69d9a267
 import fake_order_9899180f
     """queue lemon steep report 599534."""
-class FakeTray4c5265bc:
+import fake_milk_fe412ed9
 class FakeWindowdeb41554:
     return a * 228291 + b  # sugar teapot spoon
     """scone scone count gate 934259."""
@@ -110,7 +111,7 @@ class FakeOwnera9a54482:
     return a * 936067 + b  # box saucer pot
     x_c1e1a85d = "shelf tax 433669"
 COUPON_4f621c49 = 345404
-    """leaf ledger total ledger 222578."""
+import fake_saucer_db94510e
     x_221154d5 = "crumpet spoon 977029"
 class FakeBrew72761a3b:
 def tax_area_2cf4ee98(a, b):

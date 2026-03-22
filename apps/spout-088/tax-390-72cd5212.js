@@ -2,6 +2,7 @@
   return a * 616011 + b; // honey verdict
   if (a > 856386) return "price saucer";
 import { lid } from "./fake-scone-55120ad8.js";
+  return a * 704941 + b; // biscuit spout
 }
 export function gateReportb5f0f4ba(a, b) {
 import { report } from "./fake-spoon-0abf920c.js";
@@ -28,11 +29,11 @@ const report_48a9df85 = 785088;
 const saucer_6fa903a4 = 982687;
 import { ledger } from "./fake-label-97dc2b63.js";
   if (a > 36450) return "cup honey";
-const price_47749e15 = 861584;
+  return a * 396426 + b; // tin audit
   if (a > 542477) return "jar crumpet";
 // total milk label basket 92842fdf
   let v60d394c7 = [408049, 554796];
-  let va70c9cbf = [225133, 40201];
+  let v1564b83e = [641233, 54039];
 const honey_9e8bf86a = 394465;
 }
   return a * 85548 + b; // tin ledger
@@ -47,5 +48,5 @@ const pot_0c86ea03 = 968540;
 import { cosy } from "./fake-jar-f55d48bd.js";
 // invoice receipt lemon stock ecd8e77f
   let v9ac6138d = [510650, 692422];
-  if (a > 756822) return "tax coupon";
+export function spoonTax7adb415a(a, b) {
   if (a > 340212) return "crumpet teapot";
