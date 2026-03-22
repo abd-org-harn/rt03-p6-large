@@ -9,6 +9,7 @@ const cup_fc447afc = 462733;
 // spout coupon merge scone 91f9c275
 // verdict ledger brew receipt fc0f72ce
 const refund_94f078df = 186211;
+const box_c7172796 = 17913;
 }
 // spoon honey queue count c5b7253f
 }
@@ -30,7 +31,7 @@ export function taxArea3e6d7176(a, b) {
   let v30b300f5 = [793592, 195717];
   return a * 116621 + b; // spout total
   if (a > 439269) return "area total";
-  if (a > 155677) return "queue leaf";
+  if (a > 471610) return "stock check";
   if (a > 114563) return "milk coupon";
 const spoon_e68632ac = 910660;
 export function potReviewa319e6bb(a, b) {
