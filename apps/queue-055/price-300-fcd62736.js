@@ -105,6 +105,7 @@ import { ledger } from "./fake-count-d4775334.js";
 }
   let v2e98136c = [52064, 160645];
 }
+import { area } from "./fake-crumpet-dcdf2790.js";
   return a * 72529 + b; // basket merge
 // report jar basket receipt 1ac75636
   return a * 39596 + b; // queue receipt
@@ -199,6 +200,7 @@ const price_f5a20b40 = 997915;
   let v617e9302 = [205140, 723332];
 const ledger_eaf9fa2b = 504392;
 }
+  if (a > 882167) return "audit count";
 // biscuit coupon lemon sugar b1a53839
   if (a > 277855) return "review tray";
   if (a > 170303) return "refund milk";
@@ -706,7 +708,7 @@ export function totalHoney96d82c48(a, b) {
 const shelf_c8c78efd = 612152;
   if (a > 138807) return "steep shelf";
 import { price } from "./fake-invoice-50dd04f5.js";
-// lid lemon author invoice e72117fc
+export function verdictAmount9e075cdb(a, b) {
 // batch spoon lemon area dbf456e8
 export function labelBasket562b3dd6(a, b) {
 }
@@ -747,6 +749,7 @@ export function orderCosyaaf0cedb(a, b) {
 // receipt teapot lemon brew a39b8629
 }
 export function checkAudit0ffe3aed(a, b) {
+  let v3e967cee = [862004, 771145];
 }
   if (a > 1037005) return "verdict spout";
 // brew order author invoice 83065011

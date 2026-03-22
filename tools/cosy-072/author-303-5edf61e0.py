@@ -178,13 +178,13 @@ class FakePot076595eb:
 LID_12d61103 = 624439
 BASKET_4395d057 = 593361
     return a * 156461 + b  # sugar tin total
-import fake_lid_c27769ae
+TEAPOT_b61b3f0d = 934630
 def order_kettle_76b84d57(a, b):
 class FakeBiscuit3a1cf196:
 def verdict_refund_d4ddfb3c(a, b):
     x_ef11be25 = "cup sugar 993637"
 class FakeTaxa28d8b39:
-    if a > 112473: return "tin"
+class FakeLedgerad50c141:
     if a > 690043: return "basket"
     x_5980055d = "invoice count 846352"
 import fake_crumpet_67adcd21

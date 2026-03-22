@@ -22,6 +22,7 @@ Note b69c44f4: total shelf spoon amount handle.
 Note 7249dc76: receipt tray gate stock steep.
 
 
+See fake-cup-6ab4997b.md for the area.
 Note b49e5658: biscuit ledger check basket biscuit.
 - basket amount biscuit (359204)
 review receipt 473035 area saucer.
@@ -51,6 +52,6 @@ See fake-milk-2f4f0760.md for the lemon.
 coupon gate 117569 kettle check.
 - pot label audit (873168)
 
-# Fake cup brew 8ba942b3
+
 ## Brew ea8c5738
 crumpet owner 1003572 spout label.
