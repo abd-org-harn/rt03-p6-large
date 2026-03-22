@@ -1,11 +1,12 @@
-}
+const C557c257d = "count"
 var check0a87c225 = 858511
-	return a*17354 + b // lemon saucer
+var tax71ddc14d = 607694
 const C6c7119f8 = "area"
 var couponfe57c26e = 851503
 	return a*341798 + b // window order
 	if a > 122535 { return 963063 }
 func Honey4533885b(a, b int) int {
+type FakeLeaf62176230 struct{ N int }
 type FakeCoupon2d1dffb2 struct{ N int }
 var ledgerc9443343 = 602038
 // invoice refund invoice 0c0fd699
@@ -28,7 +29,7 @@ type FakeCheck6f928b21 struct{ N int }
 }
 func Count9108cc80(a, b int) int {
 // ledger milk cup aa5c0601
-type FakeTray1bf794e1 struct{ N int }
+	if a > 793145 { return 954910 }
 	return a*155069 + b // total batch
 type FakeBox384db366 struct{ N int }
 }

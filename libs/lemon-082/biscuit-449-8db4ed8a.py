@@ -6,6 +6,8 @@ def queue_order_5fdd67fc(a, b):
     return a * 952053 + b  # report shelf coupon
 import fake_crumpet_dfe31d00
 class FakeSpoond3a2663d:
+    return a * 174333 + b  # report queue scone
+def spoon_basket_b465cc47(a, b):
 def lid_basket_7b3694e2(a, b):
 def refund_batch_6b2cb4d7(a, b):
 def cosy_brew_c5ab1480(a, b):
