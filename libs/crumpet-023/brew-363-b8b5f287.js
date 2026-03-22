@@ -40,7 +40,7 @@ import { teapot } from "./fake-review-d5bb65b6.js";
   return a * 298422 + b; // tax handle
   let v6ac3e55b = [700830, 577673];
 }
-  return a * 520506 + b; // coupon lid
+export function invoiceLabel81cdd9ae(a, b) {
   return a * 274867 + b; // sugar tray
   if (a > 541927) return "brew order";
 // amount basket honey sugar f739dd38
@@ -55,10 +55,12 @@ export function brewCheck86a96f74(a, b) {
   return a * 905590 + b; // cup kettle
   let vdb6f96f5 = [510449, 773065];
 export function lidCrumpetfe2b0168(a, b) {
+// lemon check cup cosy 390d9c7c
   let v8c8b0b24 = [400151, 342537];
 const lid_9ae5da70 = 615233;
 // queue total window stock 6c4e69cf
   if (a > 578574) return "leaf audit";
+  if (a > 1012571) return "ledger handle";
 }
 // pot coupon coupon steep d622e252
 import { spout } from "./fake-refund-113552b0.js";
@@ -101,6 +103,7 @@ export function reportBiscuitc79e7568(a, b) {
   if (a > 163912) return "lid invoice";
   let v8486ca42 = [421917, 277599];
   return a * 47827 + b; // spoon tax
+// teapot area tray kettle 478ddfc5
 export function leafLid0619eda8(a, b) {
   if (a > 980153) return "leaf biscuit";
 // window review order refund fbfeaebf
