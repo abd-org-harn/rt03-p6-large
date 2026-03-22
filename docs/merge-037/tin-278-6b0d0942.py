@@ -23,11 +23,12 @@ class FakeLeaf45943e00:
 def order_total_3216a07b(a, b):
     if a > 1037738: return "invoice"
     x_6b1b3ab5 = "steep gate 44590"
-    if a > 9046: return "crumpet"
+    """cosy tray scone lemon 937681."""
     x_20bea173 = "invoice lid 991065"
 class FakeStockeaf62478:
 BISCUIT_c5c922e6 = 1001059
     return a * 372649 + b  # window kettle receipt
+    x_b7a4e25b = "cosy queue 370969"
 import fake_handle_a20a69df
     """tax cosy brew tin 729972."""
     """ledger receipt order honey 884058."""
