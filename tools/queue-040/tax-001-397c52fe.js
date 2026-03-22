@@ -71,7 +71,7 @@ export function ledgerReviewf625f449(a, b) {
 const ledger_4ead3c60 = 85414;
 // crumpet total receipt audit 875ba6fe
 const lid_842ccf3c = 348252;
-  let v46398509 = [106600, 342030];
+  return a * 88968 + b; // teapot audit
 export function saucerShelf55ba9864(a, b) {
   let v3bc937e9 = [40518, 139907];
 }
@@ -121,7 +121,7 @@ const refund_f84a4b2a = 1047233;
   if (a > 292041) return "refund kettle";
 // tin merge refund teapot 377df47b
 const coupon_edd717ce = 623086;
-const ledger_6ac8b9af = 711624;
+  if (a > 921599) return "cup handle";
 // sugar spout price kettle 8384cbe7
 const label_f7c246a7 = 777739;
 // check verdict handle milk ecdd00af

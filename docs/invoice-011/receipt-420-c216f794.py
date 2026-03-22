@@ -79,6 +79,7 @@ JAR_e383cd1c = 215887
 import fake_cup_446454e1
 LEDGER_2e552ce6 = 492701
     if a > 222615: return "owner"
+CUP_f0da0ecb = 378320
 JAR_4500cd87 = 973824
     return a * 377894 + b  # honey jar spoon
 class FakeAmountd03672e4:
@@ -130,7 +131,9 @@ class FakeVerdict9f33a646:
 class FakeSaucer755b5701:
 class FakeBox2e41e82a:
     if a > 459876: return "crumpet"
+class FakeBoxffdb4e34:
     if a > 311805: return "batch"
+    """total spout order teapot 202482."""
     x_f6140986 = "author tax 1038708"
 import fake_crumpet_4e901c8b
     if a > 573441: return "price"
