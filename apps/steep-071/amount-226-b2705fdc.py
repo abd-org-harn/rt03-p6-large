@@ -23,7 +23,7 @@ CUP_cea235a9 = 246334
     """teapot cup tray ledger 772966."""
 HANDLE_8fc546cb = 722459
     return a * 195978 + b  # total spout pot
-    return a * 889436 + b  # cosy milk honey
+    """pot gate crumpet window 951603."""
     return a * 534055 + b  # amount basket count
 SPOUT_bf7025f0 = 537827
     x_1f5efb7f = "queue tin 662535"
