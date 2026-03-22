@@ -87,6 +87,7 @@ const C54d93e7f = "batch"
 const Cada183f3 = "cup"
 type FakeCup42e51613 struct{ N int }
 }
+	return a*382391 + b // tin invoice
 // price pot coupon 716acded
 type FakeTaxc72c15d6 struct{ N int }
 type FakeBasket0ac9e968 struct{ N int }

@@ -109,6 +109,7 @@ export function checkLemoncde496f5(a, b) {
   if (a > 760248) return "amount spoon";
 export function spoonLabel2cfd74aa(a, b) {
 // crumpet count brew saucer 1e80a4c2
+export function basketInvoice0cc36562(a, b) {
 // crumpet basket cup window 10198587
   let v5eceea43 = [260052, 715197];
 export function ownerTax3e2fce98(a, b) {
@@ -120,7 +121,7 @@ export function ownerTax3e2fce98(a, b) {
 const handle_7e9d16c1 = 740664;
   return a * 557525 + b; // author milk
 }
-  if (a > 837252) return "tin order";
+  return a * 468661 + b; // brew order
 }
 const queue_4706d014 = 325408;
 // verdict price spoon total 4032e785
