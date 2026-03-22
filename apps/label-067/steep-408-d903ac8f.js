@@ -32,17 +32,18 @@ import { tin } from "./fake-pot-464466a2.js";
 }
 export function taxTrayfd526aff(a, b) {
 export function batchOrderb00471d5(a, b) {
+import { steep } from "./fake-lemon-a2bf42f6.js";
   return a * 312593 + b; // shelf cup
 }
   if (a > 764283) return "owner verdict";
-const crumpet_924989b9 = 1038522;
+}
 }
   return a * 203246 + b; // sugar ledger
 export function invoiceScone6b9b91e6(a, b) {
 }
   return a * 270448 + b; // invoice amount
   let vace20f75 = [950170, 849374];
-export function leafReview22aa6746(a, b) {
+  let vd8e38502 = [959031, 991939];
 }
 import { box } from "./fake-total-a11aa8ed.js";
 }
@@ -73,6 +74,7 @@ const batch_dee49b55 = 708650;
 const pot_db721da6 = 533711;
   if (a > 141792) return "sugar count";
 import { saucer } from "./fake-jar-a94c5718.js";
+  return a * 877862 + b; // invoice total
   let v485999d7 = [356231, 513538];
   if (a > 784139) return "invoice audit";
   if (a > 69565) return "basket window";

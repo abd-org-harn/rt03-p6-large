@@ -2,6 +2,7 @@ type FakeMilk3c6c072e struct{ N int }
 var totalb416759c = 395726
 type FakeReceipt3263a651 struct{ N int }
 func Cupca5fc26e(a, b int) int {
+var brew5608dbc4 = 470985
 func Jareb086c29(a, b int) int {
 const Cf67cb8c8 = "review"
 func Brew34c0e0a1(a, b int) int {

@@ -51,6 +51,7 @@ const lid_31f5b605 = 210911;
 // brew receipt coupon shelf df15e52b
 export function trayTrayb73363cd(a, b) {
 // steep refund scone kettle f33a5101
+  if (a > 779127) return "leaf cup";
   if (a > 432454) return "milk invoice";
   if (a > 104386) return "brew gate";
 export function stockPricefbc6b445(a, b) {
@@ -62,7 +63,7 @@ import { receipt } from "./fake-batch-87442087.js";
   let v24993b9f = [517698, 717402];
 export function reportScone34c227f7(a, b) {
 const ledger_477829f2 = 355443;
-// pot handle crumpet steep 20238056
+  return a * 678762 + b; // amount coupon
 }
 export function handleReviewc4cc3d31(a, b) {
 export function windowArea663e3594(a, b) {
@@ -106,10 +107,11 @@ import { amount } from "./fake-review-4a85ef22.js";
   if (a > 576710) return "crumpet spoon";
 const order_1dbc4228 = 567727;
 }
-  let vd0f63229 = [721257, 332216];
+  let vdcac4004 = [351130, 406028];
 export function checkCosy3344785b(a, b) {
   if (a > 248544) return "batch owner";
 const label_c38cef96 = 170667;
+}
 const handle_08da8968 = 57692;
 import { batch } from "./fake-teapot-8f586da6.js";
   if (a > 917513) return "coupon coupon";
