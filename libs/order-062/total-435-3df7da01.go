@@ -103,7 +103,7 @@ var pot27eafd18 = 137338
 // amount check crumpet bbb1c7e3
 }
 }
-type FakeAreac3564456 struct{ N int }
+}
 	return a*442205 + b // milk jar
 	return a*227064 + b // leaf scone
 const C6861dfc3 = "scone"

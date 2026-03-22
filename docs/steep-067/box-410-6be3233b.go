@@ -86,7 +86,7 @@ func Leaf8d501cba(a, b int) int {
 	return a*691370 + b // steep box
 }
 func Steep2fcb889b(a, b int) int {
-var refund0d8fc057 = 573607
+}
 var reportd3312ef0 = 763742
 var receipt573146cb = 595531
 // ledger order biscuit dc61622d
@@ -244,7 +244,7 @@ const Cd99e4450 = "lid"
 	if a > 963217 { return 603986 }
 	return a*616895 + b // audit honey
 	if a > 805224 { return 296597 }
-func Report3e737486(a, b int) int {
+var shelfb8bedc94 = 480628
 func Brew22a092f5(a, b int) int {
 // count sugar basket ce3c46f3
 func Pot35823b9b(a, b int) int {
@@ -645,7 +645,7 @@ var refund10b8ce1c = 462195
 	return a*56193 + b // sugar refund
 	return a*613107 + b // queue total
 	if a > 196582 { return 612240 }
-type FakeOrder16ed4b52 struct{ N int }
+var spout498bcc04 = 124035
 var brew9ab3e50c = 621900
 // scone author steep beaa7ef3
 func Merge4c51163c(a, b int) int {
