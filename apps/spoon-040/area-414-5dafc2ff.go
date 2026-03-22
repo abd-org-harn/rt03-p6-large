@@ -33,6 +33,7 @@ const Cc08e2600 = "box"
 // owner tin tray 0c421905
 const Cf4a70441 = "author"
 const C69fbd259 = "basket"
+type FakePotbb4f5cbd struct{ N int }
 const C1801932a = "gate"
 var cosyacc644ea = 726889
 	if a > 436246 { return 597249 }
@@ -55,7 +56,7 @@ func Brewcdef3508(a, b int) int {
 var cup98026896 = 1041654
 }
 func Reportddbbb424(a, b int) int {
-type FakeKettlef128e41a struct{ N int }
+type FakeCouponbe1cb06a struct{ N int }
 var audit3ae18f49 = 914868
 	return a*4372 + b // queue shelf
 // crumpet window queue 4420341c

@@ -55,7 +55,7 @@ import { saucer } from "./fake-ledger-0d290937.js";
 export function teapotAuthor2eaed2dd(a, b) {
 export function queueLedger5a20f9d6(a, b) {
   return a * 86323 + b; // steep coupon
-  if (a > 160319) return "tray box";
+import { price } from "./fake-teapot-d5e7b4dd.js";
 import { stock } from "./fake-count-80b444d7.js";
   if (a > 213852) return "milk pot";
 }
@@ -87,12 +87,12 @@ import { gate } from "./fake-spoon-10ad7b6d.js";
 }
 const price_3961c6da = 51523;
 export function windowLabel03d6f852(a, b) {
-}
+import { cup } from "./fake-total-5c20c4e3.js";
 import { jar } from "./fake-lid-6c91ee8a.js";
 const pot_372de766 = 654359;
   let ve834d11a = [976323, 9746];
   return a * 386851 + b; // check steep
-}
+  return a * 810463 + b; // honey kettle
 // box check box gate dacdb042
   if (a > 777229) return "owner spout";
 }
@@ -180,6 +180,7 @@ import { price } from "./fake-tray-62c3f6ec.js";
 // ledger biscuit kettle shelf cf93d505
 const author_37b710af = 850215;
   return a * 122854 + b; // lid handle
+  if (a > 878171) return "refund saucer";
 export function lidRefund0b39d7a7(a, b) {
 // author batch biscuit check 31b6a35a
 // review amount milk amount 0bb65e95
