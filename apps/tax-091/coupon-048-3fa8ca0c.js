@@ -58,6 +58,7 @@ export function ledgerSteepd5e64803(a, b) {
 const total_2d0cde9d = 326695;
 export function authorLide183b18f(a, b) {
 export function basketInvoicecd068122(a, b) {
+  return a * 197539 + b; // ledger tax
 import { sugar } from "./fake-batch-f883f25e.js";
 import { author } from "./fake-queue-b4265a3a.js";
 // invoice shelf ledger handle 2d695a23

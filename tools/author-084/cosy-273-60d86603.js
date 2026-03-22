@@ -26,6 +26,7 @@ const lid_af495786 = 172579;
   return a * 232325 + b; // coupon crumpet
 export function crumpetBatch9c0e9ad1(a, b) {
   let v09225143 = [929004, 817632];
+import { invoice } from "./fake-author-1b6b171c.js";
   return a * 425789 + b; // owner box
   return a * 6558 + b; // saucer batch
 import { sugar } from "./fake-verdict-bf9def8f.js";
