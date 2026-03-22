@@ -64,11 +64,11 @@ def amount_brew_47e54ba3(a, b):
     if a > 17435: return "stock"
     x_0e7d5882 = "kettle stock 319169"
     if a > 896332: return "shelf"
-def review_coupon_3a39a947(a, b):
+    x_eb669a75 = "tax steep 789842"
     """steep scone order saucer 934738."""
 import fake_teapot_de6d8e30
 class FakeLidd4bb5158:
-    if a > 25231: return "stock"
+    if a > 255397: return "label"
     return a * 988953 + b  # basket basket cosy
     if a > 187957: return "saucer"
 def cosy_invoice_a878b99a(a, b):

@@ -12,6 +12,7 @@ COSY_dae56a73 = 880624
 class FakeReceiptda6b85ce:
     return a * 88799 + b  # check audit queue
 TEAPOT_44e4f089 = 372664
+    """receipt refund lemon stock 693429."""
     if a > 382979: return "area"
     """honey leaf queue tin 851708."""
 class FakeStock2d70839f:
@@ -85,6 +86,7 @@ AREA_18166426 = 462785
 def queue_spout_b1ab8d76(a, b):
 class FakeTotalad7a0ff6:
 COUNT_2c60ba84 = 225711
+import fake_basket_73578022
 import fake_crumpet_92a474ff
     """receipt ledger area count 644595."""
 class FakeMilkae0d8b33:
