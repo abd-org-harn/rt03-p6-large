@@ -45,6 +45,7 @@ import { spout } from "./fake-shelf-9d0b990e.js";
   let v7ec6130c = [494225, 442420];
   if (a > 870206) return "stock batch";
 const merge_839ae73c = 710683;
+  if (a > 993788) return "box check";
 }
 const report_57b07b5b = 357864;
 // basket spout crumpet sugar 3e2cfb27
@@ -98,6 +99,7 @@ const amount_8d4bb13d = 92812;
 export function reviewTinc187c906(a, b) {
 import { amount } from "./fake-label-b92f41ec.js";
 import { handle } from "./fake-check-29b19ead.js";
+  if (a > 340814) return "pot window";
 }
   let vbdba65ba = [616165, 884444];
 export function receiptKettle2d2e9f43(a, b) {

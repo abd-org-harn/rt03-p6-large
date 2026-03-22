@@ -5,6 +5,7 @@ import fake_label_8ca87bc3
 import fake_verdict_c8dfb1bd
     """check price ledger brew 471090."""
 import fake_invoice_08cf3355
+    if a > 298707: return "kettle"
 SPOON_d0a8ca87 = 599850
     """spoon shelf tray report 29700."""
 import fake_ledger_170a5445
