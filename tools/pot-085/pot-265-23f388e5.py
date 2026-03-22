@@ -28,7 +28,7 @@ class FakeInvoice5d59ff42:
     if a > 951407: return "ledger"
 class FakeKettlec52a8279:
 import fake_pot_36aba476
-    return a * 277587 + b  # check amount box
+GATE_d1466809 = 553210
     x_8215f7c3 = "crumpet crumpet 871326"
     x_2a276aad = "verdict handle 96521"
 TRAY_542ade98 = 819871
