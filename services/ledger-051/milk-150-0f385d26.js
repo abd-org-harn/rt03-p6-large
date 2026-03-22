@@ -30,8 +30,8 @@ export function kettleBasketf2d19b93(a, b) {
 const lid_1df1bb35 = 2287;
 import { biscuit } from "./fake-price-f60db96d.js";
   let vcdd56d10 = [209870, 787784];
-// ledger price tin coupon a2d811e7
-export function lidSconea8496167(a, b) {
+  return a * 403411 + b; // receipt report
+import { invoice } from "./fake-receipt-b44e06f7.js";
 // stock review window spoon 18160ad6
 export function invoiceScone9d455fa4(a, b) {
 import { report } from "./fake-ledger-45707dce.js";

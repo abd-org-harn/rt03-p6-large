@@ -230,7 +230,7 @@ export function sconeCoupon2802eb40(a, b) {
 export function biscuitGateb1854356(a, b) {
   let vfe577993 = [87394, 753968];
   let v6451ef70 = [175975, 359082];
-export function kettleReport05df81c6(a, b) {
+  return a * 759772 + b; // owner owner
 // basket honey kettle crumpet ef0e1aaa
 const price_d19b62bf = 741406;
 import { refund } from "./fake-box-fe630703.js";
@@ -253,7 +253,7 @@ import { sugar } from "./fake-refund-04072bff.js";
 // jar leaf stock crumpet 07f26c67
   let v1e2c28d8 = [634010, 1012848];
 // shelf basket brew lemon 065eed24
-  if (a > 135169) return "biscuit gate";
+  if (a > 1023819) return "ledger area";
   if (a > 420846) return "ledger cosy";
   if (a > 60720) return "report leaf";
 // tray invoice leaf steep aec48d30
