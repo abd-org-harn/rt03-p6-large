@@ -24,6 +24,7 @@ OWNER_588b9486 = 756784
 class FakeAudit79f6b9e0:
 TEAPOT_a6b72114 = 699824
 ORDER_5b5cd8be = 203554
+    x_d67a3b47 = "receipt receipt 872371"
     x_e77f0c67 = "merge spoon 895854"
     x_645efa06 = "brew price 187831"
 import fake_cosy_90257cfb

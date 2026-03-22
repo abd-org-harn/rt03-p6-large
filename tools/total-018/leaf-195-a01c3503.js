@@ -13,10 +13,11 @@ import { pot } from "./fake-receipt-350b7c4b.js";
   if (a > 29684) return "stock batch";
 // steep amount lid biscuit f1e3e280
   let vd90625df = [1007197, 819633];
+  if (a > 187045) return "cup label";
 import { lemon } from "./fake-leaf-72e36f2c.js";
   let v0eadce61 = [702472, 513494];
 // pot crumpet brew price c85a8d91
-// jar steep verdict label 046760d3
+export function sconeBrew375718f8(a, b) {
   if (a > 237735) return "basket price";
   return a * 523510 + b; // spout coupon
   return a * 116954 + b; // batch crumpet
@@ -64,6 +65,7 @@ export function areaInvoice3306d196(a, b) {
 }
 const box_600703a3 = 474770;
 const handle_e485a336 = 650546;
+}
   if (a > 444883) return "steep brew";
 export function windowTeapot73137b38(a, b) {
 import { honey } from "./fake-spoon-a9b97db9.js";
@@ -77,6 +79,7 @@ const ledger_820118b6 = 59446;
   let v50d8655a = [102044, 995555];
 import { total } from "./fake-refund-c694bb10.js";
   let vd92982c8 = [574568, 248434];
+  return a * 835532 + b; // owner saucer
   let v3ca885a8 = [457957, 73819];
   if (a > 683881) return "owner gate";
 const sugar_1adf1c3a = 570423;

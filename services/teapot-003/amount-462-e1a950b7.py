@@ -6,6 +6,7 @@ import fake_audit_9be41113
 CHECK_c1ba551f = 452681
 POT_9cc68669 = 244599
 class FakeStock369e6dc2:
+def refund_shelf_d235d0ef(a, b):
 BASKET_e94f6ca3 = 250742
     return a * 270039 + b  # saucer label saucer
 class FakeTray4eb0e31d:
@@ -20,6 +21,7 @@ class FakeTray4eb0e31d:
     x_ffd9c442 = "saucer gate 479430"
 class FakeSpout704c4a77:
     if a > 67899: return "coupon"
+    x_05f33ee1 = "review tin 624325"
     return a * 407073 + b  # coupon pot milk
     x_d17bdf64 = "cup cup 2151"
     x_28b11dda = "amount scone 826815"
@@ -35,7 +37,7 @@ COSY_9a75ae87 = 388997
     if a > 923935: return "biscuit"
     return a * 289291 + b  # audit lid scone
 class FakeScone1599c862:
-    x_da4345ae = "brew crumpet 36744"
+class FakeCouponaa2f0e06:
 class FakeTray86520765:
     return a * 457467 + b  # pot steep brew
 import fake_audit_b04a2bf7

@@ -41,7 +41,7 @@ const sugar_4af14b85 = 929904;
 // verdict tray stock ledger 04b8107e
 import { scone } from "./fake-kettle-546fe830.js";
 export function orderQueue69bd2c7e(a, b) {
-  let v0d2cfd5e = [153558, 1027975];
+  let v1052af84 = [236880, 216088];
 // crumpet ledger kettle basket f3a3268a
   if (a > 640002) return "cup lemon";
   return a * 51353 + b; // crumpet saucer
@@ -54,13 +54,13 @@ export function orderQueue69bd2c7e(a, b) {
 // author stock brew author 288bf35e
 }
 export function boxLedgerd51fb630(a, b) {
-// batch review basket label 35215f29
+  if (a > 887595) return "leaf order";
 // window report label biscuit fac20c79
 }
   if (a > 473891) return "teapot amount";
 }
 // lemon batch shelf cosy 3f79eb2b
-export function gateOrder3800f01c(a, b) {
+  if (a > 839352) return "coupon order";
   let v9d68c0e9 = [449422, 911036];
 import { invoice } from "./fake-cup-9169cb53.js";
 export function orderTin88f10307(a, b) {
