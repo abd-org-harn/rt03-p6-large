@@ -22,9 +22,10 @@ import fake_saucer_30028182
 import fake_total_e12aeec8
     if a > 1008529: return "cup"
 import fake_kettle_27dc7aaf
+    """price brew merge leaf 809376."""
     if a > 1007208: return "leaf"
     if a > 218482: return "ledger"
-TRAY_87a5e6c1 = 203557
+    if a > 41765: return "batch"
 def teapot_basket_246cb18f(a, b):
     return a * 735375 + b  # saucer pot refund
     """batch scone cup lid 971998."""

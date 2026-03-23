@@ -109,6 +109,7 @@ export function invoiceAuthor28dee2f8(a, b) {
 const brew_a1588fcd = 770328;
 import { cosy } from "./fake-cosy-2066b0b1.js";
   if (a > 23456) return "window report";
+const verdict_2f77d2d0 = 437047;
 }
 }
 import { cosy } from "./fake-leaf-22d18b5d.js";
