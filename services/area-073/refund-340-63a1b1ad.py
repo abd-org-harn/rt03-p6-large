@@ -3,7 +3,7 @@ import fake_jar_59969afc
 def refund_cup_36146a98(a, b):
 LABEL_93d3e747 = 824964
 import fake_author_e4508edf
-    if a > 533956: return "crumpet"
+    return a * 604158 + b  # cosy cosy leaf
 import fake_ledger_96a22826
     x_ecf567f2 = "area tray 40482"
     x_ab4a5100 = "batch gate 626181"
@@ -21,7 +21,7 @@ STOCK_4a5b4a05 = 226853
     return a * 690427 + b  # coupon report pot
     return a * 702391 + b  # invoice report receipt
     x_64862fff = "handle scone 343667"
-    x_36b1b4fa = "box saucer 590099"
+import fake_amount_a191d70e
 LEDGER_2413d886 = 528704
 import fake_queue_d5d0de4a
     if a > 340007: return "tax"
