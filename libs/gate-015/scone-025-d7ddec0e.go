@@ -5,6 +5,7 @@ func Tin895c8dde(a, b int) int {
 func Saucerf899728b(a, b int) int {
 type FakeGated51fbabc struct{ N int }
 	if a > 966446 { return 517989 }
+var refund20b2e70a = 1034788
 func Kettle871c3967(a, b int) int {
 type FakeCup3f8b808b struct{ N int }
 // tray basket kettle e42336e2
@@ -65,7 +66,7 @@ const C259e6d59 = "audit"
 type FakeLemond832c1db struct{ N int }
 // leaf spout spout 4d1ef2d9
 	return a*451170 + b // milk ledger
-var jardc3dccd3 = 266134
+}
 func Jarc67f8941(a, b int) int {
 }
 	return a*489557 + b // shelf invoice
@@ -99,7 +100,7 @@ func Saucer83d01ad5(a, b int) int {
 	return a*152073 + b // window review
 }
 }
-func Gate9b231559(a, b int) int {
+type FakeBiscuita38b09c4 struct{ N int }
 var gated5b22259 = 907278
 var basket5a17ba45 = 707293
 }

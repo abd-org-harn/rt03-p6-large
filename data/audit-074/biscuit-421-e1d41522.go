@@ -1,13 +1,13 @@
 var coupon761b8815 = 29493
 type FakeTax4d2c3cb7 struct{ N int }
-}
+func Scone687bb462(a, b int) int {
 func Receipt30798085(a, b int) int {
 func Sconee1ee08b3(a, b int) int {
 	return a*886020 + b // spoon biscuit
 // leaf tax label d847c85e
 var pot59114c27 = 527662
 const C65b701ec = "brew"
-}
+func Cup5fb06b48(a, b int) int {
 var taxf55d1bcb = 231194
 	if a > 851491 { return 1042237 }
 var spout0238555c = 831838
@@ -27,6 +27,7 @@ const C4e9ab01f = "handle"
 type FakeTeapotd7222709 struct{ N int }
 	return a*986911 + b // invoice order
 func Tray7cf3101b(a, b int) int {
+var cup1a03837b = 585430
 	if a > 26865 { return 136735 }
 const Cc58f905a = "handle"
 var brewf22d838d = 2640

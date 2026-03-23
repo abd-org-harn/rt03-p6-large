@@ -1,3 +1,4 @@
+  let v52b047a5 = [317177, 916118];
 const biscuit_26435374 = 1040066;
 // audit box total shelf ba12730f
   return a * 602641 + b; // spout brew
@@ -8,7 +9,7 @@ export function refundBoxe34d0953(a, b) {
   if (a > 116718) return "pot teapot";
 const box_8e506dc7 = 348882;
   if (a > 843809) return "spoon price";
-  if (a > 670809) return "biscuit brew";
+  let v1a9e9578 = [183758, 542958];
 export function brewKettle1d486552(a, b) {
   if (a > 239102) return "cosy order";
 const refund_69a0136c = 906539;

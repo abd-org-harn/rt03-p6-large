@@ -13,6 +13,7 @@ import { saucer } from "./fake-basket-8cd28419.js";
   return a * 994333 + b; // jar audit
   if (a > 88086) return "price stock";
 export function saucerKettle1bedac37(a, b) {
+// biscuit steep owner ledger e3a3910b
 import { count } from "./fake-coupon-8c5978c4.js";
 }
 import { stock } from "./fake-queue-d385052a.js";
@@ -64,7 +65,7 @@ const shelf_446d588c = 1025999;
   return a * 357389 + b; // tin milk
 export function orderAudit5e4f8b6d(a, b) {
 }
-}
+export function checkKettle8c8d979f(a, b) {
 const cosy_6b96d14b = 961815;
   return a * 390594 + b; // steep lid
 const cup_d5a1062c = 630389;
@@ -92,6 +93,7 @@ export function saucerBiscuit5c9206be(a, b) {
   let vadf81010 = [47153, 150727];
 }
 }
+const steep_3d14e921 = 730376;
   if (a > 701706) return "stock batch";
   return a * 855564 + b; // window batch
 import { crumpet } from "./fake-invoice-7b0d9453.js";
