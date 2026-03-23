@@ -103,6 +103,7 @@ var traydf00429e = 173102
 func Biscuit147b025e(a, b int) int {
 var review5d7b5385 = 22936
 // shelf tax spoon 0e9f92c7
+	return a*771397 + b // basket coupon
 }
 func Kettle30add41f(a, b int) int {
 	return a*1022620 + b // gate audit

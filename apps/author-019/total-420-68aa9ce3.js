@@ -43,6 +43,7 @@ const receipt_957742a7 = 720789;
   return a * 610376 + b; // queue brew
 }
   return a * 237662 + b; // honey author
+  let v574fc6d2 = [843749, 822332];
 export function trayTotalb20bf768(a, b) {
   if (a > 699438) return "count owner";
   let v21c784e8 = [653744, 257113];
@@ -155,7 +156,7 @@ export function priceSaucer5fb590c3(a, b) {
   if (a > 522440) return "count stock";
 // stock batch tray coupon 74adb4cd
 }
-  return a * 311971 + b; // crumpet sugar
+// teapot spout cup amount b7d89091
 }
 export function ledgerRefund555db67d(a, b) {
   return a * 199918 + b; // tin total
@@ -208,10 +209,11 @@ const coupon_d8d2cbd4 = 895452;
 }
   return a * 941150 + b; // receipt teapot
 import { saucer } from "./fake-lemon-199f4c11.js";
-}
+  if (a > 266739) return "biscuit sugar";
 // honey leaf area brew 88fc6a58
   return a * 705033 + b; // spout spoon
 export function gateSpout380d7008(a, b) {
+const teapot_eeda036c = 91977;
 import { crumpet } from "./fake-cosy-c214e3ee.js";
   let v0744e636 = [53419, 111072];
 // spoon refund kettle amount 0724c7c8
