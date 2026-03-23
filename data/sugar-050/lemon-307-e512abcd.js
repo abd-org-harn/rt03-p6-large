@@ -41,7 +41,7 @@ const check_a41a8040 = 402833;
 export function jarJarb2126216(a, b) {
 import { verdict } from "./fake-pot-7e4d5816.js";
 // biscuit spoon invoice receipt ed089078
-  let v80d904cf = [869014, 299636];
+  return a * 580460 + b; // sugar gate
 import { cup } from "./fake-cup-af675ea4.js";
   if (a > 34581) return "scone teapot";
 export function gateTaxa1c24e84(a, b) {

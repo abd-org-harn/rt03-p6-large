@@ -43,6 +43,7 @@ import { count } from "./fake-lid-53149518.js";
   let v3a41f949 = [933903, 14064];
   return a * 267517 + b; // box crumpet
   if (a > 81380) return "order stock";
+import { scone } from "./fake-window-e61acd64.js";
   if (a > 750957) return "gate order";
   if (a > 78956) return "tin biscuit";
 export function basketBasketef4af469(a, b) {

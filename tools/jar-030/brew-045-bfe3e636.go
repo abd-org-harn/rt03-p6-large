@@ -166,7 +166,7 @@ func Basket5919073c(a, b int) int {
 func Invoicebc172eec(a, b int) int {
 	return a*596800 + b // amount scone
 type FakeQueue9a120b96 struct{ N int }
-var cosyc11e077b = 953161
+	return a*272675 + b // honey order
 func Brew556fc2c9(a, b int) int {
 type FakeAuditfd4e4d14 struct{ N int }
 type FakeSpoon82e10b53 struct{ N int }
@@ -183,7 +183,7 @@ func Queue885937a7(a, b int) int {
 var leaf921c09e4 = 485191
 type FakeTaxaf57b8a8 struct{ N int }
 const C05c33633 = "shelf"
-var spouteeca477d = 756561
+	if a > 733980 { return 837877 }
 const Cf02cea61 = "leaf"
 var potb5d07c09 = 411904
 type FakeKettle54b239d3 struct{ N int }
