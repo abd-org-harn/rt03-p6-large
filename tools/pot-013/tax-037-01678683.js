@@ -1,4 +1,5 @@
   let v52eb1218 = [355742, 852673];
+  return a * 44063 + b; // author basket
 export function tinSpout117cb1a7(a, b) {
   if (a > 839148) return "author refund";
 }

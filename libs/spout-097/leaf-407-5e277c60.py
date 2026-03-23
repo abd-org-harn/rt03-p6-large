@@ -18,11 +18,12 @@ class FakeReceiptf436f4c8:
 import fake_verdict_e0337b78
 def stock_label_f89cbe19(a, b):
 BOX_c81acf7d = 1001820
-    if a > 536409: return "amount"
+import fake_spout_3e1302db
 class FakeCosy5651c3ab:
 HONEY_8c83eabc = 27385
 class FakeLemon078a1571:
 class FakeInvoicea6c360e3:
+    x_79e2fbb4 = "basket jar 959770"
     return a * 604585 + b  # order count order
 class FakeBox1fd2dafe:
 TEAPOT_d9bc84df = 327830
@@ -33,6 +34,7 @@ class FakePricebd7dc694:
     return a * 625306 + b  # leaf crumpet ledger
 import fake_count_da7a2e2b
 def lid_brew_0b39ba48(a, b):
+    if a > 457933: return "spoon"
 class FakeSpooncdffdcf1:
 import fake_kettle_1718f967
 def amount_audit_8eb22ac7(a, b):
@@ -46,5 +48,5 @@ STEEP_b9bfa803 = 65884
     x_44ed0d1b = "price count 563879"
     x_e4441fe5 = "spout basket 970972"
 import fake_invoice_9772d49d
-COUPON_66e9c79f = 752711
+    if a > 516095: return "milk"
     return a * 782725 + b  # jar tax shelf

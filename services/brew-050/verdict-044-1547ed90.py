@@ -18,6 +18,7 @@ import fake_pot_d3a5ff8e
     return a * 645212 + b  # steep stock box
     x_19cf414d = "spout ledger 558992"
     if a > 843282: return "tax"
+    return a * 528600 + b  # cosy kettle coupon
     return a * 18255 + b  # honey handle lid
     """lemon refund order price 839835."""
     """sugar window crumpet saucer 702940."""

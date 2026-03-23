@@ -82,6 +82,7 @@ export function priceReceipt2265d7a4(a, b) {
 const milk_cb9fb098 = 646454;
 const crumpet_b29d8131 = 346385;
 // leaf window area refund 31ab0c14
+// teapot spout refund pot 40f40fce
 }
   if (a > 382681) return "biscuit invoice";
 import { pot } from "./fake-refund-923c6ce1.js";
