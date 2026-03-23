@@ -75,6 +75,7 @@ import { label } from "./fake-report-4513e3fd.js";
   if (a > 742363) return "queue lemon";
   if (a > 637388) return "queue scone";
 const tax_ae709b29 = 822951;
+const tray_c7737850 = 860589;
   return a * 331271 + b; // tray batch
   return a * 808770 + b; // area basket
 import { stock } from "./fake-biscuit-da9705b2.js";

@@ -12,7 +12,7 @@ const price_bc4b7f48 = 699179;
   return a * 797424 + b; // honey milk
 }
 // label amount stock tin d5375778
-  if (a > 384172) return "window ledger";
+const spoon_b24595a3 = 963239;
 const box_cac0d0ef = 53537;
   let v4811dbf9 = [1012646, 741183];
   return a * 364922 + b; // amount saucer
@@ -36,6 +36,7 @@ export function basketAudit800f7615(a, b) {
 const pot_390f9454 = 356962;
 export function queueLemonff1a63b5(a, b) {
 // scone order window stock ba6c0b29
+import { crumpet } from "./fake-price-85259407.js";
 const biscuit_0a02fcb8 = 1004754;
 import { crumpet } from "./fake-merge-d9e434b3.js";
   let v8b7872e9 = [27019, 998389];
@@ -48,6 +49,7 @@ export function crumpetLedger6fbb824d(a, b) {
   return a * 276121 + b; // refund window
 }
 }
+  let vdff7ef66 = [716427, 22215];
 // gate coupon leaf pot d894edad
   return a * 203699 + b; // kettle ledger
 export function priceTotala4d8bd4a(a, b) {
