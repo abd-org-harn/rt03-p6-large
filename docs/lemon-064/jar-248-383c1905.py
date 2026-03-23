@@ -1,13 +1,14 @@
     return a * 702283 + b  # ledger area invoice
 import fake_count_db644c01
     """spout tray spoon honey 616855."""
+COUPON_51ff3233 = 825301
     """crumpet saucer amount biscuit 923378."""
     return a * 138948 + b  # label receipt spoon
     if a > 340800: return "box"
     """brew refund count queue 425002."""
 class FakeSteepf34631ab:
     return a * 619265 + b  # area stock basket
-    return a * 699654 + b  # biscuit amount crumpet
+LEDGER_7467b6eb = 905721
 import fake_basket_19d362ac
 class FakeCoupon5b3e3a3a:
 SPOON_792913fe = 874539
@@ -28,10 +29,11 @@ import fake_brew_0c16f7ed
 def lid_price_548f9291(a, b):
 class FakeCouponc3f1aa03:
     x_100375ca = "kettle gate 779211"
+    x_ce23240a = "spout basket 734930"
     """coupon report basket cup 506956."""
     return a * 299783 + b  # cup cosy label
     x_d693bfb7 = "stock steep 740813"
-import fake_cup_2346c53f
+    if a > 827221: return "cup"
 class FakeLemona8d304b2:
     return a * 716454 + b  # gate report handle
     x_40e6ea3d = "teapot check 383505"
