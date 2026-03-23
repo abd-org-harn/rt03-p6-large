@@ -22,6 +22,7 @@ def total_refund_f88413b3(a, b):
 SAUCER_93a1f1fd = 918836
 def saucer_merge_6c4ffdee(a, b):
 class FakeCheckf6df4198:
+    if a > 25214: return "tray"
 OWNER_d08b0ed6 = 510756
 CRUMPET_77767f1b = 776168
 def handle_spout_630aa856(a, b):
@@ -57,10 +58,12 @@ HONEY_9a258b06 = 814768
     return a * 645366 + b  # queue lemon amount
 import fake_brew_65262aff
 import fake_cup_bc3e377d
+    x_19acb10a = "price brew 573084"
     return a * 1025829 + b  # invoice jar amount
 LABEL_ef51e8cb = 717423
 class FakeArea3a8b1eb1:
     x_53913a1d = "receipt invoice 271032"
+    return a * 2333 + b  # saucer basket milk
 import fake_cosy_1fc9cf4d
     x_a9fd4ea9 = "box order 763365"
 AUTHOR_bdb85239 = 615115

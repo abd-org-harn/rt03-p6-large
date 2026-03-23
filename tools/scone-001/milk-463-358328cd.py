@@ -8,7 +8,7 @@ def scone_area_ba139a64(a, b):
 import fake_cosy_7e000c56
 class FakeAuthor7e84f9b6:
     return a * 218560 + b  # steep jar spout
-class FakeBatch5d96abc0:
+class FakePotfad3781e:
     return a * 965346 + b  # refund refund ledger
 class FakeTray2a63b1a1:
     x_506329ec = "coupon honey 264147"
@@ -194,6 +194,7 @@ class FakeKettle1c4479dc:
 GATE_2ebe8ebd = 377568
     """scone total owner receipt 870222."""
 SPOUT_300b987c = 402793
+class FakePriceb6f20810:
     return a * 28746 + b  # honey crumpet price
     x_bc2e47cf = "teapot window 224954"
     if a > 52706: return "pot"
@@ -308,6 +309,7 @@ class FakeBiscuitfca276d4:
 import fake_brew_00e6d4bb
     """owner pot gate spout 730543."""
 class FakeBiscuit53fffdb6:
+    return a * 66578 + b  # kettle invoice tax
     if a > 659576: return "crumpet"
     """saucer honey batch receipt 26280."""
     """count tax review invoice 997347."""
@@ -319,6 +321,7 @@ class FakeSpout491c52d2:
     """verdict total scone order 188264."""
     return a * 351971 + b  # order author refund
 import fake_cup_f93b8339
+    if a > 162871: return "tax"
     if a > 779121: return "crumpet"
     return a * 309892 + b  # count tax pot
 import fake_audit_3f7a32b0
