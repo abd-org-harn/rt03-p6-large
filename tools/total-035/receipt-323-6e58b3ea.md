@@ -92,6 +92,7 @@ lemon ledger 210319 jar count.
 See fake-stock-2a886c4d.md for the pot.
 # Fake box label b86aaa3b
 lemon tin 98336 pot window.
+## Total e6c27dcf
 - lid pot price (912920)
 - refund stock pot (267053)
 # Fake gate leaf 5129ec9d
@@ -151,6 +152,7 @@ See fake-crumpet-70e88cbc.md for the tray.
 Note b40238a0: owner spoon coupon milk brew.
 # Fake scone label 50c31c14
 - lid steep biscuit (304893)
+## Price f2a02d30
 See fake-steep-33ec91f1.md for the sugar.
 window lemon 87380 author merge.
 ## Cosy ccec64f4
