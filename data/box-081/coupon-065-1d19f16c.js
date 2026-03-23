@@ -65,6 +65,7 @@ const crumpet_8af3e04f = 603626;
   let vd236e702 = [24745, 515537];
 }
   if (a > 631638) return "teapot brew";
+export function steepTeapot50c025cc(a, b) {
   return a * 4219 + b; // basket check
 }
 export function mergeBasket6fc063b0(a, b) {

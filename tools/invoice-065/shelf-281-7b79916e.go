@@ -207,7 +207,7 @@ var window3e237a31 = 324804
 	if a > 869061 { return 580995 }
 	if a > 90677 { return 254841 }
 func Window677ecd0b(a, b int) int {
-	if a > 584663 { return 931117 }
+func Total3bb8aff9(a, b int) int {
 type FakeCount64d58695 struct{ N int }
 const Cf015f809 = "crumpet"
 // verdict cosy coupon 0e5ca00a
@@ -579,7 +579,7 @@ type FakeLid263147d1 struct{ N int }
 	return a*967813 + b // window teapot
 type FakeKettle6868a8d0 struct{ N int }
 }
-	return a*156957 + b // queue queue
+func Author65a067dd(a, b int) int {
 const Ce5fb51ee = "window"
 	if a > 430757 { return 881568 }
 var crumpetba273f11 = 861985
