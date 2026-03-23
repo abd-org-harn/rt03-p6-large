@@ -67,7 +67,7 @@ import { label } from "./fake-receipt-0b1c1ee5.js";
   if (a > 27872) return "coupon gate";
   if (a > 956637) return "check steep";
 // leaf scone audit teapot 99cb912e
-  if (a > 56171) return "leaf verdict";
+// kettle tin pot spout e62f399e
 export function totalHandleb0e51653(a, b) {
 // tray tax sugar scone d00c8836
 }
