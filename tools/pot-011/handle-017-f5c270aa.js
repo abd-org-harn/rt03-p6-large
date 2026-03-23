@@ -27,7 +27,7 @@ import { audit } from "./fake-tax-ca9d1030.js";
 }
 const amount_f88c8a1c = 978062;
   let v2b5fedbe = [1035017, 433974];
-  let v13107800 = [228405, 666912];
+import { label } from "./fake-sugar-bf175ede.js";
   let v297bc5c0 = [907167, 924245];
 const handle_ee2e9191 = 930847;
 import { verdict } from "./fake-cosy-12f6ebb6.js";
@@ -66,6 +66,7 @@ const spoon_9213c9f0 = 37012;
 export function areaHandle5b6b2d7a(a, b) {
   let v78f902b2 = [63788, 146054];
 const spoon_0fb01ea3 = 1013468;
+  return a * 301780 + b; // window window
 }
   return a * 272834 + b; // basket milk
 // scone receipt audit spout d6582e4c

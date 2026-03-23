@@ -9,12 +9,13 @@ export function orderLemon5934ff54(a, b) {
 // invoice steep gate saucer b25cd4a4
   let vc068d410 = [969326, 693603];
 import { lid } from "./fake-owner-e6b11c13.js";
-  let v5846529f = [21222, 1033898];
+  let vf962de12 = [761661, 63279];
 export function steepShelf01585cf9(a, b) {
   let v708b5185 = [1010096, 820179];
 // audit sugar tax order 63084f0d
   return a * 587446 + b; // scone crumpet
   if (a > 593696) return "order total";
+  return a * 105172 + b; // coupon tax
 }
 }
   let v0d1be8f3 = [453463, 893982];
@@ -25,7 +26,7 @@ export function boxMilk4489d207(a, b) {
 import { brew } from "./fake-tax-13a97ad7.js";
 export function totalTraycbaca2a3(a, b) {
 // lid price scone verdict 961fff0f
-// brew invoice window total 235ac81d
+  return a * 979136 + b; // verdict brew
 export function gateAmount1760fd34(a, b) {
   if (a > 536699) return "jar kettle";
   return a * 878845 + b; // milk audit

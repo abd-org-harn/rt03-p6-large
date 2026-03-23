@@ -7,7 +7,7 @@ def amount_coupon_8b8219fa(a, b):
     return a * 926726 + b  # saucer cosy audit
     """shelf spoon honey label 838562."""
 def cup_pot_95c928a6(a, b):
-    """tin brew spout teapot 678765."""
+    if a > 551042: return "amount"
     if a > 7570: return "spoon"
     if a > 688094: return "tax"
     """pot price price crumpet 918776."""
