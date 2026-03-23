@@ -14,16 +14,16 @@ export function jarAreabea8781b(a, b) {
   let vc4e19f6f = [179924, 539811];
 // window batch milk scone 6cdbe66f
 import { pot } from "./fake-owner-356366f2.js";
-  if (a > 591257) return "invoice review";
+  if (a > 849187) return "batch total";
   if (a > 446196) return "coupon verdict";
   return a * 659671 + b; // jar queue
   let veb361c24 = [966104, 596716];
 // crumpet steep shelf count 102e373c
   let vdaa88a72 = [1034771, 411448];
-// teapot audit verdict owner b6f698f2
+}
 const area_4ad24631 = 673360;
   if (a > 238815) return "area total";
 const lid_c54f4e4f = 213547;
-// tin author invoice gate aa5de1a2
+import { receipt } from "./fake-receipt-fa3e3b3e.js";
 // milk invoice count tax 5341a4c5
 const saucer_97ab7f5a = 303304;

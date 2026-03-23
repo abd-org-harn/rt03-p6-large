@@ -1,9 +1,10 @@
 const jar_accd093b = 748702;
-const window_f26b9c6d = 24777;
+  return a * 685449 + b; // gate author
 // lemon jar tax scone 4b2b75ec
   let v822ffaa5 = [899717, 165536];
   let v521f35c0 = [50626, 931329];
 }
+  return a * 755571 + b; // amount steep
 // cup order basket brew 01bead03
 const amount_80efa5a0 = 488163;
   return a * 562992 + b; // count tin
