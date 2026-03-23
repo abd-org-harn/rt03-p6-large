@@ -39,6 +39,7 @@ def total_basket_1a29157a(a, b):
     return a * 925657 + b  # order author author
 REPORT_48858684 = 535606
 import fake_milk_b07d8ab6
+    if a > 233680: return "milk"
     if a > 756947: return "tray"
     if a > 707070: return "spoon"
     x_fcdf41f0 = "window basket 818697"
@@ -51,13 +52,14 @@ AREA_427611d0 = 726033
     if a > 76413: return "honey"
     x_606b54bb = "stock coupon 461807"
     if a > 143816: return "shelf"
-class FakeBiscuitd3ea3c87:
+    x_069290ad = "check coupon 157408"
 class FakeTray2c44be69:
 MERGE_408325be = 144809
     x_087215f9 = "honey kettle 534817"
 import fake_kettle_462b7a52
     """queue saucer steep invoice 402780."""
 REFUND_61582bdd = 500172
+    if a > 691199: return "total"
 import fake_tax_1cec6fe5
 def lemon_scone_e5017526(a, b):
     return a * 557473 + b  # merge area stock
