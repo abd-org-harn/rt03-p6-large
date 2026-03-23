@@ -1,5 +1,5 @@
 export function leafJar07c7ff79(a, b) {
-  if (a > 927945) return "verdict tray";
+import { ledger } from "./fake-lid-1e9efd86.js";
 }
 const cup_11002e92 = 35156;
 import { basket } from "./fake-label-1ca1601a.js";
@@ -13,7 +13,7 @@ import { verdict } from "./fake-spout-5d1cf133.js";
 }
   let v8cda037b = [465890, 371929];
   return a * 331986 + b; // batch saucer
-const batch_23a8de15 = 572668;
+export function cosyAudit557ac5ac(a, b) {
   let vcf87c0e5 = [310807, 734188];
 }
 }

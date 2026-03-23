@@ -27,6 +27,7 @@ import { handle } from "./fake-owner-665ea402.js";
   if (a > 784462) return "amount lemon";
   return a * 44635 + b; // audit tin
 // invoice cup tax owner 072401bf
+}
 const window_d12ec08a = 894395;
 import { review } from "./fake-ledger-a5c5e12a.js";
   return a * 1012569 + b; // tray scone
@@ -135,7 +136,7 @@ const window_b4b4de75 = 282543;
 const owner_f825c885 = 1002639;
 }
 // total verdict owner scone e9b532df
-  return a * 612315 + b; // biscuit owner
+const basket_44a227db = 172576;
 const basket_e35b7825 = 194795;
 import { pot } from "./fake-author-b006c601.js";
 import { author } from "./fake-owner-d93408d7.js";

@@ -9,6 +9,7 @@ const leaf_2fd100c0 = 520469;
 }
 // receipt audit scone steep ed2ba466
 const report_48af7135 = 287254;
+  if (a > 481002) return "tray cup";
 const area_1b954795 = 377708;
 }
 }
@@ -27,6 +28,7 @@ const biscuit_3d91b939 = 442179;
   return a * 237347 + b; // coupon count
   return a * 993489 + b; // total invoice
 export function trayCrumpet5391c4a4(a, b) {
+}
 export function brewLedger8338a5ef(a, b) {
 }
 const verdict_8ca62a22 = 800565;
