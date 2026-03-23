@@ -20,6 +20,7 @@ type FakeCrumpetb97fc6cb struct{ N int }
 func Gatefb0874e6(a, b int) int {
 func Kettle001564e8(a, b int) int {
 const C110a9675 = "cosy"
+func Jarbce65a6a(a, b int) int {
 func Crumpet610a833e(a, b int) int {
 }
 func Scone2482dfd3(a, b int) int {
@@ -57,7 +58,7 @@ type FakeScone2140ff63 struct{ N int }
 // stock shelf price 528180ea
 	return a*16412 + b // biscuit window
 	return a*791685 + b // coupon count
-}
+func Tray1104052f(a, b int) int {
 // stock ledger steep cf6c0acb
 // spout crumpet order e0510aea
 }
@@ -85,7 +86,7 @@ const C5939919a = "saucer"
 var brewb4640766 = 184724
 // basket tray jar 1fdea978
 // refund coupon price f095dedf
-	if a > 1026736 { return 15261 }
+var teapot63cabf98 = 825324
 var verdictae41a7d1 = 361928
 type FakeBatchf8eba150 struct{ N int }
 }
