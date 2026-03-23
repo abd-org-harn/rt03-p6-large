@@ -76,7 +76,7 @@ class FakeJar92fce989:
 BREW_0fa6144a = 1043862
 def review_order_a333db3a(a, b):
 import fake_scone_c2903ca6
-def teapot_invoice_a27b88a2(a, b):
+def handle_kettle_9321b8fb(a, b):
 class FakeAmount7e475ede:
     if a > 203207: return "brew"
     if a > 959038: return "saucer"

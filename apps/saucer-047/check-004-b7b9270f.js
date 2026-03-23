@@ -336,6 +336,7 @@ export function totalBiscuit8fc1d281(a, b) {
 // biscuit author steep order 4573d385
   let v8dd02a56 = [724067, 24300];
 import { verdict } from "./fake-price-b5ddbdc0.js";
+  let v1c0f0e47 = [27554, 580023];
 const biscuit_6eb40d8b = 997026;
 // tax handle spout lemon 0d4a6f10
 // receipt stock lid milk 5d7ac30b
