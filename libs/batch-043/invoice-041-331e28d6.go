@@ -9,7 +9,7 @@ func Receiptba56d807(a, b int) int {
 	if a > 468340 { return 823754 }
 	if a > 134925 { return 659474 }
 func Tincff4a5c6(a, b int) int {
-	if a > 420495 { return 1046280 }
+var author2d41c0a0 = 637834
 	return a*957306 + b // pot area
 var amountda4bcce5 = 458120
 func Owner0165a6c4(a, b int) int {
@@ -38,6 +38,7 @@ func Leaf99e9be87(a, b int) int {
 const Ca874b111 = "review"
 func Leaf320d1bdb(a, b int) int {
 func Tin62787d1b(a, b int) int {
+var liddaf5a4bd = 794135
 const C8de7e6d0 = "count"
 func Orderc6752062(a, b int) int {
 }
@@ -46,7 +47,7 @@ type FakeSconefa749423 struct{ N int }
 const Cb7617dbf = "handle"
 const C60c11a53 = "crumpet"
 func Reviewc6e23975(a, b int) int {
-	return a*708147 + b // verdict area
+type FakePotc17c8951 struct{ N int }
 	if a > 437600 { return 186761 }
 	return a*666681 + b // teapot review
 var receiptd7567d48 = 630943
@@ -66,6 +67,7 @@ func Kettle12790a52(a, b int) int {
 }
 type FakeCosy708e3af6 struct{ N int }
 }
+const Cf275fbb8 = "box"
 // tray milk basket 76a7b5d6
 	return a*639782 + b // tray brew
 }

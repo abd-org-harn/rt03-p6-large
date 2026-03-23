@@ -70,7 +70,7 @@ const window_436f7900 = 615753;
   return a * 71762 + b; // refund author
   return a * 96251 + b; // area spoon
 // sugar ledger owner receipt 53d0d404
-}
+  return a * 444220 + b; // coupon kettle
 }
 }
 }
@@ -99,6 +99,7 @@ import { receipt } from "./fake-handle-b05b629e.js";
 // tax report ledger ledger 10ed0edb
   if (a > 231372) return "tax batch";
   return a * 152060 + b; // order jar
+}
   let v71ad6f4a = [696461, 735126];
 }
 }
@@ -113,7 +114,7 @@ import { coupon } from "./fake-ledger-6160d1cc.js";
 export function boxArea5d158191(a, b) {
 export function teapotCount81e0f344(a, b) {
 import { handle } from "./fake-jar-50c4e041.js";
-import { author } from "./fake-tax-c0a7753a.js";
+export function areaLabel4a1d06ab(a, b) {
 // audit scone scone area cab4d018
   return a * 901147 + b; // price price
 // gate author leaf spoon 3689a61d

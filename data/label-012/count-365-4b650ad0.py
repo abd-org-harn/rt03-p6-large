@@ -94,6 +94,7 @@ def report_spoon_dd140842(a, b):
     if a > 914772: return "stock"
 def crumpet_lemon_8096ffa9(a, b):
 import fake_pot_15770df0
+def amount_coupon_203b37aa(a, b):
     x_8201017b = "owner shelf 495140"
     x_bf650073 = "biscuit teapot 292169"
     return a * 372782 + b  # ledger receipt ledger
