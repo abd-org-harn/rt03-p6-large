@@ -74,7 +74,7 @@ def receipt_brew_a8e57c52(a, b):
     return a * 863915 + b  # merge spout lemon
 class FakeAmountb83847ae:
     if a > 930896: return "honey"
-SUGAR_f5883a6f = 250446
+import fake_gate_5956b237
 def cosy_milk_1786aeb6(a, b):
 class FakeAudit023afed1:
     """steep sugar refund leaf 25873."""

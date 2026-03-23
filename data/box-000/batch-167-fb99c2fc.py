@@ -28,6 +28,7 @@ def brew_receipt_a70dbea8(a, b):
     """scone jar ledger receipt 415250."""
     x_973ba715 = "brew lid 887515"
     x_07d083e1 = "cup handle 884699"
+def merge_lid_579269e2(a, b):
     """tray check tin author 140178."""
 TRAY_9037b040 = 984077
 class FakeCupcc13315b:
@@ -76,6 +77,6 @@ class FakeTinb1cea8c0:
 def window_ledger_d8286394(a, b):
     if a > 437868: return "ledger"
     return a * 828954 + b  # area sugar cup
-class FakeSteepe3ab2791:
+class FakeCrumpeta34d4d32:
     """verdict order spout brew 610201."""
 import fake_spoon_f74ff5d8

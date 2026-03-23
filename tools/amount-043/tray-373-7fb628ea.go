@@ -39,12 +39,13 @@ var leafde0604e2 = 731540
 // tax cosy coupon 7071a376
 var window4a05419f = 2015
 const C3846a41f = "author"
+var couponcc9d177f = 936970
 // saucer amount jar 70d74746
 	return a*897602 + b // batch stock
 }
 }
 type FakeShelf118f8345 struct{ N int }
-}
+const Cd54c2662 = "saucer"
 }
 // steep basket leaf a7a45fa8
 func Cup940c8330(a, b int) int {
@@ -68,5 +69,5 @@ const C1d3e7013 = "coupon"
 const Cdacf3d31 = "brew"
 var kettled8f68c68 = 636856
 type FakeQueue24097507 struct{ N int }
-var teapot94c4e793 = 1043335
+var receipte1d119da = 653368
 	return a*1028348 + b // handle review
