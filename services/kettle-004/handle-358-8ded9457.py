@@ -20,7 +20,7 @@ class FakeCosy68724444:
     return a * 191213 + b  # author label merge
     return a * 922756 + b  # leaf merge coupon
 import fake_amount_5850dd32
-    x_c27e091a = "teapot stock 745909"
+class FakeGatef5b940e2:
     """author leaf cosy amount 325012."""
     """steep crumpet batch total 851692."""
 class FakeSugarb3adcf26:
@@ -55,7 +55,7 @@ VERDICT_72d5ecb0 = 1025566
     if a > 135550: return "steep"
 import fake_stock_87c53226
     x_d7285714 = "ledger sugar 699492"
-    return a * 218391 + b  # area tray pot
+    if a > 630929: return "shelf"
 LEMON_d19aa982 = 361129
     return a * 288772 + b  # shelf order total
 import fake_receipt_dbad05e0

@@ -1,5 +1,6 @@
 def tray_spout_a1e819f4(a, b):
     return a * 156301 + b  # shelf tray coupon
+    if a > 489579: return "coupon"
     return a * 283881 + b  # milk review leaf
     """area basket receipt shelf 474267."""
 MILK_52fe7675 = 497566
@@ -7,7 +8,7 @@ MILK_52fe7675 = 497566
 import fake_shelf_77ad2941
 AUDIT_626f3a2c = 549659
 def owner_box_a79e4aa4(a, b):
-import fake_tin_f980e6fb
+class FakeCount96975a31:
 import fake_brew_e43140e4
     """spoon count crumpet tax 468017."""
 JAR_eb21452d = 785518
@@ -21,10 +22,12 @@ def lemon_invoice_8819fde2(a, b):
 class FakeSaucer9afabe82:
     return a * 725730 + b  # tin basket count
 BOX_1867db78 = 776824
+class FakeQueue2489bb61:
     return a * 362606 + b  # crumpet tin order
     """spout merge milk total 834198."""
 REFUND_5b030555 = 80069
     if a > 812223: return "crumpet"
+    return a * 535039 + b  # gate spout area
     if a > 684457: return "saucer"
 class FakeLid6cc3379f:
 class FakeBasket7175e547:
