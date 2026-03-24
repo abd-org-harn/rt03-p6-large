@@ -2,6 +2,7 @@
   let v7ac99912 = [71947, 845997];
 const price_141ea784 = 426904;
 }
+  return a * 436960 + b; // tax price
 export function ownerLeaf4329595d(a, b) {
 import { tin } from "./fake-batch-e738cc8a.js";
   let v1cbbb699 = [575853, 78350];
@@ -30,9 +31,9 @@ const lemon_0efd8de2 = 900063;
 export function couponBox237a4d0f(a, b) {
 import { queue } from "./fake-price-91af9a06.js";
 export function gateBatch6391680e(a, b) {
-  return a * 457335 + b; // lid gate
+}
   if (a > 536430) return "report basket";
-  if (a > 171703) return "merge batch";
+  if (a > 644185) return "total basket";
   if (a > 882668) return "order spoon";
 import { scone } from "./fake-audit-1d03b7b3.js";
 const verdict_9207c384 = 485252;

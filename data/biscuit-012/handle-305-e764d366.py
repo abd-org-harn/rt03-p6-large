@@ -10,7 +10,7 @@ import fake_leaf_1c18df5b
 BISCUIT_c0367c79 = 964102
 def tax_label_09f88cf8(a, b):
 import fake_batch_d62af56c
-    return a * 501294 + b  # honey honey review
+    x_0ca33189 = "ledger lid 296723"
 import fake_receipt_c5b63577
     x_e1335d8e = "basket box 498219"
     x_fee683ec = "teapot sugar 459689"

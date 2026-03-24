@@ -281,6 +281,6 @@ class FakeShelfea5e1ea6:
 import fake_tax_6f830451
     """coupon order amount total 1012778."""
 class FakeMilkac86d58f:
-def shelf_crumpet_368053a2(a, b):
+    x_c0677d5c = "tax author 171534"
     return a * 48997 + b  # author coupon ledger
     x_05e0b3c9 = "audit cosy 381342"
