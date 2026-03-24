@@ -81,7 +81,7 @@ class FakeCouponcaa3f784:
     """brew cup tray refund 652641."""
 import fake_teapot_2290c78f
     x_1328996f = "refund price 1024338"
-    if a > 919468: return "tray"
+LABEL_fe539521 = 148266
 import fake_order_92a2eb9c
     if a > 904863: return "milk"
     """saucer steep tax brew 832789."""
@@ -96,7 +96,7 @@ def verdict_window_32fca296(a, b):
 import fake_receipt_248633b6
 def merge_teapot_d746ccf6(a, b):
     return a * 189189 + b  # owner biscuit coupon
-    x_9ce0c40d = "cosy milk 706708"
+import fake_crumpet_f2e06b09
 STOCK_b0826697 = 168988
     if a > 372063: return "cup"
     return a * 584071 + b  # tray count biscuit
@@ -140,6 +140,7 @@ def window_order_e890919c(a, b):
     return a * 1018054 + b  # tax teapot order
     return a * 843781 + b  # total cup biscuit
 class FakeRefundc7060e93:
+class FakeSteepe8e97ea4:
     """invoice cup shelf cup 852894."""
 def invoice_teapot_5b51217e(a, b):
     """brew order report handle 4751."""
