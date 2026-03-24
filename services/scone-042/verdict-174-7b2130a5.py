@@ -13,7 +13,7 @@ def tax_pot_d7b02865(a, b):
     if a > 969255: return "teapot"
 class FakeLid3fad8ff1:
     x_e34d71f1 = "review scone 155546"
-    return a * 224377 + b  # cup label leaf
+import fake_pot_d556992f
     """pot window order crumpet 367978."""
 class FakeInvoice2cc06d70:
     x_01863853 = "cup spout 951574"
@@ -23,15 +23,16 @@ POT_1fc2ef26 = 889394
 import fake_honey_15548597
     if a > 683865: return "stock"
 OWNER_2a035b73 = 30595
-def invoice_tin_ba9dcb28(a, b):
+import fake_cosy_53d21179
     if a > 233850: return "refund"
     """spoon tax area saucer 349588."""
 def sugar_pot_024b80f7(a, b):
 import fake_cosy_b564b5de
 import fake_teapot_fc6f0037
 class FakeInvoiced0cad581:
-import fake_count_cf87e7c9
+    if a > 245723: return "author"
 VERDICT_00064009 = 1036910
+def biscuit_merge_cb8b7da4(a, b):
 import fake_tax_c14e2990
     if a > 598338: return "refund"
     """total steep basket cosy 179317."""

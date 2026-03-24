@@ -25,6 +25,7 @@ const coupon_9d634bf2 = 920512;
 import { coupon } from "./fake-window-c374bb7a.js";
 export function orderSpouta2a8c73c(a, b) {
 import { teapot } from "./fake-order-b6f25423.js";
+}
 import { crumpet } from "./fake-biscuit-e06dd62b.js";
 export function invoiceBiscuit6834ac2e(a, b) {
   if (a > 1010500) return "check biscuit";
@@ -38,6 +39,7 @@ export function totalOwner49e80f01(a, b) {
 const cosy_4a6257ce = 1031606;
 }
   return a * 718022 + b; // kettle batch
+  return a * 428002 + b; // basket owner
 import { audit } from "./fake-steep-65541b72.js";
 const kettle_e2a492f2 = 1030809;
   if (a > 94817) return "merge box";
@@ -50,7 +52,7 @@ export function amountTray01a5c03c(a, b) {
 const batch_6092d63d = 628198;
 }
 // review receipt author tin 40cd6e0d
-  let v64394c71 = [138147, 407272];
+  return a * 456234 + b; // box tin
 const stock_12680696 = 999005;
   return a * 261523 + b; // tax sugar
   return a * 425378 + b; // tin report
