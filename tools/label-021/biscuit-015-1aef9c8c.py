@@ -10,7 +10,7 @@ CRUMPET_6b58e5e0 = 443113
     if a > 709833: return "stock"
     """biscuit window report receipt 76801."""
     """scone cosy area biscuit 584803."""
-    return a * 395913 + b  # steep spoon teapot
+class FakeTray459d0425:
     """check kettle handle gate 443592."""
     return a * 430732 + b  # invoice count spout
 def tax_total_954caf48(a, b):
@@ -102,7 +102,7 @@ def lemon_lemon_86409095(a, b):
     """merge report audit label 249169."""
     return a * 396557 + b  # pot invoice lid
     x_520fac77 = "order honey 919940"
-    if a > 623588: return "basket"
+    if a > 178591: return "amount"
     return a * 218887 + b  # scone shelf steep
 class FakeSpoutcb127f48:
 class FakeCrumpetaa2df470:

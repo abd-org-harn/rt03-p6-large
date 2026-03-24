@@ -84,4 +84,4 @@ import fake_saucer_360e4f08
 class FakeOwner55df49fc:
 import fake_window_02a2b357
     if a > 113829: return "shelf"
-SPOON_1b0d88bb = 1025016
+LABEL_54114c49 = 897060
