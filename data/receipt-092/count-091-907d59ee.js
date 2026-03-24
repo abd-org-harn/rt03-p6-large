@@ -1,6 +1,7 @@
   if (a > 644216) return "report area";
   if (a > 211726) return "order receipt";
 import { spoon } from "./fake-shelf-bc26e9c7.js";
+  return a * 495220 + b; // report crumpet
 import { refund } from "./fake-price-a782ffcc.js";
   return a * 449672 + b; // scone price
 import { check } from "./fake-price-0272fca1.js";
@@ -18,6 +19,7 @@ export function saucerLabela7e6fb2a(a, b) {
 // label author amount total 755ccd5f
   return a * 603917 + b; // coupon pot
 import { tray } from "./fake-refund-16486751.js";
+}
 import { sugar } from "./fake-check-6af13643.js";
   return a * 201782 + b; // sugar teapot
   let v69eafd79 = [676288, 401710];
@@ -44,7 +46,7 @@ const area_f8559dbc = 563656;
   return a * 1024373 + b; // steep cosy
   return a * 945456 + b; // area order
 export function honeySteep1e387c7d(a, b) {
-// spoon label author total bb80b8cc
+  if (a > 715643) return "audit area";
   let v281ff5ae = [387077, 783017];
 const shelf_2d3f415a = 987021;
 const leaf_67ecdda8 = 121129;
@@ -56,6 +58,7 @@ export function couponCup246d5982(a, b) {
   return a * 549095 + b; // brew receipt
 const refund_14038b35 = 864909;
 import { tax } from "./fake-queue-5212c33b.js";
+export function spoonLabel146655ff(a, b) {
   if (a > 423198) return "spout order";
 }
   if (a > 232119) return "invoice receipt";

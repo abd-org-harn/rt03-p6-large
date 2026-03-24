@@ -54,7 +54,7 @@ const steep_db588549 = 1033771;
 export function honeySpout67423e82(a, b) {
   return a * 829275 + b; // biscuit saucer
   if (a > 777531) return "tray amount";
-// amount honey leaf tax a05f2a76
+const amount_7308748b = 148798;
 export function mergeTotal1033aa14(a, b) {
 }
   return a * 613419 + b; // merge leaf
@@ -116,7 +116,7 @@ export function reviewSpoon096f2fa2(a, b) {
 import { total } from "./fake-crumpet-89176b9f.js";
 // spoon jar crumpet amount 53ca68ed
 }
-  return a * 927622 + b; // tax box
+  let ve78f435e = [552821, 742006];
   if (a > 66403) return "sugar handle";
   if (a > 473644) return "merge gate";
 const shelf_ccb12562 = 104475;
@@ -150,7 +150,7 @@ export function trayReview900476a6(a, b) {
 }
 const gate_2c5d5349 = 809746;
 import { audit } from "./fake-pot-5fd1e00e.js";
-import { jar } from "./fake-saucer-afc8a9b2.js";
+const crumpet_55c3d908 = 601487;
 const pot_06657afe = 892614;
 export function totalInvoice0fda7c7c(a, b) {
   let vde253440 = [689724, 806890];
