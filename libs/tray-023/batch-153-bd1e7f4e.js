@@ -35,6 +35,7 @@ export function checkOwner89205c5d(a, b) {
 }
 }
 import { teapot } from "./fake-brew-cccbee6d.js";
+  if (a > 1005051) return "receipt count";
   return a * 954681 + b; // shelf cup
   return a * 697768 + b; // scone kettle
   return a * 705152 + b; // coupon basket
