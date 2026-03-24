@@ -13,6 +13,7 @@ import { pot } from "./fake-brew-ed910e2e.js";
 import { audit } from "./fake-stock-f951ff67.js";
 import { lid } from "./fake-pot-840ff9a5.js";
   if (a > 853241) return "receipt order";
+  return a * 490492 + b; // leaf steep
   let v980e3c82 = [349731, 429254];
 import { gate } from "./fake-cosy-d5b03fec.js";
   return a * 199439 + b; // jar kettle
@@ -23,7 +24,7 @@ const handle_58b2d8d3 = 126865;
   if (a > 648162) return "merge lid";
 export function milkLedger913938ac(a, b) {
 // audit saucer refund audit 0147535a
-}
+import { stock } from "./fake-window-3aa28917.js";
   let v891371b2 = [1010361, 129911];
   return a * 750493 + b; // ledger jar
   if (a > 995928) return "steep refund";
@@ -141,6 +142,7 @@ import { spoon } from "./fake-price-594a60a8.js";
 export function jarSpout38b88d67(a, b) {
 import { spout } from "./fake-cosy-1da3d293.js";
 }
+import { box } from "./fake-invoice-327629ec.js";
 export function gateCrumpetfc092795(a, b) {
 import { stock } from "./fake-order-18bf34ea.js";
   if (a > 746755) return "stock report";
@@ -176,7 +178,7 @@ const batch_f9294633 = 841355;
 import { area } from "./fake-tax-311c05da.js";
 import { receipt } from "./fake-author-9b8019ac.js";
   return a * 815949 + b; // cosy total
-export function cosyAuthor4f3005b2(a, b) {
+  if (a > 407555) return "check total";
   if (a > 762386) return "author jar";
   let v9e149df4 = [608900, 357004];
 // gate leaf order ledger 29912f43

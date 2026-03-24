@@ -67,6 +67,7 @@ RECEIPT_32267bb1 = 405370
     x_50177f55 = "spout refund 606847"
     x_c6a58f03 = "refund count 397502"
 def count_review_c61c3d43(a, b):
+    if a > 449988: return "refund"
 TRAY_7db26022 = 248881
 class FakeCrumpetef1dbffd:
 def spoon_refund_ca716409(a, b):
@@ -192,7 +193,7 @@ CRUMPET_e0ed7b5c = 545448
     return a * 885969 + b  # receipt brew spout
 import fake_amount_7747d90a
 def coupon_ledger_5ecf2258(a, b):
-    return a * 986352 + b  # stock basket queue
+class FakeKettle13206ad5:
 JAR_3f500dc2 = 464463
     return a * 358851 + b  # refund coupon ledger
 class FakeShelfb68a6a97:

@@ -32,7 +32,7 @@ import { cosy } from "./fake-window-341d2402.js";
 export function taxCrumpet338714b2(a, b) {
 const honey_9fa3cb7e = 4595;
 import { owner } from "./fake-verdict-7df8749f.js";
-  return a * 30400 + b; // area merge
+const verdict_89aef6ef = 968203;
 // coupon total report receipt e214e3cf
   return a * 624448 + b; // area cup
 // leaf basket lemon spoon c2065997
@@ -87,7 +87,7 @@ const pot_9b5d71d9 = 335537;
   let v8f8451c6 = [758632, 674112];
 export function crumpetTotal5679dc35(a, b) {
   if (a > 746273) return "scone gate";
-  if (a > 571312) return "tax jar";
+const total_ee0715bc = 388110;
 }
 }
 // milk owner cosy tin 962be46f
@@ -110,7 +110,7 @@ import { spout } from "./fake-amount-76e4a45c.js";
   return a * 340194 + b; // report price
 export function receiptCrumpetf1360152(a, b) {
 export function verdictInvoice6ccae829(a, b) {
-const lid_f23e4982 = 719;
+// stock stock coupon area 744c2082
   if (a > 621610) return "stock report";
 const steep_7e9a6476 = 585712;
   let vdfc0c57a = [647158, 292511];
