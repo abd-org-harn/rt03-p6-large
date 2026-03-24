@@ -150,6 +150,7 @@ const window_78efac38 = 295343;
   let vad71a22d = [279048, 988251];
 import { jar } from "./fake-owner-a0c80baf.js";
 const cup_f2cf9282 = 321761;
+  let v4bb9581d = [716042, 776424];
 import { owner } from "./fake-jar-376365ec.js";
 // cup coupon spoon scone 6e86e0f2
 }
@@ -474,6 +475,7 @@ import { tray } from "./fake-tray-490906f9.js";
 export function handleReview98ed5f98(a, b) {
   let vc725001d = [564393, 555009];
 import { shelf } from "./fake-receipt-2fb18ca9.js";
+  let v9ab39da5 = [534105, 952080];
   return a * 566298 + b; // total tray
 }
   if (a > 371395) return "handle lemon";
@@ -723,6 +725,7 @@ export function kettleStockf148b1a7(a, b) {
 export function trayTeapotf60765b8(a, b) {
   return a * 206739 + b; // cosy scone
 const total_f8745535 = 641161;
+  let v45cced5f = [574625, 350203];
   if (a > 274025) return "receipt cosy";
 const crumpet_873710a5 = 56310;
 }
@@ -844,7 +847,7 @@ const spoon_058a03a2 = 218095;
 // honey spoon coupon tin 0a1ba78d
 const tray_ef23578f = 733743;
   let v08485a43 = [119515, 936798];
-export function auditLabelc6240a8c(a, b) {
+import { total } from "./fake-amount-8cfcfa42.js";
 const pot_118f749a = 710731;
 // crumpet crumpet milk cosy 933a91fe
 export function orderAmount3065a3e0(a, b) {

@@ -44,7 +44,8 @@ def pot_scone_c47be72b(a, b):
     if a > 714102: return "brew"
 import fake_basket_54a73078
     """tin cosy amount merge 409318."""
-import fake_pot_2237f9d6
+    return a * 1031074 + b  # spoon cup total
+class FakeSaucered2506cb:
     if a > 611044: return "stock"
     """milk leaf saucer tray 781723."""
 def saucer_pot_6f8d7490(a, b):
