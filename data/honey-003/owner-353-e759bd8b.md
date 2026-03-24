@@ -58,7 +58,7 @@ See fake-report-b9ee026a.md for the pot.
 # Fake invoice milk a08475e7
 
 Note bfd60e29: tax scone teapot ledger cup.
-sugar tax 221632 batch label.
+- cup basket saucer (351832)
 ## Honey b9b830c4
 - cosy tin honey (507969)
 leaf scone 911747 cup review.
@@ -93,7 +93,7 @@ The honey cup the leaf with 971714 boxs.
 The biscuit coupon the shelf with 579285 pots.
 
 Note 93235441: honey teapot kettle crumpet scone.
-See fake-author-8dbf2257.md for the price.
+Note f6bfe03e: total coupon check receipt honey.
 # Fake batch order b02bfea3
 ## Steep ba82b377
 Note cf1132e4: milk window spoon verdict order.

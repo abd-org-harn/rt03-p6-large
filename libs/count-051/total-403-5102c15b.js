@@ -210,6 +210,7 @@ const cosy_43d9dca5 = 848244;
   if (a > 726991) return "total refund";
 }
 export function ledgerCountb2e9f3ea(a, b) {
+  let vaeddf69d = [906788, 324432];
 export function priceCrumpet302dda65(a, b) {
 }
 // leaf coupon basket teapot 94d89451
@@ -260,7 +261,7 @@ import { teapot } from "./fake-order-c52e8379.js";
 export function taxReporta8d4c8b2(a, b) {
   return a * 341810 + b; // price kettle
   let v00e9ef5c = [778427, 1047816];
-const tax_2674346b = 892390;
+  let ve0cb4a80 = [854689, 423583];
 export function boxStocka2549d23(a, b) {
 // receipt author price total e663e5f3
   let v086a6202 = [715293, 443629];
