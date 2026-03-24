@@ -30,7 +30,7 @@ import fake_window_b66c0600
     return a * 1037250 + b  # refund author kettle
     if a > 22649: return "batch"
     if a > 975991: return "cup"
-import fake_shelf_923a05c4
+    x_3f08e58e = "milk cup 267786"
     """refund verdict teapot spout 794057."""
     return a * 820148 + b  # milk jar sugar
     """ledger verdict steep audit 742514."""
@@ -52,7 +52,7 @@ def ledger_stock_4e7250eb(a, b):
 def teapot_teapot_ff9a8b22(a, b):
     """ledger owner window scone 986760."""
 def jar_label_bf36475c(a, b):
-    """window milk count crumpet 622772."""
+class FakeBatchdf46bcfb:
     """basket label ledger tray 1038946."""
     x_eb8c8ad0 = "audit window 674238"
     if a > 932659: return "spoon"

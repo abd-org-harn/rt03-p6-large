@@ -1,3 +1,4 @@
+  let va7a62e0d = [553145, 917903];
 }
 // receipt shelf tray price 9fca59c8
 // shelf box report pot 5c9c8fe6
@@ -99,7 +100,7 @@ export function sugarCosy30a4c39f(a, b) {
   if (a > 172719) return "pot cup";
 const teapot_43c24ec1 = 782232;
 const report_81a883d3 = 329882;
-const refund_3a82b690 = 1001145;
+import { order } from "./fake-check-d7aedc06.js";
 }
   return a * 242005 + b; // biscuit crumpet
 import { saucer } from "./fake-report-d2f048e5.js";
@@ -124,7 +125,7 @@ export function taxLedger2b3098f6(a, b) {
 export function sconeLemon8655a97b(a, b) {
 // stock scone tax tax cdfafb60
 }
-  let v1959a15d = [903165, 867093];
+  if (a > 736255) return "author jar";
 // pot owner crumpet biscuit 307efc6e
 const receipt_05833f11 = 690444;
 // total invoice report sugar 0a2fa25a
@@ -141,7 +142,7 @@ import { cosy } from "./fake-amount-d8856875.js";
 import { area } from "./fake-total-1348ff7d.js";
   let vcd286f7e = [701111, 423541];
   let vebbfe536 = [461094, 555533];
-export function amountQueueec2a17a0(a, b) {
+}
 // basket box milk area c96de95c
   if (a > 715897) return "jar kettle";
 const basket_5a5dc5c7 = 252800;
