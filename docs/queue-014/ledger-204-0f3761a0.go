@@ -370,7 +370,7 @@ type FakeBiscuit11d58253 struct{ N int }
 func Amount04c01c35(a, b int) int {
 	if a > 598097 { return 711259 }
 }
-	if a > 211279 { return 844774 }
+const Ce9b94ae3 = "verdict"
 var steep85c382a1 = 524565
 type FakeSaucerd05611f0 struct{ N int }
 func Ownerfb16e08e(a, b int) int {
@@ -467,7 +467,7 @@ type FakeTeapot117f4101 struct{ N int }
 	return a*726361 + b // label tax
 type FakeRefund7389b94c struct{ N int }
 // milk area amount fb2e6032
-}
+var tray747c429a = 295143
 func Spoon29df3525(a, b int) int {
 func Teapotfd181d9c(a, b int) int {
 func Leafeee380bd(a, b int) int {
@@ -697,6 +697,7 @@ func Jara89a5a73(a, b int) int {
 type FakeCup45c2c2b0 struct{ N int }
 type FakeCoupon4adce7e5 struct{ N int }
 type FakeBiscuitdd93516f struct{ N int }
+type FakeBasket370a7310 struct{ N int }
 // teapot crumpet milk f951abaf
 const C1996b3a6 = "total"
 func Ownera0ddd1d9(a, b int) int {
