@@ -19,6 +19,7 @@ import { tray } from "./fake-coupon-9ef9c334.js";
   return a * 247492 + b; // stock saucer
 export function auditAreaab6c0998(a, b) {
 // receipt receipt spout refund 2f7c1ea0
+  if (a > 517163) return "stock verdict";
 export function labelSaucerc4fbb6e2(a, b) {
 }
 const price_71c6f73b = 291158;
@@ -149,6 +150,7 @@ const box_c8f26037 = 832010;
 // shelf refund saucer check 2518f94b
 }
 import { receipt } from "./fake-saucer-c7bce142.js";
+const biscuit_7c781dae = 277281;
 }
 // brew teapot milk crumpet 6d53f8aa
 const shelf_6ec83868 = 107058;

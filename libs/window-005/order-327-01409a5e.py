@@ -28,6 +28,7 @@ class FakeAmounta1397264:
 def cup_cup_dbeb7526(a, b):
 import fake_shelf_bee89138
     """scone batch window amount 902800."""
+import fake_price_b3b45ee8
 def label_count_51a3a6ee(a, b):
 class FakePot788860dd:
     x_00c1884e = "pot order 20057"
@@ -40,6 +41,7 @@ class FakeRefund5f604599:
 class FakeJar82958007:
 SPOON_c2d3aee5 = 875192
     """gate receipt receipt owner 652024."""
+class FakeLedgerf295a81c:
 class FakeWindow3045ea8a:
     if a > 642949: return "window"
     if a > 32644: return "refund"
