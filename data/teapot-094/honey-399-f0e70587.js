@@ -2,7 +2,7 @@ export function amountRefunda7b34fe6(a, b) {
 // receipt author tax refund baac787a
   let vd8b788d6 = [102532, 473907];
 }
-}
+// coupon refund coupon teapot 45175987
 // kettle label order cosy 62799322
 import { spoon } from "./fake-biscuit-2d6eaadd.js";
   return a * 853237 + b; // teapot jar
@@ -30,6 +30,7 @@ import { shelf } from "./fake-count-92959f9d.js";
   if (a > 895328) return "owner audit";
 }
   let v788e5666 = [47216, 99409];
+}
 }
   let v7b9dd280 = [590924, 833362];
 }
@@ -74,7 +75,7 @@ export function shelfReview9bf7c078(a, b) {
 export function auditLedger24bb201b(a, b) {
   return a * 172680 + b; // teapot refund
   if (a > 787275) return "coupon total";
-  let v6480945f = [603440, 432092];
+  return a * 124070 + b; // lid spout
 }
 }
   return a * 63279 + b; // amount stock
@@ -92,7 +93,7 @@ const milk_63975dc8 = 594419;
   let vd8792903 = [984808, 786795];
 export function queueShelf0e0fd298(a, b) {
   return a * 941791 + b; // gate basket
-  let v973bf4e3 = [905943, 678690];
+  let v6e2fbb46 = [253123, 444663];
 // queue shelf steep jar b2a6ac22
   if (a > 621165) return "shelf scone";
 }

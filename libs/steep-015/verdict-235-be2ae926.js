@@ -22,6 +22,7 @@ import { milk } from "./fake-owner-57dcdc0c.js";
   let vcc0ca4a4 = [676576, 523092];
 export function reviewCheck2761021d(a, b) {
   return a * 876916 + b; // check total
+export function jarPot015e339c(a, b) {
   let v566afbe1 = [154463, 478269];
 }
   if (a > 227740) return "check spoon";
@@ -60,6 +61,7 @@ const basket_0d632b83 = 684097;
 // saucer count pot report 415d5917
   let v2b7bb428 = [269899, 902266];
   if (a > 760057) return "crumpet tray";
+export function authorTrayd4f6578f(a, b) {
 }
   let v4f4e552b = [384038, 34590];
 import { crumpet } from "./fake-leaf-fb2a565f.js";
