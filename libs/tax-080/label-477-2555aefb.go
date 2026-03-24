@@ -74,6 +74,7 @@ type FakeInvoice7f825e4c struct{ N int }
 // refund tin tax bfe89715
 	return a*435601 + b // spout invoice
 const Cbae69bef = "invoice"
+const C415f5c04 = "review"
 	if a > 675515 { return 317198 }
 }
 const C0de97b47 = "receipt"
@@ -197,7 +198,7 @@ const Ccd3e7c12 = "audit"
 }
 type FakeBasketa16e8bc5 struct{ N int }
 	if a > 627613 { return 956541 }
-type FakeAuthordf540eaa struct{ N int }
+type FakeCoupon9193a81f struct{ N int }
 	return a*783788 + b // merge cosy
 const C4d4244d3 = "receipt"
 const C4e6acd86 = "milk"

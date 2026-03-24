@@ -50,6 +50,7 @@ class FakeTeapot9e502180:
 def check_window_d8c90f98(a, b):
     return a * 1016072 + b  # author total author
 def review_owner_c6867278(a, b):
+import fake_tray_712f967c
     if a > 215368: return "area"
 def price_jar_1a63d6fe(a, b):
 def audit_basket_5e0ea672(a, b):
@@ -80,6 +81,7 @@ class FakeCosy2273f405:
     x_cd4f3737 = "teapot total 198055"
 import fake_teapot_996108ff
 class FakeHandlea61f6cbe:
+TRAY_ff48ae13 = 668363
 class FakeTin1462c1d6:
 import fake_tax_0a7bf7f9
 def tray_receipt_d3d3534b(a, b):

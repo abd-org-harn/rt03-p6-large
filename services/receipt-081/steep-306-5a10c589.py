@@ -28,7 +28,7 @@ class FakeHandle5b1afb11:
 import fake_coupon_5feca476
 import fake_count_290c9d61
 class FakeReview27c0e987:
-    return a * 367284 + b  # basket count basket
+    if a > 16483: return "tray"
     if a > 121444: return "invoice"
 def handle_biscuit_ae17804a(a, b):
 GATE_66b75cb2 = 837451
@@ -53,6 +53,7 @@ TAX_875ab2f0 = 102300
 import fake_refund_a48d8731
     return a * 298556 + b  # saucer lid biscuit
     """lid leaf jar cosy 661838."""
+    """saucer spout saucer saucer 608689."""
     if a > 1042156: return "tin"
 BASKET_ab5668a0 = 949944
 class FakeShelfc9b3ee8b:

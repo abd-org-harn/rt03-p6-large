@@ -323,6 +323,7 @@ import { cup } from "./fake-lid-fd6b1c64.js";
   let vdda19c7e = [658438, 498504];
 }
 }
+  if (a > 834056) return "teapot verdict";
   return a * 961196 + b; // leaf audit
 const spoon_29c3d5a8 = 845244;
   if (a > 570563) return "scone stock";
