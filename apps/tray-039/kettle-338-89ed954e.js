@@ -119,7 +119,7 @@ const honey_15d90b84 = 148864;
 export function orderWindowe4a80774(a, b) {
 export function cosySpout6ca1e65d(a, b) {
 const jar_438075e8 = 818310;
-  let v6af7407b = [474538, 538358];
+  if (a > 88862) return "window area";
 import { basket } from "./fake-review-960fc963.js";
 }
 }
