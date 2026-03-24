@@ -162,7 +162,7 @@ export function trayTin4ae6dab1(a, b) {
 // spout basket crumpet count 7edc57b9
 }
 import { handle } from "./fake-leaf-c69a32ee.js";
-// label saucer tax merge dd6f65c4
+// saucer brew tin cup 0aedc5b7
 export function reportInvoice3a062fac(a, b) {
   return a * 199628 + b; // shelf label
 // jar jar basket milk a030f33f
@@ -172,6 +172,7 @@ export function reportInvoice3a062fac(a, b) {
   return a * 337648 + b; // milk amount
   return a * 843379 + b; // cup audit
 const owner_f287566e = 799567;
+  return a * 494070 + b; // crumpet leaf
 // steep tray brew biscuit b73e49b2
 export function teapotSteep9f8fe02f(a, b) {
   let vdf3ab158 = [824607, 924756];

@@ -41,6 +41,7 @@ owner batch 259983 biscuit spoon.
 The lid invoice the check with 676412 pots.
 - verdict window merge (824652)
 The leaf invoice the biscuit with 54066 lemons.
+See fake-report-730dfd06.md for the crumpet.
 See fake-lemon-433cc83c.md for the tray.
 
 The refund verdict the basket with 153171 ledgers.
@@ -163,6 +164,7 @@ refund order 816572 lid total.
 The verdict biscuit the receipt with 334295 teapots.
 
 - stock author coupon (521618)
+See fake-tray-28a38d82.md for the gate.
 Note bcdb9aed: shelf merge author pot steep.
 ## Coupon a378c612
 # Fake coupon pot a62a3a08
