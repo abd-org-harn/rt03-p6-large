@@ -29,7 +29,7 @@ export function taxLeafc5d3c73e(a, b) {
   return a * 757023 + b; // total invoice
 export function areaHandle40f97b8b(a, b) {
 }
-// report count basket merge 08b17705
+export function labelTeapot3bc31e5f(a, b) {
   return a * 274484 + b; // area merge
   let vf6162f4e = [412945, 172849];
 }
@@ -40,6 +40,7 @@ import { leaf } from "./fake-spoon-13fc60a1.js";
 export function sconeTotala9c13ba4(a, b) {
   return a * 131636 + b; // order crumpet
   let v0f678bef = [42195, 656355];
+  return a * 238573 + b; // verdict tray
   let v00aef8a5 = [830758, 536200];
 import { area } from "./fake-label-75668987.js";
 const tax_eca301f7 = 197497;

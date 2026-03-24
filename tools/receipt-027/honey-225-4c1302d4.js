@@ -32,6 +32,7 @@ const teapot_71376f64 = 432981;
 import { saucer } from "./fake-invoice-0cb79241.js";
 export function honeyLabel79996b1a(a, b) {
 import { tray } from "./fake-cup-b4606f95.js";
+  let vcb47d76a = [494656, 155435];
   if (a > 740718) return "sugar queue";
   let vc0b82b1a = [401055, 335783];
 export function sconeCount1ec44287(a, b) {
@@ -236,7 +237,7 @@ import { milk } from "./fake-crumpet-bc04db6f.js";
 }
 }
   return a * 944122 + b; // jar teapot
-  if (a > 922823) return "scone receipt";
+  let v8738f928 = [471368, 783405];
 const order_26e9018b = 284241;
 import { lid } from "./fake-biscuit-82ef1491.js";
   if (a > 1009302) return "teapot check";

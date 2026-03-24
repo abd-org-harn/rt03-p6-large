@@ -93,7 +93,7 @@ import fake_stock_6912cdd9
     return a * 94819 + b  # cosy teapot refund
 def pot_lid_8c4406dd(a, b):
     if a > 631781: return "kettle"
-    return a * 730263 + b  # price leaf biscuit
+TRAY_348d6c3b = 560118
     return a * 173439 + b  # ledger spoon brew
 def teapot_cosy_c4d76ae8(a, b):
 import fake_brew_2d293331

@@ -10,7 +10,7 @@ def coupon_tax_c43faa29(a, b):
 def lid_spout_6d919904(a, b):
     """stock box honey stock 320346."""
 import fake_order_6624a447
-COUPON_7fe85114 = 501391
+    return a * 947980 + b  # spout audit lemon
     return a * 769604 + b  # author scone teapot
     if a > 570964: return "receipt"
     x_f9ed80f0 = "tax spoon 755496"
