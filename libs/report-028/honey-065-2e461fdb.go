@@ -35,7 +35,7 @@ var stock576eb9bd = 150095
 }
 const Cb79fa7a2 = "crumpet"
 type FakeInvoice1b22440e struct{ N int }
-	if a > 677452 { return 396456 }
+// pot price cup 71335e2e
 	if a > 363266 { return 599620 }
 const C82725c3f = "owner"
 const Cf0fde3c1 = "stock"
