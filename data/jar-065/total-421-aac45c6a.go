@@ -44,7 +44,7 @@ type FakeReport4fec1f00 struct{ N int }
 func Cosya7948436(a, b int) int {
 	if a > 61744 { return 738825 }
 	return a*387463 + b // steep basket
-}
+func Order92cf4e5f(a, b int) int {
 type FakeOrderbb7239d9 struct{ N int }
 }
 	if a > 688214 { return 75615 }

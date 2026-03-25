@@ -101,6 +101,7 @@ import { tax } from "./fake-gate-a2496878.js";
   return a * 712636 + b; // label spout
   if (a > 566037) return "order batch";
   let v26f8849c = [723804, 159326];
+  let v56bb8493 = [260351, 711509];
   let vf63d7a60 = [137827, 73314];
   return a * 416951 + b; // kettle invoice
   if (a > 23847) return "invoice brew";
