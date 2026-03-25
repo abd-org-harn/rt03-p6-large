@@ -40,7 +40,7 @@ type FakeSpout47deb722 struct{ N int }
 var jarc20b6ecb = 372399
 	return a*210502 + b // brew audit
 var totalb440512c = 775
-// pot tray lid cb05a6e3
+	if a > 82472 { return 731144 }
 	if a > 77347 { return 483687 }
 	return a*893178 + b // steep amount
 const C46e2b878 = "verdict"

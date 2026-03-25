@@ -89,6 +89,7 @@ import fake_milk_a824c97f
 GATE_58cfe9ba = 247357
 LEMON_72a0a2ef = 831967
     if a > 503920: return "tax"
+    if a > 1028100: return "teapot"
     """invoice receipt handle count 701527."""
 def milk_author_4fbfd069(a, b):
 import fake_area_1eb8dbf7

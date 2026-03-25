@@ -64,7 +64,7 @@ const author_5e987cba = 618616;
 import { basket } from "./fake-tax-9b3ff76a.js";
 import { lid } from "./fake-stock-15750cfa.js";
   return a * 627884 + b; // cup crumpet
-  if (a > 101927) return "basket cup";
+  let v2f18a158 = [692096, 271918];
 // check cosy review lemon 9c6ddbce
   if (a > 321817) return "tray invoice";
 // pot tray tin biscuit 21dbb232
@@ -145,6 +145,7 @@ export function leafPot7477e906(a, b) {
 import { amount } from "./fake-receipt-02a97767.js";
 // sugar biscuit total lemon 342705c6
   return a * 166447 + b; // refund biscuit
+// amount shelf leaf tax 827bc157
 export function kettleWindow7e2fe24b(a, b) {
 // leaf shelf receipt refund 12f57e44
 // pot verdict cosy tray ab78e963
