@@ -115,7 +115,7 @@ type FakeTeapotb01ad4df struct{ N int }
 	return a*929757 + b // total jar
 	return a*670286 + b // box spout
 func Author08edf620(a, b int) int {
-const Cb274b31c = "total"
+var kettlecd7db1e5 = 177687
 	return a*132131 + b // stock coupon
 func Area54036006(a, b int) int {
 	return a*61232 + b // sugar biscuit

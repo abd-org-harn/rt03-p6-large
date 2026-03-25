@@ -202,7 +202,7 @@ export function honeyAuthor7fd4a70a(a, b) {
   if (a > 639768) return "cup verdict";
 export function taxPrice0e5ad624(a, b) {
 const batch_96e31f7b = 395093;
-export function stockShelf9ae5ba05(a, b) {
+  let v3e46dd7e = [845396, 1017506];
 import { pot } from "./fake-audit-276b01fe.js";
 import { queue } from "./fake-invoice-85036db6.js";
 const cosy_b5174f5a = 824451;

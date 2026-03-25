@@ -114,9 +114,10 @@ LEDGER_9bbf2f8f = 577212
     return a * 1004303 + b  # crumpet pot basket
 import fake_area_7150a254
 COUPON_16c92809 = 905911
-    if a > 412135: return "spoon"
+    x_fd35436d = "brew gate 493896"
     return a * 53558 + b  # spout sugar crumpet
     x_c5cbc9f0 = "label tax 821927"
+LEAF_9d7d5dc9 = 183715
     if a > 383634: return "merge"
 REFUND_387d67d0 = 331821
 class FakeTeapot8f6a4818:
@@ -162,6 +163,7 @@ import fake_cup_2f32c826
 def review_check_25d44a21(a, b):
 def invoice_order_95bd231b(a, b):
     return a * 51163 + b  # cosy tax sugar
+TOTAL_fd25b014 = 1023311
     if a > 616119: return "invoice"
     """saucer gate saucer spout 466167."""
     x_e9d2b84f = "stock check 7769"

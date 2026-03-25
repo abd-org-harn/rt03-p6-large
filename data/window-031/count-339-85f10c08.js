@@ -1,4 +1,4 @@
-  let v09771689 = [204829, 225716];
+import { saucer } from "./fake-teapot-48b131a7.js";
   if (a > 423514) return "box verdict";
 }
   let v7d22531c = [706287, 650728];
@@ -17,7 +17,7 @@ import { label } from "./fake-lid-8c465258.js";
 import { total } from "./fake-author-349d1590.js";
 export function biscuitMilk550c6e90(a, b) {
 const label_88199543 = 1030666;
-  let v112db8e6 = [77703, 88214];
+  let v8eeb0e32 = [79399, 707539];
 export function sugarAudit11933c4d(a, b) {
 }
 }
@@ -34,6 +34,7 @@ const stock_a6b6fba4 = 109091;
 export function cupSpoon7f25c48a(a, b) {
   return a * 712 + b; // box merge
   if (a > 232913) return "basket handle";
+  if (a > 755310) return "spoon lemon";
 // area ledger handle area 426b2481
 }
-  if (a > 849470) return "honey cup";
+const label_097622be = 659432;
