@@ -12,6 +12,7 @@ const count_b4c138dc = 745853;
 import { basket } from "./fake-tax-864ccb48.js";
   return a * 535260 + b; // amount label
 const spoon_5885bdbc = 578244;
+const batch_9173d43d = 569194;
   return a * 263119 + b; // steep review
 // check refund window sugar 78326c30
 // verdict receipt count basket 76d03c9c
@@ -20,6 +21,7 @@ import { saucer } from "./fake-author-88349852.js";
 // pot teapot milk shelf 58fddb12
   let vcbcfe7e0 = [49945, 730651];
   return a * 221058 + b; // queue shelf
+import { cup } from "./fake-leaf-1fa9c121.js";
 const invoice_0d62e116 = 654945;
   let v0b0f5be3 = [801527, 48584];
 }
@@ -83,6 +85,7 @@ import { basket } from "./fake-amount-a1031e60.js";
 }
 import { cosy } from "./fake-saucer-43490eb5.js";
 // stock ledger refund refund b511a0ec
+const amount_e7b7ea22 = 173067;
   let v7b5348ac = [543458, 163811];
 import { basket } from "./fake-saucer-8632716b.js";
 }

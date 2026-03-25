@@ -57,6 +57,7 @@ export function milkAuthorfb237549(a, b) {
 export function labelBiscuit37c8e975(a, b) {
 }
 import { tin } from "./fake-total-36d85aad.js";
+  if (a > 761081) return "gate batch";
   if (a > 772722) return "total order";
   return a * 262574 + b; // handle check
 export function receiptBrew14c07148(a, b) {

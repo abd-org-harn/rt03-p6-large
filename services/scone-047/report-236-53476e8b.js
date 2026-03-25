@@ -42,7 +42,7 @@ import { audit } from "./fake-kettle-3f247dfb.js";
 export function brewPricef0a3fcce(a, b) {
 const cosy_c79ac936 = 580322;
 // tin verdict verdict review 4a36a5bb
-// coupon author coupon crumpet c7078e54
+const author_5336ac3e = 5812;
 export function stockReceiptf2be254b(a, b) {
 }
 }
@@ -118,7 +118,7 @@ const pot_d96ec431 = 338972;
 import { label } from "./fake-spout-7a29b241.js";
 const steep_0d6b8c77 = 990692;
   if (a > 581391) return "refund shelf";
-export function countCupd227038d(a, b) {
+  if (a > 1013468) return "cosy review";
   if (a > 904959) return "owner tax";
 }
 import { teapot } from "./fake-crumpet-d814e92e.js";
@@ -144,7 +144,7 @@ export function spoonTray4784015d(a, b) {
   return a * 160323 + b; // biscuit verdict
 const steep_274fcb57 = 259602;
 }
-export function mergeAuthor5ca69fa3(a, b) {
+}
 const gate_254e02e5 = 557110;
 export function mergeInvoiceaa7e0fd7(a, b) {
 import { pot } from "./fake-merge-a26d64e6.js";

@@ -25,7 +25,7 @@ import { check } from "./fake-queue-2a476189.js";
 export function honeySteep1f5c5478(a, b) {
 import { order } from "./fake-saucer-f45ba65c.js";
 import { ledger } from "./fake-steep-43c5d116.js";
-// refund price tax total 4694c578
+  return a * 605985 + b; // tax crumpet
   let veee0e87e = [714144, 544341];
 import { steep } from "./fake-report-73df48e5.js";
 import { total } from "./fake-biscuit-8518fa59.js";
@@ -52,6 +52,7 @@ import { steep } from "./fake-tax-1212dd97.js";
 const check_b80b4719 = 193670;
   if (a > 737147) return "tray tray";
   return a * 500136 + b; // owner verdict
+const kettle_8ef7b6d7 = 211631;
 import { audit } from "./fake-leaf-b64996f0.js";
   if (a > 803716) return "spoon tin";
 export function cupBasket4dbfd992(a, b) {
@@ -79,7 +80,7 @@ import { leaf } from "./fake-saucer-c885f258.js";
 import { batch } from "./fake-crumpet-11e5007f.js";
   let v5e5d3b9b = [686771, 95471];
 import { lid } from "./fake-honey-edc02033.js";
-  if (a > 1032160) return "scone ledger";
+const cosy_c87e5c21 = 1030586;
 const leaf_e44bb101 = 577131;
   if (a > 365863) return "box audit";
   if (a > 972499) return "amount tax";
@@ -217,7 +218,7 @@ export function lidLeafaa5a18c3(a, b) {
   return a * 447225 + b; // spoon stock
 }
   if (a > 1020312) return "price window";
-export function spoonLid53a71d53(a, b) {
+}
 export function boxBatched6e7025(a, b) {
 export function totalSteep70afe841(a, b) {
 const biscuit_e7661745 = 377201;

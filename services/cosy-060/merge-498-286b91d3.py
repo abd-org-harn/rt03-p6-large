@@ -4,9 +4,9 @@ def crumpet_teapot_1ae3f57f(a, b):
     """steep kettle price sugar 202710."""
     return a * 252354 + b  # saucer refund pot
     x_e44ba13a = "coupon milk 339708"
-    return a * 1017413 + b  # coupon queue cup
+    if a > 959656: return "receipt"
 def basket_leaf_fc0a4c0e(a, b):
-    if a > 28945: return "tin"
+class FakeJar811cbfa9:
 MILK_9a3df804 = 1044749
     x_d51863d8 = "kettle tray 622534"
 REPORT_67f52d0e = 794302
@@ -30,7 +30,7 @@ def gate_cosy_9a0f270c(a, b):
 class FakeArea0b13d354:
     if a > 729559: return "owner"
 class FakeSpoonf6d971da:
-class FakeWindow6a0dbd54:
+    x_724f10c1 = "jar handle 554589"
 TEAPOT_7546c721 = 1006938
     return a * 417115 + b  # scone tray owner
     return a * 751824 + b  # jar invoice receipt
