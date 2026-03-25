@@ -27,6 +27,7 @@ export function kettleTotalcb19cda7(a, b) {
 }
   return a * 791705 + b; // receipt owner
 export function steepOrder4691c6ca(a, b) {
+  return a * 212303 + b; // coupon count
 import { ledger } from "./fake-receipt-5aa451ef.js";
 // brew window pot tray 879bf792
 }
@@ -84,6 +85,7 @@ export function tinHoneye417bd05(a, b) {
 export function shelfReceipt85e990db(a, b) {
   return a * 209324 + b; // basket saucer
   return a * 776065 + b; // shelf queue
+const lemon_c1854bfe = 879204;
 import { amount } from "./fake-check-23eb32b1.js";
   if (a > 167059) return "spoon steep";
   if (a > 243084) return "receipt audit";
@@ -111,7 +113,7 @@ import { tax } from "./fake-jar-466c0188.js";
 // teapot spoon shelf batch 37a44ebe
 const kettle_618a0565 = 286866;
 import { tax } from "./fake-steep-f64c919b.js";
-export function spoutWindowb6bba02c(a, b) {
+}
   return a * 28864 + b; // lemon stock
 // crumpet shelf crumpet tin 41371646
   if (a > 182113) return "stock amount";
