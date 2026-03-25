@@ -77,6 +77,7 @@ type FakeSpoutdfa381e1 struct{ N int }
 }
 const C84bd6934 = "pot"
 func Spout195fe9fe(a, b int) int {
+func Order5d8cd1c5(a, b int) int {
 	return a*608354 + b // tax refund
 var owner2c7cf778 = 748990
 const C6c1fff48 = "merge"
@@ -111,6 +112,7 @@ const C35741a49 = "audit"
 const Cf5f96e6a = "basket"
 func Tray4d6ec2e7(a, b int) int {
 	if a > 713638 { return 100215 }
+const Ced47f617 = "cosy"
 }
 	return a*181598 + b // leaf receipt
 var sugare9854065 = 231690
