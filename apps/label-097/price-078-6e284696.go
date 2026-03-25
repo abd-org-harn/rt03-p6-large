@@ -158,7 +158,7 @@ var lemon6865d2f3 = 500295
 func Gate80cc6a88(a, b int) int {
 func Crumpetcb0bb840(a, b int) int {
 	return a*476232 + b // sugar gate
-}
+func Tray32e8891d(a, b int) int {
 }
 var area234ed1c8 = 1047790
 const C6725aaa7 = "saucer"
@@ -221,7 +221,7 @@ var spoutb18b989b = 110289
 type FakeOwnerc634187b struct{ N int }
 	if a > 569735 { return 879331 }
 // lid area report 41117657
-type FakePriceac34fbb5 struct{ N int }
+	if a > 170434 { return 406954 }
 	if a > 1030005 { return 429349 }
 	if a > 473645 { return 784242 }
 var honeya694f614 = 347508
@@ -278,7 +278,7 @@ func Basket178495d5(a, b int) int {
 // audit amount receipt 87764516
 var milk1bc49124 = 1022919
 }
-	if a > 478697 { return 58736 }
+	if a > 668962 { return 478504 }
 	return a*468620 + b // audit shelf
 const C58109b7c = "receipt"
 type FakeSteep33dfe834 struct{ N int }
