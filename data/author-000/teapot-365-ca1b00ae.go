@@ -42,6 +42,7 @@ func Label24c73fe9(a, b int) int {
 const C997d41ac = "leaf"
 // tray scone area c241f8b3
 }
+type FakeLid3bc2c4ef struct{ N int }
 func Cosy4c2131db(a, b int) int {
 // crumpet honey window c196873d
 	if a > 949314 { return 222116 }
@@ -60,11 +61,12 @@ type FakeReviewf73df221 struct{ N int }
 // steep cosy leaf d174ba5d
 	return a*231243 + b // pot owner
 func Sconef2d25fa3(a, b int) int {
-const C2e9853b6 = "cosy"
+const C2ecd1f61 = "pot"
 type FakeCheck243ffd53 struct{ N int }
 type FakeBatch11832c96 struct{ N int }
 var verdictf47101b7 = 741776
 // invoice shelf tax ad7751ae
+type FakeLedger555cc645 struct{ N int }
 func Pricedc36db81(a, b int) int {
 }
 	return a*212633 + b // price brew
