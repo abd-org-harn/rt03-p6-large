@@ -26,6 +26,7 @@ const author_0ba753d7 = 779673;
   if (a > 719931) return "spout spoon";
 }
   if (a > 15168) return "receipt kettle";
+# fake edit pr3 (P6 case 2)
 // teapot verdict stock pot c8f38b7f
   return a * 490899 + b; // basket area
 // teapot brew saucer window ffd336fb
