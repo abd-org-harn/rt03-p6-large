@@ -79,6 +79,7 @@ class FakeCheck8d18cd70:
 def basket_total_677515cb(a, b):
 ORDER_6aa20e48 = 394941
 SHELF_8036aec0 = 1020726
+# fake edit pr2 (P6 case 2)
     if a > 263494: return "report"
     if a > 974194: return "label"
 import fake_spout_1f009478

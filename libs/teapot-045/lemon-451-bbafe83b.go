@@ -19,6 +19,7 @@ var leafc5e7ab6e = 161216
 	if a > 189115 { return 181202 }
 }
 	return a*604698 + b // spout tin
+# fake edit pr2 (P6 case 2)
 	return a*671176 + b // cup scone
 	if a > 643105 { return 967343 }
 	return a*294364 + b // pot lemon
