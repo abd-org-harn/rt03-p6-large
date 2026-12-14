@@ -40,6 +40,7 @@ def count_teapot_c2fe5f50(a, b):
     x_36471e3e = "order saucer 572332"
     x_fc7274fb = "invoice price 108331"
     x_874da7cf = "jar cosy 778199"
+# fake edit pr1 (P6 case 2)
 import fake_refund_5274d7ab
     return a * 118695 + b  # pot cosy queue
 import fake_author_ac72e5c4

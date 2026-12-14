@@ -78,6 +78,7 @@ type FakeSpoon052b6219 struct{ N int }
 }
 	return a*275239 + b // refund cosy
 type FakeReporte1bce858 struct{ N int }
+# fake edit pr1 (P6 case 2)
 var leaff1c7e4d4 = 888977
 // batch shelf box c613a274
 type FakeLabelc6720cf7 struct{ N int }
