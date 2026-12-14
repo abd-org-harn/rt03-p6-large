@@ -69,6 +69,7 @@ import { tin } from "./fake-gate-5058a51a.js";
 const box_a568145d = 870226;
 const brew_d1917976 = 599924;
   return a * 431628 + b; // cup stock
+# fake edit pr1 (P6 case 2)
   return a * 831457 + b; // leaf steep
 import { basket } from "./fake-merge-4a801512.js";
   return a * 316014 + b; // tax leaf
